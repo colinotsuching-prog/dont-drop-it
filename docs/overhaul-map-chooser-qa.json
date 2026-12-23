@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-02",
+  "desktop": {
+    "viewport": "1313, 679",
+    "checks": {
+      "1": {
+        "name": "Map 1 within safe area",
+        "passed": true
+      },
+      "2": {
+        "name": "Map 1 name fits",
+        "passed": true
+      },
+      "3": {
+        "name": "Map 1 preview ready",
+        "passed": true
+      },
+      "4": {
+        "name": "Map 2 within safe area",
+        "passed": true
+      },
+      "5": {
+        "name": "Map 2 name fits",
+        "passed": true
+      },
+      "6": {
+        "name": "Map 2 preview ready",
+        "passed": true
+      },
+      "7": {
+        "name": "Cards 2 and 1 do not overlap",
+        "passed": true
+      },
+      "8": {
+        "name": "Map 3 within safe area",
+        "passed": true
+      },
+      "9": {
+        "name": "Map 3 name fits",
+        "passed": true
+      },
+      "10": {
+        "name": "Map 3 preview ready",
+        "passed": true
+      },
+      "11": {
+        "name": "Cards 3 and 1 do not overlap",
+        "passed": true
+      },
+      "12": {
+        "name": "Cards 3 and 2 do not overlap",
+        "passed": true
+      },
+      "13": {
+        "name": "Back button within safe area",
+        "passed": true
+      },
+      "14": {
+        "name": "Heading text fits",
+        "passed": true
+      },
+      "15": {
+        "name": "Background navigation hidden",
+        "passed": true
+      }
+    },
+    "passed": true,
+    "compact": false
+  },
+  "phone": {
+    "viewport": "705, 338",
+    "checks": {
+      "1": {
+        "name": "Map 1 within safe area",
+        "passed": true
+      },
+      "2": {
+        "name": "Map 1 name fits",
+        "passed": true
+      },
+      "3": {
+        "name": "Map 1 preview ready",
+        "passed": true
+      },
+      "4": {
+        "name": "Map 2 within safe area",
+        "passed": true
+      },
+      "5": {
+        "name": "Map 2 name fits",
+        "passed": true
+      },
+      "6": {
+        "name": "Map 2 preview ready",
+        "passed": true
+      },
+      "7": {
+        "name": "Cards 2 and 1 do not overlap",
+        "passed": true
+      },
+      "8": {
+        "name": "Map 3 within safe area",
+        "passed": true
+      },
+      "9": {
+        "name": "Map 3 name fits",
+        "passed": true
+      },
+      "10": {
+        "name": "Map 3 preview ready",
+        "passed": true
+      },
+      "11": {
+        "name": "Cards 3 and 1 do not overlap",
+        "passed": true
+      },
+      "12": {
+        "name": "Cards 3 and 2 do not overlap",
+        "passed": true
+      },
+      "13": {
+        "name": "Back button within safe area",
+        "passed": true
+      },
+      "14": {
+        "name": "Heading text fits",
+        "passed": true
+      },
+      "15": {
+        "name": "Background navigation hidden",
+        "passed": true
+      },
+      "16": {
+        "name": "Phone Back target at least 44px",
+        "passed": true
+      }
+    },
+    "passed": true,
+    "compact": true
+  },
+  "interaction": {
+    "voteAndQueue": true,
+    "selectedGoldHighlight": true,
+    "voteCountUpdates": true,
+    "countdownUpdates": true,
+    "leaveQueue": true
+  },
+  "note": "Actual screenshots inspected in Studio; temporary layout-verification scripts were removed when play stopped."
+}

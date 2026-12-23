@@ -1,0 +1,471 @@
+{
+  "method": "Built-in image_gen, one generation per distinct icon",
+  "assets": [
+    {
+      "key": "Ability_DoubleJump",
+      "prompt": "Use case: stylized-concept. Asset type: single transparent game ability icon for DON'T DROP IT, a polished Roblox balloon arcade game. Subject: QUICK VAULT \u2014 a chunky white-and-cobalt athletic sneaker with a curved cyan wind swoosh, visibly clearing the corner of a small warm wood school desk. Three-quarter view, energetic upward motion, premium hand-painted 3D game illustration with crisp modeled detail, glossy highlights, soft contact shading, rounded friendly forms, strong dark blue contour accents. This must be an illustrated object/action icon, not a flat arrow or geometric symbol. Centered square composition, object fills 80% of frame, generous transparent padding, clean readable silhouette at 64 pixels. No text, lettering, badge, square background, watermark, excessive glow, or extra scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_DoubleJump.png",
+      "source_file": "art/ui-generated/source/Ability_DoubleJump.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_DoubleJump.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "99040c7f1cdd7cbb02a4047421c6fdb5f9d5ea2649fd4f474e616c5be22626eb",
+      "payload_bytes": 102136,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "0aabf7afa791f4286f5bd1504290c9da98a03c61a049636e11a33582b14f6249"
+    },
+    {
+      "key": "Ability_SuperHit",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: SUPER HIT: a chunky red padded glove striking a glossy red balloon with a focused golden impact splash and three sharp wind streaks. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_SuperHit.png",
+      "source_file": "art/ui-generated/source/Ability_SuperHit.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_SuperHit.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "d96bc467478928fea6ccdbc30a7d1b44892b3756f56a800ca526cc49b80ede2d",
+      "payload_bytes": 107925,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "35505ecaf8b734b7c41e912c0d749bb170a31c357014debb710648ef21340593"
+    },
+    {
+      "key": "Ability_LongArms",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: LONG ARMS: a playful telescoping blue-and-white sleeve extending into a white cartoon sports glove reaching toward a small coral balloon. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_LongArms.png",
+      "source_file": "art/ui-generated/source/Ability_LongArms.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_LongArms.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "fc41e731746cca78fc3ccd9c1fc6c88ae66ef8d0f53ce175dc53bdac424a25ee",
+      "payload_bytes": 64446,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 3,
+      "rgba_sha256": "551dc86a38109e7c18a326c7e86f9ee4f25fb59577c399880a2ef9982d5186ad"
+    },
+    {
+      "key": "Ability_Curveball",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: CURVEBALL: a glossy cyan balloon following a dramatic crescent-shaped blue wind ribbon curving around behind it, clear bending flight motion. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_Curveball.png",
+      "source_file": "art/ui-generated/source/Ability_Curveball.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_Curveball.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "2d47688b60c7f6e2ca0d6d5dac7fb9dd9afee83429f9e310a24352ec82f42dd2",
+      "payload_bytes": 73470,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 3,
+      "rgba_sha256": "ba2bb0d4d0c26eece754cf30b914ad4f6bcb0381455e9566f82b16810f50d607"
+    },
+    {
+      "key": "Ability_QuickDash",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: QUICK DASH: a chunky violet athletic sneaker racing horizontally with swept-back cyan speed ribbons and two translucent afterimages. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_QuickDash.png",
+      "source_file": "art/ui-generated/source/Ability_QuickDash.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_QuickDash.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "b36440a6eae128418300583b97d3738507e3887d2e3ce2be1581cda4837c96ef",
+      "payload_bytes": 81515,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 3,
+      "rgba_sha256": "56fbd1cf26b60aff785e2203ec3bab50748563cd97195575efc10ede913ab0c7"
+    },
+    {
+      "key": "Ability_BalloonFreeze",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: BALLOON FREEZE: a glossy cyan balloon partially encased in beautifully faceted pale-blue ice, with delicate frosty mist and three crystal shards. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_BalloonFreeze.png",
+      "source_file": "art/ui-generated/source/Ability_BalloonFreeze.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_BalloonFreeze.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "ae327ac77c1589df3460d9d50cf45209e605f1d0496d8562de0ce41a4dd85144",
+      "payload_bytes": 103016,
+      "alpha_range": [
+        0,
+        253
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "459e3f9bfeed1bd9d883f861301d3557481c66258bdd5b896141e95214a6389f"
+    },
+    {
+      "key": "Ability_Teleport",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: TELEPORT: a white cartoon sports glove dissolving into violet magical wisps and reappearing beside a small bright cyan portal, precise readable teleport gesture. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_Teleport.png",
+      "source_file": "art/ui-generated/source/Ability_Teleport.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_Teleport.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "357757e8662961817e9e3e8095c5147b1ff1313578f07ac293aac5299eb1026d",
+      "payload_bytes": 55590,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 2,
+      "rgba_sha256": "4536a12b4bb0f184cc8b9352aa3d2c87bae94ff2f9f8d904c79e8bcddfe9f661"
+    },
+    {
+      "key": "Ability_FakeHit",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: FAKE HIT: a solid coral balloon beside its translucent lavender ghost balloon, with a mischievous eye-mask motif on the ghost and a feinting motion ribbon. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_FakeHit.png",
+      "source_file": "art/ui-generated/source/Ability_FakeHit.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_FakeHit.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "c151ef16692d82f7380fa28c1cef757903ffc5f0252ee9f2c8f5eac955f84d7a",
+      "payload_bytes": 86061,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 3,
+      "rgba_sha256": "b93f190cd3316c90164e1127b5ae518e52f06ef3735dbb4e7a1fe48583e66960"
+    },
+    {
+      "key": "Ability_GravityFlip",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: GRAVITY FLIP: a glossy lavender balloon lifting small stone fragments upward in an elegant violet antigravity spiral, a blue-white upward energy sweep. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_GravityFlip.png",
+      "source_file": "art/ui-generated/source/Ability_GravityFlip.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_GravityFlip.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "8074a26399047075297223328d1ad360cb947c6be0c0e478309799084659002d",
+      "payload_bytes": 61201,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 2,
+      "rgba_sha256": "9135915cbeaf6c250d7ae039e6d3f15484ed5a2535ee86e45532f6eb9ee56df0"
+    },
+    {
+      "key": "Ability_WallBounce",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: WALL BOUNCE: a golden balloon ricocheting from a small blue brick wall corner, a clean gold bent motion ribbon tracing the rebound. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_WallBounce.png",
+      "source_file": "art/ui-generated/source/Ability_WallBounce.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_WallBounce.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "64a65b0b83e69377843aa08d3799a12c8837116c9f758b1d585b72dd4828ada1",
+      "payload_bytes": 60951,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 2,
+      "rgba_sha256": "bbab1d87b6948ec6926cd9a83c6769e96c7cade19987ed5e1c398f1bca399247"
+    },
+    {
+      "key": "Ability_BalloonSplit",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: BALLOON SPLIT: three glossy balloons fanning apart, central coral balloon solid and two golden translucent decoy balloons, thin branching golden wind ribbons. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_BalloonSplit.png",
+      "source_file": "art/ui-generated/source/Ability_BalloonSplit.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_BalloonSplit.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "4065b987af7e3afb9f64845d1f78e14677fa3fb04551d0abe7ab34544c0d637d",
+      "payload_bytes": 92098,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 3,
+      "rgba_sha256": "dbb38c1934155cf3a402b3dd787699ac12c085bceee920652bc0a3a2f2575858"
+    },
+    {
+      "key": "Ability_TimeSlow",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: TIME SLOW: a chunky polished golden pocket watch bending a cyan motion ribbon around a small red balloon, ornate rounded watch case and clear clock hands without numerals. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_TimeSlow.png",
+      "source_file": "art/ui-generated/source/Ability_TimeSlow.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_TimeSlow.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "210e3abaf6c2594d866c0f6cf511c36df3ad4317b421e4106ca71e33e157680b",
+      "payload_bytes": 115580,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "cbe45953a7914c8d5e027da6c963138b4174924626598b77d20372150c05b2eb"
+    },
+    {
+      "key": "Ability_BlackHole",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: BLACK HOLE: a dark violet cosmic vortex with an asymmetric lavender accretion ribbon drawing in tiny stars and a small coral balloon, deep dimensional space swirl. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_BlackHole.png",
+      "source_file": "art/ui-generated/source/Ability_BlackHole.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_BlackHole.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "e9a786aea1cb9c5481c513203903a920dd0a401e24d85feee23c7c14f633e5da",
+      "payload_bytes": 99696,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "c0e715e5a6c0297f93f5aecf103f326353018db557f44bc3a718fdc04eca4a25"
+    },
+    {
+      "key": "Ability_Portal",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: PORTAL: two ornate linked oval blue-and-violet magical gateways with a small red balloon entering one and emerging from the other, curved connecting energy wisp. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_Portal.png",
+      "source_file": "art/ui-generated/source/Ability_Portal.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_Portal.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "d1bc4d230f23ab68b407f1e43d18a77e93c0e1794a93bf0ccc14756193410b33",
+      "payload_bytes": 100977,
+      "alpha_range": [
+        0,
+        253
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 3,
+      "rgba_sha256": "ff786f9c90f74cab45b1c5d45528dfc6243f655dd9098a79ab0f53c6a8f2d1ba"
+    },
+    {
+      "key": "Ability_ChaosHit",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: CHAOS HIT: a glossy fuchsia balloon propelled through three jagged red-violet lightning zigzags, vivid white impact spark and energetic asymmetric motion. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Ability_ChaosHit.png",
+      "source_file": "art/ui-generated/source/Ability_ChaosHit.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_ChaosHit.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "8ae805f9e21b304ad64a6a1c494067962fa870a6c7272b14b113855cbb4d64f2",
+      "payload_bytes": 91937,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "90359f5a41f1c81b3b1a1711c6d8853fa22ceb38d1018137f9188d881fe118ea"
+    },
+    {
+      "key": "Nav_Shop",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: SHOP: a luxurious rounded coral shopping bag with thick cream handles, a tiny glossy blue balloon charm, folded paper edges and softly modeled seams. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Nav_Shop.png",
+      "source_file": "art/ui-generated/source/Nav_Shop.png",
+      "optimized_file": "art/ui-generated/optimized/Nav_Shop.png",
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "bd1469045469f796dc57613b0be3a8e1b6a3b347b1f8483463c74703f42638a5",
+      "payload_bytes": 42902,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "79ba211d354945b5093bc94c63501846dc1551a204218fcfbd624e98276d6b71"
+    },
+    {
+      "key": "Nav_Inventory",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: INVENTORY: a chunky mint-and-blue adventure backpack with golden zipper pulls, rounded pockets and a small coral balloon charm hanging from the side. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Nav_Inventory.png",
+      "source_file": "art/ui-generated/source/Nav_Inventory.png",
+      "optimized_file": "art/ui-generated/optimized/Nav_Inventory.png",
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "cefd117f177e29e2f19457ccd8aa7bbc47102a51523cda5c5cfc6fa996c1c919",
+      "payload_bytes": 54008,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 5,
+      "rgba_sha256": "c507df9dc0431aafdee4e9ea8ec05ab011f0f5e4ef937f34c62d766943376a7b"
+    },
+    {
+      "key": "Nav_Play",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: PLAY: a glossy rounded mint triangular play button inset into a small chunky cobalt arcade controller medallion, delightful dimensional plastic with cream edge bevels. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Nav_Play.png",
+      "source_file": "art/ui-generated/source/Nav_Play.png",
+      "optimized_file": "art/ui-generated/optimized/Nav_Play.png",
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "d6c401644cef45d18af0f7b0979fde046d8ea22e1ef31915149477a432a5949b",
+      "payload_bytes": 45966,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "f87cb6b80af7c25f9bfb36125ac49a3b67f9a6b786597c069ec0e283322acd39"
+    },
+    {
+      "key": "Nav_Ability",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: ABILITIES: a rich golden lightning bolt captured in a tiny open blue magic card case, energetic cyan wisps, detailed glossy illustrated game collectible. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Nav_Ability.png",
+      "source_file": "art/ui-generated/source/Nav_Ability.png",
+      "optimized_file": "art/ui-generated/optimized/Nav_Ability.png",
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "85d96c4263e7a6fd2502feaccfded5dd9daba710d526f822d4c986ffc7a64aec",
+      "payload_bytes": 38217,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 3,
+      "rgba_sha256": "91375edc9db93efe73beb6256a329b76486e6240feff2e01355d74bbe2cff5bb"
+    },
+    {
+      "key": "Nav_Trophy",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: LEADERBOARD: a polished golden trophy with large curled handles, cobalt enamel base and a small raised coral balloon emblem, rich dimensional highlights. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Nav_Trophy.png",
+      "source_file": "art/ui-generated/source/Nav_Trophy.png",
+      "optimized_file": "art/ui-generated/optimized/Nav_Trophy.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "7232c53e305f8ab61aa20cdf4dc4f7c0bf671d6b6f06d413f397cea9f3c5e026",
+      "payload_bytes": 104633,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "b38320858fbc1ccef01fda04cc6a32189f700a40705dc0e4587b95001333a5d2"
+    },
+    {
+      "key": "Nav_Settings",
+      "prompt": "Use case: stylized-concept. Asset type: a single illustrated transparent game UI icon for DON'T DROP IT. Subject: SETTINGS: a chunky rounded cobalt mechanical gear with cream beveled teeth and a golden central hub, a small mint adjustment dial, detailed dimensional toy-like rendering. Premium hand-painted 3D game illustration, crisp modeled detail, rounded friendly shapes, glossy highlights, soft contact shading, deep cobalt contour accents. Matching polished arcade icon family. Centered square composition filling 80% of frame with transparent padding, instantly readable silhouette at 64 pixels. Rich illustrated object or action, not a flat geometric symbol. No text, letters, numbers, square backdrop, border badge, watermark, excess glow, or scenery. True transparent background.",
+      "source": "art/ui-generated/source/Nav_Settings.png",
+      "source_file": "art/ui-generated/source/Nav_Settings.png",
+      "optimized_file": "art/ui-generated/optimized/Nav_Settings.png",
+      "size": [
+        160,
+        160
+      ],
+      "sha256": "5fbe0c5bc540e2d9813a9bbb7ec5c1e9c0590c858a6b5ade816a4b5dfc56d817",
+      "payload_bytes": 51812,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 4,
+      "rgba_sha256": "dc176d2be821f5eae1307ba1605917511ba368937f3ae1204d089ea30d6041fe"
+    },
+    {
+      "key": "Ability_Overcharge",
+      "prompt": "Use case: stylized-concept. Asset type: single transparent game ability icon for DON'T DROP IT, matching a premium glossy hand-painted 3D arcade icon family. Subject: OVERCHARGE, storing twice the normal energy before hitting a balloon. A plump glossy coral-red tied balloon floats above a chunky cobalt-and-cream fingerless gauntlet, palm facing upward and gathering concentrated golden light; two short curved golden charge bands coil around the balloon with a few crisp electric sparks. The balloon remains clearly recognizable and unobscured. Three-quarter view, detailed rounded friendly forms, glossy highlights, subtle soft contact shading, deep cobalt contour accents. Centered square composition filling about 80% of the image with generous true transparent padding, strong silhouette readable at 64 pixels. The idea is gathered energy, not an impact or explosion. No text, letters, numbers, gauge labels, extra scenery, background panel, badge, watermark, giant aura, excessive glow or black shadow backdrop. Actual transparent RGBA background.",
+      "source": "art/ui-generated/source/Ability_Overcharge.png",
+      "method": "built-in image_gen transparent generation",
+      "source_file": "art/ui-generated/source/Ability_Overcharge.png",
+      "optimized_file": "art/ui-generated/optimized/Ability_Overcharge.png",
+      "size": [
+        256,
+        256
+      ],
+      "sha256": "955761e5401eda574168ccd21b3d52026f1b4cc5a11af484b71fdcb7f5e698bf",
+      "payload_bytes": 77887,
+      "alpha_range": [
+        0,
+        254
+      ],
+      "encoding": "rgba-zstd",
+      "chunks": 3,
+      "rgba_sha256": "875a201e7dd495a7e067499feb9e26213472c81c37e7052157aba4a8aca17e8f"
+    }
+  ],
+  "review_order": [
+    "Ability_DoubleJump",
+    "Ability_SuperHit",
+    "Ability_LongArms",
+    "Ability_Curveball",
+    "Ability_QuickDash",
+    "Ability_BalloonFreeze",
+    "Ability_Teleport",
+    "Ability_FakeHit",
+    "Ability_GravityFlip",
+    "Ability_WallBounce",
+    "Ability_BalloonSplit",
+    "Ability_TimeSlow",
+    "Ability_BlackHole",
+    "Ability_Portal",
+    "Ability_ChaosHit",
+    "Nav_Shop",
+    "Nav_Inventory",
+    "Nav_Play",
+    "Nav_Ability",
+    "Nav_Trophy",
+    "Nav_Settings",
+    "Ability_Overcharge"
+  ],
+  "roblox_import": "256px RGBA ability and result art, 160px navigation. The client can use the embedded RGBA data without cloud image IDs."
+}

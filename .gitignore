@@ -1,0 +1,28 @@
+# Working files, OS metadata and local authentication
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+*-log.txt
+*.rbxlx.lock
+*.rbxl.lock
+*.rbxmx.lock
+*.blend[0-9]*
+/art/backups/
+
+# Only the current compressed Studio place and script manifest belong in Git.
+/dist/*
+!/dist/DontDrop-Club.zip
+!/dist/source-manifest.json
+
+# Raw 60 fps render sequences are in the matching GitHub release.
+/art/black-hole/frames/
+/art/score-v2/*/frames/

@@ -1,0 +1,62 @@
+{
+  "name": "Balloon",
+  "mesh_count": 4,
+  "meshes": [
+    {
+      "name": "BalloonBody",
+      "triangles": 3968,
+      "material": "red"
+    },
+    {
+      "name": "BalloonKnot",
+      "triangles": 540,
+      "material": "red"
+    },
+    {
+      "name": "BalloonString",
+      "triangles": 480,
+      "material": "cream"
+    },
+    {
+      "name": "BalloonGlint",
+      "triangles": 352,
+      "material": "white"
+    }
+  ],
+  "colliders": [],
+  "colors": {
+    "cream": "FFF8EC",
+    "wall": "FFF0DE",
+    "teal": "79E6B2",
+    "navy": "34304F",
+    "wood": "F4D8B6",
+    "darkwood": "CEB496",
+    "gold": "FFE477",
+    "red": "FF729C",
+    "blue": "70CFFF",
+    "green": "62B58E",
+    "leaf": "79E6B2",
+    "white": "FFFDF7",
+    "metal": "A7AEC7",
+    "steel": "C0DAE3",
+    "purple": "AD91FF",
+    "pink": "FF86B7",
+    "glass": "B8E6FF",
+    "black": "34304F",
+    "orange": "FFBD8B"
+  },
+  "source_units": "1 source unit = 1 stud",
+  "body_origin": [
+    0,
+    0,
+    0
+  ],
+  "body_radius": 1.5,
+  "body_half_height": 1.88,
+  "parts": {
+    "body": "BalloonBody",
+    "knot": "BalloonKnot",
+    "string": "BalloonString",
+    "glint": "BalloonGlint"
+  }
+}

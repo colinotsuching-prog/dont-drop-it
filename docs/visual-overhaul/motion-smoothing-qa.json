@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "server_checks_passed": 221,
+  "server_failures": [],
+  "client_checks_passed": 349,
+  "client_failures": [],
+  "traversal_lifecycle_checks_passed": 7,
+  "balloon_interpolation_checks_passed": 11,
+  "hit_history_checks_passed": 11,
+  "client_render_samples": 390,
+  "largest_vault_path_error_studs": 0.00785247515887022,
+  "largest_authored_joint_velocity_seam_radians_per_phase": 0.09268539398908615,
+  "live_client_fps": 60.00873722689516,
+  "worst_frame_seconds_in_two_second_sample": 0.020746542140841485,
+  "network_emulation": "All six delay, jitter and loss settings were zero; unchanged",
+  "low_save": {"starting_balloon_y": 1.5, "chest_y": 3.8, "apex_y": 5.884246197699879, "airtime_seconds": 2.0749999999999955},
+  "chest_height_flat_hit": {"starting_balloon_y": 3.8, "apex_y": 7.8844654929048059, "airtime_seconds": 2.308333333333328},
+  "visual_review": "vault-smoothing-review.mp4; sequential takeoff, travel and landing frames inspected",
+  "coverage": [
+    "Low, chest-height and high contact positions at three charge strengths and 0/45/90 degree aim",
+    "Real server release retains current balloon position and sends the actual outgoing VFX direction",
+    "Quadratic descent resistance, real floor spherecast, and upward gravity ability",
+    "79 existing furniture traversal and server validation checks",
+    "Authored vault poses retained with spherical cubic interpolation between capture frames",
+    "Client render path, stale completion tokens, cancellation, completion and destroyed-character cleanup"
+  ]
+}

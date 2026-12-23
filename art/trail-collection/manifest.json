@@ -1,0 +1,74 @@
+{
+  "Air": {
+    "file": "TrailAir.png",
+    "size": 112,
+    "bytes": 18272,
+    "rgba": "77d596a6951a1d349fae2c95dd5be1f87db61b452785cfd28713209bc54264d0"
+  },
+  "Lightning": {
+    "file": "TrailLightning.png",
+    "size": 112,
+    "bytes": 27928,
+    "rgba": "6938470767cb4e4d132418159da0245a7b4426c763f859e86db787ec75a98026"
+  },
+  "Fire": {
+    "file": "TrailFire.png",
+    "size": 112,
+    "bytes": 40712,
+    "rgba": "c1364fb5aae57b7b987b6d58af9a14f9cfdfcb0485fa9c14a2b9b7ec7e499a46"
+  },
+  "Galaxy": {
+    "file": "TrailGalaxy.png",
+    "size": 112,
+    "bytes": 34468,
+    "rgba": "d15e4040b48bce14e7a0ee8d6c9cfb4f6756082f74ba64b1d9a431a734221527"
+  },
+  "Rainbow": {
+    "file": "TrailRainbow.png",
+    "size": 112,
+    "bytes": 25532,
+    "rgba": "27078314a25d059e57c7443075de8909b86622f7c324ae5485be57dc51903c5f"
+  },
+  "Frost": {
+    "file": "TrailFrost.png",
+    "size": 112,
+    "bytes": 43136,
+    "rgba": "18ea39183109d35b5916603d70e6db1afd8431a15ff1aba6647bb3e6a6f706e0"
+  },
+  "Shadow": {
+    "file": "TrailShadow.png",
+    "size": 112,
+    "bytes": 24392,
+    "rgba": "8aa67f0d5896f1b67129d9ed8732c0d4917020b6e2b594bd1fa2ab9dcb9d9ea2"
+  },
+  "Golden": {
+    "file": "TrailGolden.png",
+    "size": 112,
+    "bytes": 20436,
+    "rgba": "3c78d40e4e3baf86f89089b05060f08344e08ab616367d7dec284b173c526a37"
+  },
+  "Void": {
+    "file": "TrailVoid.png",
+    "size": 112,
+    "bytes": 38268,
+    "rgba": "964511da91f33b6cee295e6f434dc55b0cfd94c61833dadf92c4bfb74c512f6a"
+  },
+  "Crimson": {
+    "file": "TrailCrimson.png",
+    "size": 112,
+    "bytes": 21316,
+    "rgba": "2b7c968652453f147933f93a4904face903916a736e09401a0c13c4891fcf771"
+  },
+  "Sakura": {
+    "file": "TrailSakura.png",
+    "size": 112,
+    "bytes": 15712,
+    "rgba": "a88a5e65f1380bf1325b8abf67886484f6a6a03ed90467f5b73c8d65af648237"
+  },
+  "Butterfly": {
+    "file": "TrailButterfly.png",
+    "size": 112,
+    "bytes": 22352,
+    "rgba": "39baeab0cd33e92076aca9906a8948a6ec3eda7a4221b5f231e443c825d06aed"
+  }
+}

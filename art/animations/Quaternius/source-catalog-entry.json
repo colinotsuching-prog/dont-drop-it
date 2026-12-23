@@ -1,0 +1,375 @@
+{
+  "id": "safetyvault",
+  "name": "Pohyb \u2013 preskok prek\u00e1\u017eky",
+  "file": "clips/safetyvault.glb",
+  "category": "other",
+  "weapon": "any",
+  "source": "@quaternius_ual2/UAL2_RM.glb#SafetyVault_Armature.001",
+  "sig": "20756380:1791232919",
+  "test": false,
+  "frames": 23,
+  "duration": 0.733,
+  "travel": {
+    "fwd": 3.027,
+    "left": -0.0,
+    "turn_deg": 0.0
+  },
+  "in_place": false,
+  "hits": [
+    {
+      "t": 0.067,
+      "bone": "hand_r",
+      "speed": 4.38,
+      "point": [
+        -0.309,
+        1.124,
+        0.718
+      ],
+      "dir": [
+        0.079,
+        -0.087,
+        0.993
+      ]
+    },
+    {
+      "t": 0.1,
+      "bone": "hand_l",
+      "speed": 8.65,
+      "point": [
+        0.411,
+        1.438,
+        0.625
+      ],
+      "dir": [
+        -0.077,
+        0.587,
+        0.806
+      ]
+    },
+    {
+      "t": 0.133,
+      "bone": "foot_r",
+      "speed": 10.53,
+      "point": [
+        -0.002,
+        0.792,
+        0.066
+      ],
+      "dir": [
+        0.251,
+        0.364,
+        0.897
+      ]
+    },
+    {
+      "t": 0.5,
+      "bone": "hand_r",
+      "speed": 7.09,
+      "point": [
+        -0.299,
+        1.264,
+        2.133
+      ],
+      "dir": [
+        -0.158,
+        -0.361,
+        0.919
+      ]
+    },
+    {
+      "t": 0.533,
+      "bone": "hand_l",
+      "speed": 5.68,
+      "point": [
+        0.459,
+        1.674,
+        2.286
+      ],
+      "dir": [
+        0.065,
+        -0.832,
+        0.551
+      ]
+    },
+    {
+      "t": 0.567,
+      "bone": "foot_l",
+      "speed": 12.46,
+      "point": [
+        0.364,
+        0.951,
+        2.53
+      ],
+      "dir": [
+        -0.209,
+        -0.722,
+        0.66
+      ]
+    }
+  ],
+  "react": {
+    "hit": {
+      "onset": 0.0,
+      "peak": 0.467,
+      "push_dir": [
+        0.091,
+        0.996
+      ],
+      "push_mag": 2.195,
+      "push_src": "hips",
+      "root_disp": 3.027
+    },
+    "evade": {
+      "dodge_dir": [
+        -0.0,
+        1.0
+      ],
+      "dodge_dist": 3.027,
+      "t_clear": 0.067,
+      "t_peak": 0.733,
+      "duck": 0.0
+    },
+    "block": {
+      "guard_t": 0.333,
+      "guard_h": 2.204,
+      "arm": "left"
+    }
+  },
+  "retarget": {
+    "profile": "local",
+    "mode": "frames",
+    "version": 3,
+    "mapped_bones": 64
+  },
+  "pack": "quaternius_ual2",
+  "pack_label": "Quaternius UAL2",
+  "pack_test": false,
+  "licence": {
+    "licence": "CC0 1.0",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "credit": "Universal Animation Library 2 by Quaternius",
+    "url": "https://quaternius.itch.io/universal-animation-library-2",
+    "changes": "retargeted onto the character, resampled to 30 fps",
+    "label": "Quaternius UAL2"
+  },
+  "origin": "pack",
+  "src_name": "SafetyVault",
+  "name_en": "Move - vault",
+  "keywords": [
+    "pohyb",
+    "preskok",
+    "prek\u00e1\u017eky",
+    "move",
+    "vault",
+    "parkour"
+  ],
+  "hits_all": [
+    {
+      "t": 0.067,
+      "bone": "hand_r",
+      "speed": 4.38,
+      "point": [
+        -0.309,
+        1.124,
+        0.718
+      ],
+      "dir": [
+        0.079,
+        -0.087,
+        0.993
+      ]
+    },
+    {
+      "t": 0.1,
+      "bone": "hand_l",
+      "speed": 8.65,
+      "point": [
+        0.411,
+        1.438,
+        0.625
+      ],
+      "dir": [
+        -0.077,
+        0.587,
+        0.806
+      ]
+    },
+    {
+      "t": 0.133,
+      "bone": "foot_r",
+      "speed": 10.53,
+      "point": [
+        -0.002,
+        0.792,
+        0.066
+      ],
+      "dir": [
+        0.251,
+        0.364,
+        0.897
+      ]
+    },
+    {
+      "t": 0.5,
+      "bone": "hand_r",
+      "speed": 7.09,
+      "point": [
+        -0.299,
+        1.264,
+        2.133
+      ],
+      "dir": [
+        -0.158,
+        -0.361,
+        0.919
+      ]
+    },
+    {
+      "t": 0.533,
+      "bone": "hand_l",
+      "speed": 5.68,
+      "point": [
+        0.459,
+        1.674,
+        2.286
+      ],
+      "dir": [
+        0.065,
+        -0.832,
+        0.551
+      ]
+    },
+    {
+      "t": 0.567,
+      "bone": "foot_l",
+      "speed": 12.46,
+      "point": [
+        0.364,
+        0.951,
+        2.53
+      ],
+      "dir": [
+        -0.209,
+        -0.722,
+        0.66
+      ]
+    }
+  ],
+  "hits_auto": [
+    {
+      "t": 0.067,
+      "bone": "hand_r",
+      "speed": 4.38,
+      "point": [
+        -0.309,
+        1.124,
+        0.718
+      ],
+      "dir": [
+        0.079,
+        -0.087,
+        0.993
+      ]
+    },
+    {
+      "t": 0.1,
+      "bone": "hand_l",
+      "speed": 8.65,
+      "point": [
+        0.411,
+        1.438,
+        0.625
+      ],
+      "dir": [
+        -0.077,
+        0.587,
+        0.806
+      ]
+    },
+    {
+      "t": 0.133,
+      "bone": "foot_r",
+      "speed": 10.53,
+      "point": [
+        -0.002,
+        0.792,
+        0.066
+      ],
+      "dir": [
+        0.251,
+        0.364,
+        0.897
+      ]
+    },
+    {
+      "t": 0.5,
+      "bone": "hand_r",
+      "speed": 7.09,
+      "point": [
+        -0.299,
+        1.264,
+        2.133
+      ],
+      "dir": [
+        -0.158,
+        -0.361,
+        0.919
+      ]
+    },
+    {
+      "t": 0.533,
+      "bone": "hand_l",
+      "speed": 5.68,
+      "point": [
+        0.459,
+        1.674,
+        2.286
+      ],
+      "dir": [
+        0.065,
+        -0.832,
+        0.551
+      ]
+    },
+    {
+      "t": 0.567,
+      "bone": "foot_l",
+      "speed": 12.46,
+      "point": [
+        0.364,
+        0.951,
+        2.53
+      ],
+      "dir": [
+        -0.209,
+        -0.722,
+        0.66
+      ]
+    }
+  ],
+  "hits_manual": false,
+  "contact": {
+    "t": 0.567,
+    "bone": "foot_l",
+    "speed": 12.46,
+    "point": [
+      0.364,
+      0.951,
+      2.53
+    ],
+    "dir": [
+      -0.209,
+      -0.722,
+      0.66
+    ]
+  },
+  "tags": [
+    "steps_forward",
+    "left_foot",
+    "mid",
+    "overhead_downward",
+    "fast",
+    "multi_hit_6"
+  ],
+  "overridden": true
+}

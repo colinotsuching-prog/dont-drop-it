@@ -1,0 +1,44 @@
+{
+  "verified_on": "2026-12-07",
+  "verification": "Roblox MarketplaceService:GetProductInfoAsync and R6 CreateHumanoidModelFromDescriptionAsync; all five loaded, PreloadAsync reported no failed assets",
+  "rig": "R6",
+  "template": "ServerStorage.DontDropAssets.PipR6",
+  "config": "src/server/BalloonVendorCatalog.lua",
+  "items": [
+    {
+      "name": "Rainbow Clown Wig",
+      "id": 12670272623,
+      "type": "Hat",
+      "creator": "Dualpoint Interactive",
+      "url": "https://www.roblox.com/catalog/12670272623"
+    },
+    {
+      "name": "Rainbow Clown Bowtie",
+      "id": 12670288131,
+      "type": "NeckAccessory",
+      "creator": "Dualpoint Interactive",
+      "url": "https://www.roblox.com/catalog/12670288131"
+    },
+    {
+      "name": "Rainbow Clown Top with Vest",
+      "id": 3547958918,
+      "type": "Shirt",
+      "creator": "Dualpoint Interactive",
+      "url": "https://www.roblox.com/catalog/3547958918"
+    },
+    {
+      "name": "Rainbow Clown Pants",
+      "id": 3547959988,
+      "type": "Pants",
+      "creator": "Dualpoint Interactive",
+      "url": "https://www.roblox.com/catalog/3547959988"
+    },
+    {
+      "name": "Red Clown Nose",
+      "id": 126794013811426,
+      "type": "Hat",
+      "creator": "Reynard Club",
+      "url": "https://www.roblox.com/catalog/126794013811426"
+    }
+  ]
+}

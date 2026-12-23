@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-02",
+  "checks": [
+    {
+      "name": "Controller trigger charges for the living receiver",
+      "passed": true
+    },
+    {
+      "name": "Power meter appears during actual receiver charge",
+      "passed": true
+    },
+    {
+      "name": "Eliminated player cannot charge",
+      "passed": true
+    },
+    {
+      "name": "Eliminated hit, ability, meter and range controls hidden",
+      "passed": true
+    },
+    {
+      "name": "Spectator navigation remains available",
+      "passed": true
+    },
+    {
+      "name": "New sculpted balloon includes four authored components and two pattern layers",
+      "passed": true
+    },
+    {
+      "name": "Candy Stripe pattern visible independently",
+      "passed": true
+    },
+    {
+      "name": "Star Party pattern visible independently",
+      "passed": true,
+      "evidence": "Observed runtime StarParty transparency 0, CandyStripe 1 after server skin switch."
+    }
+  ],
+  "phoneLayout": {
+    "orientation": "LandscapeSensor",
+    "iPhone17Pro": {
+      "viewport": [
+        750,
+        381
+      ],
+      "safeRoot": [
+        750,
+        323
+      ],
+      "mapCard": [
+        234,
+        189
+      ],
+      "backButton": [
+        180,
+        44
+      ]
+    },
+    "galaxyA06": {
+      "viewport": [
+        705,
+        338
+      ],
+      "safeRoot": [
+        705,
+        280
+      ],
+      "settings": "Readable scrolling modal inspected visually; music input changed music without changing SFX."
+    }
+  },
+  "limitations": [
+    "Device simulation does not establish mobile hardware performance.",
+    "The simulator intermittently produced a 1x1 viewport; stopping simulation restored desktop rendering."
+  ]
+}

@@ -1,0 +1,320 @@
+{
+  "Checks": [
+    {
+      "Passed": true,
+      "Name": "Desk is proportional to 5.6-stud avatar"
+    },
+    {
+      "Passed": true,
+      "Name": "Classroom has separate chair seat and back colliders"
+    },
+    {
+      "Passed": true,
+      "Name": "Nearby real classroom desk offers vault"
+    },
+    {
+      "Passed": true,
+      "Name": "Real teacher table offers slide"
+    },
+    {
+      "Passed": true,
+      "Name": "Real classroom chair can be vaulted while facing away"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault works with facing dot 1"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault works with facing dot -1"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault works with facing dot 0"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault works with facing dot -0"
+    },
+    {
+      "Passed": true,
+      "Name": "Slide remains forward-only"
+    },
+    {
+      "Passed": true,
+      "Name": "Invalid traversal action is rejected"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault works from front without facing it"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair front vault clears the whole backrest"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault works from back without facing it"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair back vault clears the whole backrest"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault works from side without facing it"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair side vault clears the whole backrest"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault from approach 0 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault from approach 45 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault from approach 90 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault from approach 135 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault from approach 180 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault from approach 225 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault from approach 270 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Desk vault from approach 315 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault from approach 0 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault from approach 45 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault from approach 90 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault from approach 135 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault from approach 180 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault from approach 225 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault from approach 270 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair vault from approach 315 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Wide teacher table vault from approach 0 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Wide teacher table vault from approach 45 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Wide teacher table vault from approach 90 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Wide teacher table vault from approach 135 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Wide teacher table vault from approach 180 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Wide teacher table vault from approach 225 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Wide teacher table vault from approach 270 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Wide teacher table vault from approach 315 degrees"
+    },
+    {
+      "Passed": true,
+      "Name": "Paired desktops vault across 1, 0, 0"
+    },
+    {
+      "Passed": true,
+      "Name": "Paired desktops vault across -1, -0, -0"
+    },
+    {
+      "Passed": true,
+      "Name": "Paired desktops vault across 0, 0, 1"
+    },
+    {
+      "Passed": true,
+      "Name": "Paired desktops vault across -0, -0, -1"
+    },
+    {
+      "Passed": true,
+      "Name": "Distant furniture hides traversal prompts"
+    },
+    {
+      "Passed": true,
+      "Name": "Server rejects distant traversal request"
+    },
+    {
+      "Passed": true,
+      "Name": "Fixture desk has a clear baseline route"
+    },
+    {
+      "Passed": true,
+      "Name": "Blocked far landing only permits a supported mantle"
+    },
+    {
+      "Passed": true,
+      "Name": "Blocked far route finds a supported nearby landing"
+    },
+    {
+      "Passed": true,
+      "Name": "A safe route along the movement hint is preferred"
+    },
+    {
+      "Passed": true,
+      "Name": "Server uses the same route when MoveDirection differs"
+    },
+    {
+      "Passed": true,
+      "Name": "Invalid direction hint is rejected 1"
+    },
+    {
+      "Passed": true,
+      "Name": "Server rejects invalid direction payload 1"
+    },
+    {
+      "Passed": true,
+      "Name": "Invalid direction hint is rejected 2"
+    },
+    {
+      "Passed": true,
+      "Name": "Server rejects invalid direction payload 2"
+    },
+    {
+      "Passed": true,
+      "Name": "Invalid direction hint is rejected 3"
+    },
+    {
+      "Passed": true,
+      "Name": "Server rejects invalid direction payload 3"
+    },
+    {
+      "Passed": true,
+      "Name": "Invalid direction hint is rejected 4"
+    },
+    {
+      "Passed": true,
+      "Name": "Server rejects invalid direction payload 4"
+    },
+    {
+      "Passed": true,
+      "Name": "Invalid direction hint is rejected 5"
+    },
+    {
+      "Passed": true,
+      "Name": "Server rejects invalid direction payload 5"
+    },
+    {
+      "Passed": true,
+      "Name": "Invalid direction hint is rejected 6"
+    },
+    {
+      "Passed": true,
+      "Name": "Server rejects invalid direction payload 6"
+    },
+    {
+      "Passed": true,
+      "Name": "Invalid direction hint is rejected 7"
+    },
+    {
+      "Passed": true,
+      "Name": "Server rejects invalid direction payload 7"
+    },
+    {
+      "Passed": true,
+      "Name": "Invalid direction hint is rejected 8"
+    },
+    {
+      "Passed": true,
+      "Name": "Server rejects invalid direction payload 8"
+    },
+    {
+      "Passed": true,
+      "Name": "Low ceiling rejects the complete vault route"
+    },
+    {
+      "Passed": true,
+      "Name": "Vault cannot land over unsupported floor"
+    },
+    {
+      "Passed": true,
+      "Name": "Vault server accepts valid route"
+    },
+    {
+      "Passed": true,
+      "Name": "Vault cannot be spammed"
+    },
+    {
+      "Passed": true,
+      "Name": "Vault reaches clear landing"
+    },
+    {
+      "Passed": true,
+      "Name": "Vault restores normal movement"
+    },
+    {
+      "Passed": true,
+      "Name": "Slide server accepts valid route"
+    },
+    {
+      "Passed": true,
+      "Name": "Slide cannot be spammed"
+    },
+    {
+      "Passed": true,
+      "Name": "Slide reaches clear landing"
+    },
+    {
+      "Passed": true,
+      "Name": "Slide restores normal movement"
+    },
+    {
+      "Passed": true,
+      "Name": "Chair and table fixtures stay collidable"
+    }
+  ]
+}

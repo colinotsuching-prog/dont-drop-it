@@ -1,0 +1,492 @@
+{
+  "date": "2026-11-19",
+  "multiplayer": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "Three clients connected",
+        "passed": true,
+        "detail": 3
+      },
+      {
+        "passed": true,
+        "name": "Normal jump disabled on server"
+      },
+      {
+        "passed": true,
+        "name": "Normal jump disabled on server"
+      },
+      {
+        "passed": true,
+        "name": "Normal jump disabled on server"
+      },
+      {
+        "name": "Spawned avatar uses medium height",
+        "passed": true,
+        "detail": 5.600000277161598
+      },
+      {
+        "name": "Spawned avatar uses medium height",
+        "passed": true,
+        "detail": 5.600000277161598
+      },
+      {
+        "name": "Spawned avatar uses medium height",
+        "passed": true,
+        "detail": 5.600000277161598
+      },
+      {
+        "name": "Enum.HumanoidRigType.R6 at 0.55 scale normalizes",
+        "passed": true,
+        "detail": 5.600000083446503
+      },
+      {
+        "name": "Enum.HumanoidRigType.R6 at 1.7 scale normalizes",
+        "passed": true,
+        "detail": 5.600000083446503
+      },
+      {
+        "name": "Enum.HumanoidRigType.R15 at 0.55 scale normalizes",
+        "passed": true,
+        "detail": 5.599999710917473
+      },
+      {
+        "name": "Enum.HumanoidRigType.R15 at 1.7 scale normalizes",
+        "passed": true,
+        "detail": 5.599999710917473
+      },
+      {
+        "passed": true,
+        "name": "Shared multiplayer round"
+      },
+      {
+        "passed": true,
+        "name": "Desk is proportional to 5.6-stud avatar"
+      },
+      {
+        "passed": true,
+        "name": "Nearby clear desk offers vault"
+      },
+      {
+        "passed": true,
+        "name": "Nearby clear desk offers slide underneath"
+      },
+      {
+        "passed": true,
+        "name": "Distant obstacles hide traversal prompts"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects distant traversal request"
+      },
+      {
+        "passed": true,
+        "name": "Facing away hides traversal prompts"
+      },
+      {
+        "passed": true,
+        "name": "Blocked landing rejects vault"
+      },
+      {
+        "passed": true,
+        "name": "Vault server accepts valid route"
+      },
+      {
+        "passed": true,
+        "name": "Vault cannot be spammed"
+      },
+      {
+        "passed": true,
+        "name": "Vault reaches clear landing"
+      },
+      {
+        "passed": true,
+        "name": "Vault restores normal movement"
+      },
+      {
+        "passed": true,
+        "name": "Slide server accepts valid route"
+      },
+      {
+        "passed": true,
+        "name": "Slide cannot be spammed"
+      },
+      {
+        "passed": true,
+        "name": "Slide reaches clear landing"
+      },
+      {
+        "passed": true,
+        "name": "Slide restores normal movement"
+      },
+      {
+        "passed": true,
+        "name": "Real classroom chair proxies found"
+      },
+      {
+        "passed": true,
+        "name": "Real chair offers side vault"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault clears full backrest"
+      },
+      {
+        "passed": true,
+        "name": "Chair front route is available"
+      },
+      {
+        "passed": true,
+        "name": "Chair front vault accepted"
+      },
+      {
+        "passed": true,
+        "name": "Chair front vault reaches landing"
+      },
+      {
+        "passed": true,
+        "name": "Chair side route is available"
+      },
+      {
+        "passed": true,
+        "name": "Chair side vault accepted"
+      },
+      {
+        "passed": true,
+        "name": "Chair side vault reaches landing"
+      },
+      {
+        "passed": true,
+        "name": "Low ceiling rejects chair vault"
+      },
+      {
+        "passed": true,
+        "name": "Unknown traversal is rejected"
+      },
+      {
+        "passed": true,
+        "name": "Non-receiver hit rejected"
+      },
+      {
+        "passed": true,
+        "name": "Non-finite aim rejected"
+      },
+      {
+        "passed": true,
+        "name": "Balloon behind avatar cannot be hit"
+      },
+      {
+        "name": "Charged hit accepted",
+        "passed": true,
+        "detail": {
+          "Active": true,
+          "Balloon": "0, 8.962324142456055, 17.817075729370117",
+          "Receiver": -2,
+          "Position": "0, 4, 24",
+          "Rally": 1,
+          "Flight": 5,
+          "Expected": -3,
+          "Phase": "Playing"
+        }
+      },
+      {
+        "name": "Shot follows avatar forward, ignores camera aim",
+        "passed": true,
+        "detail": "0, 12.28366470336914, -26.0577392578125"
+      },
+      {
+        "passed": true,
+        "name": "Receiver passes on hit"
+      },
+      {
+        "passed": true,
+        "name": "Quick Vault activates"
+      },
+      {
+        "passed": true,
+        "name": "Quick Vault cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Quick Vault stays contextual"
+      },
+      {
+        "passed": true,
+        "name": "Super Hit activates"
+      },
+      {
+        "passed": true,
+        "name": "Super Hit cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Super Hit buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Long Arms activates"
+      },
+      {
+        "passed": true,
+        "name": "Long Arms cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Long Arms buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Curveball activates"
+      },
+      {
+        "passed": true,
+        "name": "Curveball cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Curveball buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Quick Dash activates"
+      },
+      {
+        "passed": true,
+        "name": "Quick Dash cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Freeze activates"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Freeze cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Teleport activates"
+      },
+      {
+        "passed": true,
+        "name": "Teleport cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Fake Hit activates"
+      },
+      {
+        "passed": true,
+        "name": "Fake Hit cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Fake Hit buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Gravity Flip activates"
+      },
+      {
+        "passed": true,
+        "name": "Gravity Flip cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Wall Bounce activates"
+      },
+      {
+        "passed": true,
+        "name": "Wall Bounce cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Wall Bounce buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Split activates"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Split cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Split buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Time Slow activates"
+      },
+      {
+        "passed": true,
+        "name": "Time Slow cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Black Hole activates"
+      },
+      {
+        "passed": true,
+        "name": "Black Hole cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Portal activates"
+      },
+      {
+        "passed": true,
+        "name": "Portal cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Chaos Hit activates"
+      },
+      {
+        "passed": true,
+        "name": "Chaos Hit cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Chaos Hit buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Neutral return starts without teleport"
+      },
+      {
+        "name": "Neutral return completes along continuous path",
+        "passed": true,
+        "detail": 1.025285005569458
+      },
+      {
+        "passed": true,
+        "name": "Unreachable flight resets neutrally"
+      },
+      {
+        "passed": true,
+        "name": "Floor eliminates active receiver"
+      },
+      {
+        "passed": true,
+        "name": "Final survivor wins"
+      },
+      {
+        "passed": true,
+        "name": "Server rewards winner"
+      },
+      {
+        "passed": true,
+        "name": "Roll charges correct amount"
+      },
+      {
+        "passed": true,
+        "name": "Rolled ability unlocked"
+      },
+      {
+        "passed": true,
+        "name": "Unlocked ability equips"
+      },
+      {
+        "passed": true,
+        "name": "Invalid equip rejected"
+      },
+      {
+        "passed": true,
+        "name": "Classroom meshes built"
+      },
+      {
+        "name": "Classroom has 16 clear spawns",
+        "passed": true,
+        "detail": 21
+      },
+      {
+        "passed": true,
+        "name": "Classroom floor tagged"
+      },
+      {
+        "passed": true,
+        "name": "Living Room meshes built"
+      },
+      {
+        "name": "Living Room has 16 clear spawns",
+        "passed": true,
+        "detail": 31
+      },
+      {
+        "passed": true,
+        "name": "Living Room floor tagged"
+      },
+      {
+        "passed": true,
+        "name": "Supermarket meshes built"
+      },
+      {
+        "name": "Supermarket has 16 clear spawns",
+        "passed": true,
+        "detail": 30
+      },
+      {
+        "passed": true,
+        "name": "Supermarket floor tagged"
+      },
+      {
+        "passed": true,
+        "name": "Kitchen meshes built"
+      },
+      {
+        "name": "Kitchen has 16 clear spawns",
+        "passed": true,
+        "detail": 30
+      },
+      {
+        "passed": true,
+        "name": "Kitchen floor tagged"
+      },
+      {
+        "passed": true,
+        "name": "Gym meshes built"
+      },
+      {
+        "name": "Gym has 16 clear spawns",
+        "passed": true,
+        "detail": 34
+      },
+      {
+        "passed": true,
+        "name": "Gym floor tagged"
+      },
+      {
+        "passed": true,
+        "name": "Lobby has continuous walkable ground"
+      }
+    ]
+  },
+  "camera": {
+    "passed": true,
+    "checks": 19,
+    "scenarios": [
+      "wall",
+      "chair seat",
+      "chair back",
+      "tabletop",
+      "floor",
+      "ceiling",
+      "corner",
+      "shift-lock offset",
+      "open zoom",
+      "smooth return",
+      "initial overlap"
+    ],
+    "closeAvatarFadeAndRestore": true
+  },
+  "liveCamera": {
+    "passed": true,
+    "samples": 21
+  },
+  "manualInput": {
+    "spaceVaultsDesk": true,
+    "spaceInOpenSpaceDoesNotJump": true,
+    "gamepadAVaultsChair": true
+  }
+}

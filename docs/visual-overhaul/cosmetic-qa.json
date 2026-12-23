@@ -1,0 +1,85 @@
+{
+  "passed": true,
+  "checks": {
+    "1": {
+      "passed": true,
+      "name": "Default cosmetic is free and owned"
+    },
+    "2": {
+      "passed": true,
+      "name": "Unowned skin and trail rejected"
+    },
+    "3": {
+      "passed": true,
+      "name": "Malformed cosmetic request rejected"
+    },
+    "4": {
+      "passed": true,
+      "name": "Unknown cosmetic request rejected"
+    },
+    "5": {
+      "passed": true,
+      "name": "Server catalog price debited once"
+    },
+    "6": {
+      "passed": true,
+      "name": "Purchased trail granted"
+    },
+    "7": {
+      "passed": true,
+      "name": "Duplicate purchase does not debit"
+    },
+    "8": {
+      "passed": true,
+      "name": "Owned skin and trail equip"
+    },
+    "9": {
+      "passed": true,
+      "name": "Insufficient coins cannot grant"
+    },
+    "10": {
+      "passed": true,
+      "name": "Unavailable saving blocks purchases"
+    },
+    "11": {
+      "passed": true,
+      "name": "VFX settings validate enum"
+    },
+    "12": {
+      "passed": true,
+      "name": "Non-finite settings ignored"
+    },
+    "13": {
+      "passed": true,
+      "name": "Save releases session lock"
+    },
+    "14": {
+      "passed": true,
+      "name": "Purchase and equipment survive save/load"
+    },
+    "15": {
+      "passed": true,
+      "name": "Visual settings survive save/load"
+    },
+    "16": {
+      "passed": true,
+      "name": "Leave waits for autosave and saves latest inventory"
+    },
+    "17": {
+      "passed": true,
+      "name": "Legacy balloon ownership migrates"
+    },
+    "18": {
+      "passed": true,
+      "name": "Legacy owned trails derive securely"
+    },
+    "19": {
+      "passed": true,
+      "name": "Malformed save cannot equip unowned cosmetics"
+    },
+    "20": {
+      "passed": true,
+      "name": "Foreign session lock blocks writes"
+    }
+  }
+}

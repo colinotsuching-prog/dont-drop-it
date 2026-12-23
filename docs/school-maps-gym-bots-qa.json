@@ -1,0 +1,175 @@
+{
+  "ok": true,
+  "result": {
+    "passed": true,
+    "checks": [
+      {
+        "passed": true,
+        "name": "Bot test has exactly one human client"
+      },
+      {
+        "passed": true,
+        "name": "Human profile and standard avatar are ready"
+      },
+      {
+        "passed": true,
+        "name": "Test bots are enabled in Studio"
+      },
+      {
+        "passed": true,
+        "name": "One human requests test opponents"
+      },
+      {
+        "passed": true,
+        "name": "Human multiplayer does not request bots"
+      },
+      {
+        "passed": true,
+        "name": "Solo test creates three server opponents"
+      },
+      {
+        "passed": true,
+        "name": "Training uses four-player elimination rules"
+      },
+      {
+        "passed": true,
+        "name": "Bot has a unique reserved ID Rally [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Bot uses a medium R15 body Rally [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Server owns bot physics Rally [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Bot has no profile or normal jump Rally [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Bot has a unique reserved ID Bounce [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Bot uses a medium R15 body Bounce [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Server owns bot physics Bounce [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Bot has no profile or normal jump Bounce [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Bot has a unique reserved ID Volley [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Bot uses a medium R15 body Volley [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Server owns bot physics Volley [BOT]"
+      },
+      {
+        "passed": true,
+        "name": "Bot has no profile or normal jump Volley [BOT]"
+      },
+      {
+        "name": "Gym bot physically travels: Rally [BOT]",
+        "passed": true,
+        "detail": 5.261850357055664
+      },
+      {
+        "name": "Gym bot physically travels: Bounce [BOT]",
+        "passed": true,
+        "detail": 5.265405178070068
+      },
+      {
+        "name": "Gym bot physically travels: Volley [BOT]",
+        "passed": true,
+        "detail": 5.272451877593994
+      },
+      {
+        "passed": true,
+        "name": "Every bot physically moves through the arena"
+      },
+      {
+        "name": "Bot charges and lands a normal server-validated hit",
+        "passed": true,
+        "detail": 1
+      },
+      {
+        "name": "Gym bot keeps roaming: Rally [BOT]",
+        "passed": true,
+        "detail": {
+          "Distance": 165.99992537498474,
+          "Goals": 6,
+          "Reroutes": 2
+        }
+      },
+      {
+        "name": "Gym bot keeps roaming: Bounce [BOT]",
+        "passed": true,
+        "detail": {
+          "Distance": 166.5070048570633,
+          "Goals": 8,
+          "Reroutes": 2
+        }
+      },
+      {
+        "name": "Gym bot keeps roaming: Volley [BOT]",
+        "passed": true,
+        "detail": {
+          "Distance": 164.29674220085144,
+          "Goals": 7,
+          "Reroutes": 2
+        }
+      },
+      {
+        "passed": true,
+        "name": "State exposes training mode and bot identities"
+      },
+      {
+        "passed": true,
+        "name": "Training reward guard returns zero"
+      },
+      {
+        "passed": true,
+        "name": "Training round reaches results"
+      },
+      {
+        "passed": true,
+        "name": "Training does not change saved Hits"
+      },
+      {
+        "passed": true,
+        "name": "Training does not change saved Matches"
+      },
+      {
+        "passed": true,
+        "name": "Training does not change saved Wins"
+      },
+      {
+        "passed": true,
+        "name": "Training does not change saved XP"
+      },
+      {
+        "passed": true,
+        "name": "Training does not change saved Coins"
+      },
+      {
+        "passed": true,
+        "name": "Training returns to lobby without automatically requeuing"
+      },
+      {
+        "passed": true,
+        "name": "Finished training removes NPC models"
+      }
+    ]
+  }
+}

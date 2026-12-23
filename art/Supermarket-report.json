@@ -1,0 +1,1222 @@
+{
+  "name": "Supermarket",
+  "mesh_count": 144,
+  "meshes": [
+    {
+      "name": "Supermarket_floorstone_000",
+      "triangles": 188,
+      "material": "floorstone"
+    },
+    {
+      "name": "Supermarket_floorline_001",
+      "triangles": 24,
+      "material": "floorline"
+    },
+    {
+      "name": "Supermarket_floorline_002",
+      "triangles": 24,
+      "material": "floorline"
+    },
+    {
+      "name": "Supermarket_floorline_003",
+      "triangles": 96,
+      "material": "floorline"
+    },
+    {
+      "name": "Supermarket_floorline_004",
+      "triangles": 24,
+      "material": "floorline"
+    },
+    {
+      "name": "Supermarket_floorline_005",
+      "triangles": 24,
+      "material": "floorline"
+    },
+    {
+      "name": "Supermarket_floorline_006",
+      "triangles": 48,
+      "material": "floorline"
+    },
+    {
+      "name": "Supermarket_floorline_007",
+      "triangles": 24,
+      "material": "floorline"
+    },
+    {
+      "name": "Supermarket_plaster_008",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "Supermarket_plaster_009",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "Supermarket_plaster_010",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "Supermarket_plaster_011",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "Supermarket_ceiling_012",
+      "triangles": 188,
+      "material": "ceiling"
+    },
+    {
+      "name": "Supermarket_pine_013",
+      "triangles": 1692,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_rack_014",
+      "triangles": 1464,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_pine_015",
+      "triangles": 188,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_rack_016",
+      "triangles": 564,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_pine_017",
+      "triangles": 940,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_pine_018",
+      "triangles": 1316,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_glass_019",
+      "triangles": 564,
+      "material": "glass"
+    },
+    {
+      "name": "Supermarket_rack_020",
+      "triangles": 564,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_rack_021",
+      "triangles": 1128,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_glass_022",
+      "triangles": 564,
+      "material": "glass"
+    },
+    {
+      "name": "Supermarket_rack_023",
+      "triangles": 1504,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_glass_024",
+      "triangles": 376,
+      "material": "glass"
+    },
+    {
+      "name": "Supermarket_glass_025",
+      "triangles": 188,
+      "material": "glass"
+    },
+    {
+      "name": "Supermarket_rack_026",
+      "triangles": 376,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_rack_027",
+      "triangles": 1088,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_rack_028",
+      "triangles": 712,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_lightwarm_029",
+      "triangles": 468,
+      "material": "lightwarm"
+    },
+    {
+      "name": "Supermarket_lightwarm_030",
+      "triangles": 280,
+      "material": "lightwarm"
+    },
+    {
+      "name": "Supermarket_rack_031",
+      "triangles": 1424,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_lightwarm_032",
+      "triangles": 560,
+      "material": "lightwarm"
+    },
+    {
+      "name": "Supermarket_rack_033",
+      "triangles": 1088,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_lightwarm_034",
+      "triangles": 656,
+      "material": "lightwarm"
+    },
+    {
+      "name": "Supermarket_lightwarm_035",
+      "triangles": 280,
+      "material": "lightwarm"
+    },
+    {
+      "name": "Supermarket_rack_036",
+      "triangles": 1424,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_lightwarm_037",
+      "triangles": 560,
+      "material": "lightwarm"
+    },
+    {
+      "name": "Supermarket_pine_dark_038",
+      "triangles": 2256,
+      "material": "pine_dark"
+    },
+    {
+      "name": "Supermarket_pine_light_039",
+      "triangles": 2068,
+      "material": "pine_light"
+    },
+    {
+      "name": "Supermarket_pine_040",
+      "triangles": 2256,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_pine_dark_041",
+      "triangles": 752,
+      "material": "pine_dark"
+    },
+    {
+      "name": "Supermarket_greenfruit_042",
+      "triangles": 500,
+      "material": "greenfruit"
+    },
+    {
+      "name": "Supermarket_greenfruit_043",
+      "triangles": 4000,
+      "material": "greenfruit"
+    },
+    {
+      "name": "Supermarket_blackboard_044",
+      "triangles": 564,
+      "material": "blackboard"
+    },
+    {
+      "name": "Supermarket_price_045",
+      "triangles": 1064,
+      "material": "price"
+    },
+    {
+      "name": "Supermarket_pine_dark_046",
+      "triangles": 3008,
+      "material": "pine_dark"
+    },
+    {
+      "name": "Supermarket_pine_047",
+      "triangles": 3760,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_pine_light_048",
+      "triangles": 2820,
+      "material": "pine_light"
+    },
+    {
+      "name": "Supermarket_redlight_049",
+      "triangles": 2400,
+      "material": "redlight"
+    },
+    {
+      "name": "Supermarket_stem_050",
+      "triangles": 2900,
+      "material": "stem"
+    },
+    {
+      "name": "Supermarket_redlight_051",
+      "triangles": 2100,
+      "material": "redlight"
+    },
+    {
+      "name": "Supermarket_stem_052",
+      "triangles": 6600,
+      "material": "stem"
+    },
+    {
+      "name": "Supermarket_price_053",
+      "triangles": 2872,
+      "material": "price"
+    },
+    {
+      "name": "Supermarket_pine_dark_054",
+      "triangles": 752,
+      "material": "pine_dark"
+    },
+    {
+      "name": "Supermarket_leaf_055",
+      "triangles": 12400,
+      "material": "leaf"
+    },
+    {
+      "name": "Supermarket_leaf_056",
+      "triangles": 1100,
+      "material": "leaf"
+    },
+    {
+      "name": "Supermarket_stem_057",
+      "triangles": 400,
+      "material": "stem"
+    },
+    {
+      "name": "Supermarket_blackboard_058",
+      "triangles": 564,
+      "material": "blackboard"
+    },
+    {
+      "name": "Supermarket_pine_dark_059",
+      "triangles": 2820,
+      "material": "pine_dark"
+    },
+    {
+      "name": "Supermarket_pine_060",
+      "triangles": 3760,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_pine_061",
+      "triangles": 1692,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_pine_dark_062",
+      "triangles": 940,
+      "material": "pine_dark"
+    },
+    {
+      "name": "Supermarket_pine_light_063",
+      "triangles": 2632,
+      "material": "pine_light"
+    },
+    {
+      "name": "Supermarket_orangefruit_064",
+      "triangles": 100,
+      "material": "orangefruit"
+    },
+    {
+      "name": "Supermarket_orangefruit_065",
+      "triangles": 400,
+      "material": "orangefruit"
+    },
+    {
+      "name": "Supermarket_orangefruit_066",
+      "triangles": 800,
+      "material": "orangefruit"
+    },
+    {
+      "name": "Supermarket_orangefruit_067",
+      "triangles": 3200,
+      "material": "orangefruit"
+    },
+    {
+      "name": "Supermarket_blackboard_068",
+      "triangles": 376,
+      "material": "blackboard"
+    },
+    {
+      "name": "Supermarket_price_069",
+      "triangles": 532,
+      "material": "price"
+    },
+    {
+      "name": "Supermarket_pine_dark_070",
+      "triangles": 3760,
+      "material": "pine_dark"
+    },
+    {
+      "name": "Supermarket_pine_light_071",
+      "triangles": 3384,
+      "material": "pine_light"
+    },
+    {
+      "name": "Supermarket_pine_072",
+      "triangles": 5264,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_redfruit_073",
+      "triangles": 500,
+      "material": "redfruit"
+    },
+    {
+      "name": "Supermarket_redfruit_074",
+      "triangles": 1800,
+      "material": "redfruit"
+    },
+    {
+      "name": "Supermarket_stem_075",
+      "triangles": 5800,
+      "material": "stem"
+    },
+    {
+      "name": "Supermarket_redfruit_076",
+      "triangles": 1800,
+      "material": "redfruit"
+    },
+    {
+      "name": "Supermarket_stem_077",
+      "triangles": 5800,
+      "material": "stem"
+    },
+    {
+      "name": "Supermarket_redfruit_078",
+      "triangles": 400,
+      "material": "redfruit"
+    },
+    {
+      "name": "Supermarket_price_079",
+      "triangles": 1436,
+      "material": "price"
+    },
+    {
+      "name": "Supermarket_pine_080",
+      "triangles": 1692,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_pine_dark_081",
+      "triangles": 940,
+      "material": "pine_dark"
+    },
+    {
+      "name": "Supermarket_yellowfruit_082",
+      "triangles": 800,
+      "material": "yellowfruit"
+    },
+    {
+      "name": "Supermarket_leaflight_083",
+      "triangles": 1700,
+      "material": "leaflight"
+    },
+    {
+      "name": "Supermarket_yellowfruit_084",
+      "triangles": 8240,
+      "material": "yellowfruit"
+    },
+    {
+      "name": "Supermarket_leaflight_085",
+      "triangles": 6800,
+      "material": "leaflight"
+    },
+    {
+      "name": "Supermarket_yellowfruit_086",
+      "triangles": 100,
+      "material": "yellowfruit"
+    },
+    {
+      "name": "Supermarket_leaflight_087",
+      "triangles": 100,
+      "material": "leaflight"
+    },
+    {
+      "name": "Supermarket_yellowfruit_088",
+      "triangles": 400,
+      "material": "yellowfruit"
+    },
+    {
+      "name": "Supermarket_leaflight_089",
+      "triangles": 400,
+      "material": "leaflight"
+    },
+    {
+      "name": "Supermarket_blackboard_090",
+      "triangles": 188,
+      "material": "blackboard"
+    },
+    {
+      "name": "Supermarket_yellowfruit_091",
+      "triangles": 18060,
+      "material": "yellowfruit"
+    },
+    {
+      "name": "Supermarket_yellowfruit_092",
+      "triangles": 1200,
+      "material": "yellowfruit"
+    },
+    {
+      "name": "Supermarket_stem_093",
+      "triangles": 500,
+      "material": "stem"
+    },
+    {
+      "name": "Supermarket_blackboard_094",
+      "triangles": 376,
+      "material": "blackboard"
+    },
+    {
+      "name": "Supermarket_price_095",
+      "triangles": 532,
+      "material": "price"
+    },
+    {
+      "name": "Supermarket_price_096",
+      "triangles": 1436,
+      "material": "price"
+    },
+    {
+      "name": "Supermarket_greenlight_097",
+      "triangles": 12200,
+      "material": "greenlight"
+    },
+    {
+      "name": "Supermarket_greenlight_098",
+      "triangles": 1300,
+      "material": "greenlight"
+    },
+    {
+      "name": "Supermarket_stem_099",
+      "triangles": 500,
+      "material": "stem"
+    },
+    {
+      "name": "Supermarket_blackboard_100",
+      "triangles": 188,
+      "material": "blackboard"
+    },
+    {
+      "name": "Supermarket_pine_light_101",
+      "triangles": 564,
+      "material": "pine_light"
+    },
+    {
+      "name": "Supermarket_pine_102",
+      "triangles": 752,
+      "material": "pine"
+    },
+    {
+      "name": "Supermarket_greenlight_103",
+      "triangles": 3900,
+      "material": "greenlight"
+    },
+    {
+      "name": "Supermarket_stem_104",
+      "triangles": 4700,
+      "material": "stem"
+    },
+    {
+      "name": "Supermarket_leaf_105",
+      "triangles": 5100,
+      "material": "leaf"
+    },
+    {
+      "name": "Supermarket_redfruit_106",
+      "triangles": 1700,
+      "material": "redfruit"
+    },
+    {
+      "name": "Supermarket_pine_light_107",
+      "triangles": 1128,
+      "material": "pine_light"
+    },
+    {
+      "name": "Supermarket_leaf_108",
+      "triangles": 2700,
+      "material": "leaf"
+    },
+    {
+      "name": "Supermarket_stem_109",
+      "triangles": 4400,
+      "material": "stem"
+    },
+    {
+      "name": "Supermarket_redfruit_110",
+      "triangles": 2200,
+      "material": "redfruit"
+    },
+    {
+      "name": "Supermarket_orangefruit_111",
+      "triangles": 400,
+      "material": "orangefruit"
+    },
+    {
+      "name": "Supermarket_orangefruit_112",
+      "triangles": 2200,
+      "material": "orangefruit"
+    },
+    {
+      "name": "Supermarket_greenlight_113",
+      "triangles": 3900,
+      "material": "greenlight"
+    },
+    {
+      "name": "Supermarket_steel_114",
+      "triangles": 1908,
+      "material": "steel"
+    },
+    {
+      "name": "Supermarket_orangefruit_115",
+      "triangles": 5520,
+      "material": "orangefruit"
+    },
+    {
+      "name": "Supermarket_paper_116",
+      "triangles": 9660,
+      "material": "paper"
+    },
+    {
+      "name": "Supermarket_yellowfruit_117",
+      "triangles": 4140,
+      "material": "yellowfruit"
+    },
+    {
+      "name": "Supermarket_lightwarm_118",
+      "triangles": 376,
+      "material": "lightwarm"
+    },
+    {
+      "name": "Supermarket_yellowfruit_119",
+      "triangles": 1380,
+      "material": "yellowfruit"
+    },
+    {
+      "name": "Supermarket_paper_120",
+      "triangles": 1380,
+      "material": "paper"
+    },
+    {
+      "name": "Supermarket_steel_121",
+      "triangles": 28,
+      "material": "steel"
+    },
+    {
+      "name": "Supermarket_rack_122",
+      "triangles": 376,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_steel_123",
+      "triangles": 1128,
+      "material": "steel"
+    },
+    {
+      "name": "Supermarket_orangefruit_124",
+      "triangles": 6624,
+      "material": "orangefruit"
+    },
+    {
+      "name": "Supermarket_paper_125",
+      "triangles": 18216,
+      "material": "paper"
+    },
+    {
+      "name": "Supermarket_redfruit_126",
+      "triangles": 6624,
+      "material": "redfruit"
+    },
+    {
+      "name": "Supermarket_greenfruit_127",
+      "triangles": 4968,
+      "material": "greenfruit"
+    },
+    {
+      "name": "Supermarket_rack_128",
+      "triangles": 188,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_steel_129",
+      "triangles": 564,
+      "material": "steel"
+    },
+    {
+      "name": "Supermarket_orangefruit_130",
+      "triangles": 3312,
+      "material": "orangefruit"
+    },
+    {
+      "name": "Supermarket_paper_131",
+      "triangles": 9108,
+      "material": "paper"
+    },
+    {
+      "name": "Supermarket_redfruit_132",
+      "triangles": 3312,
+      "material": "redfruit"
+    },
+    {
+      "name": "Supermarket_greenfruit_133",
+      "triangles": 2484,
+      "material": "greenfruit"
+    },
+    {
+      "name": "Supermarket_glass_134",
+      "triangles": 188,
+      "material": "glass"
+    },
+    {
+      "name": "Supermarket_rack_135",
+      "triangles": 376,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_glass_136",
+      "triangles": 376,
+      "material": "glass"
+    },
+    {
+      "name": "Supermarket_rack_137",
+      "triangles": 188,
+      "material": "rack"
+    },
+    {
+      "name": "Supermarket_blackboard_138",
+      "triangles": 188,
+      "material": "blackboard"
+    },
+    {
+      "name": "Supermarket_steel_139",
+      "triangles": 188,
+      "material": "steel"
+    },
+    {
+      "name": "Supermarket_steel_140",
+      "triangles": 84,
+      "material": "steel"
+    },
+    {
+      "name": "Supermarket_paper_141",
+      "triangles": 2100,
+      "material": "paper"
+    },
+    {
+      "name": "Supermarket_steel_142",
+      "triangles": 84,
+      "material": "steel"
+    },
+    {
+      "name": "Supermarket_paper_143",
+      "triangles": 608,
+      "material": "paper"
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Floor",
+      "p": [
+        0,
+        -0.35,
+        0
+      ],
+      "s": [
+        88,
+        0.7,
+        84
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Rear market wall",
+      "p": [
+        0,
+        11,
+        -42
+      ],
+      "s": [
+        88,
+        22,
+        0.6
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Front market wall",
+      "p": [
+        0,
+        11,
+        42
+      ],
+      "s": [
+        88,
+        22,
+        0.6
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Left market wall",
+      "p": [
+        -44,
+        11,
+        0
+      ],
+      "s": [
+        0.6,
+        22,
+        84
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Right market wall",
+      "p": [
+        44,
+        11,
+        0
+      ],
+      "s": [
+        0.6,
+        22,
+        84
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Ceiling",
+      "p": [
+        0,
+        22.1,
+        0
+      ],
+      "s": [
+        88,
+        0.4,
+        84
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Produce island",
+      "p": [
+        -25,
+        1.98,
+        -22
+      ],
+      "s": [
+        12,
+        3.96,
+        8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Produce island",
+      "p": [
+        0,
+        1.98,
+        -22
+      ],
+      "s": [
+        12,
+        3.96,
+        8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Produce island",
+      "p": [
+        25,
+        1.98,
+        -22
+      ],
+      "s": [
+        12,
+        3.96,
+        8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Produce island",
+      "p": [
+        -25,
+        1.98,
+        2
+      ],
+      "s": [
+        12,
+        3.96,
+        8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Produce island",
+      "p": [
+        0,
+        1.98,
+        2
+      ],
+      "s": [
+        12,
+        3.96,
+        8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Produce island",
+      "p": [
+        25,
+        1.98,
+        2
+      ],
+      "s": [
+        12,
+        3.96,
+        8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Produce island",
+      "p": [
+        -25,
+        1.98,
+        26
+      ],
+      "s": [
+        12,
+        3.96,
+        8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Produce island",
+      "p": [
+        0,
+        1.98,
+        26
+      ],
+      "s": [
+        12,
+        3.96,
+        8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Produce island",
+      "p": [
+        25,
+        1.98,
+        26
+      ],
+      "s": [
+        12,
+        3.96,
+        8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Tall rear produce display",
+      "p": [
+        -15,
+        4.2,
+        -38.2
+      ],
+      "s": [
+        16,
+        8.4,
+        5.7
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Tall rear produce display",
+      "p": [
+        3,
+        4.2,
+        -38.2
+      ],
+      "s": [
+        16,
+        8.4,
+        5.7
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Tall rear produce display",
+      "p": [
+        21,
+        4.2,
+        -38.2
+      ],
+      "s": [
+        16,
+        8.4,
+        5.7
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Tall drink fridge",
+      "p": [
+        -37,
+        5.5,
+        -38
+      ],
+      "s": [
+        5.5,
+        11,
+        5.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Tall drink fridge",
+      "p": [
+        -31,
+        5.5,
+        -38
+      ],
+      "s": [
+        5.5,
+        11,
+        5.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Tall juice shelving",
+      "p": [
+        40.2,
+        4.3,
+        -23
+      ],
+      "s": [
+        3.7,
+        8.6,
+        14
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Tall juice shelving",
+      "p": [
+        40.2,
+        4.3,
+        -7
+      ],
+      "s": [
+        3.7,
+        8.6,
+        14
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Tall juice shelving",
+      "p": [
+        40.2,
+        4.3,
+        9
+      ],
+      "s": [
+        3.7,
+        8.6,
+        14
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Checkout counter",
+      "p": [
+        -38,
+        1.63,
+        25
+      ],
+      "s": [
+        6.2,
+        3.26,
+        10.2
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    }
+  ],
+  "source_units": "stud-sized metres; intended 1 source unit = 1 stud",
+  "orientation": "windows at negative X; teaching board at negative Z",
+  "colors": {
+    "cream": "F6E7CB",
+    "wall": "F0CEAA",
+    "teal": "277E85",
+    "navy": "202B50",
+    "wood": "D69A56",
+    "darkwood": "84593F",
+    "gold": "FFC658",
+    "red": "EF365A",
+    "blue": "57BFE6",
+    "green": "589A68",
+    "leaf": "386B32",
+    "white": "FFF5E1",
+    "metal": "546377",
+    "steel": "9CA5A3",
+    "purple": "9861E9",
+    "pink": "F3A4BA",
+    "glass": "BDCFCC",
+    "black": "172335",
+    "orange": "F1A350",
+    "plaster": "CAB78C",
+    "ceiling": "CFBA83",
+    "pine": "B38B52",
+    "pine_light": "C6A36B",
+    "pine_dark": "705034",
+    "floorstone": "B3A68E",
+    "floorline": "A0937F",
+    "rack": "25292A",
+    "blackboard": "242C2C",
+    "paper": "F1E7CD",
+    "price": "DB4939",
+    "redfruit": "B9392A",
+    "redlight": "D45638",
+    "greenfruit": "568335",
+    "greenlight": "7E9C47",
+    "yellowfruit": "E5BE40",
+    "orangefruit": "DE882E",
+    "purplefruit": "57415F",
+    "leaflight": "678847",
+    "stem": "536337",
+    "producewood": "8C653C",
+    "lightwarm": "FFF0C9",
+    "carton": "B49360",
+    "whiteveg": "D8D5AE",
+    "watermelon": "3F6742"
+  },
+  "style": "Reference-inspired warm produce market",
+  "bounds": [
+    88,
+    22.3,
+    84
+  ],
+  "avatar_reference_height": 5.6,
+  "produce_islands": [
+    {
+      "position": [
+        -25,
+        -22
+      ],
+      "produce": "cucumber"
+    },
+    {
+      "position": [
+        0,
+        -22
+      ],
+      "produce": "tomato"
+    },
+    {
+      "position": [
+        25,
+        -22
+      ],
+      "produce": "broccoli"
+    },
+    {
+      "position": [
+        -25,
+        2
+      ],
+      "produce": "orange"
+    },
+    {
+      "position": [
+        0,
+        2
+      ],
+      "produce": "apple"
+    },
+    {
+      "position": [
+        25,
+        2
+      ],
+      "produce": "corn"
+    },
+    {
+      "position": [
+        -25,
+        26
+      ],
+      "produce": "pepper"
+    },
+    {
+      "position": [
+        0,
+        26
+      ],
+      "produce": "banana"
+    },
+    {
+      "position": [
+        25,
+        26
+      ],
+      "produce": "lettuce"
+    }
+  ],
+  "produce_island_top": 3.96,
+  "original_geometry": true,
+  "reference": "User supplied produce-market photograph; no copied photo textures or brands",
+  "sign_orientation": "Faces main entrance"
+}

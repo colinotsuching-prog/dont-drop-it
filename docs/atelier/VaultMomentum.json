@@ -1,0 +1,99 @@
+{
+  "studio": "Local player in Studio, input held along +X through landing",
+  "units": "studs and studs per second",
+  "runs": [
+    {
+      "inboundAndOutboundMinDelayMs": 0,
+      "requestedAtX": 92.28,
+      "endX": 106.3,
+      "serverHorizontalSpeed": 32.39,
+      "durationMs": 433,
+      "frames": 41,
+      "smallestForwardStep": 0.5,
+      "largestForwardStep": 0.59
+    },
+    {
+      "inboundAndOutboundMinDelayMs": 0,
+      "requestedAtX": 95.52,
+      "endX": 106.3,
+      "serverHorizontalSpeed": 32.39,
+      "durationMs": 333,
+      "frames": 36,
+      "smallestForwardStep": 0.42,
+      "largestForwardStep": 0.67
+    },
+    {
+      "inboundAndOutboundMinDelayMs": 0,
+      "requestedAtX": 96.59,
+      "endX": 106.3,
+      "serverHorizontalSpeed": 32.39,
+      "durationMs": 300,
+      "frames": 35,
+      "smallestForwardStep": 0.43,
+      "largestForwardStep": 0.63
+    },
+    {
+      "inboundAndOutboundMinDelayMs": 45,
+      "requestedAtX": 92.28,
+      "endX": 106.3,
+      "serverHorizontalSpeed": 32.39,
+      "durationMs": 433,
+      "frames": 44,
+      "smallestForwardStep": 0.5,
+      "largestForwardStep": 0.58
+    },
+    {
+      "inboundAndOutboundMinDelayMs": 45,
+      "requestedAtX": 94.44,
+      "endX": 106.3,
+      "serverHorizontalSpeed": 32.39,
+      "durationMs": 366,
+      "frames": 40,
+      "smallestForwardStep": 0.49,
+      "largestForwardStep": 0.59
+    },
+    {
+      "inboundAndOutboundMinDelayMs": 45,
+      "requestedAtX": 95.52,
+      "endX": 106.3,
+      "serverHorizontalSpeed": 32.39,
+      "durationMs": 333,
+      "frames": 38,
+      "smallestForwardStep": 0.4,
+      "largestForwardStep": 0.68
+    },
+    {
+      "inboundAndOutboundMinDelayMs": 45,
+      "requestedAtX": 96.59,
+      "endX": 106.3,
+      "serverHorizontalSpeed": 32.39,
+      "durationMs": 300,
+      "frames": 37,
+      "smallestForwardStep": 0.4,
+      "largestForwardStep": 0.68
+    },
+    {
+      "inboundAndOutboundMinDelayMs": 0,
+      "requestedAtX": 95.11,
+      "endX": 106.3,
+      "serverHorizontalSpeed": 30,
+      "durationMs": 373,
+      "frames": 39,
+      "smallestForwardStep": 0.44,
+      "largestForwardStep": 0.56
+    }
+  ],
+  "duelGym": {
+    "StartDistance": 29.376953125,
+    "Depth": 86.4000015258789,
+    "Width": 96.76800537109375
+  },
+  "stride": {
+    "PoseFrames": 240,
+    "RunningLandings": 18
+  },
+  "checks": {
+    "dashMount": 81,
+    "obstacles": 80
+  }
+}

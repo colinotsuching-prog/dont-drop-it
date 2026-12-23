@@ -1,0 +1,33 @@
+{
+  "Selected": "Equip",
+  "Failures": [],
+  "Icons": {
+    "FakeHit": true,
+    "BlackHole": true,
+    "Nav_Play": true,
+    "BalloonSplit": true,
+    "WallBounce": true,
+    "Nav_Shop": true,
+    "Nav_Trophy": true,
+    "BalloonFreeze": true,
+    "SuperHit": true,
+    "Portal": true,
+    "Teleport": true,
+    "TimeSlow": true,
+    "LongArms": true,
+    "Nav_Settings": true,
+    "Nav_Ability": true,
+    "ChaosHit": true,
+    "Nav_Inventory": true,
+    "QuickDash": true,
+    "Curveball": true,
+    "DoubleJump": true,
+    "GravityFlip": true
+  },
+  "UnlimitedGold": true,
+  "date": "2026-12-07",
+  "Desktop": "Visual inspection passed",
+  "Phone": "iPhone 17 Pro landscape; two-column compact cards; all names/descriptions fit; Equip height 51.3px",
+  "Console": "Xbox One emulation; illustrated cards and Equip focus verified",
+  "StudioViewport": "Restored default"
+}

@@ -1,0 +1,147 @@
+{
+  "Distribution": {
+    "Legendary": 170,
+    "Common": 7000,
+    "Mythic": 30,
+    "Epic": 600,
+    "Rare": 2200
+  },
+  "Checks": {
+    "1": {
+      "Passed": true,
+      "Name": "Default cosmetic is free and owned"
+    },
+    "2": {
+      "Passed": true,
+      "Name": "Unowned skin and trail rejected"
+    },
+    "3": {
+      "Passed": true,
+      "Name": "Malformed cosmetic request rejected"
+    },
+    "4": {
+      "Passed": true,
+      "Name": "Unknown cosmetic request rejected"
+    },
+    "5": {
+      "Passed": true,
+      "Name": "Server catalog price debited once"
+    },
+    "6": {
+      "Passed": true,
+      "Name": "Purchased trail granted"
+    },
+    "7": {
+      "Passed": true,
+      "Name": "Duplicate purchase does not debit"
+    },
+    "8": {
+      "Passed": true,
+      "Name": "Owned skin and trail equip"
+    },
+    "9": {
+      "Passed": true,
+      "Name": "Insufficient coins cannot grant"
+    },
+    "10": {
+      "Passed": true,
+      "Name": "Unavailable saving blocks purchases"
+    },
+    "11": {
+      "Passed": true,
+      "Name": "VFX settings validate enum"
+    },
+    "12": {
+      "Passed": true,
+      "Name": "Non-finite settings ignored"
+    },
+    "13": {
+      "Passed": true,
+      "Name": "Save releases session lock"
+    },
+    "14": {
+      "Passed": true,
+      "Name": "Purchase and equipment survive save/load"
+    },
+    "15": {
+      "Passed": true,
+      "Name": "Visual settings survive save/load"
+    },
+    "16": {
+      "Passed": true,
+      "Name": "Leave waits for autosave and saves latest inventory"
+    },
+    "17": {
+      "Passed": true,
+      "Name": "Legacy balloon ownership migrates"
+    },
+    "18": {
+      "Passed": true,
+      "Name": "Legacy owned trails derive securely"
+    },
+    "19": {
+      "Passed": true,
+      "Name": "Malformed save cannot equip unowned cosmetics"
+    },
+    "20": {
+      "Passed": true,
+      "Name": "Foreign session lock blocks writes"
+    },
+    "21": {
+      "Passed": true,
+      "Name": "Verified owner receives unlimited packet"
+    },
+    "22": {
+      "Passed": true,
+      "Name": "Ordinary tester receives finite packet"
+    },
+    "23": {
+      "Passed": true,
+      "Name": "Owner buys at zero gold"
+    },
+    "24": {
+      "Passed": true,
+      "Name": "Owner equips owned purchase"
+    },
+    "25": {
+      "Passed": true,
+      "Name": "Owner rolls at zero gold"
+    },
+    "26": {
+      "Passed": true,
+      "Name": "Profile spoof cannot grant owner privilege"
+    },
+    "27": {
+      "Passed": true,
+      "Name": "Regular zero-gold roll rejected"
+    },
+    "28": {
+      "Passed": true,
+      "Name": "Non-finite gold and privilege never restored"
+    },
+    "29": {
+      "Passed": true,
+      "Name": "Owner profile remains JSON serializable"
+    },
+    "30": {
+      "Passed": true,
+      "Name": "Legendary exact rarity distribution"
+    },
+    "31": {
+      "Passed": true,
+      "Name": "Common exact rarity distribution"
+    },
+    "32": {
+      "Passed": true,
+      "Name": "Epic exact rarity distribution"
+    },
+    "33": {
+      "Passed": true,
+      "Name": "Mythic exact rarity distribution"
+    },
+    "34": {
+      "Passed": true,
+      "Name": "Rare exact rarity distribution"
+    }
+  }
+}

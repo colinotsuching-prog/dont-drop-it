@@ -1,0 +1,34 @@
+{
+  "Maps": {
+    "Supermarket": {
+      "Objects": 10,
+      "Routes": 77,
+      "Reachable": 10,
+      "Missed": []
+    },
+    "Classroom": {
+      "Objects": 67,
+      "Routes": 379,
+      "Reachable": 67,
+      "Missed": []
+    },
+    "Living Room": {
+      "Objects": 46,
+      "Routes": 225,
+      "Reachable": 46,
+      "Missed": []
+    },
+    "Gym": {
+      "Objects": 108,
+      "Routes": 234,
+      "Reachable": 108,
+      "Missed": []
+    },
+    "Lobby": {
+      "Objects": 4,
+      "Routes": 29,
+      "Reachable": 4,
+      "Missed": []
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "stages": [
+    "Invalid modes, mixed queues, switch and leave",
+    "1v1 menu, participant votes for Gym, spawn halves, targeting, rewards, return",
+    "2v2 menu, participant votes for Supermarket, spawn halves, targeting, rewards, return",
+    "3v3 menu, participant votes for Classroom, spawn halves, targeting, rewards, return",
+    "Explicit practice, solo vote, three bots, no progression",
+    "6 simulated clients joined",
+    "A1 1v1 circles, signs, cancellation, vote for Gym, targeting, rewards, return",
+    "B2 2v2 circles, signs, cancellation, vote for Living Room, targeting, rewards, return",
+    "A3 3v3 circles, signs, cancellation, vote for Supermarket, targeting, rewards, return"
+  ],
+  "passed": true
+}

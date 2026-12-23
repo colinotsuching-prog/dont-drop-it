@@ -1,0 +1,52 @@
+{
+  "asset": "SchoolChair_01",
+  "name": "School Chair 01",
+  "author": [
+    "Ethan Place"
+  ],
+  "source": "https://polyhaven.com/a/SchoolChair_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "api_metadata": "https://api.polyhaven.com/info/SchoolChair_01",
+  "download_metadata": "https://api.polyhaven.com/files/SchoolChair_01",
+  "retrieved": "2026-11-30",
+  "resolution": "1K",
+  "official_polycount": 5072,
+  "official_dimensions_mm": [
+    565.8532977104187,
+    675.2548813819885,
+    1006.035539903678
+  ],
+  "files": [
+    {
+      "file": "SchoolChair_01_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/SchoolChair_01/SchoolChair_01_1k.gltf",
+      "bytes": 2695,
+      "md5": "dea922d55d029fb99085b50196d1eec0"
+    },
+    {
+      "file": "textures/SchoolChair_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/SchoolChair_01/SchoolChair_01_nor_gl_1k.jpg",
+      "bytes": 189532,
+      "md5": "223a0e5d115fb86cf1ae675fe73dc04a"
+    },
+    {
+      "file": "textures/SchoolChair_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/SchoolChair_01/SchoolChair_01_diff_1k.jpg",
+      "bytes": 52590,
+      "md5": "2d5c9c77d97ba2edd5084a9d72b5dd63"
+    },
+    {
+      "file": "textures/SchoolChair_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/SchoolChair_01/SchoolChair_01_arm_1k.jpg",
+      "bytes": 104994,
+      "md5": "559daea007902aae5b5d5623a34b3a13"
+    },
+    {
+      "file": "SchoolChair_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/SchoolChair_01/SchoolChair_01.bin",
+      "bytes": 134912,
+      "md5": "d1f13f71f9f9979cde18c798e25dd9d3"
+    }
+  ]
+}

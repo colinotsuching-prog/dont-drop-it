@@ -1,0 +1,30 @@
+{
+  "removed_old_objects": 1014,
+  "new_prop_counts": {
+    "pencils": 108,
+    "closed_binders": 18,
+    "open_binders": 1
+  },
+  "mesh_count": 173,
+  "triangles": 260496,
+  "colliders_unchanged": true,
+  "classroom_text": false,
+  "date": "2026-12-04",
+  "collision_proxies": 160,
+  "maximum_mesh_triangles": 9024,
+  "runtime_changes_outside_classroom": [],
+  "corrected_binder_tray_spacing": true,
+  "artifact": "dist/DontDrop-ClassroomProps.rbxlx",
+  "sha256": "2b59107f36a55a4cca0601e9a4b81d2b88e9c154729cc9693d553622147d8a36",
+  "saved_sources_match": 797,
+  "source_mismatches": [],
+  "visual_checks": [
+    "Student pencils and closed binder inspected in Blender and Studio",
+    "Teacher open binder and three metal rings inspected in Blender and Studio"
+  ],
+  "preview_meshes": 173,
+  "mesh_preload": "Success",
+  "saved": true,
+  "save_method": "Roblox Studio save_place",
+  "studio_edit_view_saved": true
+}

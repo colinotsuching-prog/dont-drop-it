@@ -1,0 +1,11 @@
+{
+  "AbilityPress": {
+    "source": "AbilityPress.blend",
+    "sha256": "e5f008f6bf43c53779cc4a7d2fdc8ab059d8ad733ab2e1278fbc3df08fe2ce1a",
+    "bytes": 355152,
+    "triangles": 24432,
+    "removedDegenerates": 0,
+    "batches": 12,
+    "chunks": 6
+  }
+}

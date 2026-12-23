@@ -1,0 +1,52 @@
+{
+  "asset": "SchoolDesk_01",
+  "name": "School Desk 01",
+  "author": [
+    "Ethan Place"
+  ],
+  "source": "https://polyhaven.com/a/SchoolDesk_01",
+  "license": "CC0-1.0",
+  "license_url": "https://polyhaven.com/license",
+  "api_metadata": "https://api.polyhaven.com/info/SchoolDesk_01",
+  "download_metadata": "https://api.polyhaven.com/files/SchoolDesk_01",
+  "retrieved": "2026-11-30",
+  "resolution": "1K",
+  "official_polycount": 4162,
+  "official_dimensions_mm": [
+    711.7760181427002,
+    545.9675788879395,
+    882.6298794883769
+  ],
+  "files": [
+    {
+      "file": "SchoolDesk_01_1k.gltf",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/1k/SchoolDesk_01/SchoolDesk_01_1k.gltf",
+      "bytes": 2686,
+      "md5": "f327b010a117ab6af3dec7538cdf23ee"
+    },
+    {
+      "file": "textures/SchoolDesk_01_diff_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/SchoolDesk_01/SchoolDesk_01_diff_1k.jpg",
+      "bytes": 71566,
+      "md5": "f6be3e2428c88c86c1a328798b592e5e"
+    },
+    {
+      "file": "textures/SchoolDesk_01_nor_gl_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/SchoolDesk_01/SchoolDesk_01_nor_gl_1k.jpg",
+      "bytes": 85765,
+      "md5": "b79a0c557ecea2c7d79433ac70547a43"
+    },
+    {
+      "file": "textures/SchoolDesk_01_arm_1k.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/SchoolDesk_01/SchoolDesk_01_arm_1k.jpg",
+      "bytes": 134042,
+      "md5": "34b3a4444d2a2b0266e3bf3a6dfc9b2c"
+    },
+    {
+      "file": "SchoolDesk_01.bin",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/4k/SchoolDesk_01/SchoolDesk_01.bin",
+      "bytes": 127564,
+      "md5": "af08b1337236d6b951ea9805032abd32"
+    }
+  ]
+}

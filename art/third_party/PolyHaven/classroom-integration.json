@@ -1,0 +1,69 @@
+{
+  "fits": {
+    "SchoolDesk_01": {
+      "source_dimensions_m": [
+        0.7117760181427002,
+        0.5459675788879395,
+        0.8826298713684082
+      ],
+      "source_triangles": 4162,
+      "scale_xyz": [
+        7.080879211425781,
+        5.384934902191162,
+        3.7711164951324463
+      ],
+      "target_height_studs": 3.3285,
+      "fitted_dimensions_studs": [
+        5.039999961853027,
+        2.93999981880188,
+        3.3285000324249268
+      ]
+    },
+    "SchoolChair_01": {
+      "source_dimensions_m": [
+        0.5658532977104187,
+        0.6752548813819885,
+        1.006035566329956
+      ],
+      "source_triangles": 5072,
+      "scale_xyz": [
+        4.082330226898193,
+        3.03611421585083,
+        3.7573225498199463
+      ],
+      "target_height_studs": 3.78,
+      "fitted_dimensions_studs": [
+        2.309999942779541,
+        2.050150990486145,
+        3.7799999713897705
+      ]
+    }
+  },
+  "palettes": {
+    "SchoolDesk_01": {
+      "palette": [
+        "101010",
+        "3B3B3B",
+        "93714D",
+        "929191",
+        "999999",
+        "A4A4A4"
+      ],
+      "material_count": 6,
+      "method": "UV diffuse sample per source polygon, k-means palette"
+    },
+    "SchoolChair_01": {
+      "palette": [
+        "1B1B1B",
+        "1C2B41",
+        "878787",
+        "8F8F8F"
+      ],
+      "material_count": 4,
+      "method": "UV diffuse sample per source polygon, k-means palette"
+    }
+  },
+  "collision_proxies_unchanged": true,
+  "mesh_count": 148,
+  "triangles": 212772
+}

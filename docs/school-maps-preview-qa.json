@@ -1,0 +1,50 @@
+{
+  "client": {
+    "Visible": true,
+    "Panel": "Maps",
+    "Cards": {
+      "1": {
+        "Source": true,
+        "Label": "Preparing preview…",
+        "Loaded": true,
+        "Retries": 0,
+        "FOV": 62.000003814697266,
+        "Name": "Classroom",
+        "TextFits": true,
+        "Camera": "6, 7, 35, 0.994691849, -0.00282246713, 0.102860436, 0, 0.999623775, 0.0274294484, -0.102899157, -0.0272838492, 0.994317532",
+        "Parts": 173
+      },
+      "2": {
+        "Source": true,
+        "Label": "Preparing preview…",
+        "Loaded": true,
+        "Retries": 0,
+        "FOV": 65,
+        "Name": "Supermarket",
+        "TextFits": true,
+        "Camera": "17, 9, 39, 0.948683262, -0.0142711597, 0.315905571, 0, 0.998980999, 0.0451293662, -0.316227794, -0.0428134762, 0.947716653",
+        "Parts": 144
+      },
+      "3": {
+        "Source": true,
+        "Label": "Preparing preview…",
+        "Loaded": true,
+        "Retries": 0,
+        "FOV": 66,
+        "Name": "Gym",
+        "TextFits": true,
+        "Camera": "44, 14, 43, 0.700208724, -0.0488952883, 0.712261915, 0, 0.997652054, 0.0684867203, -0.713938236, -0.0479549989, 0.698564589",
+        "Parts": 170
+      }
+    }
+  },
+  "server": {
+    "SupermarketParts": 144,
+    "ClassroomParts": 173,
+    "GymParts": 170,
+    "LightingStyle": "Enum.LightingStyle.Realistic",
+    "GlobalShadows": true,
+    "StaleCacheRemoved": true
+  },
+  "visual": "Studio capture SchoolMapsChooser: all three actual map cards visible, classroom desks and whiteboard framed correctly, labels legible and no loading cover."
+}

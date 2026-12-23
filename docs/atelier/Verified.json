@@ -1,0 +1,37 @@
+{
+  "file": "DontDrop-Club.rbxlx",
+  "scriptsCompiledAndMatched": 1891,
+  "sha256": "56097446720dd555e1b3003b468100f474cded2c5108eb549fe99231c0a9f628",
+  "bytes": 117710502,
+  "blenderTriangles": {
+    "arcade/BalloonPlaza": 54732,
+    "arcade/Gym": 2408,
+    "arcade/LivingRoom": 5248,
+    "arcade/Classroom": 6452,
+    "arcade/Supermarket": 4756,
+    "garden/Garden": 59352,
+    "club/Club": 154798,
+    "reference/Gym": 39432,
+    "reference/Supermarket": 100032,
+    "reference/LivingRoom": 45384
+  },
+  "verifiedRenderSources": 6,
+  "hosted": {
+    "cinematicMeshes": 82,
+    "loftCard": "reference/LoftCard.png",
+    "images": 45,
+    "partsByPackage": {
+      "DDIBalloons": 33,
+      "DDIFinalGym": 30,
+      "DDIFinalSupermarket": 43,
+      "DDIFinalLivingRoom": 35,
+      "DDIClub": 59,
+      "DDIClassroom": 10,
+      "DDIClassroomWalls": 11,
+      "DDIClassroomWest": 58,
+      "DDIClassroomCentral": 58,
+      "DDIClassroomEast": 57
+    },
+    "uniqueMeshIds": 392
+  }
+}

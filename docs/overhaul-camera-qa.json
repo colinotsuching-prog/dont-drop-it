@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-02",
+  "device": "iPhone 17 Pro landscape",
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "name": "Opaque wall with transparent proxy obstructs camera",
+      "detail": {
+        "Allowed": 4.817665996551514,
+        "Wanted": 16.124515533447266
+      }
+    },
+    {
+      "passed": true,
+      "name": "Opaque wall with transparent proxy leaves camera volume clear"
+    },
+    {
+      "passed": true,
+      "name": "Chair seat obstructs camera",
+      "detail": {
+        "Allowed": 3.374999942779541,
+        "Wanted": 8
+      }
+    },
+    {
+      "passed": true,
+      "name": "Chair seat leaves camera volume clear"
+    },
+    {
+      "passed": true,
+      "name": "Chair back obstructs camera",
+      "detail": {
+        "Allowed": 3.374999942779541,
+        "Wanted": 8
+      }
+    },
+    {
+      "passed": true,
+      "name": "Chair back leaves camera volume clear"
+    },
+    {
+      "passed": true,
+      "name": "Tabletop at camera height obstructs camera",
+      "detail": {
+        "Allowed": 3.010000171661377,
+        "Wanted": 10
+      }
+    },
+    {
+      "passed": true,
+      "name": "Tabletop at camera height leaves camera volume clear"
+    },
+    {
+      "passed": true,
+      "name": "Floor obstructs camera",
+      "detail": {
+        "Allowed": 4.427500190734864,
+        "Wanted": 10
+      }
+    },
+    {
+      "passed": true,
+      "name": "Floor leaves camera volume clear"
+    },
+    {
+      "passed": true,
+      "name": "Ceiling obstructs camera",
+      "detail": {
+        "Allowed": 6.189809741973877,
+        "Wanted": 13.416407585144043
+      }
+    },
+    {
+      "passed": true,
+      "name": "Ceiling leaves camera volume clear"
+    },
+    {
+      "passed": true,
+      "name": "Wall corner obstructs camera",
+      "detail": {
+        "Allowed": 5.574552478790284,
+        "Wanted": 20.542638778686523
+      }
+    },
+    {
+      "passed": true,
+      "name": "Wall corner leaves camera volume clear"
+    },
+    {
+      "passed": true,
+      "name": "Shift-lock focus inside wall obstructs camera",
+      "detail": {
+        "Allowed": 0.0003004842996597312,
+        "Wanted": 10.049875259399414
+      }
+    },
+    {
+      "passed": true,
+      "name": "Shift-lock focus inside wall leaves camera volume clear"
+    },
+    {
+      "passed": true,
+      "name": "Open space preserves zoom"
+    },
+    {
+      "passed": true,
+      "name": "Camera eases outward without a cut"
+    },
+    {
+      "passed": true,
+      "name": "Initial overlap resolves before sweep"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "name": "DONT DROP",
+  "emitLegacyScripts": true,
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedFirst": {
+      "DontDropLoading": {
+        "$path": "src/loading"
+      }
+    },
+    "Workspace": {
+      "$className": "Workspace",
+      "$properties": {
+        "Gravity": 150,
+        "StreamingEnabled": true
+      }
+    },
+    "Lighting": {
+      "$className": "Lighting",
+      "$properties": {
+        "Brightness": 1.8,
+        "ClockTime": 14.05,
+        "GlobalShadows": true,
+        "Ambient": [
+          0.43529411764705883,
+          0.45098039215686275,
+          0.5137254901960784
+        ],
+        "OutdoorAmbient": [
+          0.5450980392156862,
+          0.5843137254901961,
+          0.6313725490196078
+        ],
+        "LightingStyle": "Soft",
+        "PrioritizeLightingQuality": true,
+        "ShadowSoftness": 0.76,
+        "GeographicLatitude": 23,
+        "EnvironmentDiffuseScale": 0.31,
+        "EnvironmentSpecularScale": 0.17,
+        "ExposureCompensation": -0.11
+      }
+    },
+    "ReplicatedStorage": {
+      "DontDrop": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "DontDropServer": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "$className": "StarterPlayer",
+      "$properties": {
+        "CharacterWalkSpeed": 24,
+        "CharacterJumpPower": 0,
+        "CharacterJumpHeight": 0,
+        "AutoJumpEnabled": false,
+        "DevCameraOcclusionMode": "Zoom",
+        "CameraMinZoomDistance": 6,
+        "CameraMaxZoomDistance": 40,
+        "EnableMouseLockOption": false
+      },
+      "StarterPlayerScripts": {
+        "DontDropClient": {
+          "$path": "src/client"
+        }
+      }
+    },
+    "ServerStorage": {
+      "DontDropArt": {
+        "$className": "Folder"
+      }
+    },
+    "StarterGui": {
+      "$className": "StarterGui",
+      "$properties": {
+        "ScreenOrientation": "LandscapeSensor"
+      }
+    }
+  }
+}

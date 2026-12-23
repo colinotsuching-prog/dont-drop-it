@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-09",
+  "placeId": 102318870343035,
+  "universeId": 10782406070,
+  "logFile": "0.750.0.7502041_20261209T023900Z_Player_88811_last.log",
+  "logSessionUtc": "2026-12-09T02:39:00Z",
+  "confirmedErrors": [
+    "EditableMesh is not accessible. Go to the Security Tab in Experience Settings to enable this API.",
+    "EditableImage is not accessible. Go to the Security Tab in Experience Settings to enable this API."
+  ],
+  "affectedClientModules": [
+    "BalloonVisual",
+    "CosmeticShop",
+    "VisualAssetLoader",
+    "Bootstrap"
+  ],
+  "inference": "Server world generation uses the same blocked mesh API and runs before avatar/profile setup; sky-only world is consistent with early server startup failure. Server logs not inspected.",
+  "publishedBuild": "Client stack line139 makeBalloon matches the earlier build, predating current loading instrumentation.",
+  "localBuildReady": true,
+  "settingChanged": false,
+  "published": false,
+  "uiBlocker": "Native Chrome and Studio control timed out; no browser connection was available.",
+  "latestRecheck": {
+    "date": "2026-12-10",
+    "logFile": "0.750.0.7502041_20261209T200843Z_Player_b531f_last.log",
+    "errorTimeUtc": "2026-12-10T04:29:07Z",
+    "result": "EditableMesh and EditableImage remain inaccessible in live Player. No publish or setting update completed.",
+    "uiBlockers": [
+      "Native Studio control timed out for both app paths.",
+      "Task-specific Chrome browser connection unavailable.",
+      "Automatic approval review rejected general Chrome control because unrelated private Hudl content may be visible; explicit approval requested."
+    ],
+    "candidateSha256": "01db35820ce24adc35f088aacd54e03f77419bdde3ff28a316acc534306edb97"
+  }
+}

@@ -1,0 +1,1473 @@
+{
+  "name": "Lobby",
+  "mesh_count": 95,
+  "meshes": [
+    {
+      "name": "Lobby_Courtyard_ground_000",
+      "triangles": 44,
+      "material": "Courtyard_ground"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_001",
+      "triangles": 1100,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_wood_002",
+      "triangles": 2156,
+      "material": "Courtyard_wood"
+    },
+    {
+      "name": "Lobby_Courtyard_wood_003",
+      "triangles": 1760,
+      "material": "Courtyard_wood"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_004",
+      "triangles": 1364,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_wood_005",
+      "triangles": 2024,
+      "material": "Courtyard_wood"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_006",
+      "triangles": 968,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_wood_007",
+      "triangles": 1760,
+      "material": "Courtyard_wood"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_008",
+      "triangles": 528,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_wood_009",
+      "triangles": 88,
+      "material": "Courtyard_wood"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_010",
+      "triangles": 264,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_wood_011",
+      "triangles": 88,
+      "material": "Courtyard_wood"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_012",
+      "triangles": 264,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_wood_013",
+      "triangles": 308,
+      "material": "Courtyard_wood"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_014",
+      "triangles": 396,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_015",
+      "triangles": 440,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_wood_016",
+      "triangles": 308,
+      "material": "Courtyard_wood"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_017",
+      "triangles": 396,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_018",
+      "triangles": 220,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_019",
+      "triangles": 132,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_020",
+      "triangles": 248,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_grass_021",
+      "triangles": 44,
+      "material": "Courtyard_grass"
+    },
+    {
+      "name": "Lobby_Courtyard_grass_022",
+      "triangles": 44,
+      "material": "Courtyard_grass"
+    },
+    {
+      "name": "Lobby_Courtyard_grass_023",
+      "triangles": 44,
+      "material": "Courtyard_grass"
+    },
+    {
+      "name": "Lobby_Courtyard_grass_024",
+      "triangles": 44,
+      "material": "Courtyard_grass"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_025",
+      "triangles": 84,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_026",
+      "triangles": 84,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_027",
+      "triangles": 84,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_028",
+      "triangles": 84,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_029",
+      "triangles": 84,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_030",
+      "triangles": 84,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_031",
+      "triangles": 20,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_032",
+      "triangles": 20,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_033",
+      "triangles": 20,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_rock_034",
+      "triangles": 20,
+      "material": "Courtyard_rock"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_035",
+      "triangles": 264,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_leaf_036",
+      "triangles": 56,
+      "material": "Courtyard_leaf"
+    },
+    {
+      "name": "Lobby_Courtyard_leaflight_037",
+      "triangles": 28,
+      "material": "Courtyard_leaflight"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_038",
+      "triangles": 264,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_leaf_039",
+      "triangles": 56,
+      "material": "Courtyard_leaf"
+    },
+    {
+      "name": "Lobby_Courtyard_leaflight_040",
+      "triangles": 28,
+      "material": "Courtyard_leaflight"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_041",
+      "triangles": 572,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_leaf_042",
+      "triangles": 56,
+      "material": "Courtyard_leaf"
+    },
+    {
+      "name": "Lobby_Courtyard_leaflight_043",
+      "triangles": 28,
+      "material": "Courtyard_leaflight"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_044",
+      "triangles": 572,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_leaf_045",
+      "triangles": 56,
+      "material": "Courtyard_leaf"
+    },
+    {
+      "name": "Lobby_Courtyard_leaflight_046",
+      "triangles": 28,
+      "material": "Courtyard_leaflight"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_047",
+      "triangles": 1584,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_leaf_048",
+      "triangles": 56,
+      "material": "Courtyard_leaf"
+    },
+    {
+      "name": "Lobby_Courtyard_leaflight_049",
+      "triangles": 28,
+      "material": "Courtyard_leaflight"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_050",
+      "triangles": 924,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_leaf_051",
+      "triangles": 56,
+      "material": "Courtyard_leaf"
+    },
+    {
+      "name": "Lobby_Courtyard_leaflight_052",
+      "triangles": 28,
+      "material": "Courtyard_leaflight"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_053",
+      "triangles": 308,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_leaf_054",
+      "triangles": 56,
+      "material": "Courtyard_leaf"
+    },
+    {
+      "name": "Lobby_Courtyard_leaflight_055",
+      "triangles": 28,
+      "material": "Courtyard_leaflight"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_056",
+      "triangles": 440,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_leaf_057",
+      "triangles": 56,
+      "material": "Courtyard_leaf"
+    },
+    {
+      "name": "Lobby_Courtyard_leaflight_058",
+      "triangles": 28,
+      "material": "Courtyard_leaflight"
+    },
+    {
+      "name": "Lobby_Courtyard_rooflight_059",
+      "triangles": 88,
+      "material": "Courtyard_rooflight"
+    },
+    {
+      "name": "Lobby_Courtyard_roof_060",
+      "triangles": 220,
+      "material": "Courtyard_roof"
+    },
+    {
+      "name": "Lobby_Courtyard_roof_061",
+      "triangles": 220,
+      "material": "Courtyard_roof"
+    },
+    {
+      "name": "Lobby_Courtyard_rooflight_062",
+      "triangles": 88,
+      "material": "Courtyard_rooflight"
+    },
+    {
+      "name": "Lobby_Courtyard_rooflight_063",
+      "triangles": 308,
+      "material": "Courtyard_rooflight"
+    },
+    {
+      "name": "Lobby_Courtyard_roof_064",
+      "triangles": 660,
+      "material": "Courtyard_roof"
+    },
+    {
+      "name": "Lobby_Courtyard_roof_065",
+      "triangles": 660,
+      "material": "Courtyard_roof"
+    },
+    {
+      "name": "Lobby_Courtyard_rooflight_066",
+      "triangles": 376,
+      "material": "Courtyard_rooflight"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_067",
+      "triangles": 804,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_darkwood_068",
+      "triangles": 528,
+      "material": "Courtyard_darkwood"
+    },
+    {
+      "name": "Lobby_Courtyard_frame_069",
+      "triangles": 44,
+      "material": "Courtyard_frame"
+    },
+    {
+      "name": "Lobby_Courtyard_frame_070",
+      "triangles": 132,
+      "material": "Courtyard_frame"
+    },
+    {
+      "name": "Lobby_Courtyard_display_071",
+      "triangles": 44,
+      "material": "Courtyard_display"
+    },
+    {
+      "name": "Lobby_Courtyard_cream_072",
+      "triangles": 1568,
+      "material": "Courtyard_cream"
+    },
+    {
+      "name": "Lobby_Courtyard_lamp_073",
+      "triangles": 44,
+      "material": "Courtyard_lamp"
+    },
+    {
+      "name": "Lobby_Courtyard_lamp_074",
+      "triangles": 44,
+      "material": "Courtyard_lamp"
+    },
+    {
+      "name": "Lobby_Courtyard_rooflight_075",
+      "triangles": 88,
+      "material": "Courtyard_rooflight"
+    },
+    {
+      "name": "Lobby_Courtyard_roof_076",
+      "triangles": 88,
+      "material": "Courtyard_roof"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_077",
+      "triangles": 88,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_roof_078",
+      "triangles": 88,
+      "material": "Courtyard_roof"
+    },
+    {
+      "name": "Lobby_Courtyard_rooflight_079",
+      "triangles": 88,
+      "material": "Courtyard_rooflight"
+    },
+    {
+      "name": "Lobby_Courtyard_woodlight_080",
+      "triangles": 88,
+      "material": "Courtyard_woodlight"
+    },
+    {
+      "name": "Lobby_Courtyard_lamp_081",
+      "triangles": 44,
+      "material": "Courtyard_lamp"
+    },
+    {
+      "name": "Lobby_Courtyard_lamp_082",
+      "triangles": 132,
+      "material": "Courtyard_lamp"
+    },
+    {
+      "name": "Lobby_Courtyard_lamp_083",
+      "triangles": 88,
+      "material": "Courtyard_lamp"
+    },
+    {
+      "name": "Lobby_Courtyard_lamp_084",
+      "triangles": 44,
+      "material": "Courtyard_lamp"
+    },
+    {
+      "name": "Lobby_Courtyard_purple_085",
+      "triangles": 44,
+      "material": "Courtyard_purple"
+    },
+    {
+      "name": "Lobby_Courtyard_cream_086",
+      "triangles": 1092,
+      "material": "Courtyard_cream"
+    },
+    {
+      "name": "Lobby_Courtyard_grass_087",
+      "triangles": 44,
+      "material": "Courtyard_grass"
+    },
+    {
+      "name": "Lobby_Courtyard_cream_088",
+      "triangles": 1222,
+      "material": "Courtyard_cream"
+    },
+    {
+      "name": "Lobby_Courtyard_gold_089",
+      "triangles": 132,
+      "material": "Courtyard_gold"
+    },
+    {
+      "name": "Lobby_Courtyard_rooflight_090",
+      "triangles": 220,
+      "material": "Courtyard_rooflight"
+    },
+    {
+      "name": "Lobby_Courtyard_roof_091",
+      "triangles": 352,
+      "material": "Courtyard_roof"
+    },
+    {
+      "name": "Lobby_Courtyard_gold_092",
+      "triangles": 24,
+      "material": "Courtyard_gold"
+    },
+    {
+      "name": "Lobby_Courtyard_frame_093",
+      "triangles": 24,
+      "material": "Courtyard_frame"
+    },
+    {
+      "name": "Lobby_Courtyard_purple_094",
+      "triangles": 16,
+      "material": "Courtyard_purple"
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Courtyard ground",
+      "p": [
+        0,
+        -0.9,
+        0
+      ],
+      "s": [
+        134,
+        1.8,
+        106
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Courtyard boundary",
+      "p": [
+        -66.5,
+        5,
+        0
+      ],
+      "s": [
+        1,
+        10,
+        106
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Courtyard boundary",
+      "p": [
+        66.5,
+        5,
+        0
+      ],
+      "s": [
+        1,
+        10,
+        106
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Courtyard boundary",
+      "p": [
+        0,
+        5,
+        -52.5
+      ],
+      "s": [
+        134,
+        10,
+        1
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Courtyard boundary",
+      "p": [
+        0,
+        5,
+        52.5
+      ],
+      "s": [
+        134,
+        10,
+        1
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Pine trunk",
+      "p": [
+        -58,
+        3,
+        -39
+      ],
+      "s": [
+        1.3,
+        6,
+        1.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Pine trunk",
+      "p": [
+        58,
+        3,
+        -39
+      ],
+      "s": [
+        1.3,
+        6,
+        1.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Pine trunk",
+      "p": [
+        -60,
+        3,
+        24
+      ],
+      "s": [
+        1.3,
+        6,
+        1.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Pine trunk",
+      "p": [
+        60,
+        3,
+        27
+      ],
+      "s": [
+        1.3,
+        6,
+        1.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Pine trunk",
+      "p": [
+        -45,
+        3,
+        46
+      ],
+      "s": [
+        1.3,
+        6,
+        1.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Pine trunk",
+      "p": [
+        46,
+        3,
+        46
+      ],
+      "s": [
+        1.3,
+        6,
+        1.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Pine trunk",
+      "p": [
+        -8,
+        3,
+        -59
+      ],
+      "s": [
+        1.3,
+        6,
+        1.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Pine trunk",
+      "p": [
+        9,
+        3,
+        -59
+      ],
+      "s": [
+        1.3,
+        6,
+        1.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Boards pavilion roof envelope",
+      "p": [
+        0,
+        17.9,
+        -49
+      ],
+      "s": [
+        43,
+        3.6999999999999997,
+        14
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Boards pavilion timber post",
+      "p": [
+        -20.3,
+        8.25,
+        -54.8
+      ],
+      "s": [
+        0.9,
+        16.5,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Boards pavilion timber post",
+      "p": [
+        -20.3,
+        8.25,
+        -43.2
+      ],
+      "s": [
+        0.9,
+        16.5,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Boards pavilion timber post",
+      "p": [
+        20.3,
+        8.25,
+        -54.8
+      ],
+      "s": [
+        0.9,
+        16.5,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Boards pavilion timber post",
+      "p": [
+        20.3,
+        8.25,
+        -43.2
+      ],
+      "s": [
+        0.9,
+        16.5,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Board timber backing",
+      "p": [
+        0,
+        7,
+        -51.7
+      ],
+      "s": [
+        27.4,
+        10.8,
+        0.6
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Abilities pavilion roof envelope",
+      "p": [
+        -43,
+        16.3,
+        -9
+      ],
+      "s": [
+        28,
+        4.1000000000000005,
+        22
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Abilities pavilion timber post",
+      "p": [
+        -55.8,
+        7.35,
+        -18.8
+      ],
+      "s": [
+        0.9,
+        14.7,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Abilities pavilion timber post",
+      "p": [
+        -55.8,
+        7.35,
+        0.8
+      ],
+      "s": [
+        0.9,
+        14.7,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Abilities pavilion timber post",
+      "p": [
+        -30.2,
+        7.35,
+        -18.8
+      ],
+      "s": [
+        0.9,
+        14.7,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Abilities pavilion timber post",
+      "p": [
+        -30.2,
+        7.35,
+        0.8
+      ],
+      "s": [
+        0.9,
+        14.7,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Balloon seller pavilion roof envelope",
+      "p": [
+        43,
+        16.3,
+        -9
+      ],
+      "s": [
+        28,
+        4.1000000000000005,
+        22
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Balloon seller pavilion timber post",
+      "p": [
+        30.2,
+        7.35,
+        -18.8
+      ],
+      "s": [
+        0.9,
+        14.7,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Balloon seller pavilion timber post",
+      "p": [
+        30.2,
+        7.35,
+        0.8
+      ],
+      "s": [
+        0.9,
+        14.7,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Balloon seller pavilion timber post",
+      "p": [
+        55.8,
+        7.35,
+        -18.8
+      ],
+      "s": [
+        0.9,
+        14.7,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Balloon seller pavilion timber post",
+      "p": [
+        55.8,
+        7.35,
+        0.8
+      ],
+      "s": [
+        0.9,
+        14.7,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Station timber base",
+      "p": [
+        -37,
+        0.65,
+        -6
+      ],
+      "s": [
+        10,
+        1.3,
+        3.5
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Station sign backing",
+      "p": [
+        -37,
+        4.35,
+        -6.65
+      ],
+      "s": [
+        10.6,
+        6.4,
+        0.7
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Station timber base",
+      "p": [
+        -31,
+        0.65,
+        23
+      ],
+      "s": [
+        10,
+        1.3,
+        3.5
+      ],
+      "yaw": -3.141592653589793,
+      "floor": false
+    },
+    {
+      "name": "Station sign backing",
+      "p": [
+        -31,
+        4.35,
+        23.65
+      ],
+      "s": [
+        10.6,
+        6.4,
+        0.7
+      ],
+      "yaw": -3.141592653589793,
+      "floor": false
+    },
+    {
+      "name": "Quest shelter roof envelope",
+      "p": [
+        -31,
+        13.5,
+        25
+      ],
+      "s": [
+        17,
+        2.9,
+        10
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Quest shelter timber post",
+      "p": [
+        -38.3,
+        6.25,
+        21.2
+      ],
+      "s": [
+        0.9,
+        12.5,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Quest shelter timber post",
+      "p": [
+        -38.3,
+        6.25,
+        28.8
+      ],
+      "s": [
+        0.9,
+        12.5,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Quest shelter timber post",
+      "p": [
+        -23.7,
+        6.25,
+        21.2
+      ],
+      "s": [
+        0.9,
+        12.5,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Quest shelter timber post",
+      "p": [
+        -23.7,
+        6.25,
+        28.8
+      ],
+      "s": [
+        0.9,
+        12.5,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench stone foot",
+      "p": [
+        -24,
+        0.85,
+        31
+      ],
+      "s": [
+        0.8,
+        1.7,
+        2.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench stone foot",
+      "p": [
+        -18,
+        0.85,
+        31
+      ],
+      "s": [
+        0.8,
+        1.7,
+        2.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench seat",
+      "p": [
+        -21,
+        1.85,
+        31
+      ],
+      "s": [
+        8,
+        0.3,
+        2.2
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench back",
+      "p": [
+        -21,
+        3.15,
+        32.05
+      ],
+      "s": [
+        8,
+        1.2,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench stone foot",
+      "p": [
+        18,
+        0.85,
+        31
+      ],
+      "s": [
+        0.8,
+        1.7,
+        2.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench stone foot",
+      "p": [
+        24,
+        0.85,
+        31
+      ],
+      "s": [
+        0.8,
+        1.7,
+        2.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench seat",
+      "p": [
+        21,
+        1.85,
+        31
+      ],
+      "s": [
+        8,
+        0.3,
+        2.2
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench back",
+      "p": [
+        21,
+        3.15,
+        32.05
+      ],
+      "s": [
+        8,
+        1.2,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Lantern post",
+      "p": [
+        -19,
+        1.76,
+        39
+      ],
+      "s": [
+        0.5,
+        3.52,
+        0.5
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Lantern post",
+      "p": [
+        19,
+        1.76,
+        39
+      ],
+      "s": [
+        0.5,
+        3.52,
+        0.5
+      ],
+      "yaw": 0,
+      "floor": false
+    }
+  ],
+  "source_units": "stud-sized metres; intended 1 source unit = 1 stud",
+  "orientation": "windows at negative X; teaching board at negative Z",
+  "colors": {
+    "cream": "F3E4C7",
+    "wall": "F0CEAA",
+    "teal": "277E85",
+    "navy": "202B50",
+    "wood": "87664D",
+    "darkwood": "503D32",
+    "gold": "DCAD5B",
+    "red": "EF365A",
+    "blue": "57BFE6",
+    "green": "589A68",
+    "leaf": "386650",
+    "white": "FFF5E1",
+    "metal": "546377",
+    "steel": "A2B5BB",
+    "purple": "8F78A4",
+    "pink": "F3A4BA",
+    "glass": "9DE3EF",
+    "black": "172335",
+    "orange": "F1A350",
+    "ground": "4D6543",
+    "Courtyard_ground": "4D6543",
+    "grass": "76905C",
+    "Courtyard_grass": "76905C",
+    "rock": "687479",
+    "Courtyard_rock": "687479",
+    "Courtyard_wood": "87664D",
+    "woodlight": "AD8761",
+    "Courtyard_woodlight": "AD8761",
+    "Courtyard_darkwood": "503D32",
+    "roof": "983D45",
+    "Courtyard_roof": "983D45",
+    "rooflight": "B45153",
+    "Courtyard_rooflight": "B45153",
+    "frame": "628B92",
+    "Courtyard_frame": "628B92",
+    "display": "202B37",
+    "Courtyard_display": "202B37",
+    "Courtyard_cream": "F3E4C7",
+    "lamp": "FFE2A0",
+    "Courtyard_lamp": "FFE2A0",
+    "Courtyard_leaf": "386650",
+    "leaflight": "507D58",
+    "Courtyard_leaflight": "507D58",
+    "Courtyard_purple": "8F78A4",
+    "Courtyard_gold": "DCAD5B"
+  },
+  "avatar_reference_height": 5.6,
+  "style": "Woodland camp courtyard: plank plaza, roofed timber stations, square lanterns and peripheral low-poly trees",
+  "no_foliage": false,
+  "light_fixtures": [
+    [
+      -17,
+      13.8,
+      -43.1
+    ],
+    [
+      17,
+      13.8,
+      -43.1
+    ],
+    [
+      -55,
+      10.7,
+      1
+    ],
+    [
+      -31,
+      10.7,
+      1
+    ],
+    [
+      31,
+      10.7,
+      1
+    ],
+    [
+      55,
+      10.7,
+      1
+    ],
+    [
+      -31,
+      8.8,
+      20.5
+    ],
+    [
+      -19,
+      4.5,
+      39
+    ],
+    [
+      19,
+      4.5,
+      39
+    ]
+  ],
+  "light_fixture_details": [
+    {
+      "p": [
+        -17,
+        13.8,
+        -43.1
+      ],
+      "range": 15,
+      "brightness": 1.25,
+      "color": [
+        255,
+        222,
+        162
+      ]
+    },
+    {
+      "p": [
+        17,
+        13.8,
+        -43.1
+      ],
+      "range": 15,
+      "brightness": 1.25,
+      "color": [
+        255,
+        222,
+        162
+      ]
+    },
+    {
+      "p": [
+        -55,
+        10.7,
+        1
+      ],
+      "range": 15,
+      "brightness": 1.25,
+      "color": [
+        255,
+        222,
+        162
+      ]
+    },
+    {
+      "p": [
+        -31,
+        10.7,
+        1
+      ],
+      "range": 15,
+      "brightness": 1.25,
+      "color": [
+        255,
+        222,
+        162
+      ]
+    },
+    {
+      "p": [
+        31,
+        10.7,
+        1
+      ],
+      "range": 15,
+      "brightness": 1.25,
+      "color": [
+        255,
+        222,
+        162
+      ]
+    },
+    {
+      "p": [
+        55,
+        10.7,
+        1
+      ],
+      "range": 15,
+      "brightness": 1.25,
+      "color": [
+        255,
+        222,
+        162
+      ]
+    },
+    {
+      "p": [
+        -31,
+        8.8,
+        20.5
+      ],
+      "range": 15,
+      "brightness": 1.25,
+      "color": [
+        255,
+        222,
+        162
+      ]
+    },
+    {
+      "p": [
+        -19,
+        4.5,
+        39
+      ],
+      "range": 15,
+      "brightness": 1.25,
+      "color": [
+        255,
+        222,
+        162
+      ]
+    },
+    {
+      "p": [
+        19,
+        4.5,
+        39
+      ],
+      "range": 15,
+      "brightness": 1.25,
+      "color": [
+        255,
+        222,
+        162
+      ]
+    }
+  ],
+  "interaction_points": {
+    "Roll": [
+      -37,
+      4.7,
+      -4
+    ],
+    "Quests": [
+      -31,
+      4.7,
+      21
+    ],
+    "Leaderboard": [
+      0,
+      3,
+      -47
+    ],
+    "BalloonVendor": [
+      37,
+      3.02,
+      -6
+    ]
+  },
+  "display_surfaces": {
+    "Leaderboard": {
+      "center": [
+        0,
+        7,
+        -51.28
+      ],
+      "size": [
+        25.8,
+        9.8
+      ],
+      "facing": "+Z",
+      "background_rgb": [
+        32,
+        43,
+        55
+      ]
+    }
+  },
+  "mesh_triangles": 31050,
+  "removed_shop_board": true
+}

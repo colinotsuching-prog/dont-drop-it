@@ -1,0 +1,130 @@
+{
+  "version": 1,
+  "authoring": "Blender Python",
+  "origin": "local strike center",
+  "forward": "Roblox -Z",
+  "units": "studs",
+  "textures": {
+    "BlazeBurst": {
+      "file": "textures/BlazeBurst.png",
+      "sha256": "6670a4435d9679d95e6bff86b2c40cfdf979fdbe4185dcf199b61b59301bafb7",
+      "grid": 4,
+      "frames": 16,
+      "width": 512,
+      "height": 512,
+      "moduleBytes": 63845
+    },
+    "InkPlume": {
+      "file": "textures/InkPlume.png",
+      "sha256": "da83771056eeaf4f4fa33b0e74ec5dd5d35596c371f84bb207348f7a2d2026ed",
+      "grid": 4,
+      "frames": 16,
+      "width": 512,
+      "height": 512,
+      "moduleBytes": 107272
+    },
+    "RiftBloom": {
+      "file": "textures/RiftBloom.png",
+      "sha256": "939df533195baf5349c9dc471f78a8e539d1f1e343ce6cf7447b72bb8a518c6e",
+      "grid": 4,
+      "frames": 16,
+      "width": 512,
+      "height": 512,
+      "moduleBytes": 132620
+    },
+    "IceBranches": {
+      "file": "textures/IceBranches.png",
+      "sha256": "f5b7c1f5476894a2cf0eefe82c56909f49c219287c35b9399947a1fbbe0558d9",
+      "grid": 4,
+      "frames": 16,
+      "width": 512,
+      "height": 512,
+      "moduleBytes": 160639
+    },
+    "VortexCurl": {
+      "file": "textures/VortexCurl.png",
+      "sha256": "7f61f3a0d7fc296bb211e53fa5f178616b5693e36220685e0e11e18aaa9b8bbf",
+      "grid": 4,
+      "frames": 16,
+      "width": 512,
+      "height": 512,
+      "moduleBytes": 139172
+    },
+    "FluxRibbon": {
+      "file": "textures/FluxRibbon.png",
+      "sha256": "ccb8245231eeb5b8f4b59dd5fe140dfc52a28936a5018a531984795772eb8191",
+      "grid": 1,
+      "frames": 1,
+      "width": 512,
+      "height": 128,
+      "moduleBytes": 64613
+    },
+    "ArcFork": {
+      "file": "textures/ArcFork.png",
+      "sha256": "e50699a098a872db041ad5d9d15ad1cc15fa85d1bfc4fb23740cfd550166699a",
+      "grid": 1,
+      "frames": 1,
+      "width": 512,
+      "height": 128,
+      "moduleBytes": 19397
+    }
+  },
+  "meshes": {
+    "VortexFold": {
+      "file": "meshes/VortexFold.fbx",
+      "triangles": 396,
+      "uv": true,
+      "texture": "FluxRibbon",
+      "closed": true,
+      "sha256": "47cdb2d9194ee96437afc9ca15a8e3fb5267804959fcf400086ee7fccdae97f5"
+    },
+    "VortexFold1": {
+      "file": "meshes/VortexFold1.fbx",
+      "triangles": 396,
+      "uv": true,
+      "texture": "FluxRibbon",
+      "closed": true,
+      "sha256": "6707d8ddcda29007ea7b42145407f94cdc0fc8cbbcb6074ea7d2f1ed08bf4f8d"
+    },
+    "VortexFold3": {
+      "file": "meshes/VortexFold3.fbx",
+      "triangles": 396,
+      "uv": true,
+      "texture": "FluxRibbon",
+      "closed": true,
+      "sha256": "26ddf726d44ce49d851de84748c98713f7f0dd1e57d2dfec84faed6f343d7942"
+    },
+    "PressureCrown": {
+      "file": "meshes/PressureCrown.fbx",
+      "triangles": 400,
+      "uv": true,
+      "texture": "FluxRibbon",
+      "closed": true,
+      "sha256": "a70b79f1d6574618caaab293af6c09a67b6e1f03d7beb71ef46d860d89c255a5"
+    },
+    "PressureCrown1": {
+      "file": "meshes/PressureCrown1.fbx",
+      "triangles": 400,
+      "uv": true,
+      "texture": "FluxRibbon",
+      "closed": true,
+      "sha256": "1bd57a5b82f4f8f6be8e318ac3cec249981f181385cb91060aa15ee48cf49715"
+    },
+    "PressureCrown3": {
+      "file": "meshes/PressureCrown3.fbx",
+      "triangles": 400,
+      "uv": true,
+      "texture": "FluxRibbon",
+      "closed": true,
+      "sha256": "59730d8db19b468e97c21ff2128d2d51a705cd96d77f400f3d5dd89463f9e86d"
+    },
+    "GaleCut": {
+      "file": "meshes/GaleCut.fbx",
+      "triangles": 348,
+      "uv": true,
+      "texture": "FluxRibbon",
+      "closed": true,
+      "sha256": "c8353651e74f4a10654277c25e1421a914030eac0c1a91f59640cc0fbda06154"
+    }
+  }
+}

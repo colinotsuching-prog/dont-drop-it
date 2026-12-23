@@ -1,0 +1,12 @@
+{
+  "removed_old_objects": 1014,
+  "new_prop_counts": {
+    "pencils": 108,
+    "closed_binders": 18,
+    "open_binders": 1
+  },
+  "mesh_count": 173,
+  "triangles": 260496,
+  "colliders_unchanged": true,
+  "classroom_text": false
+}

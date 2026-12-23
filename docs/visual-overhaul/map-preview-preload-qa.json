@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-07",
+  "ColdPendingFrames": 407,
+  "VisibleIncompleteFrames": 0,
+  "Failures": [],
+  "Passed": 32,
+  "Scenes": {
+    "Living Room": {
+      "LoadedAt": 26190.68605308328,
+      "Attempts": 1,
+      "Parts": 165
+    },
+    "Classroom": {
+      "LoadedAt": 26182.65512208361,
+      "Attempts": 1,
+      "Parts": 173
+    },
+    "Gym": {
+      "LoadedAt": 26169.502686041873,
+      "Attempts": 1,
+      "Parts": 170
+    },
+    "Supermarket": {
+      "LoadedAt": 26203.683969916776,
+      "Attempts": 1,
+      "Parts": 144
+    }
+  },
+  "visual": "PreloadedMapChooser Studio capture: Gym, Classroom and Living Room display complete actual arena meshes before reveal.",
+  "compile_checked": 6,
+  "compile_errors": []
+}

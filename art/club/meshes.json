@@ -1,0 +1,11 @@
+{
+  "Club": {
+    "source": "Club.blend",
+    "sha256": "5c9e3989aa59c7ebdccba035c01540305076fa36f40c0222f2349491172d661b",
+    "bytes": 1943315,
+    "triangles": 154798,
+    "removedDegenerates": 50,
+    "batches": 59,
+    "chunks": 31
+  }
+}

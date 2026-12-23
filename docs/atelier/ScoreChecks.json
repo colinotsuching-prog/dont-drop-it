@@ -1,0 +1,118 @@
+{
+  "Desktop": {
+    "Views": 20,
+    "Angles": 4,
+    "High": {
+      "Riptide": {
+        "Sheets": 9,
+        "Meshes": 41
+      },
+      "Stormforge": {
+        "Sheets": 11,
+        "Meshes": 38
+      },
+      "Eventide": {
+        "Sheets": 9,
+        "Meshes": 55
+      },
+      "Solar Verdict": {
+        "Sheets": 19,
+        "Meshes": 41
+      },
+      "Glacier Choir": {
+        "Sheets": 27,
+        "Meshes": 66
+      }
+    }
+  },
+  "iPhone13Studio": {
+    "Views": 20,
+    "Angles": 4,
+    "Low": {
+      "Riptide": {
+        "Sheets": 5,
+        "Meshes": 19
+      },
+      "Stormforge": {
+        "Sheets": 7,
+        "Meshes": 16
+      },
+      "Eventide": {
+        "Sheets": 5,
+        "Meshes": 23
+      },
+      "Solar Verdict": {
+        "Sheets": 9,
+        "Meshes": 18
+      },
+      "Glacier Choir": {
+        "Sheets": 13,
+        "Meshes": 27
+      }
+    }
+  },
+  "match": {
+    "mode": "Local Studio bot practice, scripted drops",
+    "timeline": [
+      "0.00 start",
+      "0.07 Lobby nil nil",
+      "0.13 Voting 1 nil",
+      "0.18 Voting 1 nil",
+      "0.18 Voting 1 nil",
+      "1.70 Preparation 1 Supermarket",
+      "1.70 DontDropRounds true",
+      "5.33 DontDropRounds false",
+      "6.72 Playing 1 Supermarket",
+      "6.83 Landing 1 1, 0, 1 h21",
+      "6.83 Playing 1 Supermarket",
+      "6.83 Score · Solar Verdict",
+      "7.80 end Score · Solar Verdict",
+      "7.85 Playing 1 Supermarket",
+      "8.08 Landing 2 1, 0, 1 h21",
+      "8.08 Playing 1 Supermarket",
+      "8.08 Score · Glacier Choir",
+      "9.05 end Score · Glacier Choir",
+      "9.31 Landing 3 1, 0, 1 h21",
+      "9.32 Preparation 2 Supermarket",
+      "9.32 Score · Riptide",
+      "10.98 end Score · Riptide",
+      "11.00 DontDropRounds true",
+      "12.95 DontDropRounds false",
+      "14.33 Playing 2 Supermarket",
+      "14.42 Landing 4 1, 0, 1 h21",
+      "14.42 Playing 2 Supermarket",
+      "14.42 Score · Eventide",
+      "15.38 end Score · Eventide",
+      "15.65 Landing 5 1, 0, 1 h21",
+      "15.65 Playing 2 Supermarket",
+      "15.65 Score · Stormforge",
+      "16.62 end Score · Stormforge",
+      "16.80 Playing 2 Supermarket",
+      "16.88 Landing 1 1, 0, 1 h21",
+      "16.90 Preparation 3 Supermarket",
+      "16.90 Score · Solar Verdict",
+      "18.58 DontDropRounds true",
+      "18.58 end Score · Solar Verdict",
+      "20.52 DontDropRounds false",
+      "21.90 Playing 3 Supermarket",
+      "21.95 Landing 2 1, 0, 1 h21",
+      "21.95 Playing 3 Supermarket",
+      "21.95 Score · Glacier Choir",
+      "22.92 Playing 3 Supermarket",
+      "22.92 end Score · Glacier Choir",
+      "23.18 Landing 3 1, 0, 1 h21",
+      "23.18 Playing 3 Supermarket",
+      "23.18 Score · Riptide",
+      "24.15 end Score · Riptide",
+      "24.40 Landing 4 1, 0, 1 h21",
+      "24.41 Results 3 Supermarket",
+      "24.41 Score · Eventide",
+      "26.08 end Score · Eventide",
+      "26.10 DontDropRounds true",
+      "28.90 DontDropRounds false",
+      "33.43 Lobby nil nil",
+      "33.88 Lobby nil nil",
+      "34.41 Lobby nil nil"
+    ]
+  }
+}

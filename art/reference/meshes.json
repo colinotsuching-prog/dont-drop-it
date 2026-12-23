@@ -1,0 +1,29 @@
+{
+  "Gym": {
+    "source": "Gym.blend",
+    "sha256": "3c16e987a07a6872a762ebde13ee64d1accd92514db16a6c2ee16e55298c3aec",
+    "bytes": 632694,
+    "triangles": 39432,
+    "removedDegenerates": 0,
+    "batches": 30,
+    "chunks": 10
+  },
+  "Supermarket": {
+    "source": "Supermarket.blend",
+    "sha256": "b287e21f4c0fbe2e2a7030ff52c6e5a3f8fc38efa9e19bb23e8171c99f9ca1fa",
+    "bytes": 1600300,
+    "triangles": 100032,
+    "removedDegenerates": 0,
+    "batches": 43,
+    "chunks": 26
+  },
+  "LivingRoom": {
+    "source": "LivingRoom.blend",
+    "sha256": "77f9f33cdd3cc9aa735ebf246256d86e6f342d7c77d330475fb25f4987020f16",
+    "bytes": 1143554,
+    "triangles": 45384,
+    "removedDegenerates": 0,
+    "batches": 35,
+    "chunks": 18
+  }
+}

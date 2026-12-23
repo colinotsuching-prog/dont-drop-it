@@ -1,0 +1,165 @@
+{
+  "name": "Pip the balloon seller",
+  "meshes": [
+    {
+      "name": "Body__purple",
+      "triangles": 188,
+      "material": "purple"
+    },
+    {
+      "name": "Body__yellow",
+      "triangles": 964,
+      "material": "yellow"
+    },
+    {
+      "name": "Body__teal",
+      "triangles": 564,
+      "material": "teal"
+    },
+    {
+      "name": "Body__cream",
+      "triangles": 1192,
+      "material": "cream"
+    },
+    {
+      "name": "Feet__red",
+      "triangles": 880,
+      "material": "red"
+    },
+    {
+      "name": "Feet__ink",
+      "triangles": 376,
+      "material": "ink"
+    },
+    {
+      "name": "Feet__cream",
+      "triangles": 1608,
+      "material": "cream"
+    },
+    {
+      "name": "Body__red",
+      "triangles": 576,
+      "material": "red"
+    },
+    {
+      "name": "Wave__yellow",
+      "triangles": 440,
+      "material": "yellow"
+    },
+    {
+      "name": "Wave__cream",
+      "triangles": 440,
+      "material": "cream"
+    },
+    {
+      "name": "Wave__white",
+      "triangles": 1280,
+      "material": "white"
+    },
+    {
+      "name": "Body__white",
+      "triangles": 440,
+      "material": "white"
+    },
+    {
+      "name": "Head__cream",
+      "triangles": 4092,
+      "material": "cream"
+    },
+    {
+      "name": "Head__teal",
+      "triangles": 1508,
+      "material": "teal"
+    },
+    {
+      "name": "Head__yellow",
+      "triangles": 728,
+      "material": "yellow"
+    },
+    {
+      "name": "Head__white",
+      "triangles": 776,
+      "material": "white"
+    },
+    {
+      "name": "Head__ink",
+      "triangles": 972,
+      "material": "ink"
+    },
+    {
+      "name": "Head__rose",
+      "triangles": 576,
+      "material": "rose"
+    },
+    {
+      "name": "Head__purple",
+      "triangles": 536,
+      "material": "purple"
+    },
+    {
+      "name": "Head__red",
+      "triangles": 4472,
+      "material": "red"
+    },
+    {
+      "name": "Balloons__red",
+      "triangles": 888,
+      "material": "red"
+    },
+    {
+      "name": "Balloons__cream",
+      "triangles": 1584,
+      "material": "cream"
+    },
+    {
+      "name": "Balloons__yellow",
+      "triangles": 888,
+      "material": "yellow"
+    },
+    {
+      "name": "Balloons__blue",
+      "triangles": 888,
+      "material": "blue"
+    },
+    {
+      "name": "Balloons__mint",
+      "triangles": 888,
+      "material": "mint"
+    }
+  ],
+  "mesh_count": 25,
+  "triangles": 27744,
+  "avatar_reference_height": 5.6,
+  "source_units": "1 authored unit = 1 stud in the local authoring importer",
+  "orientation": "Face points toward Roblox -Z; raised hand at +X; balloon bouquet at -X",
+  "palette": {
+    "cream": "FFF5DE",
+    "teal": "49B9BC",
+    "purple": "8F75CB",
+    "yellow": "FFD25B",
+    "red": "EE566C",
+    "ink": "30364C",
+    "white": "FFFFFF",
+    "rose": "F7A5AF",
+    "blue": "69C9EF",
+    "mint": "82DBAC"
+  },
+  "animation_pivots": {
+    "Head": [
+      0,
+      4.15,
+      0
+    ],
+    "Wave": [
+      0.94,
+      3.9,
+      0
+    ],
+    "Balloons": [
+      -1.68,
+      2.96,
+      -0.2
+    ]
+  },
+  "cloud_asset_id": null
+}

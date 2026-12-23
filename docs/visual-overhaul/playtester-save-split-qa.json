@@ -1,0 +1,347 @@
+{
+  "date": "2026-12-08",
+  "scope": "Local Studio and isolated real-module fixtures with in-memory DataStore transport; no live cloud writes",
+  "server": {
+    "DontDropBalloonSplitServerQA": {
+      "CopyLifetime": 4,
+      "Failures": [],
+      "Passed": 28,
+      "AuthoritativeBalloons": 1
+    },
+    "DontDropPlayerPersistenceQA": {
+      "Keys": {
+        "A": 612,
+        "B": 350,
+        "ShutdownA": 321,
+        "ShutdownB": 654
+      },
+      "Failures": [],
+      "Passed": 29
+    },
+    "DontDropEconomyQA": {
+      "Distribution": {
+        "Legendary": 170,
+        "Common": 7000,
+        "Epic": 600,
+        "Mythic": 30,
+        "Rare": 2200
+      },
+      "Checks": [
+        {
+          "Name": "Default cosmetic is free and owned",
+          "Passed": true
+        },
+        {
+          "Name": "Unowned skin and trail rejected",
+          "Passed": true
+        },
+        {
+          "Name": "Malformed cosmetic request rejected",
+          "Passed": true
+        },
+        {
+          "Name": "Unknown cosmetic request rejected",
+          "Passed": true
+        },
+        {
+          "Name": "Server catalog price debited once",
+          "Passed": true
+        },
+        {
+          "Name": "Purchased trail granted",
+          "Passed": true
+        },
+        {
+          "Name": "Duplicate purchase does not debit",
+          "Passed": true
+        },
+        {
+          "Name": "Owned skin and trail equip",
+          "Passed": true
+        },
+        {
+          "Name": "Insufficient coins cannot grant",
+          "Passed": true
+        },
+        {
+          "Name": "Unavailable saving blocks purchases",
+          "Passed": true
+        },
+        {
+          "Name": "VFX settings validate enum",
+          "Passed": true
+        },
+        {
+          "Name": "Non-finite settings ignored",
+          "Passed": true
+        },
+        {
+          "Name": "Save releases session lock",
+          "Passed": true
+        },
+        {
+          "Name": "Purchase and equipment survive save/load",
+          "Passed": true
+        },
+        {
+          "Name": "Visual settings survive save/load",
+          "Passed": true
+        },
+        {
+          "Name": "Leave waits for autosave and saves latest inventory",
+          "Passed": true
+        },
+        {
+          "Name": "Legacy balloon ownership migrates",
+          "Passed": true
+        },
+        {
+          "Name": "Legacy owned trails derive securely",
+          "Passed": true
+        },
+        {
+          "Name": "Malformed save cannot equip unowned cosmetics",
+          "Passed": true
+        },
+        {
+          "Name": "Foreign session lock blocks writes",
+          "Passed": true
+        },
+        {
+          "Name": "Verified owner receives unlimited packet",
+          "Passed": true
+        },
+        {
+          "Name": "Ordinary tester receives finite packet",
+          "Passed": true
+        },
+        {
+          "Name": "Owner buys at zero gold",
+          "Passed": true
+        },
+        {
+          "Name": "Owner equips owned purchase",
+          "Passed": true
+        },
+        {
+          "Name": "Owner rolls at zero gold",
+          "Passed": true
+        },
+        {
+          "Name": "Profile spoof cannot grant owner privilege",
+          "Passed": true
+        },
+        {
+          "Name": "Regular zero-gold roll rejected",
+          "Passed": true
+        },
+        {
+          "Name": "Non-finite gold and privilege never restored",
+          "Passed": true
+        },
+        {
+          "Name": "Owner profile remains JSON serializable",
+          "Passed": true
+        },
+        {
+          "Name": "Legendary exact rarity distribution",
+          "Passed": true
+        },
+        {
+          "Name": "Common exact rarity distribution",
+          "Passed": true
+        },
+        {
+          "Name": "Epic exact rarity distribution",
+          "Passed": true
+        },
+        {
+          "Name": "Mythic exact rarity distribution",
+          "Passed": true
+        },
+        {
+          "Name": "Rare exact rarity distribution",
+          "Passed": true
+        }
+      ]
+    },
+    "DontDropOverchargeQA": {
+      "Speeds": {
+        "Normal": 44.00239944458008,
+        "Overcharged": 66,
+        "Unowned": 44.002220153808594,
+        "ActiveWithStalePassive": 44.00221633911133
+      },
+      "CurveDegreesAfterOneSecond": 48.701407677126404,
+      "PowerSamples": [
+        {
+          "Time": 0,
+          "Power": 0
+        },
+        {
+          "Time": 0.25,
+          "Power": 0.16666666666666666
+        },
+        {
+          "Time": 0.5,
+          "Power": 0.3333333333333333
+        },
+        {
+          "Time": 0.75,
+          "Power": 0.5
+        },
+        {
+          "Time": 1,
+          "Power": 0.6666666666666666
+        },
+        {
+          "Time": 1.25,
+          "Power": 0.8333333333333334
+        },
+        {
+          "Time": 1.5,
+          "Power": 1
+        },
+        {
+          "Time": 1.75,
+          "Power": 1.1318813079129866
+        },
+        {
+          "Time": 2,
+          "Power": 1.228713553878169
+        },
+        {
+          "Time": 2.25,
+          "Power": 1.3090169943749475
+        },
+        {
+          "Time": 2.5,
+          "Power": 1.3791528696058957
+        },
+        {
+          "Time": 2.75,
+          "Power": 1.442218655243173
+        },
+        {
+          "Time": 3,
+          "Power": 1.5
+        },
+        {
+          "Time": 3.25,
+          "Power": 1.5536375634160797
+        },
+        {
+          "Time": 3.5,
+          "Power": 1.6039125638299665
+        },
+        {
+          "Time": 3.75,
+          "Power": 1.6513878188659974
+        },
+        {
+          "Time": 4,
+          "Power": 1.6964847243000456
+        },
+        {
+          "Time": 4.25,
+          "Power": 1.7395285072531599
+        },
+        {
+          "Time": 4.5,
+          "Power": 1.7807764064044151
+        },
+        {
+          "Time": 4.75,
+          "Power": 1.820436048222094
+        },
+        {
+          "Time": 5,
+          "Power": 1.8586778913041726
+        },
+        {
+          "Time": 5.25,
+          "Power": 1.89564392373896
+        },
+        {
+          "Time": 5.5,
+          "Power": 1.931453906563152
+        },
+        {
+          "Time": 5.75,
+          "Power": 1.9662099599438687
+        },
+        {
+          "Time": 6,
+          "Power": 2
+        }
+      ],
+      "Failures": [],
+      "Passed": 72
+    }
+  },
+  "clientSplit": {
+    "Failures": [],
+    "Passed": 64,
+    "CopyParts": 24
+  },
+  "live": {
+    "split": {
+      "input": "E, mouse charge, mouse release",
+      "acceptedHits": 1,
+      "copies": 2,
+      "lifetimeSeconds": 4,
+      "expiredCopies": 0,
+      "middleOriginalOnly": true
+    },
+    "singleSlot": {
+      "overchargeEquippedButtons": 1,
+      "balloonSplitEquippedButtons": 1,
+      "passiveRemovedOnActiveEquip": true
+    },
+    "turnBanner": {
+      "backgroundTransparency": 0,
+      "hintBackgroundTransparency": 0
+    },
+    "loading": {
+      "freshStartupDismissed": true,
+      "allFiveStagesReady": true,
+      "waitedAt90PercentForBalloon": true,
+      "clientFailureShown": true,
+      "avatarFailureShown": true,
+      "recoveryDismissed": true,
+      "studioRetryHint": true
+    },
+    "mapPreviews": {
+      "injectedFailureShown": true,
+      "pendingCleared": true,
+      "votingBlockedWhileIncomplete": true,
+      "restoredReady": true,
+      "errorCleared": true
+    },
+    "phone": {
+      "CardSize": "500, 346",
+      "Canvas": "874, 401",
+      "ResetViewport": true,
+      "Viewport": "750, 381",
+      "Dismissed": true,
+      "Texts": {
+        "LoadingNotice": true,
+        "Title": true,
+        "LoadingStage": true,
+        "ProgressPercent": true,
+        "Headline": true
+      },
+      "CardPosition": "125, -50.5"
+    }
+  },
+  "limits": {
+    "placeId": 0,
+    "universeId": 0,
+    "published": false,
+    "cloudPersistenceVerified": false,
+    "publishedStartupVerified": false,
+    "liveRetryTeleportVerified": false,
+    "meshImageAPIsRequired": true,
+    "reference": "https://create.roblox.com/docs/reference/engine/classes/EditableMesh#enabling-for-published-experiences"
+  }
+}

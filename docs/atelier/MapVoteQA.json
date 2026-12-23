@@ -1,0 +1,26 @@
+{
+  "Failures": [],
+  "Passed": 64,
+  "Scenes": {
+    "Living Room": {
+      "LoadedAt": 12933.27163008321,
+      "Attempts": 1,
+      "Parts": 35
+    },
+    "Classroom": {
+      "LoadedAt": 12931.960205333307,
+      "Attempts": 1,
+      "Parts": 194
+    },
+    "Gym": {
+      "LoadedAt": 12935.938141874969,
+      "Attempts": 1,
+      "Parts": 30
+    },
+    "Supermarket": {
+      "LoadedAt": 12934.821659208275,
+      "Attempts": 1,
+      "Parts": 43
+    }
+  }
+}

@@ -1,0 +1,318 @@
+{
+  "meshes": [
+    {
+      "name": "WindRibbon",
+      "reimported_triangles": 580,
+      "uv": true,
+      "dimensions": [
+        5.2092695236206055,
+        5.328069686889648,
+        0.9119662046432495
+      ]
+    },
+    {
+      "name": "EnergyTendril",
+      "reimported_triangles": 580,
+      "uv": true,
+      "dimensions": [
+        6.0042572021484375,
+        1.8722801208496094,
+        0.6119027137756348
+      ]
+    },
+    {
+      "name": "CurvedStreak",
+      "reimported_triangles": 580,
+      "uv": true,
+      "dimensions": [
+        5.0041584968566895,
+        1.0951884984970093,
+        0.41176730394363403
+      ]
+    },
+    {
+      "name": "PressureWave",
+      "reimported_triangles": 580,
+      "uv": true,
+      "dimensions": [
+        4.752412796020508,
+        4.800848960876465,
+        0.19177347421646118
+      ]
+    },
+    {
+      "name": "ImpactPetal",
+      "reimported_triangles": 580,
+      "uv": true,
+      "dimensions": [
+        4.004742622375488,
+        0.9638641476631165,
+        0.31186047196388245
+      ]
+    },
+    {
+      "name": "SpiralAura",
+      "reimported_triangles": 868,
+      "uv": true,
+      "dimensions": [
+        4.346597671508789,
+        4.288740158081055,
+        3.3118014335632324
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "name": "Spark",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 0.9372549653053284
+    },
+    {
+      "name": "Star",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 0.9686275124549866
+    },
+    {
+      "name": "Flash",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Streak",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Wind",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Lightning",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Frost",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 0.7098039388656616
+    },
+    {
+      "name": "Confetti",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Ring",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "SmokeFlipbook",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0,
+      "unique_frames": 16
+    },
+    {
+      "name": "ShockwaveFlipbook",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0,
+      "unique_frames": 16
+    },
+    {
+      "name": "AuraFlipbook",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 0.8705883026123047,
+      "unique_frames": 16
+    },
+    {
+      "name": "FireFlipbook",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0,
+      "unique_frames": 16
+    },
+    {
+      "name": "VortexFlipbook",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0,
+      "unique_frames": 64
+    },
+    {
+      "name": "FrostBloomFlipbook",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0,
+      "unique_frames": 16
+    },
+    {
+      "name": "ImpactFlipbook",
+      "size": [
+        512,
+        512
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0,
+      "unique_frames": 16
+    },
+    {
+      "name": "Wisp",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Shop",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Balloon",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Inventory",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Coin",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Settings",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Trophy",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Play",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Ability",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Equip",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    },
+    {
+      "name": "Locked",
+      "size": [
+        128,
+        128
+      ],
+      "alpha_min": 0.0,
+      "alpha_max": 1.0
+    }
+  ],
+  "checks": 98,
+  "passed": true
+}

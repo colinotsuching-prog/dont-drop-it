@@ -1,0 +1,75 @@
+{
+  "checks": [
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "Charge",
+      "Joints": 15
+    },
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "Hit",
+      "Joints": 15
+    },
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "Dash",
+      "Joints": 15
+    },
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "Jump",
+      "Joints": 15
+    },
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "DoubleJump",
+      "Joints": 15
+    },
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "Landing",
+      "Joints": 15
+    },
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "Vault",
+      "Joints": 15
+    },
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "Slide",
+      "Joints": 15
+    },
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "Victory",
+      "Joints": 15
+    },
+    {
+      "Native": true,
+      "Finite": true,
+      "Action": "Elimination",
+      "Joints": 15
+    }
+  ],
+  "visualReview": [
+    "Charge pose",
+    "Forward hit contact pose",
+    "Native walking and running preserved",
+    "F vault over classroom desk",
+    "C slide underneath classroom desk"
+  ],
+  "gameScriptErrors": [],
+  "unrelatedWarnings": [
+    "The avatar package emitted an existing asset-type warning for 203785492."
+  ]
+}

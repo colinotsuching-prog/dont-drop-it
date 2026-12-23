@@ -1,0 +1,19 @@
+{
+  "file": "DontDrop-Club.rbxlx",
+  "scriptsCompiledAndMatched": 1716,
+  "sha256": "300029d49e04f8a073cc602610ea1dcc9687651b08716acd45ba8b1e10e73442",
+  "bytes": 106542888,
+  "blenderTriangles": {
+    "arcade/BalloonPlaza": 54732,
+    "arcade/Gym": 2408,
+    "arcade/LivingRoom": 5248,
+    "arcade/Classroom": 6452,
+    "arcade/Supermarket": 4756,
+    "garden/Garden": 59352,
+    "club/Club": 142316,
+    "reference/Gym": 39432,
+    "reference/Supermarket": 100032,
+    "reference/LivingRoom": 45384
+  },
+  "verifiedRenderSources": 6
+}

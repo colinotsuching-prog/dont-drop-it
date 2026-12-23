@@ -1,0 +1,177 @@
+{
+  "Ability": {
+    "frames": 19,
+    "duration": 0.48,
+    "bytes": 1254,
+    "markers": {
+      "Gather": 0.1,
+      "Release": 0.19
+    }
+  },
+  "Cast": {
+    "frames": 22,
+    "duration": 0.55,
+    "bytes": 1452,
+    "markers": {
+      "Gather": 0.1,
+      "Release": 0.19
+    }
+  },
+  "Charge": {
+    "frames": 39,
+    "duration": 1.5,
+    "bytes": 3120,
+    "markers": {
+      "Charged": 1.5
+    }
+  },
+  "Dash": {
+    "frames": 18,
+    "duration": 0.44,
+    "bytes": 2304,
+    "markers": {
+      "Push": 0.05,
+      "Brake": 0.23
+    }
+  },
+  "Defeat": {
+    "frames": 29,
+    "duration": 1.33,
+    "bytes": 1914,
+    "markers": {
+      "Slump": 0.38
+    }
+  },
+  "Focus": {
+    "frames": 21,
+    "duration": 0.52,
+    "bytes": 1386,
+    "markers": {
+      "Gather": 0.1,
+      "Release": 0.19
+    }
+  },
+  "Gather": {
+    "frames": 23,
+    "duration": 0.58,
+    "bytes": 1518,
+    "markers": {
+      "Gather": 0.1,
+      "Release": 0.19
+    }
+  },
+  "Hit": {
+    "frames": 24,
+    "duration": 0.63,
+    "bytes": 1920,
+    "markers": {
+      "Release": 0.05,
+      "Contact": 0.13,
+      "Follow": 0.24
+    }
+  },
+  "Idle": {
+    "frames": 43,
+    "duration": 4.2,
+    "bytes": 2838,
+    "markers": {}
+  },
+  "Jump": {
+    "frames": 21,
+    "duration": 0.55,
+    "bytes": 2688,
+    "markers": {
+      "Liftoff": 0.08
+    }
+  },
+  "Landing": {
+    "frames": 15,
+    "duration": 0.38,
+    "bytes": 1920,
+    "markers": {
+      "Compress": 0.08
+    }
+  },
+  "Lift": {
+    "frames": 22,
+    "duration": 0.56,
+    "bytes": 1452,
+    "markers": {
+      "Gather": 0.1,
+      "Release": 0.19
+    }
+  },
+  "PowerHit": {
+    "frames": 28,
+    "duration": 0.74,
+    "bytes": 2240,
+    "markers": {
+      "Release": 0.05,
+      "Contact": 0.13,
+      "Follow": 0.24
+    }
+  },
+  "Run": {
+    "frames": 29,
+    "duration": 0.8,
+    "bytes": 3712,
+    "markers": {
+      "RightPlant": 0.0,
+      "LeftPlant": 0.4
+    }
+  },
+  "Sprint": {
+    "frames": 29,
+    "duration": 0.8,
+    "bytes": 3712,
+    "markers": {
+      "RightPlant": 0.0,
+      "LeftPlant": 0.4
+    }
+  },
+  "Stumble": {
+    "frames": 19,
+    "duration": 0.49,
+    "bytes": 2432,
+    "markers": {
+      "Catch": 0.1
+    }
+  },
+  "Sweep": {
+    "frames": 18,
+    "duration": 0.44,
+    "bytes": 1188,
+    "markers": {
+      "Gather": 0.1,
+      "Release": 0.19
+    }
+  },
+  "Tap": {
+    "frames": 20,
+    "duration": 0.5,
+    "bytes": 1320,
+    "markers": {
+      "Release": 0.05,
+      "Contact": 0.13,
+      "Follow": 0.24
+    }
+  },
+  "Victory": {
+    "frames": 41,
+    "duration": 1.9,
+    "bytes": 2706,
+    "markers": {
+      "Cheer": 0.36,
+      "PunchUp": 1.09
+    }
+  },
+  "Walk": {
+    "frames": 29,
+    "duration": 0.8,
+    "bytes": 3712,
+    "markers": {
+      "RightPlant": 0.0,
+      "LeftPlant": 0.4
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "file": "DontDrop-BalloonPlaza.rbxlx",
+  "scriptsCompiledAndMatched": 1495,
+  "sha256": "5be17ba12f1201751fd99d89cc281f7d13185dab52d1b9fdb5ccefd00aeb033d",
+  "bytes": 81196368,
+  "blenderTriangles": {
+    "BalloonPlaza": 54732,
+    "Gym": 2408,
+    "LivingRoom": 5248,
+    "Classroom": 6452,
+    "Supermarket": 4756
+  },
+  "date": "2026-12-12",
+  "published": false,
+  "editor": "Roblox Studio",
+  "meshIntegration": {
+    "clientPlazaBatches": 23,
+    "ready": [
+      "Classroom",
+      "Living Room",
+      "Supermarket",
+      "Gym"
+    ],
+    "nonColliding": true
+  },
+  "arenas": {
+    "Classroom": {
+      "spawns": 16,
+      "traversal": 67,
+      "blenderParts": 194,
+      "fallbackParts": 663,
+      "unsafeArtParts": 0
+    },
+    "Living Room": {
+      "spawns": 31,
+      "traversal": 46,
+      "blenderParts": 182,
+      "fallbackParts": 280,
+      "unsafeArtParts": 0
+    },
+    "Supermarket": {
+      "spawns": 44,
+      "traversal": 10,
+      "blenderParts": 158,
+      "fallbackParts": 723,
+      "unsafeArtParts": 0
+    },
+    "Gym": {
+      "spawns": 34,
+      "traversal": 108,
+      "blenderParts": 186,
+      "fallbackParts": 383,
+      "unsafeArtParts": 0
+    }
+  },
+  "checks": {
+    "nativeVisuals": {
+      "skins": 15,
+      "checks": 469,
+      "passed": true,
+      "whileRenderingSuspended": true
+    },
+    "inventoryHover": {
+      "rotation": 7,
+      "scale": 1.105
+    },
+    "inventoryPressed": {
+      "rotation": -5.6,
+      "scale": 0.916
+    },
+    "openedCollection": true,
+    "desktopVote": "Classroom reached Playing in initial style pass",
+    "blenderVote": "Living Room accepted 1 vote, reached Playing and recorded a return",
+    "studioCardBounds": [
+      [
+        748,
+        344
+      ],
+      [
+        568,
+        260
+      ],
+      [
+        1200,
+        620
+      ]
+    ]
+  },
+  "limitations": [
+    "Phone simulator draw loop was paused. Verified card positions on real UI objects, no final mobile screenshot.",
+    "Last Studio session logged failed DNS lookups for remote animations and sounds.",
+    "Original desktop images show the initial styling before the last Blender pass. See art/arcade for the final Blender renders."
+  ]
+}

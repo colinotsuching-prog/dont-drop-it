@@ -1,0 +1,272 @@
+[
+  {
+    "action": "Idle",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_01.amc",
+    "source_clip": "124_01",
+    "source_fps": 120,
+    "slice_seconds": [
+      0,
+      0.9
+    ],
+    "duration": 1.8,
+    "retargeted_fbx": "Idle.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Walk",
+    "source": "https://mocap.cs.cmu.edu/subjects/16/16_15.amc",
+    "source_clip": "16_15",
+    "source_fps": 120,
+    "slice_seconds": [
+      0.5,
+      1.4
+    ],
+    "duration": 1.0,
+    "retargeted_fbx": "Walk.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Sprint",
+    "source": "https://mocap.cs.cmu.edu/subjects/16/16_35.amc",
+    "source_clip": "16_35",
+    "source_fps": 120,
+    "slice_seconds": [
+      0.4,
+      1.2
+    ],
+    "duration": 0.72,
+    "retargeted_fbx": "Sprint.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Jump",
+    "source": "https://mocap.cs.cmu.edu/subjects/16/16_01.amc",
+    "source_clip": "16_01",
+    "source_fps": 120,
+    "slice_seconds": [
+      0.5,
+      1.6
+    ],
+    "duration": 0.7,
+    "retargeted_fbx": "Jump.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "DoubleJump",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_11.amc",
+    "source_clip": "124_11",
+    "source_fps": 120,
+    "slice_seconds": [
+      0.6,
+      1.5
+    ],
+    "duration": 0.6,
+    "retargeted_fbx": "DoubleJump.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Fall",
+    "source": "https://mocap.cs.cmu.edu/subjects/16/16_01.amc",
+    "source_clip": "16_01",
+    "source_fps": 120,
+    "slice_seconds": [
+      1.2,
+      1.5
+    ],
+    "duration": 0.7,
+    "retargeted_fbx": "Fall.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Landing",
+    "source": "https://mocap.cs.cmu.edu/subjects/16/16_01.amc",
+    "source_clip": "16_01",
+    "source_fps": 120,
+    "slice_seconds": [
+      1.5,
+      1.95
+    ],
+    "duration": 0.28,
+    "retargeted_fbx": "Landing.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Dash",
+    "source": "https://mocap.cs.cmu.edu/subjects/16/16_35.amc",
+    "source_clip": "16_35",
+    "source_fps": 120,
+    "slice_seconds": [
+      0.7,
+      1.1
+    ],
+    "duration": 0.35,
+    "retargeted_fbx": "Dash.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Dive",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_05.amc",
+    "source_clip": "124_05",
+    "source_fps": 120,
+    "slice_seconds": [
+      0.5,
+      1.3
+    ],
+    "duration": 0.55,
+    "retargeted_fbx": "Dive.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "WeakHit",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_12.amc",
+    "source_clip": "124_12",
+    "source_fps": 120,
+    "slice_seconds": [
+      1.203,
+      1.833
+    ],
+    "duration": 0.6,
+    "retargeted_fbx": "WeakHit.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "MediumHit",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_09.amc",
+    "source_clip": "124_09",
+    "source_fps": 120,
+    "slice_seconds": [
+      11.637,
+      12.267
+    ],
+    "duration": 0.62,
+    "retargeted_fbx": "MediumHit.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "StrongHit",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_07.amc",
+    "source_clip": "124_07",
+    "source_fps": 120,
+    "slice_seconds": [
+      2.703,
+      3.333
+    ],
+    "duration": 0.68,
+    "retargeted_fbx": "StrongHit.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "MaximumHit",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_01.amc",
+    "source_clip": "124_01",
+    "source_fps": 120,
+    "slice_seconds": [
+      3.603,
+      4.233
+    ],
+    "duration": 0.72,
+    "retargeted_fbx": "MaximumHit.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "MidairHit",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_05.amc",
+    "source_clip": "124_05",
+    "source_fps": 120,
+    "slice_seconds": [
+      2.87,
+      3.5
+    ],
+    "duration": 0.65,
+    "retargeted_fbx": "MidairHit.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Charge",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_01.amc",
+    "source_clip": "124_01",
+    "source_fps": 120,
+    "slice_seconds": [
+      0.2,
+      0.65
+    ],
+    "duration": 1.5,
+    "retargeted_fbx": "Charge.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Miss",
+    "source": "https://mocap.cs.cmu.edu/subjects/124/124_12.amc",
+    "source_clip": "124_12",
+    "source_fps": 120,
+    "slice_seconds": [
+      1.203,
+      1.833
+    ],
+    "duration": 0.5,
+    "retargeted_fbx": "Miss.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Elimination",
+    "source": "https://mocap.cs.cmu.edu/subjects/13/13_14.amc",
+    "source_clip": "13_14",
+    "source_fps": 120,
+    "slice_seconds": [
+      0,
+      1.5
+    ],
+    "duration": 1.5,
+    "retargeted_fbx": "Elimination.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  },
+  {
+    "action": "Victory",
+    "source": "https://mocap.cs.cmu.edu/subjects/13/13_26.amc",
+    "source_clip": "13_26",
+    "source_fps": 120,
+    "slice_seconds": [
+      0.5,
+      2.5
+    ],
+    "duration": 2.2,
+    "retargeted_fbx": "Victory.fbx",
+    "roblox_animation_id": null,
+    "status": "Local sampled motion; publishing and final animation QA pending",
+    "license": "CMU: use in commercial products permitted; direct resale of motion data prohibited."
+  }
+]

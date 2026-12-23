@@ -1,0 +1,155 @@
+[
+  {
+    "key": "Perfect",
+    "file": "Perfect.wav",
+    "duration": 0.55,
+    "peak": 0.3621,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Purchase",
+    "file": "Purchase.wav",
+    "duration": 0.42,
+    "peak": 0.2668,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "HitBass",
+    "file": "HitBass.wav",
+    "duration": 0.35,
+    "peak": 0.4665,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Dash",
+    "file": "Dash.wav",
+    "duration": 0.28,
+    "peak": 0.3296,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "HitSoft",
+    "file": "HitSoft.wav",
+    "duration": 0.176,
+    "peak": 0.5328,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "HitMedium",
+    "file": "HitMedium.wav",
+    "duration": 0.24,
+    "peak": 0.6067,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "HitStrong",
+    "file": "HitStrong.wav",
+    "duration": 0.32,
+    "peak": 0.6601,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Bounce",
+    "file": "Bounce.wav",
+    "duration": 0.16,
+    "peak": 0.3052,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Click",
+    "file": "Click.wav",
+    "duration": 0.075,
+    "peak": 0.2628,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Charge",
+    "file": "Charge.wav",
+    "duration": 0.7,
+    "peak": 0.1376,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Danger",
+    "file": "Danger.wav",
+    "duration": 0.23,
+    "peak": 0.2198,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Countdown",
+    "file": "Countdown.wav",
+    "duration": 0.18,
+    "peak": 0.3235,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Footstep",
+    "file": "Footstep.wav",
+    "duration": 0.15,
+    "peak": 0.342,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Landing",
+    "file": "Landing.wav",
+    "duration": 0.23,
+    "peak": 0.353,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Elimination",
+    "file": "Elimination.wav",
+    "duration": 0.65,
+    "peak": 0.2719,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Victory",
+    "file": "Victory.wav",
+    "duration": 1.7,
+    "peak": 0.3775,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  },
+  {
+    "key": "Music",
+    "file": "Music.wav",
+    "duration": 16.0,
+    "peak": 0.1907,
+    "sample_rate": 24000,
+    "asset_id": null,
+    "status": "Original local WAV; upload to Roblox and set Assets.Audio[key] to verified ID"
+  }
+]

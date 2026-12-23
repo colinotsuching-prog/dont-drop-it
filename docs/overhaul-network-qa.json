@@ -1,0 +1,213 @@
+{
+  "date": "2026-12-03",
+  "method": "Live Studio; real client charge/release functions through local-only Studio BindableFunction; server-owned 42-stud/s outward flight, anchored medium R15 receiver; release while rendered balloon is 7–10 studs away. Three conditions changed live. Finite trials, not 16-player or bandwidth certification.",
+  "before": {
+    "fiber": [
+      {
+        "miss": "MISSED · Get closer to the balloon",
+        "released": true,
+        "snapshotAge": 0.06654691696166992,
+        "visibleDistance": 9.464460372924805,
+        "hit": false
+      },
+      {
+        "miss": "MISSED · Get closer to the balloon",
+        "released": true,
+        "snapshotAge": 0.0668938159942627,
+        "visibleDistance": 9.473835945129395,
+        "hit": false
+      },
+      {
+        "miss": "MISSED · Get closer to the balloon",
+        "released": true,
+        "snapshotAge": 0.04997897148132324,
+        "visibleDistance": 9.470516204833984,
+        "hit": false
+      }
+    ],
+    "wifi": [
+      {
+        "miss": "MISSED · Get closer to the balloon",
+        "released": true,
+        "snapshotAge": 0.10072612762451172,
+        "visibleDistance": 8.111233711242676,
+        "hit": false
+      },
+      {
+        "miss": "MISSED · Get closer to the balloon",
+        "released": true,
+        "snapshotAge": 0.050022125244140625,
+        "visibleDistance": 9.484126091003418,
+        "hit": false
+      },
+      {
+        "miss": "MISSED · Get closer to the balloon",
+        "released": true,
+        "snapshotAge": 0.10072803497314453,
+        "visibleDistance": 9.493965148925781,
+        "hit": false
+      }
+    ],
+    "note": "The original implementation rejected all six baseline/Wi-Fi moving-balloon attempts with the balloon visibly within its 10-stud reach. Early 3G setup trials and duplicate-interpolator trials were diagnostic, superseded by actual-controller trials."
+  },
+  "after": {
+    "Fiber": {
+      "trials": [
+        {
+          "viewAge": 0.10027384757995605,
+          "hit": true,
+          "released": true,
+          "visibleDistance": 7.384668827056885,
+          "responseMs": 181.5496669150889
+        },
+        {
+          "viewAge": 0.10054707527160645,
+          "hit": true,
+          "released": true,
+          "visibleDistance": 7.418141841888428,
+          "responseMs": 196.4308749884367
+        },
+        {
+          "viewAge": 0.10032081604003906,
+          "hit": true,
+          "released": true,
+          "visibleDistance": 7.425198554992676,
+          "responseMs": 197.73095846176147
+        }
+      ],
+      "pingMeasurements": {
+        "qa": true,
+        "ping": 19.959999084472656
+      },
+      "configured": null
+    },
+    "Wifi": {
+      "trials": [
+        {
+          "viewAge": 0.1316819190979004,
+          "hit": true,
+          "released": true,
+          "visibleDistance": 7.496188640594482,
+          "responseMs": 264.9110001511872
+        },
+        {
+          "viewAge": 0.13139724731445312,
+          "hit": true,
+          "released": true,
+          "visibleDistance": 7.527977466583252,
+          "responseMs": 247.67095828428864
+        },
+        {
+          "viewAge": 0.13274550437927246,
+          "hit": true,
+          "released": true,
+          "visibleDistance": 7.419728755950928,
+          "responseMs": 265.62983309850097
+        }
+      ],
+      "pingMeasurements": {
+        "1": 72.88099670410156,
+        "2": 74.15899658203125,
+        "3": 75.41600036621094,
+        "4": 75.94200134277344,
+        "5": 74.96900177001953
+      },
+      "configured": {
+        "OutboundNetworkMinDelayMs": 30,
+        "OutboundNetworkJitterMs": 15,
+        "InboundNetworkMinDelayMs": 30,
+        "OutboundNetworkLossPercent": 0.30000001192092896,
+        "InboundNetworkLossPercent": 0.20000000298023224,
+        "InboundNetworkJitterMs": 12
+      }
+    },
+    "3G": {
+      "trials": [
+        {
+          "viewAge": 0.30982375144958496,
+          "hit": true,
+          "released": true,
+          "visibleDistance": 7.664200782775879,
+          "responseMs": 582.3743334040046
+        },
+        {
+          "viewAge": 0.2970132827758789,
+          "hit": true,
+          "released": true,
+          "visibleDistance": 7.57230281829834,
+          "responseMs": 897.9690000414848
+        },
+        {
+          "viewAge": 0.30801939964294434,
+          "hit": true,
+          "released": true,
+          "visibleDistance": 7.12061882019043,
+          "responseMs": 630.8473749086261
+        }
+      ],
+      "pingMeasurements": {
+        "1": 395.114990234375,
+        "2": 395.79400634765625,
+        "3": 398.0429992675781,
+        "4": 411.9639892578125,
+        "5": 401.6659851074219
+      },
+      "configured": {
+        "OutboundNetworkMinDelayMs": 180,
+        "OutboundNetworkJitterMs": 90,
+        "InboundNetworkMinDelayMs": 150,
+        "OutboundNetworkLossPercent": 0.5,
+        "InboundNetworkLossPercent": 0.5,
+        "InboundNetworkJitterMs": 70
+      }
+    }
+  },
+  "originalNetworkControl": {
+    "viewAge": 0.17322397232055664,
+    "hit": true,
+    "released": true,
+    "visibleDistance": 7.085221767425537,
+    "responseMs": 198.54474999010563
+  },
+  "mapVoting3G": {
+    "choices": 3,
+    "votes": {
+      "1": {
+        "map": "Classroom",
+        "responseMs": 820.8970837295055,
+        "accepted": true
+      },
+      "2": {
+        "map": "Living Room",
+        "responseMs": 467.22583333030343,
+        "accepted": true
+      },
+      "3": {
+        "map": "Supermarket",
+        "responseMs": 465.0372080504894,
+        "accepted": true
+      }
+    },
+    "leftQueue": true,
+    "selection": 3
+  },
+  "deterministicTests": {
+    "hitHistory": 11,
+    "interpolation": 11,
+    "npcBinding": "passed"
+  },
+  "limits": [
+    "3G confirmation still takes about 0.6–0.9 seconds; local animation begins immediately.",
+    "No bandwidth shaping or asset-download benchmark.",
+    "No full 16-player stress or mobile hardware certification.",
+    "Initial Studio process stopped rendering after an input-tool stall; affected attempts were discarded and rerun in a fresh process."
+  ],
+  "finalNetwork": {
+    "InboundNetworkMinDelayMs": 0,
+    "OutboundNetworkMinDelayMs": 0,
+    "InboundNetworkJitterMs": 0,
+    "OutboundNetworkJitterMs": 0,
+    "InboundNetworkLossPercent": 0,
+    "OutboundNetworkLossPercent": 0
+  }
+}

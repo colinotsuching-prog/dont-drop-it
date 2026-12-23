@@ -1,0 +1,11 @@
+{
+  "stages": [
+    "Invalid modes, mixed queues, switch and leave",
+    "Timeout tie replays round 1 with a new id",
+    "1v1 vote for Supermarket, spawn halves, targeting, 2-0, winner and roster, payouts, return",
+    "2v2 vote for Gym, spawn halves, targeting, 2-1, winner and roster, payouts, return",
+    "3v3 vote for Living Room, spawn halves, targeting, 2-1, winner and roster, payouts, return",
+    "Explicit practice, solo vote, three bots, no progression"
+  ],
+  "passed": true
+}

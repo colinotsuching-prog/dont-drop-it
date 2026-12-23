@@ -1,0 +1,32 @@
+{
+  "layouts": {
+    "Living Room": 5,
+    "Classroom": 5,
+    "Gym": 5,
+    "Supermarket": 5
+  },
+  "mockBallots": [
+    {
+      "votes": 2,
+      "mode": 1
+    },
+    {
+      "votes": 4,
+      "mode": 2
+    },
+    {
+      "votes": 6,
+      "mode": 3
+    },
+    {
+      "votes": 8,
+      "mode": 4
+    },
+    {
+      "votes": 10,
+      "mode": 5
+    }
+  ],
+  "passed": true,
+  "checks": 348
+}

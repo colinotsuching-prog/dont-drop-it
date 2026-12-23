@@ -1,0 +1,18 @@
+{
+  "Supermarket": {
+    "Players": 64,
+    "MinimumSpacing": 10
+  },
+  "Gym": {
+    "Players": 64,
+    "MinimumSpacing": 10
+  },
+  "Classroom": {
+    "Players": 64,
+    "MinimumSpacing": 10
+  },
+  "Living Room": {
+    "Players": 64,
+    "MinimumSpacing": 7
+  }
+}

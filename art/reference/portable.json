@@ -1,0 +1,28 @@
+{
+  "LivingRoom": {
+    "sha256": "77f9f33cdd3cc9aa735ebf246256d86e6f342d7c77d330475fb25f4987020f16",
+    "parts": 970,
+    "shapes": {
+      "box": 966,
+      "rod": 4
+    }
+  },
+  "Supermarket": {
+    "sha256": "b287e21f4c0fbe2e2a7030ff52c6e5a3f8fc38efa9e19bb23e8171c99f9ca1fa",
+    "parts": 2117,
+    "shapes": {
+      "box": 1273,
+      "fruit": 686,
+      "rod": 158
+    }
+  },
+  "Gym": {
+    "sha256": "3c16e987a07a6872a762ebde13ee64d1accd92514db16a6c2ee16e55298c3aec",
+    "parts": 1870,
+    "shapes": {
+      "box": 1640,
+      "rod": 228,
+      "text": 2
+    }
+  }
+}

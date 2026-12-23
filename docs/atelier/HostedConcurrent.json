@@ -1,0 +1,11 @@
+{
+  "stages": [
+    "Separate 2v2 and 1v1 ballots, private packets, wrong-match vote rejected",
+    "Both matches served, Supermarket and Gym, distinct physics and opposing spawn halves",
+    "Loss screen, spectate, lobby exit, one loss, stale controls rejected",
+    "Immediate 1v1 results exit and fresh match during ongoing 2v2",
+    "Old round cleanup leaves the new roster, locations, rewards and arena intact",
+    "All players back in lobby and all sessions released"
+  ],
+  "passed": true
+}

@@ -1,0 +1,46 @@
+{
+  "Emblem": {
+    "triangles": 2150,
+    "vertices": 1135,
+    "colors": 17,
+    "size": [
+      1.4862,
+      1.0,
+      0.4628
+    ],
+    "encodedBytes": 29148
+  },
+  "Wreath": {
+    "triangles": 1910,
+    "vertices": 1149,
+    "colors": 11,
+    "size": [
+      0.971,
+      1.0,
+      0.3159
+    ],
+    "encodedBytes": 27020
+  },
+  "Tree": {
+    "triangles": 3734,
+    "vertices": 1981,
+    "colors": 22,
+    "size": [
+      0.6138,
+      1.0,
+      0.6169
+    ],
+    "encodedBytes": 50700
+  },
+  "Gifts": {
+    "triangles": 1884,
+    "vertices": 1020,
+    "colors": 12,
+    "size": [
+      1.4562,
+      1.0,
+      1.383
+    ],
+    "encodedBytes": 25744
+  }
+}

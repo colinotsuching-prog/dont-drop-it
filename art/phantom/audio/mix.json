@@ -1,0 +1,26 @@
+[
+  {
+    "file": "Phantom.wav",
+    "seconds": 10.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "silence": [
+      5.75,
+      6.1
+    ],
+    "peakDbfs": -1.33,
+    "rmsDbfs": -17.6
+  },
+  {
+    "file": "Volt.wav",
+    "seconds": 9.0,
+    "sampleRate": 48000,
+    "channels": 2,
+    "silence": [
+      6.5,
+      6.8
+    ],
+    "peakDbfs": -1.51,
+    "rmsDbfs": -17.52
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "source_sha256": "9463230dd7117412ebd016dbab9109901a7a1384077d9e8e9ace6b4bb4d8a58b",
+  "source_duration": 0.7333333333333333,
+  "frames": 23,
+  "bones": 15,
+  "root_translation_removed": true,
+  "root_travel": [
+    -1.434236764907837e-07,
+    5.960464477539063e-08,
+    -3.027435302734375
+  ],
+  "max_quaternion_norm_error": 1.789637791294041e-07,
+  "max_frame_rotation_degrees": 50.43909262418451,
+  "max_source_direction_error_degrees": 0,
+  "source_apex_phase": 0.5,
+  "normal_playback_seconds": 0.66,
+  "quick_playback_seconds": 0.5
+}

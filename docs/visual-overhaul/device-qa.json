@@ -1,0 +1,37 @@
+{
+  "desktop": {
+    "viewport": [
+      1313,
+      679
+    ],
+    "shop_models": 12,
+    "hero": true,
+    "purchase_cost": 250,
+    "before_coins": 300,
+    "after_coins": 50,
+    "equipped": "OceanBlue"
+  },
+  "phone": {
+    "device": "iPhone 17 Pro",
+    "viewport": [
+      750,
+      381
+    ],
+    "orientation": "LandscapeLeft",
+    "label_overlap_fixed": true
+  },
+  "console": {
+    "device": "Xbox One",
+    "viewport": [
+      1919,
+      1079
+    ],
+    "gamepad_enabled": true,
+    "selected_button": "Purchase"
+  },
+  "classroom_preview": {
+    "meshes": 173,
+    "visible": true
+  },
+  "simulation_restored": true
+}

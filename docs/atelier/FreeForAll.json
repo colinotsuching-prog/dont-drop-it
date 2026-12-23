@@ -1,0 +1,10 @@
+{
+  "stages": [
+    "Walked three clients onto the center pad and waited 20 seconds",
+    "Three-player FFA vote, enlarged arena and independent spawns",
+    "Spectate range, observer state, leave and rejoin",
+    "Eliminated spectator, single-round win and finish order",
+    "75/25/25 coins, no observer rewards, slot and lobby reset"
+  ],
+  "passed": true
+}

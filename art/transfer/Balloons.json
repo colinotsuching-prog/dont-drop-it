@@ -1,0 +1,563 @@
+{
+  "DP001": {
+    "skin": "Classic",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.0
+    ],
+    "size": [
+      2.943115234375,
+      4.1199951171875,
+      2.943115234375
+    ],
+    "triangles": 1688
+  },
+  "DP002": {
+    "skin": "Bubblegum",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.0
+    ],
+    "size": [
+      2.943115234375,
+      4.1199951171875,
+      2.943115234375
+    ],
+    "triangles": 1598
+  },
+  "DP003": {
+    "skin": "PolkaDot",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.029296875
+    ],
+    "size": [
+      3.0634765625,
+      4.1199951171875,
+      3.030029296875
+    ],
+    "triangles": 4028
+  },
+  "DP004": {
+    "skin": "Basketball",
+    "name": "BalloonBody",
+    "finish": "Fabric",
+    "motion": "",
+    "center": [
+      0.00140380859375,
+      -0.14947509765625,
+      0.00140380859375
+    ],
+    "size": [
+      3.0631103515625,
+      4.1810302734375,
+      3.0631103515625
+    ],
+    "triangles": 3866
+  },
+  "DP005": {
+    "skin": "Smiley",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.00274658203125
+    ],
+    "size": [
+      2.943115234375,
+      4.1199951171875,
+      3.0174560546875
+    ],
+    "triangles": 2434
+  },
+  "DP006": {
+    "skin": "Watermelon",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.0
+    ],
+    "size": [
+      2.943115234375,
+      4.1199951171875,
+      2.943115234375
+    ],
+    "triangles": 2192
+  },
+  "DP007": {
+    "skin": "Chrome",
+    "name": "BalloonBody",
+    "finish": "Metal",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.0
+    ],
+    "size": [
+      2.943115234375,
+      4.1199951171875,
+      2.943115234375
+    ],
+    "triangles": 1874
+  },
+  "DP008": {
+    "skin": "Cloud",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      -0.036376953125,
+      -0.17999267578125,
+      0.102294921875
+    ],
+    "size": [
+      3.443603515625,
+      4.1199951171875,
+      3.432373046875
+    ],
+    "triangles": 4226
+  },
+  "DP009": {
+    "skin": "Crystal",
+    "name": "BalloonBody",
+    "finish": "Ice",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.009765625
+    ],
+    "size": [
+      2.892822265625,
+      4.1199951171875,
+      3.116455078125
+    ],
+    "triangles": 594
+  },
+  "DP010": {
+    "skin": "Racing",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.0
+    ],
+    "size": [
+      2.943115234375,
+      4.1199951171875,
+      2.943115234375
+    ],
+    "triangles": 2638
+  },
+  "DP011": {
+    "skin": "Galaxy",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      -0.01849365234375,
+      -0.17999267578125,
+      0.03436279296875
+    ],
+    "size": [
+      2.9801025390625,
+      4.1199951171875,
+      3.0631103515625
+    ],
+    "triangles": 2238
+  },
+  "DP012": {
+    "skin": "Galaxy",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Orbit",
+    "center": [
+      0.00079345703125,
+      -0.00128173828125,
+      0.00372314453125
+    ],
+    "size": [
+      3.4063720703125,
+      0.8543701171875,
+      3.6185302734375
+    ],
+    "triangles": 660
+  },
+  "DP013": {
+    "skin": "Lava",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      -0.0078125,
+      -0.17999267578125,
+      -0.00537109375
+    ],
+    "size": [
+      3.131103515625,
+      4.1199951171875,
+      3.1591796875
+    ],
+    "triangles": 2318
+  },
+  "DP014": {
+    "skin": "Lava",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Pulse",
+    "center": [
+      -0.00665283203125,
+      0.02783203125,
+      -0.00457763671875
+    ],
+    "size": [
+      3.0755615234375,
+      3.470458984375,
+      3.1031494140625
+    ],
+    "triangles": 1040
+  },
+  "DP015": {
+    "skin": "Frozen",
+    "name": "BalloonBody",
+    "finish": "Ice",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.0
+    ],
+    "size": [
+      2.892822265625,
+      4.1199951171875,
+      2.892822265625
+    ],
+    "triangles": 522
+  },
+  "DP016": {
+    "skin": "Frozen",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Gleam",
+    "center": [
+      -0.0179443359375,
+      0.17108154296875,
+      0.03173828125
+    ],
+    "size": [
+      2.762451171875,
+      1.9779052734375,
+      3.088134765625
+    ],
+    "triangles": 288
+  },
+  "DP017": {
+    "skin": "Cyber",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.0
+    ],
+    "size": [
+      3.135986328125,
+      4.1199951171875,
+      3.135986328125
+    ],
+    "triangles": 1582
+  },
+  "DP018": {
+    "skin": "Cyber",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Pulse",
+    "center": [
+      0.0,
+      -0.00115966796875,
+      0.0
+    ],
+    "size": [
+      3.136474609375,
+      2.4268798828125,
+      3.136474609375
+    ],
+    "triangles": 996
+  },
+  "DP019": {
+    "skin": "BlackHole",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.0
+    ],
+    "size": [
+      2.943115234375,
+      4.1199951171875,
+      2.943115234375
+    ],
+    "triangles": 2186
+  },
+  "DP020": {
+    "skin": "BlackHole",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Vortex",
+    "center": [
+      0.0001220703125,
+      -0.00018310546875,
+      -0.000244140625
+    ],
+    "size": [
+      4.037353515625,
+      1.2247314453125,
+      4.037353515625
+    ],
+    "triangles": 1440
+  },
+  "DP021": {
+    "skin": "Celestial",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      -0.00830078125
+    ],
+    "size": [
+      2.943115234375,
+      4.1199951171875,
+      3.123779296875
+    ],
+    "triangles": 2590
+  },
+  "DP022": {
+    "skin": "Celestial",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Halo",
+    "center": [
+      0.00115966796875,
+      0.9893798828125,
+      0.0
+    ],
+    "size": [
+      2.1512451171875,
+      2.003662109375,
+      3.153076171875
+    ],
+    "triangles": 560
+  },
+  "DP023": {
+    "skin": "Golden",
+    "name": "BalloonBody",
+    "finish": "Metal",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.04248046875,
+      0.0
+    ],
+    "size": [
+      2.943115234375,
+      4.39501953125,
+      3.135986328125
+    ],
+    "triangles": 3406
+  },
+  "DP024": {
+    "skin": "Golden",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Gleam",
+    "center": [
+      0.0,
+      2.1610107421875,
+      0.00311279296875
+    ],
+    "size": [
+      2.462890625,
+      0.2060546875,
+      2.4598388671875
+    ],
+    "triangles": 720
+  },
+  "DP025": {
+    "skin": "Dragon",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.019775390625,
+      0.00140380859375
+    ],
+    "size": [
+      2.943115234375,
+      4.4404296875,
+      3.2659912109375
+    ],
+    "triangles": 2466
+  },
+  "DP026": {
+    "skin": "Dragon",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Pulse",
+    "center": [
+      6.103515625e-05,
+      -0.98126220703125,
+      0.0006103515625
+    ],
+    "size": [
+      0.4124755859375,
+      0.7679443359375,
+      2.7158203125
+    ],
+    "triangles": 180
+  },
+  "DP027": {
+    "skin": "RealityGlitch",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.0
+    ],
+    "size": [
+      2.9423828125,
+      4.1199951171875,
+      2.9423828125
+    ],
+    "triangles": 1598
+  },
+  "DP028": {
+    "skin": "RealityGlitch",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Shift",
+    "center": [
+      0.0802001953125,
+      -0.0086669921875,
+      -0.006103515625
+    ],
+    "size": [
+      2.8818359375,
+      2.897705078125,
+      3.112060546875
+    ],
+    "triangles": 1380
+  },
+  "DP029": {
+    "skin": "Eclipse",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      -0.000244140625,
+      -0.17999267578125,
+      0.00030517578125
+    ],
+    "size": [
+      3.32373046875,
+      4.1199951171875,
+      3.4925537109375
+    ],
+    "triangles": 1474
+  },
+  "DP030": {
+    "skin": "Eclipse",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Halo",
+    "center": [
+      -0.0068359375,
+      -0.00250244140625,
+      -0.00299072265625
+    ],
+    "size": [
+      2.867919921875,
+      3.1644287109375,
+      2.3978271484375
+    ],
+    "triangles": 1520
+  },
+  "DP031": {
+    "skin": "LivingStorm",
+    "name": "BalloonBody",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.0,
+      -0.17999267578125,
+      0.01025390625
+    ],
+    "size": [
+      3.348876953125,
+      4.1199951171875,
+      3.315185546875
+    ],
+    "triangles": 2678
+  },
+  "DP032": {
+    "skin": "LivingStorm",
+    "name": "Signature",
+    "finish": "Light",
+    "motion": "Flash",
+    "center": [
+      0.005859375,
+      -0.10552978515625,
+      0.006103515625
+    ],
+    "size": [
+      3.04736328125,
+      1.6251220703125,
+      3.04736328125
+    ],
+    "triangles": 760
+  },
+  "DP033": {
+    "skin": "Tether",
+    "name": "BalloonString",
+    "finish": "Vinyl",
+    "motion": "",
+    "center": [
+      0.044499997049570084,
+      -3.4463999271392822,
+      0.04500000178813934
+    ],
+    "size": [
+      0.33160001039505005,
+      2.450399875640869,
+      0.13259999454021454
+    ],
+    "triangles": 480
+  }
+}

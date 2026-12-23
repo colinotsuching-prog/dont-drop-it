@@ -1,0 +1,6 @@
+{
+  "key": "Ability_Overcharge",
+  "prompt": "Use case: stylized-concept. Asset type: single transparent game ability icon for DON'T DROP IT, matching a premium glossy hand-painted 3D arcade icon family. Subject: OVERCHARGE, storing twice the normal energy before hitting a balloon. A plump glossy coral-red tied balloon floats above a chunky cobalt-and-cream fingerless gauntlet, palm facing upward and gathering concentrated golden light; two short curved golden charge bands coil around the balloon with a few crisp electric sparks. The balloon remains clearly recognizable and unobscured. Three-quarter view, detailed rounded friendly forms, glossy highlights, subtle soft contact shading, deep cobalt contour accents. Centered square composition filling about 80% of the image with generous true transparent padding, strong silhouette readable at 64 pixels. The idea is gathered energy, not an impact or explosion. No text, letters, numbers, gauge labels, extra scenery, background panel, badge, watermark, giant aura, excessive glow or black shadow backdrop. Actual transparent RGBA background.",
+  "source": "art/ui-generated/source/Ability_Overcharge.png",
+  "method": "built-in image_gen transparent generation"
+}

@@ -1,0 +1,126 @@
+{
+  "teamCreateDraft": 75,
+  "placeId": 102318870343035,
+  "placeSha256": "587907d1498de0133cae120eb68f83a9a6e164080b03018171a491d45a80fa1c",
+  "contact": {
+    "Terraces": 16,
+    "Eliminations": 80,
+    "Steps": 64,
+    "MaxHeight": 36.07934568747878,
+    "MinHeight": 27.593784448355436,
+    "Effects": {
+      "Riptide": 16,
+      "Black Hole": 16,
+      "Solar Verdict": 16,
+      "Stormforge": 16,
+      "Glacier Choir": 16
+    }
+  },
+  "viewsHigh": {
+    "Views": 20,
+    "Angles": 4,
+    "High": {
+      "Riptide": {
+        "Meshes": 32,
+        "Curves": 0,
+        "Sheets": 6
+      },
+      "Black Hole": {
+        "Meshes": 39,
+        "Curves": 54,
+        "Sheets": 0
+      },
+      "Solar Verdict": {
+        "Meshes": 12,
+        "Curves": 0,
+        "Sheets": 13
+      },
+      "Stormforge": {
+        "Meshes": 30,
+        "Curves": 0,
+        "Sheets": 6
+      },
+      "Glacier Choir": {
+        "Meshes": 52,
+        "Curves": 0,
+        "Sheets": 7
+      }
+    }
+  },
+  "viewsLow": {
+    "Views": 20,
+    "Angles": 4,
+    "Low": {
+      "Riptide": {
+        "Meshes": 31,
+        "Curves": 0,
+        "Sheets": 3
+      },
+      "Black Hole": {
+        "Meshes": 14,
+        "Curves": 24,
+        "Sheets": 0
+      },
+      "Solar Verdict": {
+        "Meshes": 31,
+        "Curves": 0,
+        "Sheets": 6
+      },
+      "Stormforge": {
+        "Meshes": 31,
+        "Curves": 0,
+        "Sheets": 3
+      },
+      "Glacier Choir": {
+        "Meshes": 38,
+        "Curves": 0,
+        "Sheets": 4
+      }
+    }
+  },
+  "timeline": {
+    "FramesPerShot": 151,
+    "Passed": [
+      "Solar Verdict",
+      "Glacier Choir",
+      "Riptide",
+      "Black Hole",
+      "Stormforge"
+    ],
+    "Modes": 4
+  },
+  "inventory": {
+    "Cards": 5,
+    "Owned": 1,
+    "Viewport": "1914, 810",
+    "Locked": 4
+  },
+  "studioCapture": {
+    "file": "ScoreStudioV2.mp4",
+    "duration_seconds": 13.083,
+    "width": 1904,
+    "height": 800,
+    "codec": "h264",
+    "audio": true,
+    "encoded_frame_count": 394,
+    "observed_capture_drops": 0,
+    "warnings": []
+  },
+  "render": {
+    "fps": 60,
+    "width": 1280,
+    "height": 720,
+    "frames": 750,
+    "audio": true
+  },
+  "receiver": {
+    "practice": {
+      "fillTransparency": 0.88,
+      "enabled": true
+    },
+    "afterLeaving": {
+      "enabled": false
+    }
+  },
+  "published": false
+}

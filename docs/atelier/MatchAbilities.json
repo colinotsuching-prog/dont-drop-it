@@ -1,0 +1,20 @@
+{
+  "Failures": [],
+  "Abilities": {
+    "QuickDash": true,
+    "Portal": true,
+    "Teleport": true,
+    "TimeSlow": true,
+    "LongArms": true,
+    "BlackHole": true,
+    "Curveball": true,
+    "SuperHit": true,
+    "BalloonSplit": true,
+    "WallBounce": true,
+    "BalloonFreeze": true,
+    "ChaosHit": true,
+    "DoubleJump": true,
+    "GravityFlip": true
+  },
+  "Passed": 99
+}

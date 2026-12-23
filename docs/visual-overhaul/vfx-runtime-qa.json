@@ -1,0 +1,736 @@
+{
+  "final": {
+    "Lights": 0,
+    "Meshes": 0,
+    "Active": 0,
+    "Peak": 42,
+    "Jobs": 0,
+    "Dropped": 277,
+    "Emitted": 684,
+    "Pooled": 42,
+    "PooledMeshes": 14,
+    "Ghosts": 0
+  },
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "name": "Lab uses actual character and balloon"
+    },
+    {
+      "passed": true,
+      "name": "Preview waits for the normalized R15 avatar"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Normal hit",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 1,
+        "Active": 3,
+        "Peak": 9,
+        "Jobs": 4,
+        "Dropped": 0,
+        "Emitted": 22,
+        "Pooled": 6,
+        "PooledMeshes": 9,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Medium hit",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 2,
+        "Active": 3,
+        "Peak": 9,
+        "Jobs": 5,
+        "Dropped": 0,
+        "Emitted": 32,
+        "Pooled": 6,
+        "PooledMeshes": 9,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Maximum hit",
+      "detail": {
+        "Lights": 1,
+        "Meshes": 18,
+        "Active": 6,
+        "Peak": 9,
+        "Jobs": 24,
+        "Dropped": 0,
+        "Emitted": 57,
+        "Pooled": 3,
+        "PooledMeshes": 0,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Perfect save",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 3,
+        "Active": 5,
+        "Peak": 9,
+        "Jobs": 8,
+        "Dropped": 0,
+        "Emitted": 77,
+        "Pooled": 4,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Dash",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 3,
+        "Active": 3,
+        "Peak": 9,
+        "Jobs": 9,
+        "Dropped": 0,
+        "Emitted": 83,
+        "Pooled": 6,
+        "PooledMeshes": 10,
+        "Ghosts": 3
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Sprint",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 1,
+        "Active": 1,
+        "Peak": 9,
+        "Jobs": 2,
+        "Dropped": 0,
+        "Emitted": 85,
+        "Pooled": 8,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Jump",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 1,
+        "Active": 1,
+        "Peak": 9,
+        "Jobs": 2,
+        "Dropped": 0,
+        "Emitted": 87,
+        "Pooled": 8,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Landing",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 1,
+        "Active": 1,
+        "Peak": 9,
+        "Jobs": 2,
+        "Dropped": 0,
+        "Emitted": 92,
+        "Pooled": 8,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Vault",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 1,
+        "Active": 2,
+        "Peak": 9,
+        "Jobs": 3,
+        "Dropped": 0,
+        "Emitted": 97,
+        "Pooled": 7,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Victory",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 0,
+        "Active": 5,
+        "Peak": 9,
+        "Jobs": 5,
+        "Dropped": 0,
+        "Emitted": 137,
+        "Pooled": 4,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: DoubleJump",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 1,
+        "Active": 2,
+        "Peak": 9,
+        "Jobs": 3,
+        "Dropped": 0,
+        "Emitted": 144,
+        "Pooled": 7,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: SuperHit",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 9,
+        "Active": 6,
+        "Peak": 9,
+        "Jobs": 15,
+        "Dropped": 0,
+        "Emitted": 154,
+        "Pooled": 3,
+        "PooledMeshes": 3,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: LongArms",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 4,
+        "Active": 0,
+        "Peak": 9,
+        "Jobs": 4,
+        "Dropped": 0,
+        "Emitted": 154,
+        "Pooled": 9,
+        "PooledMeshes": 10,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Curveball",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 2,
+        "Active": 0,
+        "Peak": 9,
+        "Jobs": 2,
+        "Dropped": 0,
+        "Emitted": 154,
+        "Pooled": 9,
+        "PooledMeshes": 11,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: QuickDash",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 3,
+        "Active": 4,
+        "Peak": 9,
+        "Jobs": 10,
+        "Dropped": 0,
+        "Emitted": 166,
+        "Pooled": 5,
+        "PooledMeshes": 12,
+        "Ghosts": 3
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: BalloonFreeze",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 6,
+        "Active": 9,
+        "Peak": 9,
+        "Jobs": 15,
+        "Dropped": 0,
+        "Emitted": 180,
+        "Pooled": 0,
+        "PooledMeshes": 8,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Teleport",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 2,
+        "Active": 5,
+        "Peak": 9,
+        "Jobs": 10,
+        "Dropped": 0,
+        "Emitted": 189,
+        "Pooled": 4,
+        "PooledMeshes": 14,
+        "Ghosts": 3
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: FakeHit",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 1,
+        "Active": 1,
+        "Peak": 9,
+        "Jobs": 2,
+        "Dropped": 0,
+        "Emitted": 193,
+        "Pooled": 8,
+        "PooledMeshes": 14,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: GravityFlip",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 10,
+        "Active": 5,
+        "Peak": 9,
+        "Jobs": 15,
+        "Dropped": 0,
+        "Emitted": 202,
+        "Pooled": 4,
+        "PooledMeshes": 5,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: WallBounce",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 3,
+        "Active": 1,
+        "Peak": 9,
+        "Jobs": 4,
+        "Dropped": 0,
+        "Emitted": 207,
+        "Pooled": 8,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: BalloonSplit",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 2,
+        "Active": 2,
+        "Peak": 9,
+        "Jobs": 4,
+        "Dropped": 0,
+        "Emitted": 215,
+        "Pooled": 7,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: TimeSlow",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 0,
+        "Active": 7,
+        "Peak": 9,
+        "Jobs": 7,
+        "Dropped": 0,
+        "Emitted": 222,
+        "Pooled": 2,
+        "PooledMeshes": 14,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: BlackHole",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 10,
+        "Active": 6,
+        "Peak": 9,
+        "Jobs": 16,
+        "Dropped": 0,
+        "Emitted": 232,
+        "Pooled": 3,
+        "PooledMeshes": 5,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Portal",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 6,
+        "Active": 4,
+        "Peak": 9,
+        "Jobs": 10,
+        "Dropped": 0,
+        "Emitted": 240,
+        "Pooled": 5,
+        "PooledMeshes": 8,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: ChaosHit",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 1,
+        "Active": 2,
+        "Peak": 9,
+        "Jobs": 3,
+        "Dropped": 0,
+        "Emitted": 249,
+        "Pooled": 7,
+        "PooledMeshes": 14,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Trail: Air",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 3,
+        "Active": 1,
+        "Peak": 9,
+        "Jobs": 4,
+        "Dropped": 0,
+        "Emitted": 250,
+        "Pooled": 8,
+        "PooledMeshes": 11,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Air"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Trail: Lightning",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 2,
+        "Active": 3,
+        "Peak": 9,
+        "Jobs": 5,
+        "Dropped": 0,
+        "Emitted": 259,
+        "Pooled": 6,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Lightning"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Trail: Fire",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 3,
+        "Active": 3,
+        "Peak": 9,
+        "Jobs": 6,
+        "Dropped": 0,
+        "Emitted": 272,
+        "Pooled": 6,
+        "PooledMeshes": 11,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Fire"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Trail: Galaxy",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 4,
+        "Active": 3,
+        "Peak": 9,
+        "Jobs": 7,
+        "Dropped": 0,
+        "Emitted": 278,
+        "Pooled": 6,
+        "PooledMeshes": 10,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Galaxy"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Trail: Rainbow",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 6,
+        "Active": 3,
+        "Peak": 9,
+        "Jobs": 9,
+        "Dropped": 0,
+        "Emitted": 283,
+        "Pooled": 6,
+        "PooledMeshes": 8,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Rainbow"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Trail: Frost",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 4,
+        "Active": 2,
+        "Peak": 9,
+        "Jobs": 6,
+        "Dropped": 0,
+        "Emitted": 287,
+        "Pooled": 7,
+        "PooledMeshes": 10,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Frost"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Trail: Shadow",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 4,
+        "Active": 2,
+        "Peak": 9,
+        "Jobs": 6,
+        "Dropped": 0,
+        "Emitted": 291,
+        "Pooled": 7,
+        "PooledMeshes": 10,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Shadow"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Trail: Golden",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 6,
+        "Active": 3,
+        "Peak": 9,
+        "Jobs": 9,
+        "Dropped": 0,
+        "Emitted": 296,
+        "Pooled": 6,
+        "PooledMeshes": 8,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Golden"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: ImpactPetal"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: WindRibbon"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: CurvedStreak"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: PressureWave"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: SpiralAura"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: EnergyTendril"
+    },
+    {
+      "passed": true,
+      "name": "Six Blender mesh templates loaded",
+      "detail": 6
+    },
+    {
+      "passed": true,
+      "name": "No texture load failures",
+      "detail": []
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: ImpactFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: FrostBloomFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: VortexFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Ground effects follow elevated preview floor",
+      "detail": 3.069999933242798
+    },
+    {
+      "passed": true,
+      "name": "Pressure wave aligns to sloped surfaces"
+    },
+    {
+      "passed": true,
+      "name": "Contact flash sits outside balloon body"
+    },
+    {
+      "passed": true,
+      "name": "Orbit attachments move along curved paths"
+    },
+    {
+      "passed": true,
+      "name": "Orbit trail releases its pooled anchor"
+    },
+    {
+      "passed": true,
+      "name": "Local trails avoid untextured native strips"
+    },
+    {
+      "passed": true,
+      "name": "Fallback motion meshes stay in a bounded pool"
+    },
+    {
+      "passed": true,
+      "name": "Intensity reduces particle opacity"
+    },
+    {
+      "passed": true,
+      "name": "Resource caps: Low",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 5,
+        "Active": 28,
+        "Peak": 28,
+        "Jobs": 33,
+        "Dropped": 105,
+        "Emitted": 356,
+        "Pooled": 0,
+        "PooledMeshes": 11,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Resource caps: Medium",
+      "detail": {
+        "Lights": 1,
+        "Meshes": 10,
+        "Active": 41,
+        "Peak": 41,
+        "Jobs": 51,
+        "Dropped": 193,
+        "Emitted": 484,
+        "Pooled": 0,
+        "PooledMeshes": 6,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Resource caps: High",
+      "detail": {
+        "Lights": 2,
+        "Meshes": 18,
+        "Active": 42,
+        "Peak": 42,
+        "Jobs": 60,
+        "Dropped": 277,
+        "Emitted": 684,
+        "Pooled": 0,
+        "PooledMeshes": 2,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Reduced flashes suppress light"
+    },
+    {
+      "passed": true,
+      "name": "Zero intensity suppresses bursts"
+    },
+    {
+      "passed": true,
+      "name": "Temporary effects fully cleaned up",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 0,
+        "Active": 0,
+        "Peak": 42,
+        "Jobs": 0,
+        "Dropped": 277,
+        "Emitted": 684,
+        "Pooled": 42,
+        "PooledMeshes": 14,
+        "Ghosts": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "Checks": [
+    {
+      "Name": "Identical run with or without native avatar tracks",
+      "Passed": true
+    },
+    {
+      "Name": "Running reaches full blend",
+      "Passed": true
+    },
+    {
+      "Name": "Stopping blends out without frozen legs",
+      "Passed": true
+    },
+    {
+      "Name": "Airborne movement releases running pose",
+      "Passed": true
+    },
+    {
+      "Name": "Practice bots use universal running gait",
+      "Passed": true
+    }
+  ],
+  "BotWeights": {
+    "-1102": 0.9999999999999998,
+    "-1101": 0.980093736125112
+  }
+}

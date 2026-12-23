@@ -1,0 +1,65 @@
+{
+  "AllBlender": true,
+  "Passed": true,
+  "Maps": {
+    "Living Room": {
+      "Meshes": 35,
+      "Physics": "Wall bounce + floor contact",
+      "Scale": 1.1,
+      "Art": "LivingRoom",
+      "Vaultable": 32,
+      "Vault": "Coffee table",
+      "Parts": 35,
+      "Colliders": 98,
+      "Spawns": 23,
+      "Width": 79.2,
+      "Depth": 77,
+      "Mezzanine": true,
+      "Triangles": 45384
+    },
+    "Classroom": {
+      "Meshes": 194,
+      "Physics": "Wall bounce + floor contact",
+      "Scale": 1.1,
+      "Art": "Classroom",
+      "Vaultable": 67,
+      "Vault": "Maple rounded desk",
+      "Colliders": 160,
+      "Spawns": 26,
+      "Width": 80.3,
+      "Depth": 93.5,
+      "Parts": 194,
+      "Triangles": 281532
+    },
+    "Gym": {
+      "Meshes": 30,
+      "Physics": "Wall bounce + floor contact",
+      "Scale": 1,
+      "Art": "Gym",
+      "Vaultable": 51,
+      "Vault": "Front guardrail",
+      "Width": 112,
+      "Colliders": 147,
+      "Spawns": 27,
+      "Aisles": 8,
+      "Depth": 100,
+      "Parts": 30,
+      "Triangles": 39432
+    },
+    "Supermarket": {
+      "Meshes": 43,
+      "Physics": "Wall bounce + floor contact",
+      "Scale": 1,
+      "Art": "Supermarket",
+      "Vaultable": 12,
+      "Vault": "Produce island",
+      "Islands": 9,
+      "Colliders": 26,
+      "Spawns": 39,
+      "Width": 88,
+      "Depth": 84,
+      "Parts": 43,
+      "Triangles": 100032
+    }
+  }
+}

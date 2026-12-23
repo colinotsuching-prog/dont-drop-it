@@ -1,0 +1,13 @@
+{
+  "RoundMotion": {
+    "Passed": 33
+  },
+  "HUD": {
+    "Layouts": 7,
+    "Native": false,
+    "Passed": true,
+    "Checks": 74
+  },
+  "DashBefore": 16.08819580078125,
+  "DashAfter": 19.13275146484375
+}

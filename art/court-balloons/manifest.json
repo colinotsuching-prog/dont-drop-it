@@ -1,0 +1,254 @@
+{
+  "Classic": {
+    "vertices": 860,
+    "triangles": 1688,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/Classic.fbx",
+    "bodyDimensions": [
+      2.943,
+      2.943,
+      4.12
+    ]
+  },
+  "Bubblegum": {
+    "vertices": 813,
+    "triangles": 1598,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/Bubblegum.fbx",
+    "bodyDimensions": [
+      2.943,
+      2.943,
+      4.12
+    ]
+  },
+  "PolkaDot": {
+    "vertices": 2118,
+    "triangles": 4028,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/PolkaDot.fbx",
+    "bodyDimensions": [
+      3.063,
+      3.03,
+      4.12
+    ]
+  },
+  "Basketball": {
+    "vertices": 1947,
+    "triangles": 3866,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/Basketball.fbx",
+    "bodyDimensions": [
+      3.063,
+      3.063,
+      4.181
+    ]
+  },
+  "Smiley": {
+    "vertices": 1251,
+    "triangles": 2434,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/Smiley.fbx",
+    "bodyDimensions": [
+      2.943,
+      3.018,
+      4.12
+    ]
+  },
+  "Watermelon": {
+    "vertices": 1132,
+    "triangles": 2192,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/Watermelon.fbx",
+    "bodyDimensions": [
+      2.943,
+      2.943,
+      4.12
+    ]
+  },
+  "Chrome": {
+    "vertices": 951,
+    "triangles": 1874,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/Chrome.fbx",
+    "bodyDimensions": [
+      2.943,
+      2.943,
+      4.12
+    ]
+  },
+  "Cloud": {
+    "vertices": 2191,
+    "triangles": 4226,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/Cloud.fbx",
+    "bodyDimensions": [
+      3.444,
+      3.432,
+      4.12
+    ]
+  },
+  "Crystal": {
+    "vertices": 315,
+    "triangles": 594,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/Crystal.fbx",
+    "bodyDimensions": [
+      2.893,
+      3.117,
+      4.12
+    ]
+  },
+  "Racing": {
+    "vertices": 1337,
+    "triangles": 2638,
+    "parts": 1,
+    "motion": "",
+    "fbx": "fbx/Racing.fbx",
+    "bodyDimensions": [
+      2.943,
+      2.943,
+      4.12
+    ]
+  },
+  "Galaxy": {
+    "vertices": 1507,
+    "triangles": 2898,
+    "parts": 2,
+    "motion": "Orbit",
+    "fbx": "fbx/Galaxy.fbx",
+    "bodyDimensions": [
+      2.98,
+      3.063,
+      4.12
+    ]
+  },
+  "Lava": {
+    "vertices": 1741,
+    "triangles": 3358,
+    "parts": 2,
+    "motion": "Pulse",
+    "fbx": "fbx/Lava.fbx",
+    "bodyDimensions": [
+      3.131,
+      3.159,
+      4.12
+    ]
+  },
+  "Frozen": {
+    "vertices": 435,
+    "triangles": 810,
+    "parts": 2,
+    "motion": "Gleam",
+    "fbx": "fbx/Frozen.fbx",
+    "bodyDimensions": [
+      2.893,
+      2.893,
+      4.12
+    ]
+  },
+  "Cyber": {
+    "vertices": 1351,
+    "triangles": 2578,
+    "parts": 2,
+    "motion": "Pulse",
+    "fbx": "fbx/Cyber.fbx",
+    "bodyDimensions": [
+      3.136,
+      3.136,
+      4.12
+    ]
+  },
+  "BlackHole": {
+    "vertices": 1819,
+    "triangles": 3626,
+    "parts": 2,
+    "motion": "Vortex",
+    "fbx": "fbx/BlackHole.fbx",
+    "bodyDimensions": [
+      2.943,
+      2.943,
+      4.12
+    ]
+  },
+  "Celestial": {
+    "vertices": 1621,
+    "triangles": 3150,
+    "parts": 2,
+    "motion": "Halo",
+    "fbx": "fbx/Celestial.fbx",
+    "bodyDimensions": [
+      2.943,
+      3.124,
+      4.12
+    ]
+  },
+  "Golden": {
+    "vertices": 2129,
+    "triangles": 4126,
+    "parts": 2,
+    "motion": "Gleam",
+    "fbx": "fbx/Golden.fbx",
+    "bodyDimensions": [
+      2.943,
+      3.136,
+      4.395
+    ]
+  },
+  "Dragon": {
+    "vertices": 1381,
+    "triangles": 2646,
+    "parts": 2,
+    "motion": "Pulse",
+    "fbx": "fbx/Dragon.fbx",
+    "bodyDimensions": [
+      2.943,
+      3.266,
+      4.44
+    ]
+  },
+  "RealityGlitch": {
+    "vertices": 1549,
+    "triangles": 2978,
+    "parts": 2,
+    "motion": "Shift",
+    "fbx": "fbx/RealityGlitch.fbx",
+    "bodyDimensions": [
+      2.942,
+      2.942,
+      4.12
+    ]
+  },
+  "Eclipse": {
+    "vertices": 1527,
+    "triangles": 2994,
+    "parts": 2,
+    "motion": "Halo",
+    "fbx": "fbx/Eclipse.fbx",
+    "bodyDimensions": [
+      3.324,
+      3.493,
+      4.12
+    ]
+  },
+  "LivingStorm": {
+    "vertices": 1771,
+    "triangles": 3438,
+    "parts": 2,
+    "motion": "Flash",
+    "fbx": "fbx/LivingStorm.fbx",
+    "bodyDimensions": [
+      3.349,
+      3.315,
+      4.12
+    ]
+  }
+}

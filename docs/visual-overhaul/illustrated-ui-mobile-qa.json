@@ -1,0 +1,113 @@
+{
+  "Cards": {
+    "1": {
+      "DescriptionFits": true,
+      "Name": "DoubleJump",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "2": {
+      "DescriptionFits": true,
+      "Name": "SuperHit",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "3": {
+      "DescriptionFits": true,
+      "Name": "LongArms",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "4": {
+      "DescriptionFits": true,
+      "Name": "Curveball",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "5": {
+      "DescriptionFits": true,
+      "Name": "QuickDash",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "6": {
+      "DescriptionFits": true,
+      "Name": "BalloonFreeze",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "7": {
+      "DescriptionFits": true,
+      "Name": "Teleport",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "8": {
+      "DescriptionFits": true,
+      "Name": "FakeHit",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "9": {
+      "DescriptionFits": true,
+      "Name": "GravityFlip",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "10": {
+      "DescriptionFits": true,
+      "Name": "WallBounce",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "11": {
+      "DescriptionFits": true,
+      "Name": "BalloonSplit",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "12": {
+      "DescriptionFits": true,
+      "Name": "TimeSlow",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "13": {
+      "DescriptionFits": true,
+      "Name": "BlackHole",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "14": {
+      "DescriptionFits": true,
+      "Name": "Portal",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    },
+    "15": {
+      "DescriptionFits": true,
+      "Name": "ChaosHit",
+      "TitleFits": true,
+      "Image": "Opaque",
+      "EquipHeight": 34
+    }
+  },
+  "Images": 15,
+  "Device": "iPhone 17 Pro",
+  "Orientation": "LandscapeSensor",
+  "Viewport": "1313, 679"
+}

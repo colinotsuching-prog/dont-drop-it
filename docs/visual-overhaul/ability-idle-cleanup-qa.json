@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-07",
+  "studio": "d9d5446a-d8e9-4a93-a96b-572b76545e07",
+  "checks": {
+    "universalIdleFinalQA": {
+      "MaxFootDrift": 0,
+      "MaxElbowStep": 0.11869406690112955,
+      "Failures": [],
+      "Passed": 16,
+      "RenderSamples": 38
+    },
+    "botMovementIdleQA": {
+      "Report": "{\"TestBot2\":{\"Id\":-1102,\"Distance\":43.172340393066409,\"Start\":\"-17, 3.90625, 5\"},\"TestBot1\":{\"Id\":-1101,\"Distance\":27.198293685913087,\"Start\":\"0, 3.90625, -18\"},\"TestBot3\":{\"Id\":-1103,\"Distance\":43.16810607910156,\"Start\":\"17, 3.90625, 5\"}}",
+      "Snapshot": {
+        "Training": true,
+        "Active": true,
+        "Phase": "Playing",
+        "Flight": 6,
+        "Eligible": true,
+        "Coins": 300,
+        "MapChoices": {
+          "1": "Supermarket",
+          "2": "Living Room",
+          "3": "Gym"
+        },
+        "BotCount": 3,
+        "Receiver": -1103,
+        "Position": "-5.913836479187012, 24.951072692871094, -9.668457984924316",
+        "Rally": 3,
+        "Velocity": "-34.464019775390625, 10.057022094726562, -7.756811618804932",
+        "SelectionId": 3,
+        "Hits": 0
+      }
+    },
+    "botAnimationIdleQA": {
+      "-1103": {
+        "MaxIdle": 0.5276334657358617,
+        "Joints": 15,
+        "MaxRun": 0.9999999999997355
+      },
+      "-1102": {
+        "MaxIdle": 0.5276334657358617,
+        "Joints": 15,
+        "MaxRun": 0.9999999999999999
+      },
+      "-1101": {
+        "MaxIdle": 0.21018246067158258,
+        "Joints": 15,
+        "MaxRun": 0.9999999999999999
+      }
+    },
+    "abilityBehaviorQA": {
+      "Failures": [],
+      "Passed": 89,
+      "Abilities": {
+        "SuperHit": true,
+        "FakeHit": true,
+        "Teleport": true,
+        "TimeSlow": true,
+        "LongArms": true,
+        "ChaosHit": true,
+        "BlackHole": true,
+        "QuickDash": true,
+        "Portal": true,
+        "BalloonSplit": true,
+        "WallBounce": true,
+        "GravityFlip": true,
+        "BalloonFreeze": true,
+        "DoubleJump": true,
+        "Curveball": true
+      }
+    },
+    "abilityKeyLiveQA": {
+      "Until": 1796709159.423097,
+      "Receiver": 2552259454,
+      "Armed": "SuperHit",
+      "Phase": "Playing",
+      "Remaining": 4,
+      "Now": 1796709147.790279,
+      "Alive": true
+    },
+    "abilityHUDLiveQA": {
+      "State": {
+        "Map": "Classroom",
+        "Training": true,
+        "Phase": "Playing",
+        "SelectionId": 1,
+        "ReceiverName": "colin",
+        "Entries": [
+          {
+            "IsBot": false,
+            "Name": "colin",
+            "Id": 2552259454,
+            "Perfect": 0,
+            "Alive": true,
+            "Hits": 0
+          },
+          {
+            "IsBot": true,
+            "Name": "Bounce [BOT]",
+            "Id": -1102,
+            "Perfect": 0,
+            "Alive": true,
+            "Hits": 0
+          },
+          {
+            "IsBot": true,
+            "Name": "Rally [BOT]",
+            "Id": -1101,
+            "Perfect": 0,
+            "Alive": true,
+            "Hits": 0
+          },
+          {
+            "IsBot": true,
+            "Name": "Volley [BOT]",
+            "Id": -1103,
+            "Perfect": 0,
+            "Alive": true,
+            "Hits": 0
+          }
+        ],
+        "EndsAt": 1796709348.490755,
+        "Votes": {
+          "Living Room": 0,
+          "Classroom": 1,
+          "Gym": 0
+        },
+        "Receiver": 2552259454,
+        "Remaining": 4,
+        "Rally": 0,
+        "MapChoices": [
+          "Classroom",
+          "Gym",
+          "Living Room"
+        ],
+        "Practice": false,
+        "RoundId": 1
+      },
+      "AbilityName": "Super Hit",
+      "InstructionsRemoved": true,
+      "AbilityText": "ARMED 4.6s",
+      "AbilityVisible": true,
+      "Ready": true
+    },
+    "liveDropQA": {
+      "Before": 4,
+      "After": 3,
+      "Recovery": false,
+      "Receiver": -1103,
+      "Eliminated": true
+    },
+    "finalMotionServerQA": {
+      "Failures": [],
+      "Passed": 221,
+      "Shots": [
+        {
+          "Power": 0,
+          "Height": 1.5,
+          "Apex": 5.884246197699879,
+          "FallSpeed": 7.0482282638549805,
+          "AirTime": 2.0749999999999953
+        },
+        {
+          "Power": 0.5,
+          "Height": 1.5,
+          "Apex": 5.884246197699879,
+          "FallSpeed": 7.0482282638549805,
+          "AirTime": 2.0749999999999953
+        },
+        {
+          "Power": 1,
+          "Height": 1.5,
+          "Apex": 5.884246197699879,
+          "FallSpeed": 7.0482282638549805,
+          "AirTime": 2.0749999999999953
+        },
+        {
+          "Power": 0,
+          "Height": 3.8,
+          "Apex": 7.8844654929048055,
+          "FallSpeed": 7.749833106994629,
+          "AirTime": 2.308333333333328
+        },
+        {
+          "Power": 0.5,
+          "Height": 3.8,
+          "Apex": 7.8844654929048055,
+          "FallSpeed": 7.749833106994629,
+          "AirTime": 2.308333333333328
+        },
+        {
+          "Power": 1,
+          "Height": 3.8,
+          "Apex": 7.8844654929048055,
+          "FallSpeed": 7.749833106994629,
+          "AirTime": 2.308333333333328
+        },
+        {
+          "Power": 0,
+          "Height": 7,
+          "Apex": 11.084465492904805,
+          "FallSpeed": 8.3678560256958,
+          "AirTime": 2.7083333333333264
+        },
+        {
+          "Power": 0.5,
+          "Height": 7,
+          "Apex": 11.084465492904805,
+          "FallSpeed": 8.3678560256958,
+          "AirTime": 2.7083333333333264
+        },
+        {
+          "Power": 1,
+          "Height": 7,
+          "Apex": 11.084465492904805,
+          "FallSpeed": 8.3678560256958,
+          "AirTime": 2.7083333333333264
+        }
+      ]
+    },
+    "finalMotionClientQA": {
+      "MaxAngularSeam": 0.09268539398908615,
+      "RenderSamples": 18,
+      "MaxRouteError": 0.009528636932373047,
+      "Vaults": 1,
+      "Failures": [],
+      "Slides": 1,
+      "Passed": 349
+    }
+  }
+}

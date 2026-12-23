@@ -1,0 +1,3567 @@
+{
+  "name": "Classroom",
+  "mesh_count": 173,
+  "meshes": [
+    {
+      "name": "Classroom_carpet_000",
+      "triangles": 188,
+      "material": "carpet"
+    },
+    {
+      "name": "Classroom_plaster_001",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "Classroom_plaster_002",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "Classroom_plaster_003",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "Classroom_ceiling_004",
+      "triangles": 188,
+      "material": "ceiling"
+    },
+    {
+      "name": "Classroom_plaster_005",
+      "triangles": 376,
+      "material": "plaster"
+    },
+    {
+      "name": "Classroom_glass_006",
+      "triangles": 12,
+      "material": "glass"
+    },
+    {
+      "name": "Classroom_frame_007",
+      "triangles": 564,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_frame_008",
+      "triangles": 1152,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_paper_009",
+      "triangles": 3668,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_paper_010",
+      "triangles": 8460,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_glass_011",
+      "triangles": 12,
+      "material": "glass"
+    },
+    {
+      "name": "Classroom_glass_012",
+      "triangles": 24,
+      "material": "glass"
+    },
+    {
+      "name": "Classroom_frame_013",
+      "triangles": 1128,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_paper_014",
+      "triangles": 9024,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_frame_015",
+      "triangles": 188,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_paper_016",
+      "triangles": 2068,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_rubber_017",
+      "triangles": 664,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_rubber_018",
+      "triangles": 188,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_rubber_019",
+      "triangles": 188,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_rubber_020",
+      "triangles": 188,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_frame_021",
+      "triangles": 12,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_frame_022",
+      "triangles": 720,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_frame_023",
+      "triangles": 872,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_frame_024",
+      "triangles": 412,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_frame_025",
+      "triangles": 720,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_frame_026",
+      "triangles": 24,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_lightcool_027",
+      "triangles": 376,
+      "material": "lightcool"
+    },
+    {
+      "name": "Classroom_paper_028",
+      "triangles": 4656,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_frame_029",
+      "triangles": 188,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_lightcool_030",
+      "triangles": 188,
+      "material": "lightcool"
+    },
+    {
+      "name": "Classroom_paper_031",
+      "triangles": 2328,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_lightcool_032",
+      "triangles": 752,
+      "material": "lightcool"
+    },
+    {
+      "name": "Classroom_lightcool_033",
+      "triangles": 376,
+      "material": "lightcool"
+    },
+    {
+      "name": "Classroom_paper_034",
+      "triangles": 4584,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_paper_035",
+      "triangles": 2292,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_rubber_036",
+      "triangles": 8100,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_rubber_037",
+      "triangles": 8100,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_frame_038",
+      "triangles": 284,
+      "material": "frame"
+    },
+    {
+      "name": "Classroom_rubber_039",
+      "triangles": 36,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_navy_040",
+      "triangles": 1128,
+      "material": "navy"
+    },
+    {
+      "name": "Classroom_metal_041",
+      "triangles": 6528,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_oak_042",
+      "triangles": 1128,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_oakedge_043",
+      "triangles": 1128,
+      "material": "oakedge"
+    },
+    {
+      "name": "Classroom_red_044",
+      "triangles": 3128,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_navy_045",
+      "triangles": 2256,
+      "material": "navy"
+    },
+    {
+      "name": "Classroom_metal_046",
+      "triangles": 4236,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_rubber_047",
+      "triangles": 8064,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_yellow_048",
+      "triangles": 4188,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_oak_049",
+      "triangles": 564,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_oakedge_050",
+      "triangles": 564,
+      "material": "oakedge"
+    },
+    {
+      "name": "Classroom_blue_051",
+      "triangles": 2504,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_navy_052",
+      "triangles": 1128,
+      "material": "navy"
+    },
+    {
+      "name": "Classroom_metal_053",
+      "triangles": 6528,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_rubber_054",
+      "triangles": 8064,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_oak_055",
+      "triangles": 1128,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_oakedge_056",
+      "triangles": 1128,
+      "material": "oakedge"
+    },
+    {
+      "name": "Classroom_yellow_057",
+      "triangles": 2308,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_blue_058",
+      "triangles": 3880,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_navy_059",
+      "triangles": 2256,
+      "material": "navy"
+    },
+    {
+      "name": "Classroom_metal_060",
+      "triangles": 4236,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_blue_061",
+      "triangles": 5760,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_red_062",
+      "triangles": 3256,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_oak_063",
+      "triangles": 564,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_oakedge_064",
+      "triangles": 564,
+      "material": "oakedge"
+    },
+    {
+      "name": "Classroom_red_065",
+      "triangles": 3256,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_red_066",
+      "triangles": 3128,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_yellow_067",
+      "triangles": 2564,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_oak_068",
+      "triangles": 1316,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_metal_069",
+      "triangles": 1124,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_metal_070",
+      "triangles": 72,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_navy_071",
+      "triangles": 940,
+      "material": "navy"
+    },
+    {
+      "name": "Classroom_rubber_072",
+      "triangles": 896,
+      "material": "rubber"
+    },
+    {
+      "name": "Classroom_blue_073",
+      "triangles": 1692,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_board_074",
+      "triangles": 188,
+      "material": "board"
+    },
+    {
+      "name": "Classroom_red_075",
+      "triangles": 224,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_blue_076",
+      "triangles": 224,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_green_077",
+      "triangles": 788,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_paper_078",
+      "triangles": 5084,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_paper_079",
+      "triangles": 4700,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_teal_080",
+      "triangles": 188,
+      "material": "teal"
+    },
+    {
+      "name": "Classroom_teal_081",
+      "triangles": 188,
+      "material": "teal"
+    },
+    {
+      "name": "Classroom_cabinet_082",
+      "triangles": 376,
+      "material": "cabinet"
+    },
+    {
+      "name": "Classroom_paper_083",
+      "triangles": 564,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_metal_084",
+      "triangles": 36,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_cabinet_085",
+      "triangles": 2444,
+      "material": "cabinet"
+    },
+    {
+      "name": "Classroom_metal_086",
+      "triangles": 288,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_blue_087",
+      "triangles": 564,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_yellow_088",
+      "triangles": 188,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_green_089",
+      "triangles": 940,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_red_090",
+      "triangles": 376,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_yellow_091",
+      "triangles": 2632,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_paper_092",
+      "triangles": 2732,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_blue_093",
+      "triangles": 2256,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_red_094",
+      "triangles": 1504,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_metal_095",
+      "triangles": 324,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_cabinet_096",
+      "triangles": 2256,
+      "material": "cabinet"
+    },
+    {
+      "name": "Classroom_paper_097",
+      "triangles": 2256,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_blue_098",
+      "triangles": 2256,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_yellow_099",
+      "triangles": 2256,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_green_100",
+      "triangles": 752,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_red_101",
+      "triangles": 1504,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_teal_102",
+      "triangles": 188,
+      "material": "teal"
+    },
+    {
+      "name": "Classroom_navy_103",
+      "triangles": 376,
+      "material": "navy"
+    },
+    {
+      "name": "Classroom_oak_104",
+      "triangles": 1504,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_oak_105",
+      "triangles": 4512,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_yellow_106",
+      "triangles": 188,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_red_107",
+      "triangles": 1316,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_red_108",
+      "triangles": 376,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_blue_109",
+      "triangles": 1504,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_blue_110",
+      "triangles": 188,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_green_111",
+      "triangles": 940,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_orange_112",
+      "triangles": 188,
+      "material": "orange"
+    },
+    {
+      "name": "Classroom_yellow_113",
+      "triangles": 752,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_orange_114",
+      "triangles": 564,
+      "material": "orange"
+    },
+    {
+      "name": "Classroom_oak_115",
+      "triangles": 4512,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_green_116",
+      "triangles": 752,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_yellow_117",
+      "triangles": 940,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_red_118",
+      "triangles": 1504,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_blue_119",
+      "triangles": 1316,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_orange_120",
+      "triangles": 564,
+      "material": "orange"
+    },
+    {
+      "name": "Classroom_oak_121",
+      "triangles": 188,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_red_122",
+      "triangles": 188,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_blue_123",
+      "triangles": 564,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_green_124",
+      "triangles": 376,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_oakedge_125",
+      "triangles": 188,
+      "material": "oakedge"
+    },
+    {
+      "name": "Classroom_red_126",
+      "triangles": 1504,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_yellow_127",
+      "triangles": 752,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_navy_128",
+      "triangles": 752,
+      "material": "navy"
+    },
+    {
+      "name": "Classroom_green_129",
+      "triangles": 752,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_oakedge_130",
+      "triangles": 564,
+      "material": "oakedge"
+    },
+    {
+      "name": "Classroom_oak_131",
+      "triangles": 188,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_oak_132",
+      "triangles": 1128,
+      "material": "oak"
+    },
+    {
+      "name": "Classroom_red_133",
+      "triangles": 752,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_paper_134",
+      "triangles": 48,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_blue_135",
+      "triangles": 1692,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_paper_136",
+      "triangles": 2124,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_green_137",
+      "triangles": 1504,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_yellow_138",
+      "triangles": 752,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_navy_139",
+      "triangles": 752,
+      "material": "navy"
+    },
+    {
+      "name": "Classroom_red_140",
+      "triangles": 752,
+      "material": "red"
+    },
+    {
+      "name": "Classroom_teal_141",
+      "triangles": 188,
+      "material": "teal"
+    },
+    {
+      "name": "Classroom_paper_142",
+      "triangles": 376,
+      "material": "paper"
+    },
+    {
+      "name": "Classroom_glass_143",
+      "triangles": 188,
+      "material": "glass"
+    },
+    {
+      "name": "Classroom_metal_144",
+      "triangles": 36,
+      "material": "metal"
+    },
+    {
+      "name": "Classroom_pencil_eraser_145",
+      "triangles": 1296,
+      "material": "pencil_eraser"
+    },
+    {
+      "name": "Classroom_pencil_wood_146",
+      "triangles": 720,
+      "material": "pencil_wood"
+    },
+    {
+      "name": "Classroom_pencil_graphite_147",
+      "triangles": 720,
+      "material": "pencil_graphite"
+    },
+    {
+      "name": "Classroom_green_148",
+      "triangles": 1812,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_orange_149",
+      "triangles": 120,
+      "material": "orange"
+    },
+    {
+      "name": "Classroom_binder_lining_150",
+      "triangles": 4512,
+      "material": "binder_lining"
+    },
+    {
+      "name": "Classroom_pencil_eraser_151",
+      "triangles": 648,
+      "material": "pencil_eraser"
+    },
+    {
+      "name": "Classroom_pencil_wood_152",
+      "triangles": 360,
+      "material": "pencil_wood"
+    },
+    {
+      "name": "Classroom_pencil_graphite_153",
+      "triangles": 360,
+      "material": "pencil_graphite"
+    },
+    {
+      "name": "Classroom_yellow_154",
+      "triangles": 684,
+      "material": "yellow"
+    },
+    {
+      "name": "Classroom_green_155",
+      "triangles": 60,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_orange_156",
+      "triangles": 60,
+      "material": "orange"
+    },
+    {
+      "name": "Classroom_binder_lining_157",
+      "triangles": 2256,
+      "material": "binder_lining"
+    },
+    {
+      "name": "Classroom_pencil_eraser_158",
+      "triangles": 1296,
+      "material": "pencil_eraser"
+    },
+    {
+      "name": "Classroom_pencil_wood_159",
+      "triangles": 720,
+      "material": "pencil_wood"
+    },
+    {
+      "name": "Classroom_pencil_graphite_160",
+      "triangles": 720,
+      "material": "pencil_graphite"
+    },
+    {
+      "name": "Classroom_green_161",
+      "triangles": 1812,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_orange_162",
+      "triangles": 120,
+      "material": "orange"
+    },
+    {
+      "name": "Classroom_binder_lining_163",
+      "triangles": 4512,
+      "material": "binder_lining"
+    },
+    {
+      "name": "Classroom_pencil_eraser_164",
+      "triangles": 648,
+      "material": "pencil_eraser"
+    },
+    {
+      "name": "Classroom_blue_165",
+      "triangles": 624,
+      "material": "blue"
+    },
+    {
+      "name": "Classroom_pencil_wood_166",
+      "triangles": 360,
+      "material": "pencil_wood"
+    },
+    {
+      "name": "Classroom_pencil_graphite_167",
+      "triangles": 360,
+      "material": "pencil_graphite"
+    },
+    {
+      "name": "Classroom_green_168",
+      "triangles": 60,
+      "material": "green"
+    },
+    {
+      "name": "Classroom_orange_169",
+      "triangles": 60,
+      "material": "orange"
+    },
+    {
+      "name": "Classroom_binder_lining_170",
+      "triangles": 2256,
+      "material": "binder_lining"
+    },
+    {
+      "name": "Classroom_binder_lining_171",
+      "triangles": 1504,
+      "material": "binder_lining"
+    },
+    {
+      "name": "Classroom_yellow_172",
+      "triangles": 188,
+      "material": "yellow"
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Floor",
+      "p": [
+        0,
+        -0.35,
+        0
+      ],
+      "s": [
+        73,
+        0.7,
+        85
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Front teaching wall",
+      "p": [
+        0,
+        9,
+        -42
+      ],
+      "s": [
+        73,
+        18,
+        0.7
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Rear classroom wall",
+      "p": [
+        0,
+        9,
+        42
+      ],
+      "s": [
+        73,
+        18,
+        0.7
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Left classroom wall",
+      "p": [
+        -36,
+        9,
+        0
+      ],
+      "s": [
+        0.7,
+        18,
+        84
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Ceiling",
+      "p": [
+        0,
+        18.25,
+        0
+      ],
+      "s": [
+        73,
+        0.5,
+        85
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Right glazed wall",
+      "p": [
+        36,
+        9,
+        0
+      ],
+      "s": [
+        0.6,
+        18,
+        84
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -25.72,
+        1.89,
+        -17
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -25.72,
+        2.94,
+        -16.034
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        -25.72,
+        3.15,
+        -23
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -27.77,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -27.77,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -23.669999999999998,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -23.669999999999998,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -20.28,
+        1.89,
+        -17
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -20.28,
+        2.94,
+        -16.034
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        -20.28,
+        3.15,
+        -23
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -22.330000000000002,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -22.330000000000002,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -18.23,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -18.23,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -25.72,
+        1.89,
+        3
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -25.72,
+        2.94,
+        3.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        -25.72,
+        3.15,
+        -3
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -27.77,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -27.77,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -23.669999999999998,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -23.669999999999998,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -20.28,
+        1.89,
+        3
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -20.28,
+        2.94,
+        3.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        -20.28,
+        3.15,
+        -3
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -22.330000000000002,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -22.330000000000002,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -18.23,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -18.23,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -25.72,
+        1.89,
+        23
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -25.72,
+        2.94,
+        23.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        -25.72,
+        3.15,
+        17
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -27.77,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -27.77,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -23.669999999999998,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -23.669999999999998,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -20.28,
+        1.89,
+        23
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -20.28,
+        2.94,
+        23.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        -20.28,
+        3.15,
+        17
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -22.330000000000002,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -22.330000000000002,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -18.23,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -18.23,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -2.72,
+        1.89,
+        -17
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -2.72,
+        2.94,
+        -16.034
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        -2.72,
+        3.15,
+        -23
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -4.77,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -4.77,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -0.6700000000000004,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -0.6700000000000004,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        2.72,
+        1.89,
+        -17
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        2.72,
+        2.94,
+        -16.034
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        2.72,
+        3.15,
+        -23
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        0.6700000000000004,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        0.6700000000000004,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        4.77,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        4.77,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -2.72,
+        1.89,
+        3
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -2.72,
+        2.94,
+        3.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        -2.72,
+        3.15,
+        -3
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -4.77,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -4.77,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -0.6700000000000004,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -0.6700000000000004,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        2.72,
+        1.89,
+        3
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        2.72,
+        2.94,
+        3.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        2.72,
+        3.15,
+        -3
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        0.6700000000000004,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        0.6700000000000004,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        4.77,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        4.77,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -2.72,
+        1.89,
+        23
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -2.72,
+        2.94,
+        23.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        -2.72,
+        3.15,
+        17
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -4.77,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -4.77,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -0.6700000000000004,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        -0.6700000000000004,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        2.72,
+        1.89,
+        23
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        2.72,
+        2.94,
+        23.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        2.72,
+        3.15,
+        17
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        0.6700000000000004,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        0.6700000000000004,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        4.77,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        4.77,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        20.28,
+        1.89,
+        -17
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        20.28,
+        2.94,
+        -16.034
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        20.28,
+        3.15,
+        -23
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        18.23,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        18.23,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        22.330000000000002,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        22.330000000000002,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        25.72,
+        1.89,
+        -17
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        25.72,
+        2.94,
+        -16.034
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        25.72,
+        3.15,
+        -23
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        23.669999999999998,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        23.669999999999998,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        27.77,
+        1.5,
+        -24.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        27.77,
+        1.5,
+        -21.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        20.28,
+        1.89,
+        3
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        20.28,
+        2.94,
+        3.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        20.28,
+        3.15,
+        -3
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        18.23,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        18.23,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        22.330000000000002,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        22.330000000000002,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        25.72,
+        1.89,
+        3
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        25.72,
+        2.94,
+        3.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        25.72,
+        3.15,
+        -3
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        23.669999999999998,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        23.669999999999998,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        27.77,
+        1.5,
+        -4.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        27.77,
+        1.5,
+        -1.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        20.28,
+        1.89,
+        23
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        20.28,
+        2.94,
+        23.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        20.28,
+        3.15,
+        17
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        18.23,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        18.23,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        22.330000000000002,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        22.330000000000002,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        25.72,
+        1.89,
+        23
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        25.72,
+        2.94,
+        23.966
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Maple rounded desk",
+      "p": [
+        25.72,
+        3.15,
+        17
+      ],
+      "s": [
+        5.04,
+        0.357,
+        2.94
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        23.669999999999998,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        23.669999999999998,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        27.77,
+        1.5,
+        15.95
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Desk leg",
+      "p": [
+        27.77,
+        1.5,
+        18.05
+      ],
+      "s": [
+        0.19,
+        3,
+        0.19
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Teacher desk top",
+      "p": [
+        0,
+        3.15,
+        -34
+      ],
+      "s": [
+        8,
+        0.357,
+        3.4
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Teacher desk leg",
+      "p": [
+        -3.3,
+        1.5,
+        -35.25
+      ],
+      "s": [
+        0.22,
+        3,
+        0.22
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Teacher desk leg",
+      "p": [
+        -3.3,
+        1.5,
+        -32.75
+      ],
+      "s": [
+        0.22,
+        3,
+        0.22
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Teacher desk leg",
+      "p": [
+        3.3,
+        1.5,
+        -35.25
+      ],
+      "s": [
+        0.22,
+        3,
+        0.22
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Teacher desk leg",
+      "p": [
+        3.3,
+        1.5,
+        -32.75
+      ],
+      "s": [
+        0.22,
+        3,
+        0.22
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -8,
+        1.89,
+        -34
+      ],
+      "s": [
+        2.31,
+        0.273,
+        2.184
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -8,
+        2.94,
+        -33.034
+      ],
+      "s": [
+        2.31,
+        1.68,
+        0.25
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Fixed wall storage",
+      "p": [
+        -33.7,
+        1.8,
+        -30
+      ],
+      "s": [
+        4,
+        3.6,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed wall storage",
+      "p": [
+        -33.7,
+        1.8,
+        -23
+      ],
+      "s": [
+        4,
+        3.6,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed wall storage",
+      "p": [
+        -33.7,
+        1.8,
+        -16
+      ],
+      "s": [
+        4,
+        3.6,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed wall storage",
+      "p": [
+        -33.7,
+        1.8,
+        -9
+      ],
+      "s": [
+        4,
+        3.6,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed wall storage",
+      "p": [
+        -33.7,
+        1.8,
+        -2
+      ],
+      "s": [
+        4,
+        3.6,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed wall storage",
+      "p": [
+        -33.7,
+        1.8,
+        5
+      ],
+      "s": [
+        4,
+        3.6,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed wall storage",
+      "p": [
+        -33.7,
+        1.8,
+        12
+      ],
+      "s": [
+        4,
+        3.6,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed wall storage",
+      "p": [
+        -33.7,
+        1.8,
+        19
+      ],
+      "s": [
+        4,
+        3.6,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed wall storage",
+      "p": [
+        -33.7,
+        1.8,
+        26
+      ],
+      "s": [
+        4,
+        3.6,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed cubby storage",
+      "p": [
+        33,
+        2.65,
+        -30
+      ],
+      "s": [
+        2.5,
+        5.3,
+        10
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed cubby storage",
+      "p": [
+        33,
+        2.65,
+        -20
+      ],
+      "s": [
+        2.5,
+        5.3,
+        10
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed cubby storage",
+      "p": [
+        33,
+        2.65,
+        -10
+      ],
+      "s": [
+        2.5,
+        5.3,
+        10
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed cubby storage",
+      "p": [
+        33,
+        2.65,
+        0
+      ],
+      "s": [
+        2.5,
+        5.3,
+        10
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed cubby storage",
+      "p": [
+        33,
+        2.65,
+        10
+      ],
+      "s": [
+        2.5,
+        5.3,
+        10
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed cubby storage",
+      "p": [
+        33,
+        2.65,
+        20
+      ],
+      "s": [
+        2.5,
+        5.3,
+        10
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Fixed cubby storage",
+      "p": [
+        33,
+        2.65,
+        30
+      ],
+      "s": [
+        2.5,
+        5.3,
+        10
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Tall classroom bookcase",
+      "p": [
+        28,
+        5,
+        -39
+      ],
+      "s": [
+        11,
+        10,
+        2.4
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Tall classroom bookcase",
+      "p": [
+        -25,
+        5,
+        41
+      ],
+      "s": [
+        13,
+        10,
+        2.4
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench seat",
+      "p": [
+        -12,
+        1.9,
+        31
+      ],
+      "s": [
+        8,
+        0.6,
+        3
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Bench leg",
+      "p": [
+        -15,
+        0.8,
+        31
+      ],
+      "s": [
+        0.35,
+        1.6,
+        2.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bench leg",
+      "p": [
+        -9,
+        0.8,
+        31
+      ],
+      "s": [
+        0.35,
+        1.6,
+        2.3
+      ],
+      "yaw": 0,
+      "floor": false
+    }
+  ],
+  "source_units": "1 source unit = 1 Roblox stud",
+  "orientation": "Whiteboard at negative Z; blinds and cubbies at positive X; storage and student art at negative X",
+  "colors": {
+    "cream": "F6E7CB",
+    "wall": "F0CEAA",
+    "teal": "3F6A5C",
+    "navy": "183546",
+    "wood": "B7975D",
+    "darkwood": "6F613F",
+    "gold": "FFC658",
+    "red": "BA4233",
+    "blue": "3678A3",
+    "green": "4E8860",
+    "leaf": "75C47E",
+    "white": "FFF5E1",
+    "metal": "626B6B",
+    "steel": "A2B5BB",
+    "purple": "796B92",
+    "pink": "F3A4BA",
+    "glass": "CCDCE0",
+    "black": "172335",
+    "orange": "D38B36",
+    "plaster": "DAD7C9",
+    "ceiling": "DDD9CB",
+    "paper": "F6F2E5",
+    "board": "E8ECE6",
+    "frame": "9A9C92",
+    "carpet": "848578",
+    "oak": "CBA969",
+    "oakedge": "866B40",
+    "cabinet": "C9CBBC",
+    "rubber": "242D2D",
+    "yellow": "E2BD38",
+    "lightwarm": "FFF5DC",
+    "lightcool": "EAF7F4",
+    "pencil_wood": "CFA976",
+    "pencil_graphite": "323B40",
+    "pencil_eraser": "DC9295",
+    "binder_lining": "35414A",
+    "page_edge": "D2CCB9"
+  },
+  "style": "Reference-inspired furnished elementary classroom",
+  "bounds": [
+    73,
+    18.5,
+    85
+  ],
+  "avatar_reference_height": 5.6,
+  "desk_top_height": 3.3285,
+  "chair_seat_top_height": 2.0265,
+  "desk_positions": [
+    [
+      -25.72,
+      -23
+    ],
+    [
+      -20.28,
+      -23
+    ],
+    [
+      -25.72,
+      -3
+    ],
+    [
+      -20.28,
+      -3
+    ],
+    [
+      -25.72,
+      17
+    ],
+    [
+      -20.28,
+      17
+    ],
+    [
+      -2.72,
+      -23
+    ],
+    [
+      2.72,
+      -23
+    ],
+    [
+      -2.72,
+      -3
+    ],
+    [
+      2.72,
+      -3
+    ],
+    [
+      -2.72,
+      17
+    ],
+    [
+      2.72,
+      17
+    ],
+    [
+      20.28,
+      -23
+    ],
+    [
+      25.72,
+      -23
+    ],
+    [
+      20.28,
+      -3
+    ],
+    [
+      25.72,
+      -3
+    ],
+    [
+      20.28,
+      17
+    ],
+    [
+      25.72,
+      17
+    ]
+  ],
+  "chair_positions": [
+    [
+      -25.72,
+      -17
+    ],
+    [
+      -20.28,
+      -17
+    ],
+    [
+      -25.72,
+      3
+    ],
+    [
+      -20.28,
+      3
+    ],
+    [
+      -25.72,
+      23
+    ],
+    [
+      -20.28,
+      23
+    ],
+    [
+      -2.72,
+      -17
+    ],
+    [
+      2.72,
+      -17
+    ],
+    [
+      -2.72,
+      3
+    ],
+    [
+      2.72,
+      3
+    ],
+    [
+      -2.72,
+      23
+    ],
+    [
+      2.72,
+      23
+    ],
+    [
+      20.28,
+      -17
+    ],
+    [
+      25.72,
+      -17
+    ],
+    [
+      20.28,
+      3
+    ],
+    [
+      25.72,
+      3
+    ],
+    [
+      20.28,
+      23
+    ],
+    [
+      25.72,
+      23
+    ],
+    [
+      -8,
+      -34
+    ]
+  ],
+  "reference": "User supplied classroom photograph; original reconstructed geometry and original wall graphics",
+  "vaultable": [
+    "All 18 student desks",
+    "All 19 chairs",
+    "Teacher table",
+    "Reading bench"
+  ],
+  "classroom_text": false,
+  "school_supplies": {
+    "pencils": 108,
+    "closed_binders": 18,
+    "open_binders": 1
+  },
+  "school_supplies_detail": "Hexagonal pencils with wood/graphite tips, ferrules and erasers; layered binders with tabs; open three-ring teacher binder",
+  "school_supply_layout": 2
+}

@@ -1,0 +1,62 @@
+{
+  "MapLivingRoom": {
+    "png": "reference/LoftCard.png",
+    "sha256": "fc9c3d7e39b23e51927e08e011014dc2cbef6dfe11ddf75721a93485fec6dcb5",
+    "width": 960,
+    "height": 840,
+    "chunks": 20,
+    "bytes": 3225600,
+    "rawSha256": "17f736f2dc73615720e716decf21326a1f578c798cddc09075176c611fec3f44",
+    "zstdBytes": 1373038
+  },
+  "MapSupermarket": {
+    "png": "reference/Supermarket.png",
+    "sha256": "74d22611cd766044060028a636ca025aac88770c4f5c52ff1ff148fe9fd366ce",
+    "width": 1024,
+    "height": 576,
+    "chunks": 16,
+    "bytes": 2359296,
+    "rawSha256": "9b2199e23b52da10475d262a7ffc046defa5eb40587516832cd1f01123a32407",
+    "zstdBytes": 1282500
+  },
+  "MapGym": {
+    "png": "reference/Gym.png",
+    "sha256": "afd578d5cb0d3b7452dd2b1add21d7177d1e26c9ec192e2701d4fde68ed279a1",
+    "width": 1024,
+    "height": 576,
+    "chunks": 14,
+    "bytes": 2359296,
+    "rawSha256": "f0d1fd80dcae021f7b7bd1fb6ed0d4dc7500806c1b46e05a0e1a7016d09b87f8",
+    "zstdBytes": 1086306
+  },
+  "MapClassroom": {
+    "png": "arcade/Classroom-preview.png",
+    "sha256": "ac4fedd4f7759aa7337f97a06be3222530031b997f1ff47440c84215815e5563",
+    "width": 928,
+    "height": 580,
+    "chunks": 13,
+    "bytes": 2152960,
+    "rawSha256": "e739f59468c5d50d61b2e139507a96ac959c0bccb1075dc58c9debacf143d8a9",
+    "zstdBytes": 746863
+  },
+  "MapOutlook": {
+    "png": "garden/Chooser.png",
+    "sha256": "e7bb92af6ad395df75f25a18c22a3d5bce717a0f3936da1a366b65cb66a6a68c",
+    "width": 960,
+    "height": 540,
+    "chunks": 26,
+    "bytes": 2073600,
+    "rawSha256": "f1cbec8b61e62041af6ffd0c921689fd2d631b2ae43065bbdab9e5b9c29bb97f",
+    "zstdBytes": 454956
+  },
+  "MapEmblem": {
+    "png": "garden/Emblem.png",
+    "sha256": "d8e2bfc38528f8aa90ac0aa4590a8a5296bde6a1629deb8e3f7d11efdea277af",
+    "width": 256,
+    "height": 256,
+    "chunks": 2,
+    "bytes": 262144,
+    "rawSha256": "5ef6ef863760fa4de06e26613933aedee729302b0ec8c7bae175fea93a8b91ef",
+    "zstdBytes": 78713
+  }
+}

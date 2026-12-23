@@ -1,0 +1,1 @@
+return game:GetService("EncodingService"):Base64Decode(buffer.fromstring(table.concat({require(script.Part01),require(script.Part02),require(script.Part03),require(script.Part04),require(script.Part05),require(script.Part06)})))

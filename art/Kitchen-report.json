@@ -1,0 +1,856 @@
+{
+  "name": "Kitchen",
+  "mesh_count": 84,
+  "meshes": [
+    {
+      "name": "Kitchen_steel_000",
+      "triangles": 188,
+      "material": "steel"
+    },
+    {
+      "name": "Kitchen_darkwood_001",
+      "triangles": 84,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_002",
+      "triangles": 72,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_003",
+      "triangles": 72,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_004",
+      "triangles": 72,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_005",
+      "triangles": 120,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_006",
+      "triangles": 120,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_007",
+      "triangles": 120,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_008",
+      "triangles": 120,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_009",
+      "triangles": 120,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_010",
+      "triangles": 120,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_011",
+      "triangles": 120,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_012",
+      "triangles": 120,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_013",
+      "triangles": 72,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_014",
+      "triangles": 72,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_015",
+      "triangles": 248,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_darkwood_016",
+      "triangles": 72,
+      "material": "darkwood"
+    },
+    {
+      "name": "Kitchen_cream_017",
+      "triangles": 376,
+      "material": "cream"
+    },
+    {
+      "name": "Kitchen_cream_018",
+      "triangles": 188,
+      "material": "cream"
+    },
+    {
+      "name": "Kitchen_cream_019",
+      "triangles": 6580,
+      "material": "cream"
+    },
+    {
+      "name": "Kitchen_cream_020",
+      "triangles": 564,
+      "material": "cream"
+    },
+    {
+      "name": "Kitchen_glass_021",
+      "triangles": 188,
+      "material": "glass"
+    },
+    {
+      "name": "Kitchen_white_022",
+      "triangles": 1128,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_white_023",
+      "triangles": 1728,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_glass_024",
+      "triangles": 188,
+      "material": "glass"
+    },
+    {
+      "name": "Kitchen_glass_025",
+      "triangles": 376,
+      "material": "glass"
+    },
+    {
+      "name": "Kitchen_white_026",
+      "triangles": 2256,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_white_027",
+      "triangles": 1504,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_glass_028",
+      "triangles": 188,
+      "material": "glass"
+    },
+    {
+      "name": "Kitchen_teal_029",
+      "triangles": 188,
+      "material": "teal"
+    },
+    {
+      "name": "Kitchen_teal_030",
+      "triangles": 188,
+      "material": "teal"
+    },
+    {
+      "name": "Kitchen_teal_031",
+      "triangles": 188,
+      "material": "teal"
+    },
+    {
+      "name": "Kitchen_teal_032",
+      "triangles": 752,
+      "material": "teal"
+    },
+    {
+      "name": "Kitchen_cream_033",
+      "triangles": 188,
+      "material": "cream"
+    },
+    {
+      "name": "Kitchen_white_034",
+      "triangles": 212,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_white_035",
+      "triangles": 72,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_white_036",
+      "triangles": 212,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_white_037",
+      "triangles": 24,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_white_038",
+      "triangles": 24,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_white_039",
+      "triangles": 12,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_metal_040",
+      "triangles": 1468,
+      "material": "metal"
+    },
+    {
+      "name": "Kitchen_metal_041",
+      "triangles": 188,
+      "material": "metal"
+    },
+    {
+      "name": "Kitchen_white_042",
+      "triangles": 188,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_metal_043",
+      "triangles": 188,
+      "material": "metal"
+    },
+    {
+      "name": "Kitchen_metal_044",
+      "triangles": 188,
+      "material": "metal"
+    },
+    {
+      "name": "Kitchen_white_045",
+      "triangles": 188,
+      "material": "white"
+    },
+    {
+      "name": "Kitchen_steel_046",
+      "triangles": 188,
+      "material": "steel"
+    },
+    {
+      "name": "Kitchen_wood_047",
+      "triangles": 188,
+      "material": "wood"
+    },
+    {
+      "name": "Kitchen_red_048",
+      "triangles": 896,
+      "material": "red"
+    },
+    {
+      "name": "Kitchen_navy_049",
+      "triangles": 376,
+      "material": "navy"
+    },
+    {
+      "name": "Kitchen_steel_050",
+      "triangles": 188,
+      "material": "steel"
+    },
+    {
+      "name": "Kitchen_cream_051",
+      "triangles": 188,
+      "material": "cream"
+    },
+    {
+      "name": "Kitchen_wood_052",
+      "triangles": 188,
+      "material": "wood"
+    },
+    {
+      "name": "Kitchen_red_053",
+      "triangles": 896,
+      "material": "red"
+    },
+    {
+      "name": "Kitchen_navy_054",
+      "triangles": 376,
+      "material": "navy"
+    },
+    {
+      "name": "Kitchen_steel_055",
+      "triangles": 188,
+      "material": "steel"
+    },
+    {
+      "name": "Kitchen_cream_056",
+      "triangles": 188,
+      "material": "cream"
+    },
+    {
+      "name": "Kitchen_wood_057",
+      "triangles": 188,
+      "material": "wood"
+    },
+    {
+      "name": "Kitchen_red_058",
+      "triangles": 896,
+      "material": "red"
+    },
+    {
+      "name": "Kitchen_navy_059",
+      "triangles": 376,
+      "material": "navy"
+    },
+    {
+      "name": "Kitchen_steel_060",
+      "triangles": 188,
+      "material": "steel"
+    },
+    {
+      "name": "Kitchen_cream_061",
+      "triangles": 188,
+      "material": "cream"
+    },
+    {
+      "name": "Kitchen_wood_062",
+      "triangles": 188,
+      "material": "wood"
+    },
+    {
+      "name": "Kitchen_red_063",
+      "triangles": 896,
+      "material": "red"
+    },
+    {
+      "name": "Kitchen_navy_064",
+      "triangles": 376,
+      "material": "navy"
+    },
+    {
+      "name": "Kitchen_steel_065",
+      "triangles": 376,
+      "material": "steel"
+    },
+    {
+      "name": "Kitchen_navy_066",
+      "triangles": 2176,
+      "material": "navy"
+    },
+    {
+      "name": "Kitchen_steel_067",
+      "triangles": 376,
+      "material": "steel"
+    },
+    {
+      "name": "Kitchen_navy_068",
+      "triangles": 2176,
+      "material": "navy"
+    },
+    {
+      "name": "Kitchen_steel_069",
+      "triangles": 376,
+      "material": "steel"
+    },
+    {
+      "name": "Kitchen_navy_070",
+      "triangles": 2176,
+      "material": "navy"
+    },
+    {
+      "name": "Kitchen_metal_071",
+      "triangles": 1280,
+      "material": "metal"
+    },
+    {
+      "name": "Kitchen_steel_072",
+      "triangles": 376,
+      "material": "steel"
+    },
+    {
+      "name": "Kitchen_navy_073",
+      "triangles": 2176,
+      "material": "navy"
+    },
+    {
+      "name": "Kitchen_wood_074",
+      "triangles": 188,
+      "material": "wood"
+    },
+    {
+      "name": "Kitchen_wood_075",
+      "triangles": 940,
+      "material": "wood"
+    },
+    {
+      "name": "Kitchen_red_076",
+      "triangles": 1128,
+      "material": "red"
+    },
+    {
+      "name": "Kitchen_cream_077",
+      "triangles": 6768,
+      "material": "cream"
+    },
+    {
+      "name": "Kitchen_blue_078",
+      "triangles": 1128,
+      "material": "blue"
+    },
+    {
+      "name": "Kitchen_gold_079",
+      "triangles": 1128,
+      "material": "gold"
+    },
+    {
+      "name": "Kitchen_teal_080",
+      "triangles": 1128,
+      "material": "teal"
+    },
+    {
+      "name": "Kitchen_red_081",
+      "triangles": 1128,
+      "material": "red"
+    },
+    {
+      "name": "Kitchen_blue_082",
+      "triangles": 1128,
+      "material": "blue"
+    },
+    {
+      "name": "Kitchen_gold_083",
+      "triangles": 1128,
+      "material": "gold"
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Floor",
+      "p": [
+        0,
+        -0.65,
+        0
+      ],
+      "s": [
+        122,
+        1.3,
+        98
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Rear wall",
+      "p": [
+        0,
+        18,
+        -48.0
+      ],
+      "s": [
+        120,
+        36,
+        1.5
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Right wall",
+      "p": [
+        60.0,
+        18,
+        0
+      ],
+      "s": [
+        1.5,
+        36,
+        96
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Front wall",
+      "p": [
+        0,
+        18,
+        48.0
+      ],
+      "s": [
+        120,
+        36,
+        1.5
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Window sill wall",
+      "p": [
+        -60.0,
+        4,
+        0
+      ],
+      "s": [
+        1.5,
+        8,
+        96
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Window upper wall",
+      "p": [
+        -60.0,
+        32,
+        0
+      ],
+      "s": [
+        1.5,
+        8,
+        96
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Window collision",
+      "p": [
+        -60.0,
+        18,
+        0
+      ],
+      "s": [
+        1,
+        36,
+        96
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Ceiling",
+      "p": [
+        0,
+        36.5,
+        0
+      ],
+      "s": [
+        122,
+        1,
+        98
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Prep island",
+      "p": [
+        -34.0,
+        1.6,
+        -16.0
+      ],
+      "s": [
+        7.6000000000000005,
+        3.2,
+        5.6000000000000005
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Steel countertop",
+      "p": [
+        -34.0,
+        3.3600000000000003,
+        -16.0
+      ],
+      "s": [
+        8.0,
+        0.27999999999999997,
+        6.0
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Prep island",
+      "p": [
+        -34.0,
+        1.6,
+        18.0
+      ],
+      "s": [
+        7.6000000000000005,
+        3.2,
+        5.6000000000000005
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Steel countertop",
+      "p": [
+        -34.0,
+        3.3600000000000003,
+        18.0
+      ],
+      "s": [
+        8.0,
+        0.27999999999999997,
+        6.0
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Prep island",
+      "p": [
+        34.0,
+        1.6,
+        -16.0
+      ],
+      "s": [
+        7.6000000000000005,
+        3.2,
+        5.6000000000000005
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Steel countertop",
+      "p": [
+        34.0,
+        3.3600000000000003,
+        -16.0
+      ],
+      "s": [
+        8.0,
+        0.27999999999999997,
+        6.0
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Prep island",
+      "p": [
+        34.0,
+        1.6,
+        18.0
+      ],
+      "s": [
+        7.6000000000000005,
+        3.2,
+        5.6000000000000005
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Steel countertop",
+      "p": [
+        34.0,
+        3.3600000000000003,
+        18.0
+      ],
+      "s": [
+        8.0,
+        0.27999999999999997,
+        6.0
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Cooker",
+      "p": [
+        -33.0,
+        1.7999999999999998,
+        -42.0
+      ],
+      "s": [
+        7.199999999999999,
+        3.5999999999999996,
+        3.5999999999999996
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Cooker",
+      "p": [
+        -11.0,
+        1.7999999999999998,
+        -42.0
+      ],
+      "s": [
+        7.199999999999999,
+        3.5999999999999996,
+        3.5999999999999996
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Cooker",
+      "p": [
+        11.0,
+        1.7999999999999998,
+        -42.0
+      ],
+      "s": [
+        7.199999999999999,
+        3.5999999999999996,
+        3.5999999999999996
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Cooker",
+      "p": [
+        33.0,
+        1.7999999999999998,
+        -42.0
+      ],
+      "s": [
+        7.199999999999999,
+        3.5999999999999996,
+        3.5999999999999996
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bookcase back",
+      "p": [
+        0.0,
+        3.5,
+        46.0
+      ],
+      "s": [
+        13.0,
+        7.0,
+        0.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bookcase side",
+      "p": [
+        -6.5,
+        3.5,
+        45.1
+      ],
+      "s": [
+        0.3,
+        7.0,
+        2.1
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bookcase side",
+      "p": [
+        6.5,
+        3.5,
+        45.1
+      ],
+      "s": [
+        0.3,
+        7.0,
+        2.1
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bookcase shelf",
+      "p": [
+        0.0,
+        0.25,
+        45.1
+      ],
+      "s": [
+        13.0,
+        0.25,
+        2.1
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bookcase shelf",
+      "p": [
+        0.0,
+        2.4,
+        45.1
+      ],
+      "s": [
+        13.0,
+        0.25,
+        2.1
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bookcase shelf",
+      "p": [
+        0.0,
+        4.55,
+        45.1
+      ],
+      "s": [
+        13.0,
+        0.25,
+        2.1
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Bookcase shelf",
+      "p": [
+        0.0,
+        6.75,
+        45.1
+      ],
+      "s": [
+        13.0,
+        0.25,
+        2.1
+      ],
+      "yaw": 0,
+      "floor": false
+    }
+  ],
+  "source_units": "stud-sized metres; intended 1 source unit = 1 stud",
+  "orientation": "windows at negative X; teaching board at negative Z",
+  "colors": {
+    "cream": "F6E7CB",
+    "wall": "F0CEAA",
+    "teal": "277E85",
+    "navy": "202B50",
+    "wood": "D69A56",
+    "darkwood": "84593F",
+    "gold": "FFC658",
+    "red": "EF365A",
+    "blue": "57BFE6",
+    "green": "589A68",
+    "leaf": "75C47E",
+    "white": "FFF5E1",
+    "metal": "546377",
+    "steel": "A2B5BB",
+    "purple": "9861E9",
+    "pink": "F3A4BA",
+    "glass": "9DE3EF",
+    "black": "172335",
+    "orange": "F1A350"
+  }
+}

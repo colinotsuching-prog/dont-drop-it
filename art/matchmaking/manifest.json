@@ -1,0 +1,52 @@
+{
+  "Mode1": {
+    "source": "Mode1.png",
+    "sha256": "a69b853417632e8cc8299271a772820adabb9aa9e65fbf4c2e2c40755bb418f5",
+    "width": 624,
+    "height": 384,
+    "chunks": 7,
+    "bytes": 958464,
+    "rawSha256": "cb21a053baa46102e34e8140615cb477d05baf41208e63d604bb3bcf710d2220",
+    "zstdBytes": 492562
+  },
+  "Mode2": {
+    "source": "Mode2.png",
+    "sha256": "f475f15b0c2f539dd94bf42c1089adc553a4561d3df4ea7894003e1c480dfca7",
+    "width": 624,
+    "height": 384,
+    "chunks": 7,
+    "bytes": 958464,
+    "rawSha256": "fd8933cf9fe98d4fc3602668c85f6a16da52f962e3d33bb9cfe19847e0e45e9f",
+    "zstdBytes": 514307
+  },
+  "Mode3": {
+    "source": "Mode3.png",
+    "sha256": "af195d0b3415bbae8738715337b1bf58ed4e906283ed8a02432d56499176cc3b",
+    "width": 624,
+    "height": 384,
+    "chunks": 7,
+    "bytes": 958464,
+    "rawSha256": "c74be503a0e305c461afcb729cff4a1713f48938fa95c796b51d2f9d6c3c84ac",
+    "zstdBytes": 525694
+  },
+  "Mode4": {
+    "source": "Mode4.png",
+    "sha256": "8d60a3c704ee9af13f9ba49a281fb717965abb6d1e586cb44d9ef4f9360f54a9",
+    "width": 624,
+    "height": 384,
+    "chunks": 7,
+    "bytes": 958464,
+    "rawSha256": "4437e741c2e6108388d141befcc910192d9897cd2bf360016d512e74e9d614fc",
+    "zstdBytes": 525378
+  },
+  "Mode5": {
+    "source": "Mode5.png",
+    "sha256": "3b3503faa9bc4ff8398f786fdf825924b2180a615fce05bde2fab150cf3c3f56",
+    "width": 756,
+    "height": 712,
+    "chunks": 12,
+    "bytes": 2153088,
+    "rawSha256": "9722e6964343d8067d34aef044c7094932c77a5edcb54a10febaadb68161b9fa",
+    "zstdBytes": 962455
+  }
+}

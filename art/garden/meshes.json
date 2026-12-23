@@ -1,0 +1,11 @@
+{
+  "Garden": {
+    "source": "Garden.blend",
+    "sha256": "3f99f71fba66f3e3a6798638262fb73462f165ed0401a7035ce491ff2e83685d",
+    "bytes": 697014,
+    "triangles": 59352,
+    "removedDegenerates": 0,
+    "batches": 36,
+    "chunks": 11
+  }
+}

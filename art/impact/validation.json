@@ -1,0 +1,180 @@
+{
+  "blenderVersion": "5.2.1 LTS",
+  "animated": {
+    "VortexFold": [
+      [
+        1.3823,
+        0.1618,
+        1.3986
+      ],
+      [
+        3.6033,
+        0.7384,
+        3.5682
+      ],
+      [
+        4.1628,
+        1.2737,
+        3.9254
+      ]
+    ],
+    "GaleCut": [
+      [
+        2.113,
+        0.7892,
+        0.9861
+      ],
+      [
+        5.5606,
+        2.0768,
+        2.5951
+      ],
+      [
+        6.5059,
+        2.4299,
+        3.0363
+      ]
+    ],
+    "PressureCrown": [
+      [
+        2.0681,
+        0.291,
+        2.0575
+      ],
+      [
+        5.1774,
+        0.8639,
+        5.1856
+      ],
+      [
+        5.8419,
+        0.9938,
+        5.8312
+      ]
+    ]
+  },
+  "meshes": {
+    "VortexFold": {
+      "triangles": 396,
+      "dimensions": [
+        3.60329,
+        3.56822,
+        0.73844
+      ],
+      "manifold": true,
+      "finiteUV": true
+    },
+    "VortexFold1": {
+      "triangles": 396,
+      "dimensions": [
+        3.63772,
+        3.68048,
+        0.42578
+      ],
+      "manifold": true,
+      "finiteUV": true
+    },
+    "VortexFold3": {
+      "triangles": 396,
+      "dimensions": [
+        3.55792,
+        3.3550199999999997,
+        1.0886
+      ],
+      "manifold": true,
+      "finiteUV": true
+    },
+    "PressureCrown": {
+      "triangles": 400,
+      "dimensions": [
+        5.1774000000000004,
+        5.185650000000001,
+        0.86391
+      ],
+      "manifold": true,
+      "finiteUV": true
+    },
+    "PressureCrown1": {
+      "triangles": 400,
+      "dimensions": [
+        5.44242,
+        5.41449,
+        0.76591
+      ],
+      "manifold": true,
+      "finiteUV": true
+    },
+    "PressureCrown3": {
+      "triangles": 400,
+      "dimensions": [
+        4.99307,
+        4.98396,
+        0.8493999999999999
+      ],
+      "manifold": true,
+      "finiteUV": true
+    },
+    "GaleCut": {
+      "triangles": 348,
+      "dimensions": [
+        5.56062,
+        2.59512,
+        2.07685
+      ],
+      "manifold": true,
+      "finiteUV": true
+    }
+  },
+  "textures": {
+    "BlazeBurst": {
+      "width": 512,
+      "height": 512,
+      "distinctFrames": 16,
+      "exactAlpha": true,
+      "packed": true
+    },
+    "InkPlume": {
+      "width": 512,
+      "height": 512,
+      "distinctFrames": 16,
+      "exactAlpha": true,
+      "packed": true
+    },
+    "RiftBloom": {
+      "width": 512,
+      "height": 512,
+      "distinctFrames": 16,
+      "exactAlpha": true,
+      "packed": true
+    },
+    "IceBranches": {
+      "width": 512,
+      "height": 512,
+      "distinctFrames": 16,
+      "exactAlpha": true,
+      "packed": true
+    },
+    "VortexCurl": {
+      "width": 512,
+      "height": 512,
+      "distinctFrames": 16,
+      "exactAlpha": true,
+      "packed": true
+    },
+    "FluxRibbon": {
+      "width": 512,
+      "height": 128,
+      "distinctFrames": 1,
+      "exactAlpha": true,
+      "packed": true
+    },
+    "ArcFork": {
+      "width": 512,
+      "height": 128,
+      "distinctFrames": 1,
+      "exactAlpha": true,
+      "packed": true
+    }
+  },
+  "passed": true
+}

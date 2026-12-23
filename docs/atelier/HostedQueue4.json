@@ -1,0 +1,9 @@
+{
+  "stages": [
+    "Invalid modes, mixed queues, switch and leave",
+    "1v1 menu, participant votes for Supermarket, spawn halves, targeting, rewards, return",
+    "2v2 menu, participant votes for Supermarket, spawn halves, targeting, rewards, return",
+    "Explicit practice, solo vote, three bots, no progression"
+  ],
+  "passed": true
+}

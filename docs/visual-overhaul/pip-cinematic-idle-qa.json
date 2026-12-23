@@ -1,0 +1,94 @@
+{
+  "Phone": {
+    "Cards": {
+      "1": {
+        "Name": "Classroom",
+        "Position": "22, 97",
+        "World": true,
+        "NameFits": true,
+        "Size": "226, 155"
+      },
+      "2": {
+        "Name": "Living Room",
+        "Position": "262, 97",
+        "World": true,
+        "NameFits": true,
+        "Size": "226, 155"
+      },
+      "3": {
+        "Name": "Gym",
+        "Position": "502, 97",
+        "World": true,
+        "NameFits": true,
+        "Size": "226, 155"
+      }
+    },
+    "Panel": "Maps",
+    "Ready": true
+  },
+  "Idle": {
+    "Cached": {
+      "Living Room": true,
+      "Classroom": true,
+      "Gym": true,
+      "Supermarket": true
+    },
+    "LiveIdleWeight": 1,
+    "PreviewsReady": true,
+    "Failures": [],
+    "Passed": 5
+  },
+  "Previews": {
+    "ColdPendingFrames": 406,
+    "VisibleIncompleteFrames": 0,
+    "Failures": [],
+    "Passed": 32,
+    "Scenes": {
+      "Living Room": {
+        "LoadedAt": 29271.423831708264,
+        "Attempts": 1,
+        "Parts": 165
+      },
+      "Classroom": {
+        "LoadedAt": 29263.590219708625,
+        "Attempts": 1,
+        "Parts": 173
+      },
+      "Gym": {
+        "LoadedAt": 29277.824534541927,
+        "Attempts": 1,
+        "Parts": 170
+      },
+      "Supermarket": {
+        "LoadedAt": 29290.93970058346,
+        "Attempts": 1,
+        "Parts": 144
+      }
+    }
+  },
+  "Date": "2026-12-07",
+  "Vendor": {
+    "Rig": "R6",
+    "Accessories": 3,
+    "Clothing": 2,
+    "CatalogContentFailures": 0,
+    "NativePromptOpensShop": true,
+    "NearCheck": true,
+    "FarBlocked": true,
+    "PlayingBlocked": true,
+    "OldShopStation": false,
+    "Purchase": "Bubblegum purchased in local owner session",
+    "Equip": {
+      "Skin": "Bubblegum",
+      "Action": "EQUIPPED",
+      "Coins": 300
+    }
+  },
+  "Console": {
+    "Size": "1919x1079",
+    "ControllerFocus": "Choice1",
+    "AllNamesFit": true,
+    "AllPreviewsVisible": true
+  },
+  "StudioResetToDefaultViewport": true
+}

@@ -1,0 +1,243 @@
+{
+  "source": "Original Blender geometry; no external assets",
+  "blender": "Wall-Details.blend",
+  "collision_changes": false,
+  "classroom_text": false,
+  "maps": {
+    "Classroom": {
+      "meshes": [
+        {
+          "name": "ClassroomWall_WD_Sage",
+          "triangles": 24,
+          "material": "WD_Sage"
+        },
+        {
+          "name": "ClassroomWall_WD_Trim",
+          "triangles": 3240,
+          "material": "WD_Trim"
+        },
+        {
+          "name": "ClassroomWall_WD_Cork",
+          "triangles": 12,
+          "material": "WD_Cork"
+        },
+        {
+          "name": "ClassroomWall_WD_Oak",
+          "triangles": 9504,
+          "material": "WD_Oak"
+        },
+        {
+          "name": "ClassroomWall_WD_Coral",
+          "triangles": 248,
+          "material": "WD_Coral"
+        },
+        {
+          "name": "ClassroomWall_WD_Gold",
+          "triangles": 1128,
+          "material": "WD_Gold"
+        },
+        {
+          "name": "ClassroomWall_WD_Ink",
+          "triangles": 60,
+          "material": "WD_Ink"
+        },
+        {
+          "name": "ClassroomWall_WD_Leaf",
+          "triangles": 240,
+          "material": "WD_Leaf"
+        },
+        {
+          "name": "ClassroomWall_WD_Blue",
+          "triangles": 292,
+          "material": "WD_Blue"
+        },
+        {
+          "name": "ClassroomWall_WD_Teal",
+          "triangles": 128,
+          "material": "WD_Teal"
+        },
+        {
+          "name": "ClassroomWall_WD_Paper",
+          "triangles": 12,
+          "material": "WD_Paper"
+        }
+      ],
+      "mesh_count": 11,
+      "triangles": 14888,
+      "source_objects": 169,
+      "data_bytes": 2327467,
+      "fbx": "ClassroomWalls.fbx",
+      "glb": "ClassroomWalls.glb"
+    },
+    "LivingRoom": {
+      "meshes": [
+        {
+          "name": "LivingRoomWall_WD_Linen",
+          "triangles": 24,
+          "material": "WD_Linen"
+        },
+        {
+          "name": "LivingRoomWall_WD_Trim",
+          "triangles": 5076,
+          "material": "WD_Trim"
+        },
+        {
+          "name": "LivingRoomWall_WD_Walnut",
+          "triangles": 12,
+          "material": "WD_Walnut"
+        },
+        {
+          "name": "LivingRoomWall_WD_Oak",
+          "triangles": 6804,
+          "material": "WD_Oak"
+        },
+        {
+          "name": "LivingRoomWall_WD_Paper",
+          "triangles": 264,
+          "material": "WD_Paper"
+        },
+        {
+          "name": "LivingRoomWall_WD_Gold",
+          "triangles": 712,
+          "material": "WD_Gold"
+        },
+        {
+          "name": "LivingRoomWall_WD_Blue",
+          "triangles": 96,
+          "material": "WD_Blue"
+        },
+        {
+          "name": "LivingRoomWall_WD_Teal",
+          "triangles": 80,
+          "material": "WD_Teal"
+        },
+        {
+          "name": "LivingRoomWall_WD_Metal",
+          "triangles": 216,
+          "material": "WD_Metal"
+        }
+      ],
+      "mesh_count": 9,
+      "triangles": 13284,
+      "source_objects": 135,
+      "data_bytes": 2129449,
+      "fbx": "LivingRoomWalls.fbx",
+      "glb": "LivingRoomWalls.glb"
+    },
+    "Supermarket": {
+      "meshes": [
+        {
+          "name": "SupermarketWall_WD_TileC",
+          "triangles": 852,
+          "material": "WD_TileC"
+        },
+        {
+          "name": "SupermarketWall_WD_TileB",
+          "triangles": 792,
+          "material": "WD_TileB"
+        },
+        {
+          "name": "SupermarketWall_WD_TileA",
+          "triangles": 1476,
+          "material": "WD_TileA"
+        },
+        {
+          "name": "SupermarketWall_WD_Oak",
+          "triangles": 432,
+          "material": "WD_Oak"
+        },
+        {
+          "name": "SupermarketWall_WD_Paper",
+          "triangles": 1144,
+          "material": "WD_Paper"
+        },
+        {
+          "name": "SupermarketWall_WD_Walnut",
+          "triangles": 2640,
+          "material": "WD_Walnut"
+        },
+        {
+          "name": "SupermarketWall_WD_Orange",
+          "triangles": 752,
+          "material": "WD_Orange"
+        },
+        {
+          "name": "SupermarketWall_WD_Red",
+          "triangles": 248,
+          "material": "WD_Red"
+        },
+        {
+          "name": "SupermarketWall_WD_Leaf",
+          "triangles": 584,
+          "material": "WD_Leaf"
+        },
+        {
+          "name": "SupermarketWall_WD_Ink",
+          "triangles": 72,
+          "material": "WD_Ink"
+        }
+      ],
+      "mesh_count": 10,
+      "triangles": 8992,
+      "source_objects": 376,
+      "data_bytes": 1251644,
+      "fbx": "SupermarketWalls.fbx",
+      "glb": "SupermarketWalls.glb"
+    },
+    "Gym": {
+      "meshes": [
+        {
+          "name": "GymWall_WD_BrickB",
+          "triangles": 3720,
+          "material": "WD_BrickB"
+        },
+        {
+          "name": "GymWall_WD_BrickA",
+          "triangles": 1608,
+          "material": "WD_BrickA"
+        },
+        {
+          "name": "GymWall_WD_BrickC",
+          "triangles": 1704,
+          "material": "WD_BrickC"
+        },
+        {
+          "name": "GymWall_WD_Ink",
+          "triangles": 1296,
+          "material": "WD_Ink"
+        },
+        {
+          "name": "GymWall_WD_Navy",
+          "triangles": 1424,
+          "material": "WD_Navy"
+        },
+        {
+          "name": "GymWall_WD_Blue",
+          "triangles": 720,
+          "material": "WD_Blue"
+        },
+        {
+          "name": "GymWall_WD_Metal",
+          "triangles": 432,
+          "material": "WD_Metal"
+        },
+        {
+          "name": "GymWall_WD_Paper",
+          "triangles": 112,
+          "material": "WD_Paper"
+        },
+        {
+          "name": "GymWall_WD_Gold",
+          "triangles": 144,
+          "material": "WD_Gold"
+        }
+      ],
+      "mesh_count": 9,
+      "triangles": 11160,
+      "source_objects": 694,
+      "data_bytes": 1421338,
+      "fbx": "GymWalls.fbx",
+      "glb": "GymWalls.glb"
+    }
+  }
+}

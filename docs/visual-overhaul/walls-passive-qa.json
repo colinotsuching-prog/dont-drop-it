@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-08",
+  "server": {
+    "Passed": 64,
+    "Failures": [],
+    "CurveDegreesAfterOneSecond": 48.701407677126404,
+    "Speeds": {
+      "Normal": 44.002193450927734,
+      "Overcharged": 66,
+      "Unowned": 44.00223159790039
+    },
+    "ChargeThresholds": [
+      {
+        "Seconds": 1.5,
+        "Percent": 100
+      },
+      {
+        "Seconds": 3,
+        "Percent": 150
+      },
+      {
+        "Seconds": 6,
+        "Percent": 200
+      }
+    ],
+    "Coverage": [
+      "Server hold timing and declining overcharge gain",
+      "Owned passive equip, toggle and active-slot independence",
+      "Migration and spoofed ownership denial",
+      "Curve rotation preserves horizontal speed except normal drag",
+      "Actual RoundManager release speed",
+      "Replicated reach attributes and timed six-stud bonus"
+    ]
+  },
+  "abilities": {
+    "Passed": 89,
+    "Failures": [],
+    "Count": 15
+  },
+  "reachMorph": {
+    "Passed": 20,
+    "Failures": [],
+    "LeftExtension": 5.999999523162842,
+    "RightExtension": 5.999999523162842,
+    "Checks": [
+      "Actual R15 arm segment growth and forward hand positions",
+      "Original thickness, body height and traversal root unchanged",
+      "Extended presentation limbs massless and non-colliding",
+      "Original size and properties restored after expiry"
+    ]
+  },
+  "walls": [
+    {
+      "Map": "Classroom",
+      "Details": 11,
+      "Triangles": 14888,
+      "SolidDetails": 0,
+      "Spawns": 16,
+      "Colliders": 160
+    },
+    {
+      "Map": "Living Room",
+      "Details": 9,
+      "Triangles": 13284,
+      "SolidDetails": 0,
+      "Spawns": 31,
+      "Colliders": 103
+    },
+    {
+      "Map": "Supermarket",
+      "Details": 10,
+      "Triangles": 8992,
+      "SolidDetails": 0,
+      "Spawns": 44,
+      "Colliders": 24
+    },
+    {
+      "Map": "Gym",
+      "Details": 9,
+      "Triangles": 11160,
+      "SolidDetails": 0,
+      "Spawns": 34,
+      "Colliders": 164
+    }
+  ],
+  "wallFinalMaterials": "Classroom cork uses Concrete; living room linen paneling uses Plaster. Both rechecked visually after correcting dark Fabric finish. Existing geometry and colliders unchanged.",
+  "previews": [
+    {
+      "Map": "Classroom",
+      "Ready": true,
+      "Details": 11
+    },
+    {
+      "Map": "LivingRoom",
+      "Ready": true,
+      "Details": 9
+    },
+    {
+      "Map": "Supermarket",
+      "Ready": true,
+      "Details": 10
+    },
+    {
+      "Map": "Gym",
+      "Ready": true,
+      "Details": 9
+    }
+  ],
+  "liveCharge": {
+    "input": "Mouse button held 6.5 seconds through Studio input",
+    "display": "200%",
+    "acceptedHits": 1,
+    "speedAfterRelease": 64.12581634521484,
+    "serverBaseArmLength": 2.397188901901245
+  },
+  "review": {
+    "desktop": [
+      "Long Arms side profile: extended upper/lower arms and attached hands visible",
+      "200% meter and passive status visible",
+      "Generated Overcharge illustration visible on equipped inventory card",
+      "Classroom cork board and living room wall panels rechecked after material correction"
+    ],
+    "phone": {
+      "device": "iPhone 17 Pro",
+      "orientation": "LandscapeSensor",
+      "viewport": "750, 381",
+      "overchargeDescriptionTextFits": true,
+      "cardScreenshot": "Scroll position did not reach Overcharge; fit probe verified description dimensions",
+      "defaultViewportRestored": true
+    }
+  },
+  "regression": {
+    "hitHistory": 11,
+    "balloonInterpolator": 11
+  },
+  "limitations": [
+    "DataService save/load behavior exercised with in-memory profile, not a live cloud DataStore.",
+    "Local Studio verification; no publication or hardware performance certification.",
+    "Existing asset 203785492 type-mismatch console warning remains; temporary QA snapshot-after-round error was in disposable test bridge, not game source."
+  ],
+  "publication": false
+}

@@ -1,0 +1,28 @@
+{
+  "file": "dist/DontDrop-SchoolMaps-Final.rbxlx",
+  "bytes": 65376023,
+  "sha256": "f01a6713adcf9a07266a0f0d7b2be11fa90cdc5cdfed0ec023dc5d989b84b265",
+  "saved_script_count": 1062,
+  "source_count": 1062,
+  "mismatches": [],
+  "unexpected_scripts": [],
+  "compiled_lua": {
+    "compiled": 1069,
+    "failures": []
+  },
+  "gym": {
+    "meshes": 170,
+    "triangles": 56870,
+    "colliders": 164,
+    "clear_spawns": 34,
+    "shadow_casting_fixture_lights": 14,
+    "realistic_lighting": true,
+    "global_shadows": true
+  },
+  "multiplayer_checks": 333,
+  "market_bot_checks": 37,
+  "gym_bot_checks": 37,
+  "preview_cold_start_verified": true,
+  "studio_save": "Saved",
+  "cloud_published": false
+}

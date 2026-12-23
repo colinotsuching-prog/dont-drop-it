@@ -1,0 +1,1077 @@
+{
+  "ok": true,
+  "result": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "Three clients connected",
+        "passed": true,
+        "detail": 3
+      },
+      {
+        "passed": true,
+        "name": "Normal jump disabled on server"
+      },
+      {
+        "passed": true,
+        "name": "Normal jump disabled on server"
+      },
+      {
+        "passed": true,
+        "name": "Normal jump disabled on server"
+      },
+      {
+        "passed": true,
+        "name": "Player requires standard R15 body"
+      },
+      {
+        "passed": true,
+        "name": "Player requires standard R15 body"
+      },
+      {
+        "passed": true,
+        "name": "Player requires standard R15 body"
+      },
+      {
+        "name": "Spawned avatar uses medium height",
+        "passed": true,
+        "detail": 5.599999785423279
+      },
+      {
+        "name": "Spawned avatar uses medium height",
+        "passed": true,
+        "detail": 5.599999785423279
+      },
+      {
+        "name": "Spawned avatar uses medium height",
+        "passed": true,
+        "detail": 5.599999785423279
+      },
+      {
+        "name": "Enum.HumanoidRigType.R6 at 0.55 scale normalizes",
+        "passed": true,
+        "detail": 5.600000083446503
+      },
+      {
+        "name": "Enum.HumanoidRigType.R6 at 1.7 scale normalizes",
+        "passed": true,
+        "detail": 5.600000083446503
+      },
+      {
+        "name": "Enum.HumanoidRigType.R15 at 0.55 scale normalizes",
+        "passed": true,
+        "detail": 5.599999710917473
+      },
+      {
+        "name": "Enum.HumanoidRigType.R15 at 1.7 scale normalizes",
+        "passed": true,
+        "detail": 5.599999710917473
+      },
+      {
+        "passed": true,
+        "name": "Leaderboard has a visible in-world display"
+      },
+      {
+        "passed": true,
+        "name": "Leaderboard uses nearby E interaction"
+      },
+      {
+        "passed": true,
+        "name": "Map board and center PLAY interaction removed"
+      },
+      {
+        "passed": true,
+        "name": "Leaderboard centered in courtyard"
+      },
+      {
+        "passed": true,
+        "name": "Leaderboard sorts actual connected players by wins"
+      },
+      {
+        "passed": true,
+        "name": "Leaderboard updates win count live"
+      },
+      {
+        "passed": true,
+        "name": "Each selection draws three unique maps from the four active arenas"
+      },
+      {
+        "passed": true,
+        "name": "Random ballots vary across selection cycles"
+      },
+      {
+        "passed": true,
+        "name": "Tally excludes forged unoffered votes"
+      },
+      {
+        "passed": true,
+        "name": "Unqueued votes cannot elect a map"
+      },
+      {
+        "passed": true,
+        "name": "Ties choose only the offered maps with the highest vote"
+      },
+      {
+        "passed": true,
+        "name": "Ties do not always favor the first offered map"
+      },
+      {
+        "passed": true,
+        "name": "No-vote winner always belongs to the offered three"
+      },
+      {
+        "passed": true,
+        "name": "Offered map vote is accepted through the remote handler"
+      },
+      {
+        "passed": true,
+        "name": "State broadcasts all three choices and selection ID"
+      },
+      {
+        "passed": true,
+        "name": "Valid vote replacement retains one vote per player"
+      },
+      {
+        "passed": true,
+        "name": "Unoffered map vote is rejected"
+      },
+      {
+        "passed": true,
+        "name": "Missing selection ID is rejected"
+      },
+      {
+        "passed": true,
+        "name": "Stale selection ID is rejected"
+      },
+      {
+        "passed": true,
+        "name": "Non-string map payload is rejected"
+      },
+      {
+        "passed": true,
+        "name": "Current ballot stays open throughout intermission"
+      },
+      {
+        "passed": true,
+        "name": "Voting is closed during Preparation"
+      },
+      {
+        "passed": true,
+        "name": "Voting is closed during Playing"
+      },
+      {
+        "passed": true,
+        "name": "Voting is closed during Results"
+      },
+      {
+        "passed": true,
+        "name": "Next lobby cycle advances selection ID and clears votes"
+      },
+      {
+        "passed": true,
+        "name": "Previous-cycle card cannot vote after refresh"
+      },
+      {
+        "passed": true,
+        "name": "Shared multiplayer round"
+      },
+      {
+        "passed": true,
+        "name": "Desk is proportional to 5.6-stud avatar"
+      },
+      {
+        "passed": true,
+        "name": "Classroom has separate chair seat and back colliders"
+      },
+      {
+        "passed": true,
+        "name": "Nearby real classroom desk offers vault"
+      },
+      {
+        "passed": true,
+        "name": "Real teacher table offers slide"
+      },
+      {
+        "passed": true,
+        "name": "Real classroom chair can be vaulted while facing away"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault works with facing dot 1"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault works with facing dot -1"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault works with facing dot 0"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault works with facing dot -0"
+      },
+      {
+        "passed": true,
+        "name": "Slide remains forward-only"
+      },
+      {
+        "passed": true,
+        "name": "Invalid traversal action is rejected"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault works from front without facing it"
+      },
+      {
+        "passed": true,
+        "name": "Chair front vault clears the whole backrest"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault works from back without facing it"
+      },
+      {
+        "passed": true,
+        "name": "Chair back vault clears the whole backrest"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault works from side without facing it"
+      },
+      {
+        "passed": true,
+        "name": "Chair side vault clears the whole backrest"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault from approach 0 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault from approach 45 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault from approach 90 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault from approach 135 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault from approach 180 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault from approach 225 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault from approach 270 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Desk vault from approach 315 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault from approach 0 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault from approach 45 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault from approach 90 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault from approach 135 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault from approach 180 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault from approach 225 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault from approach 270 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Chair vault from approach 315 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Wide teacher table vault from approach 0 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Wide teacher table vault from approach 45 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Wide teacher table vault from approach 90 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Wide teacher table vault from approach 135 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Wide teacher table vault from approach 180 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Wide teacher table vault from approach 225 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Wide teacher table vault from approach 270 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Wide teacher table vault from approach 315 degrees"
+      },
+      {
+        "passed": true,
+        "name": "Paired desktops vault across 1, 0, 0"
+      },
+      {
+        "passed": true,
+        "name": "Paired desktops vault across -1, -0, -0"
+      },
+      {
+        "passed": true,
+        "name": "Paired desktops vault across 0, 0, 1"
+      },
+      {
+        "passed": true,
+        "name": "Paired desktops vault across -0, -0, -1"
+      },
+      {
+        "passed": true,
+        "name": "Distant furniture hides traversal prompts"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects distant traversal request"
+      },
+      {
+        "passed": true,
+        "name": "Fixture desk has a clear baseline route"
+      },
+      {
+        "passed": true,
+        "name": "Blocked landing rejects vault in every facing direction"
+      },
+      {
+        "passed": true,
+        "name": "Blocked nearest route can fall back to a different safe nearby desk"
+      },
+      {
+        "passed": true,
+        "name": "A safe route along the movement hint is preferred"
+      },
+      {
+        "passed": true,
+        "name": "Server uses the same route when MoveDirection differs"
+      },
+      {
+        "passed": true,
+        "name": "Invalid direction hint is rejected 1"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects invalid direction payload 1"
+      },
+      {
+        "passed": true,
+        "name": "Invalid direction hint is rejected 2"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects invalid direction payload 2"
+      },
+      {
+        "passed": true,
+        "name": "Invalid direction hint is rejected 3"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects invalid direction payload 3"
+      },
+      {
+        "passed": true,
+        "name": "Invalid direction hint is rejected 4"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects invalid direction payload 4"
+      },
+      {
+        "passed": true,
+        "name": "Invalid direction hint is rejected 5"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects invalid direction payload 5"
+      },
+      {
+        "passed": true,
+        "name": "Invalid direction hint is rejected 6"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects invalid direction payload 6"
+      },
+      {
+        "passed": true,
+        "name": "Invalid direction hint is rejected 7"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects invalid direction payload 7"
+      },
+      {
+        "passed": true,
+        "name": "Invalid direction hint is rejected 8"
+      },
+      {
+        "passed": true,
+        "name": "Server rejects invalid direction payload 8"
+      },
+      {
+        "passed": true,
+        "name": "Low ceiling rejects the complete vault route"
+      },
+      {
+        "passed": true,
+        "name": "Vault cannot land over unsupported floor"
+      },
+      {
+        "passed": true,
+        "name": "Vault server accepts valid route"
+      },
+      {
+        "passed": true,
+        "name": "Vault cannot be spammed"
+      },
+      {
+        "passed": true,
+        "name": "Vault reaches clear landing"
+      },
+      {
+        "passed": true,
+        "name": "Vault restores normal movement"
+      },
+      {
+        "passed": true,
+        "name": "Slide server accepts valid route"
+      },
+      {
+        "passed": true,
+        "name": "Slide cannot be spammed"
+      },
+      {
+        "passed": true,
+        "name": "Slide reaches clear landing"
+      },
+      {
+        "passed": true,
+        "name": "Slide restores normal movement"
+      },
+      {
+        "passed": true,
+        "name": "Chair and table fixtures stay collidable"
+      },
+      {
+        "passed": true,
+        "name": "Non-receiver hit rejected"
+      },
+      {
+        "passed": true,
+        "name": "Non-finite aim rejected"
+      },
+      {
+        "passed": true,
+        "name": "Out-of-range balloon cannot be hit"
+      },
+      {
+        "name": "Charged hit accepted",
+        "passed": true,
+        "detail": {
+          "Active": true,
+          "Balloon": "1.5326467752456665, 8.664478302001953, 20",
+          "Receiver": -1,
+          "Position": "0, 4, 24",
+          "Rally": 1,
+          "Flight": 5,
+          "Expected": -2,
+          "Phase": "Playing"
+        }
+      },
+      {
+        "name": "Shot follows camera aim and turns the avatar",
+        "passed": true,
+        "detail": "26.18207359313965, 12.56848430633545, 0"
+      },
+      {
+        "passed": true,
+        "name": "Extreme aim pitch remains a playable unit vector"
+      },
+      {
+        "passed": true,
+        "name": "Rally and elapsed time increase difficulty gradually"
+      },
+      {
+        "passed": true,
+        "name": "Receiver passes on hit"
+      },
+      {
+        "name": "Server shot preserves 0 degree upward aim",
+        "passed": true,
+        "detail": "0, 2.8543200492858887, -23.614120483398438"
+      },
+      {
+        "name": "Server shot preserves 45 degree upward aim",
+        "passed": true,
+        "detail": "0, 17.020021438598633, -17.020015716552734"
+      },
+      {
+        "name": "Server shot preserves 80 degree upward aim",
+        "passed": true,
+        "detail": "0, 23.983789443969727, -4.228975296020508"
+      },
+      {
+        "name": "Server shot preserves 90 degree upward aim",
+        "passed": true,
+        "detail": "0, 24.637653350830078, 0"
+      },
+      {
+        "passed": true,
+        "name": "Quick Vault activates"
+      },
+      {
+        "passed": true,
+        "name": "Quick Vault cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Quick Vault stays contextual"
+      },
+      {
+        "passed": true,
+        "name": "Super Hit activates"
+      },
+      {
+        "passed": true,
+        "name": "Super Hit cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Super Hit buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Long Arms activates"
+      },
+      {
+        "passed": true,
+        "name": "Long Arms cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Long Arms buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Curveball activates"
+      },
+      {
+        "passed": true,
+        "name": "Curveball cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Curveball buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Quick Dash activates"
+      },
+      {
+        "passed": true,
+        "name": "Quick Dash cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Freeze activates"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Freeze cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Teleport activates"
+      },
+      {
+        "passed": true,
+        "name": "Teleport cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Fake Hit activates"
+      },
+      {
+        "passed": true,
+        "name": "Fake Hit cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Fake Hit buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Gravity Flip activates"
+      },
+      {
+        "passed": true,
+        "name": "Gravity Flip cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Wall Bounce activates"
+      },
+      {
+        "passed": true,
+        "name": "Wall Bounce cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Wall Bounce buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Split activates"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Split cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Balloon Split buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Time Slow activates"
+      },
+      {
+        "passed": true,
+        "name": "Time Slow cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Black Hole activates"
+      },
+      {
+        "passed": true,
+        "name": "Black Hole cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Portal activates"
+      },
+      {
+        "passed": true,
+        "name": "Portal cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Chaos Hit activates"
+      },
+      {
+        "passed": true,
+        "name": "Chaos Hit cooldown enforced"
+      },
+      {
+        "passed": true,
+        "name": "Chaos Hit buff consumed"
+      },
+      {
+        "passed": true,
+        "name": "Neutral return starts without teleport"
+      },
+      {
+        "name": "Neutral return completes along continuous path",
+        "passed": true,
+        "detail": 1.4986063241958618
+      },
+      {
+        "passed": true,
+        "name": "Unreachable flight resets neutrally"
+      },
+      {
+        "passed": true,
+        "name": "Floor eliminates active receiver"
+      },
+      {
+        "passed": true,
+        "name": "Final survivor wins"
+      },
+      {
+        "passed": true,
+        "name": "Server rewards winner"
+      },
+      {
+        "passed": true,
+        "name": "Roll charges correct amount"
+      },
+      {
+        "passed": true,
+        "name": "Rolled ability unlocked"
+      },
+      {
+        "passed": true,
+        "name": "Unlocked ability equips"
+      },
+      {
+        "passed": true,
+        "name": "Invalid equip rejected"
+      },
+      {
+        "passed": true,
+        "name": "Music, sound and camera feedback settings are independent"
+      },
+      {
+        "passed": true,
+        "name": "Invalid settings are clamped or rejected"
+      },
+      {
+        "passed": true,
+        "name": "Patterned balloon unlocks at its real price"
+      },
+      {
+        "passed": true,
+        "name": "Classroom meshes built"
+      },
+      {
+        "name": "Classroom has 16 clear spawns",
+        "passed": true,
+        "detail": 16
+      },
+      {
+        "passed": true,
+        "name": "Classroom floor tagged"
+      },
+      {
+        "name": "Classroom Chairs 1 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-25.719999313354492, 1.8899999856948853, -17"
+      },
+      {
+        "name": "Classroom Desks 1 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-25.719999313354492, 3.1500000953674316, -23"
+      },
+      {
+        "name": "Classroom Chairs 2 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-20.280000686645508, 1.8899999856948853, -17"
+      },
+      {
+        "name": "Classroom Desks 2 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-20.280000686645508, 3.1500000953674316, -23"
+      },
+      {
+        "name": "Classroom Chairs 3 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-25.719999313354492, 1.8899999856948853, 3"
+      },
+      {
+        "name": "Classroom Desks 3 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-25.719999313354492, 3.1500000953674316, -3"
+      },
+      {
+        "name": "Classroom Chairs 4 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-20.280000686645508, 1.8899999856948853, 3"
+      },
+      {
+        "name": "Classroom Desks 4 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-20.280000686645508, 3.1500000953674316, -3"
+      },
+      {
+        "name": "Classroom Chairs 5 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-25.719999313354492, 1.8899999856948853, 23"
+      },
+      {
+        "name": "Classroom Desks 5 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-25.719999313354492, 3.1500000953674316, 17"
+      },
+      {
+        "name": "Classroom Chairs 6 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-20.280000686645508, 1.8899999856948853, 23"
+      },
+      {
+        "name": "Classroom Desks 6 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-20.280000686645508, 3.1500000953674316, 17"
+      },
+      {
+        "name": "Classroom Chairs 7 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-2.7200000286102295, 1.8899999856948853, -17"
+      },
+      {
+        "name": "Classroom Desks 7 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-2.7200000286102295, 3.1500000953674316, -23"
+      },
+      {
+        "name": "Classroom Chairs 8 has a safe any-facing vault",
+        "passed": true,
+        "detail": "2.7200000286102295, 1.8899999856948853, -17"
+      },
+      {
+        "name": "Classroom Desks 8 has a safe any-facing vault",
+        "passed": true,
+        "detail": "2.7200000286102295, 3.1500000953674316, -23"
+      },
+      {
+        "name": "Classroom Chairs 9 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-2.7200000286102295, 1.8899999856948853, 3"
+      },
+      {
+        "name": "Classroom Desks 9 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-2.7200000286102295, 3.1500000953674316, -3"
+      },
+      {
+        "name": "Classroom Chairs 10 has a safe any-facing vault",
+        "passed": true,
+        "detail": "2.7200000286102295, 1.8899999856948853, 3"
+      },
+      {
+        "name": "Classroom Desks 10 has a safe any-facing vault",
+        "passed": true,
+        "detail": "2.7200000286102295, 3.1500000953674316, -3"
+      },
+      {
+        "name": "Classroom Chairs 11 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-2.7200000286102295, 1.8899999856948853, 23"
+      },
+      {
+        "name": "Classroom Desks 11 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-2.7200000286102295, 3.1500000953674316, 17"
+      },
+      {
+        "name": "Classroom Chairs 12 has a safe any-facing vault",
+        "passed": true,
+        "detail": "2.7200000286102295, 1.8899999856948853, 23"
+      },
+      {
+        "name": "Classroom Desks 12 has a safe any-facing vault",
+        "passed": true,
+        "detail": "2.7200000286102295, 3.1500000953674316, 17"
+      },
+      {
+        "name": "Classroom Chairs 13 has a safe any-facing vault",
+        "passed": true,
+        "detail": "20.280000686645508, 1.8899999856948853, -17"
+      },
+      {
+        "name": "Classroom Desks 13 has a safe any-facing vault",
+        "passed": true,
+        "detail": "20.280000686645508, 3.1500000953674316, -23"
+      },
+      {
+        "name": "Classroom Chairs 14 has a safe any-facing vault",
+        "passed": true,
+        "detail": "25.719999313354492, 1.8899999856948853, -17"
+      },
+      {
+        "name": "Classroom Desks 14 has a safe any-facing vault",
+        "passed": true,
+        "detail": "25.719999313354492, 3.1500000953674316, -23"
+      },
+      {
+        "name": "Classroom Chairs 15 has a safe any-facing vault",
+        "passed": true,
+        "detail": "20.280000686645508, 1.8899999856948853, 3"
+      },
+      {
+        "name": "Classroom Desks 15 has a safe any-facing vault",
+        "passed": true,
+        "detail": "20.280000686645508, 3.1500000953674316, -3"
+      },
+      {
+        "name": "Classroom Chairs 16 has a safe any-facing vault",
+        "passed": true,
+        "detail": "25.719999313354492, 1.8899999856948853, 3"
+      },
+      {
+        "name": "Classroom Desks 16 has a safe any-facing vault",
+        "passed": true,
+        "detail": "25.719999313354492, 3.1500000953674316, -3"
+      },
+      {
+        "name": "Classroom Chairs 17 has a safe any-facing vault",
+        "passed": true,
+        "detail": "20.280000686645508, 1.8899999856948853, 23"
+      },
+      {
+        "name": "Classroom Desks 17 has a safe any-facing vault",
+        "passed": true,
+        "detail": "20.280000686645508, 3.1500000953674316, 17"
+      },
+      {
+        "name": "Classroom Chairs 18 has a safe any-facing vault",
+        "passed": true,
+        "detail": "25.719999313354492, 1.8899999856948853, 23"
+      },
+      {
+        "name": "Classroom Desks 18 has a safe any-facing vault",
+        "passed": true,
+        "detail": "25.719999313354492, 3.1500000953674316, 17"
+      },
+      {
+        "name": "Classroom TeacherTables 1 has a safe any-facing vault",
+        "passed": true,
+        "detail": "0, 3.1500000953674316, -34"
+      },
+      {
+        "name": "Classroom Chairs 19 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-8, 1.8899999856948853, -34"
+      },
+      {
+        "name": "Classroom Benches 1 has a safe any-facing vault",
+        "passed": true,
+        "detail": "-12, 1.899999976158142, 31"
+      },
+      {
+        "passed": true,
+        "name": "All 18 student desks are checked"
+      },
+      {
+        "passed": true,
+        "name": "All 19 student and teacher chairs are checked"
+      },
+      {
+        "passed": true,
+        "name": "Teacher table and reading bench are checked"
+      },
+      {
+        "passed": true,
+        "name": "Living Room meshes built"
+      },
+      {
+        "name": "Living Room has 16 clear spawns",
+        "passed": true,
+        "detail": 32
+      },
+      {
+        "passed": true,
+        "name": "Living Room floor tagged"
+      },
+      {
+        "passed": true,
+        "name": "Four active arenas exclude the retired Kitchen"
+      },
+      {
+        "passed": true,
+        "name": "Loft balcony is a walkable drop surface"
+      },
+      {
+        "passed": true,
+        "name": "All 28 stair treads rise by less than 0.6 studs"
+      },
+      {
+        "passed": true,
+        "name": "Stair landing connects to the gallery"
+      },
+      {
+        "passed": true,
+        "name": "Coffee table fits the standard avatar scale"
+      },
+      {
+        "passed": true,
+        "name": "Dining table fits the standard avatar scale"
+      },
+      {
+        "name": "Loft Blender art is anchored and uses separate collisions",
+        "passed": true,
+        "detail": 165
+      },
+      {
+        "passed": true,
+        "name": "Reference coffee table can be vaulted while facing away"
+      },
+      {
+        "passed": true,
+        "name": "Reference lounge chair can be vaulted while facing away"
+      },
+      {
+        "passed": true,
+        "name": "Dining table has a clear slide route"
+      },
+      {
+        "passed": true,
+        "name": "The mezzanine corner opens into the left gallery"
+      },
+      {
+        "name": "All loft spawn positions have ground support",
+        "passed": true,
+        "detail": 32
+      },
+      {
+        "passed": true,
+        "name": "Supermarket meshes built"
+      },
+      {
+        "name": "Supermarket has 16 clear spawns",
+        "passed": true,
+        "detail": 30
+      },
+      {
+        "passed": true,
+        "name": "Supermarket floor tagged"
+      },
+      {
+        "passed": true,
+        "name": "Gym meshes built"
+      },
+      {
+        "name": "Gym has 16 clear spawns",
+        "passed": true,
+        "detail": 34
+      },
+      {
+        "passed": true,
+        "name": "Gym floor tagged"
+      },
+      {
+        "passed": true,
+        "name": "Lobby has continuous walkable ground"
+      }
+    ]
+  }
+}

@@ -1,0 +1,651 @@
+{
+  "simulatedSteps": 4,
+  "checks": [
+    {
+      "passed": true,
+      "name": "Lab uses actual character and balloon"
+    },
+    {
+      "passed": true,
+      "name": "Preview waits for the normalized R15 avatar"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Normal hit",
+      "detail": {
+        "Peak": 9,
+        "Particles": 7
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: Normal hit"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Medium hit",
+      "detail": {
+        "Peak": 11,
+        "Particles": 11
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: Medium hit"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Maximum hit",
+      "detail": {
+        "Peak": 25,
+        "Particles": 20
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: Maximum hit"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Perfect save",
+      "detail": {
+        "Peak": 15,
+        "Particles": 22
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: Perfect save"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: PowerHit",
+      "detail": {
+        "Peak": 26,
+        "Particles": 20
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: PowerHit"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: MidairHit",
+      "detail": {
+        "Peak": 12,
+        "Particles": 12
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: MidairHit"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Charge",
+      "detail": {
+        "Peak": 27,
+        "Particles": 36
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: Charge"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Balloon pop",
+      "detail": {
+        "Peak": 7,
+        "Particles": 19
+      }
+    },
+    {
+      "passed": true,
+      "name": "Popped"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Enhanced bounce",
+      "detail": {
+        "Peak": 11,
+        "Particles": 12
+      }
+    },
+    {
+      "passed": true,
+      "name": "Bounced: Enhanced bounce"
+    },
+    {
+      "passed": true,
+      "name": "Played pose: Idle"
+    },
+    {
+      "passed": true,
+      "name": "Played pose: Walk"
+    },
+    {
+      "passed": true,
+      "name": "Played pose: Run"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Sprint",
+      "detail": {
+        "Peak": 4,
+        "Particles": 3
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Jump",
+      "detail": {
+        "Peak": 6,
+        "Particles": 6
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Landing",
+      "detail": {
+        "Peak": 2,
+        "Particles": 4
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Dash",
+      "detail": {
+        "Peak": 29,
+        "Particles": 26
+      }
+    },
+    {
+      "passed": true,
+      "name": "Played pose: Slide"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Vault",
+      "detail": {
+        "Peak": 2,
+        "Particles": 3
+      }
+    },
+    {
+      "passed": true,
+      "name": "Played pose: Ability"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Stumble",
+      "detail": {
+        "Peak": 2,
+        "Particles": 4
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Victory",
+      "detail": {
+        "Peak": 5,
+        "Particles": 40
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Defeat",
+      "detail": {
+        "Peak": 3,
+        "Particles": 8
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: DoubleJump",
+      "detail": {
+        "Peak": 4,
+        "Particles": 7
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: SuperHit",
+      "detail": {
+        "Peak": 28,
+        "Particles": 28
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: SuperHit"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: LongArms",
+      "detail": {
+        "Peak": 20,
+        "Particles": 9
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Curveball",
+      "detail": {
+        "Peak": 16,
+        "Particles": 18
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: Curveball"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: QuickDash",
+      "detail": {
+        "Peak": 36,
+        "Particles": 26
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: BalloonFreeze",
+      "detail": {
+        "Peak": 7,
+        "Particles": 17
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Teleport",
+      "detail": {
+        "Peak": 19,
+        "Particles": 14
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: FakeHit",
+      "detail": {
+        "Peak": 15,
+        "Particles": 24
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: FakeHit"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: GravityFlip",
+      "detail": {
+        "Peak": 10,
+        "Particles": 18
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: WallBounce",
+      "detail": {
+        "Peak": 17,
+        "Particles": 30
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: WallBounce"
+    },
+    {
+      "passed": true,
+      "name": "Bounced: WallBounce"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: BalloonSplit",
+      "detail": {
+        "Peak": 16,
+        "Particles": 18
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: BalloonSplit"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: TimeSlow",
+      "detail": {
+        "Peak": 12,
+        "Particles": 12
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: BlackHole",
+      "detail": {
+        "Peak": 18,
+        "Particles": 6
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Portal",
+      "detail": {
+        "Peak": 24,
+        "Particles": 14
+      }
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: ChaosHit",
+      "detail": {
+        "Peak": 16,
+        "Particles": 23
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: ChaosHit"
+    },
+    {
+      "passed": true,
+      "name": "Preview runs: Overcharge",
+      "detail": {
+        "Peak": 32,
+        "Particles": 41
+      }
+    },
+    {
+      "passed": true,
+      "name": "Hand contact: Overcharge"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Air"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Lightning"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Fire"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Galaxy"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Rainbow"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Frost"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Shadow"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Golden"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Void"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Crimson"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Sakura"
+    },
+    {
+      "passed": true,
+      "name": "Trail responds to movement: Trail: Butterfly"
+    },
+    {
+      "passed": true,
+      "name": "All previews complete",
+      "detail": 50
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: PressureCrown3"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: WindRibbon"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: VortexFold1"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: PressureCrown1"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: EnergyTendril"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: VortexFold3"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: SpiralAura"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: PressureCrown"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: CurvedStreak"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: PressureWave"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: ImpactPetal"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: GaleCut"
+    },
+    {
+      "passed": true,
+      "name": "Textured custom mesh: VortexFold"
+    },
+    {
+      "passed": true,
+      "name": "Thirteen Blender mesh templates loaded",
+      "detail": 13
+    },
+    {
+      "passed": true,
+      "name": "No texture load failures",
+      "detail": []
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: IceBranches"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: ImpactFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: FrostBloomFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: BlazeBurst"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: FireFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: RiftBloom"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: ShockwaveFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: VortexFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: InkPlume"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: AuraFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: VortexCurl"
+    },
+    {
+      "passed": true,
+      "name": "Flipbook layout: SmokeFlipbook"
+    },
+    {
+      "passed": true,
+      "name": "Ground effects follow elevated preview floor",
+      "detail": 3.069999933242798
+    },
+    {
+      "passed": true,
+      "name": "Pressure wave aligns to sloped surfaces"
+    },
+    {
+      "passed": true,
+      "name": "Contact flash sits outside balloon body"
+    },
+    {
+      "passed": true,
+      "name": "Orbit attachments move along curved paths"
+    },
+    {
+      "passed": true,
+      "name": "Orbit trail releases its pooled anchor"
+    },
+    {
+      "passed": true,
+      "name": "Local trails avoid untextured native strips"
+    },
+    {
+      "passed": true,
+      "name": "Fallback motion meshes stay in a bounded pool"
+    },
+    {
+      "passed": true,
+      "name": "Intensity reduces particle opacity"
+    },
+    {
+      "passed": true,
+      "name": "Resource caps: Low",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 5,
+        "Active": 28,
+        "Peak": 28,
+        "Jobs": 33,
+        "Dropped": 119,
+        "Emitted": 679,
+        "Pooled": 0,
+        "PooledMeshes": 24,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Resource caps: Medium",
+      "detail": {
+        "Lights": 1,
+        "Meshes": 10,
+        "Active": 52,
+        "Peak": 52,
+        "Jobs": 62,
+        "Dropped": 210,
+        "Emitted": 730,
+        "Pooled": 0,
+        "PooledMeshes": 19,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Resource caps: High",
+      "detail": {
+        "Lights": 2,
+        "Meshes": 18,
+        "Active": 80,
+        "Peak": 80,
+        "Jobs": 106,
+        "Dropped": 274,
+        "Emitted": 836,
+        "Pooled": 0,
+        "PooledMeshes": 12,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "Reduced flashes suppress light"
+    },
+    {
+      "passed": true,
+      "name": "Zero intensity suppresses bursts"
+    },
+    {
+      "passed": true,
+      "name": "Temporary effects fully cleaned up",
+      "detail": {
+        "Lights": 0,
+        "Meshes": 0,
+        "Active": 0,
+        "Peak": 80,
+        "Jobs": 0,
+        "Dropped": 282,
+        "Emitted": 836,
+        "Pooled": 80,
+        "PooledMeshes": 30,
+        "Ghosts": 0
+      }
+    },
+    {
+      "passed": true,
+      "name": "No client runtime errors",
+      "detail": []
+    }
+  ],
+  "passed": true,
+  "final": {
+    "Lights": 0,
+    "Meshes": 0,
+    "Active": 0,
+    "Peak": 80,
+    "Jobs": 0,
+    "Dropped": 282,
+    "Emitted": 836,
+    "Pooled": 80,
+    "PooledMeshes": 30,
+    "Ghosts": 0
+  }
+}

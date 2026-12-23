@@ -1,0 +1,40 @@
+local Balance=require("../src/client/CoinBalance")
+local m=Balance.new()
+assert(m.Text=="—")
+m:profile({Coins=300,ProfileLoaded=false})
+assert(m.Text=="—")
+assert(not m:profile({Coins=300}))
+assert(m.Text=="300")
+assert(m:profile({Coins=1200})==900)
+m:step(.1)
+assert(m.Shown>300 and m.Shown<1200)
+local last=m.Shown
+assert(not m:profile({Coins=1200}))
+assert(m.Shown==last)
+assert(m:profile({Coins=75})==-1125)
+assert(m.Shown==last)
+m:step(.1)
+assert(m.Shown<last and m.Shown>75)
+m:step(1)
+assert(m.Text=="75")
+m:profile({Coins=100000000},true)
+assert(m.Text=="100,000,000")
+m:profile({Coins=0,UnlimitedGold=true})
+assert(m.Text=="∞")
+m:profile({Coins=1234})
+assert(m.Text=="1,234")
+m:profile({Coins=0})
+m:step(.01,true)
+assert(m.Text=="0")
+for _,hz in {15,30,60,120} do
+ local target=1234567
+ m:profile({Coins=target})
+ for _=1,hz do
+  local before=m.Shown
+  m:step(1/hz)
+  assert(m.Shown>=before and m.Shown<=target)
+ end
+ assert(m.Text=="1,234,567")
+ m:profile({Coins=0},true)
+end
+print("Coin balance checks passed")

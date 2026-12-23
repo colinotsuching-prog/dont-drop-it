@@ -1,0 +1,67 @@
+{
+  "Geometry": {
+    "path": "operations/9f85e390-1178-4a58-b986-cb83f5695ccb",
+    "f": "blender/ScoreGeometry.fbx",
+    "id": "74476713178987",
+    "state": "Approved"
+  },
+  "Shock": {
+    "path": "operations/456d69f5-e600-43a3-89d4-8d46e2bcdcdd",
+    "f": "floor/Shock.png",
+    "id": "77726729025729",
+    "state": "Approved"
+  },
+  "Scars": {
+    "path": "operations/5890c812-356e-45a0-a238-b4c6f9a007f9",
+    "f": "floor/Scars.png",
+    "id": "96369178460908",
+    "state": "Approved"
+  },
+  "Spiral": {
+    "path": "operations/af4e2268-014d-4367-97b0-1eed45458327",
+    "f": "floor/Spiral.png",
+    "id": "77097271121020",
+    "state": "Approved"
+  },
+  "Streak": {
+    "path": "operations/41a42c08-f30f-4a44-afc7-103db4438b13",
+    "f": "floor/Streak.png",
+    "id": "129807030614682",
+    "state": "Approved"
+  },
+  "Fire": {
+    "path": "operations/800a4972-e079-43c8-ab95-0426517741d3",
+    "f": "flipbooks/Fire.png",
+    "id": "135099535862252",
+    "state": "Approved"
+  },
+  "Smoke": {
+    "path": "operations/ae5742cd-347b-4623-8605-37c2263e7467",
+    "f": "flipbooks/Smoke.png",
+    "id": "121315145403834",
+    "state": "Approved"
+  },
+  "Lightning": {
+    "path": "operations/6828bb96-b973-4582-8074-f3f97a648e1a",
+    "f": "flipbooks/Lightning.png",
+    "id": "105472429455724",
+    "state": "Approved"
+  },
+  "Energy": {
+    "path": "operations/eb376ce5-02c8-44b1-867a-52c2cd673de5",
+    "f": "flipbooks/Energy.png",
+    "id": "100093883002404",
+    "state": "Approved"
+  },
+  "Meshes": {
+    "Crystal": "rbxassetid://90159996420751",
+    "Rock": "rbxassetid://129943197388251",
+    "Flare": "rbxassetid://107225146202347",
+    "Fang": "rbxassetid://108444668574776",
+    "Comet": "rbxassetid://136682321254813",
+    "Helix": "rbxassetid://85199274275556",
+    "Crown": "rbxassetid://119611851365021",
+    "Star": "rbxassetid://98331634240124",
+    "Scythe": "rbxassetid://117944344022039"
+  }
+}

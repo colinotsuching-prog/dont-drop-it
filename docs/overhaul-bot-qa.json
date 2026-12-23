@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-02",
+  "build": "DontDrop-Overhaul",
+  "ok": true,
+  "result": {
+    "passed": true,
+    "checks": [
+      {
+        "name": "Bot test has exactly one human client",
+        "passed": true
+      },
+      {
+        "name": "Human profile and standard avatar are ready",
+        "passed": true
+      },
+      {
+        "name": "Test bots are enabled in Studio",
+        "passed": true
+      },
+      {
+        "name": "One human requests test opponents",
+        "passed": true
+      },
+      {
+        "name": "Human multiplayer does not request bots",
+        "passed": true
+      },
+      {
+        "name": "Solo test creates three server opponents",
+        "passed": true
+      },
+      {
+        "name": "Training uses four-player elimination rules",
+        "passed": true
+      },
+      {
+        "name": "Bot has a unique reserved ID Rally [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Bot uses a medium R15 body Rally [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Server owns bot physics Rally [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Bot has no profile or normal jump Rally [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Bot has a unique reserved ID Bounce [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Bot uses a medium R15 body Bounce [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Server owns bot physics Bounce [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Bot has no profile or normal jump Bounce [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Bot has a unique reserved ID Volley [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Bot uses a medium R15 body Volley [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Server owns bot physics Volley [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Bot has no profile or normal jump Volley [BOT]",
+        "passed": true
+      },
+      {
+        "name": "Bots physically move through the arena",
+        "passed": true
+      },
+      {
+        "passed": true,
+        "name": "Bot charges and lands a normal server-validated hit",
+        "detail": 1
+      },
+      {
+        "name": "State exposes training mode and bot identities",
+        "passed": true
+      },
+      {
+        "name": "Training reward guard returns zero",
+        "passed": true
+      },
+      {
+        "name": "Training round reaches results",
+        "passed": true
+      },
+      {
+        "name": "Training does not change saved Hits",
+        "passed": true
+      },
+      {
+        "name": "Training does not change saved Matches",
+        "passed": true
+      },
+      {
+        "name": "Training does not change saved Wins",
+        "passed": true
+      },
+      {
+        "name": "Training does not change saved XP",
+        "passed": true
+      },
+      {
+        "name": "Training does not change saved Coins",
+        "passed": true
+      },
+      {
+        "name": "Training returns to lobby without automatically requeuing",
+        "passed": true
+      },
+      {
+        "name": "Finished training removes NPC models",
+        "passed": true
+      }
+    ]
+  }
+}

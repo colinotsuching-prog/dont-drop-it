@@ -1,0 +1,95 @@
+{
+  "triangles": 1588,
+  "moduleBytes": 42924,
+  "fbxSHA256": "14632cf305c76c97124517479e13334fe6e5f921601395e02f03fa48837b2c6e",
+  "shapes": {
+    "Comet": {
+      "vertices": 156,
+      "triangles": 288,
+      "size": [
+        2,
+        1.65,
+        0.55
+      ]
+    },
+    "Crown": {
+      "vertices": 160,
+      "triangles": 288,
+      "size": [
+        2,
+        0.42,
+        2
+      ]
+    },
+    "Crystal": {
+      "vertices": 20,
+      "triangles": 36,
+      "size": [
+        0.55,
+        2,
+        0.53
+      ]
+    },
+    "Fang": {
+      "vertices": 46,
+      "triangles": 88,
+      "size": [
+        0.7,
+        2,
+        0.28
+      ]
+    },
+    "Flare": {
+      "vertices": 102,
+      "triangles": 192,
+      "size": [
+        1.2,
+        2,
+        0.5
+      ]
+    },
+    "Helix": {
+      "vertices": 172,
+      "triangles": 336,
+      "size": [
+        2,
+        2,
+        2
+      ]
+    },
+    "Rock": {
+      "vertices": 14,
+      "triangles": 24,
+      "size": [
+        1.7,
+        1.4,
+        2
+      ]
+    },
+    "Scythe": {
+      "vertices": 134,
+      "triangles": 256,
+      "size": [
+        2,
+        0.15,
+        0.84
+      ]
+    },
+    "Star": {
+      "vertices": 42,
+      "triangles": 80,
+      "size": [
+        2,
+        1.9,
+        0.52
+      ]
+    }
+  },
+  "study": {
+    "frames": 61,
+    "fps": 30,
+    "peak": 24,
+    "clearBorders": true,
+    "clearTail": true
+  }
+}

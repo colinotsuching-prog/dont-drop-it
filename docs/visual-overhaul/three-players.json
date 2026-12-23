@@ -1,0 +1,112 @@
+{
+  "clients": [
+    {
+      "Stats": {
+        "Lights": 0,
+        "Meshes": 2,
+        "Ghosts": 0,
+        "Peak": 25,
+        "Jobs": 9,
+        "Active": 5,
+        "Dropped": 0,
+        "Pooled": 20,
+        "Emitted": 42,
+        "PooledMeshes": 14
+      },
+      "Counts": {
+        "SuperHit": 1,
+        "LongArms": 1,
+        "QuickDash": 1
+      },
+      "Dropped": 0,
+      "Seen": {
+        "SuperHit": -3,
+        "LongArms": -2,
+        "QuickDash": -1
+      },
+      "Player": "Player3",
+      "Peak": {
+        "Lights": 1,
+        "Meshes": 16,
+        "Ghosts": 3,
+        "Active": 24,
+        "Jobs": 45
+      },
+      "Emitted": 42
+    },
+    {
+      "Stats": {
+        "Lights": 0,
+        "Meshes": 2,
+        "Ghosts": 0,
+        "Peak": 19,
+        "Jobs": 9,
+        "Active": 5,
+        "Dropped": 0,
+        "Pooled": 14,
+        "Emitted": 33,
+        "PooledMeshes": 12
+      },
+      "Counts": {
+        "SuperHit": 1,
+        "LongArms": 1,
+        "QuickDash": 1
+      },
+      "Dropped": 0,
+      "Seen": {
+        "SuperHit": -3,
+        "LongArms": -2,
+        "QuickDash": -1
+      },
+      "Player": "Player2",
+      "Peak": {
+        "Lights": 1,
+        "Meshes": 13,
+        "Ghosts": 3,
+        "Active": 19,
+        "Jobs": 37
+      },
+      "Emitted": 33
+    },
+    {
+      "Stats": {
+        "Lights": 0,
+        "Meshes": 2,
+        "Ghosts": 0,
+        "Peak": 24,
+        "Jobs": 9,
+        "Active": 5,
+        "Dropped": 0,
+        "Pooled": 19,
+        "Emitted": 41,
+        "PooledMeshes": 12
+      },
+      "Counts": {
+        "SuperHit": 1,
+        "LongArms": 1,
+        "QuickDash": 1
+      },
+      "Dropped": 0,
+      "Seen": {
+        "SuperHit": -3,
+        "LongArms": -2,
+        "QuickDash": -1
+      },
+      "Player": "Player1",
+      "Peak": {
+        "Lights": 1,
+        "Meshes": 14,
+        "Ghosts": 3,
+        "Active": 24,
+        "Jobs": 44
+      },
+      "Emitted": 41
+    }
+  ],
+  "stages": [
+    "Three connected players started a shared match",
+    "Simultaneous Super Hit, Long Arms and Quick Dash activated with cooldowns",
+    "Each client saw all three actors once and stayed within its VFX limits"
+  ],
+  "passed": true
+}

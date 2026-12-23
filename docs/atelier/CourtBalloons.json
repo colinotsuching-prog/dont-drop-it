@@ -1,0 +1,11 @@
+{
+  "Checks": 307,
+  "Elapsed": 0.3328373748809099,
+  "Passed": true,
+  "Signatures": 11,
+  "Count": 21,
+  "Triangles": 67820,
+  "Native": false,
+  "Failures": [],
+  "Parts": 53
+}

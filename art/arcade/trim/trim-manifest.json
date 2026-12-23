@@ -1,0 +1,53 @@
+{
+  "Classroom": {
+    "triangles": 6452,
+    "objects": 111,
+    "colors": [
+      "12B9B0",
+      "238BF5",
+      "253563",
+      "8961EF",
+      "FF4266",
+      "FF79B3",
+      "FF8A32",
+      "FFD238",
+      "FFFEF6"
+    ]
+  },
+  "LivingRoom": {
+    "triangles": 5248,
+    "objects": 47,
+    "colors": [
+      "12B9B0",
+      "453A78",
+      "FF6376",
+      "FFB62B",
+      "FFD238",
+      "FFF1D1",
+      "FFFEF6"
+    ]
+  },
+  "Supermarket": {
+    "triangles": 4756,
+    "objects": 76,
+    "colors": [
+      "4CE880",
+      "FB3451",
+      "FFD238",
+      "FFFEF6"
+    ]
+  },
+  "Gym": {
+    "triangles": 2408,
+    "objects": 30,
+    "colors": [
+      "253563",
+      "304AC7",
+      "FF592B",
+      "FF79B3",
+      "FFAE2C",
+      "FFFEF0",
+      "FFFEF6"
+    ]
+  }
+}

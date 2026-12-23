@@ -1,0 +1,130 @@
+{
+  "AbilityPress": {
+    "fbxSHA256": "e4451c3d3e5ff9599d28361d0ec3851400c64cf2c6c100b3cf3d376af35cbafd",
+    "maxTriangles": 6200,
+    "parts": 12,
+    "removedDegenerates": 0,
+    "sourceSHA256": "a6da57e681c6df1e7c4435c905f31cd858f2b7e5127ac30fe54cd4f804ce1a6b",
+    "triangles": 24432
+  },
+  "BalloonPlaza": {
+    "fbxSHA256": "658d9bee8506e7edf4536f7917e79ebb5f27012541e24476b3ff0a5dcafbde3a",
+    "maxTriangles": 6200,
+    "parts": 23,
+    "removedDegenerates": 0,
+    "sourceSHA256": "463be4fadb14575e5437f9d4c7bc7b568f0fb0dda35eb2ba0ccbb7a986b79f8d",
+    "triangles": 54732
+  },
+  "Classroom": {
+    "fbxSHA256": "af4afb73f9d4712ac632e7ec0fa0ab7046c2ca9e710e822102a9202eb06e7bed",
+    "maxTriangles": 2100,
+    "parts": 10,
+    "removedDegenerates": 0,
+    "sourceSHA256": "fd32bae16cd77e0bf5a5ceb118c22dc541e27323f86b3596d078d3e1b7d7c498",
+    "triangles": 6452
+  },
+  "ClassroomBase": {
+    "fbxSHA256": "52b8c4fb8722254aa4202c376a505ac30fd1f7ef952530d0fb084d6488749033",
+    "maxTriangles": 9024,
+    "parts": 173,
+    "removedDegenerates": 304,
+    "sourceSHA256": "aeb231699c22ecac1e27a2f6c71e081e6754eb9de50e2f15bfb2260afd13ba78",
+    "triangles": 260192
+  },
+  "ClassroomCentral": {
+    "fbxSHA256": "a796b8f1cda799009a48fb92294e99952ce1cd88ee3acce52d847f32460f8fac",
+    "maxTriangles": 9024,
+    "parts": 58,
+    "removedDegenerates": 80,
+    "sourceSHA256": "aeb231699c22ecac1e27a2f6c71e081e6754eb9de50e2f15bfb2260afd13ba78",
+    "triangles": 105192
+  },
+  "ClassroomEast": {
+    "fbxSHA256": "42b649f52ec393d9ccd13e82f649832bdd4d5d321985f969af5e5499e233e969",
+    "maxTriangles": 8100,
+    "parts": 57,
+    "removedDegenerates": 80,
+    "sourceSHA256": "aeb231699c22ecac1e27a2f6c71e081e6754eb9de50e2f15bfb2260afd13ba78",
+    "triangles": 84172
+  },
+  "ClassroomWalls": {
+    "fbxSHA256": "0213d368b2d4c9298fb13d9fd1748fbeb74cf4b868a5c78f9b9b1bfce6964f84",
+    "maxTriangles": 9504,
+    "parts": 11,
+    "removedDegenerates": 0,
+    "sourceSHA256": "55c00aac3d1c07082ed473f6fe1b3da6ac816441952e449d35fa650e410224ab",
+    "triangles": 14888
+  },
+  "ClassroomWest": {
+    "fbxSHA256": "3c948ec411a2a77b520f1da407d69ae4268fd4719acd0abd10b6453c8838c77e",
+    "maxTriangles": 6528,
+    "parts": 58,
+    "removedDegenerates": 144,
+    "sourceSHA256": "aeb231699c22ecac1e27a2f6c71e081e6754eb9de50e2f15bfb2260afd13ba78",
+    "triangles": 70828
+  },
+  "Club": {
+    "fbxSHA256": "787d0efdb9f79fd39bedbd5742588e4699dc1d8f8e2b321ecb07c425390673af",
+    "maxTriangles": 6200,
+    "parts": 59,
+    "removedDegenerates": 0,
+    "sourceSHA256": "a8550ebdd0c08f1f745408cfef4760521078120c608b282582c58549d18b1e31",
+    "triangles": 154798
+  },
+  "FinalGym": {
+    "fbxSHA256": "9391852e0177de593dbeab9aa6d4d731f42efd4478243b000c8f0021c50a6af0",
+    "maxTriangles": 4320,
+    "parts": 30,
+    "removedDegenerates": 0,
+    "sourceSHA256": "b13c167b4887e3723179f6156b855c6d28eafbac3ff6956037ed33897ee2eab8",
+    "triangles": 39432
+  },
+  "FinalLivingRoom": {
+    "fbxSHA256": "fb1e7a8d3fc0fbd2d8658e59c7235db26d771035fa97246735326e1fc803624d",
+    "maxTriangles": 6160,
+    "parts": 35,
+    "removedDegenerates": 0,
+    "sourceSHA256": "e027435b7fe57dd3c3c5eafc82220ed997d857af68bc135c90c4062a9b6862cd",
+    "triangles": 45384
+  },
+  "FinalSupermarket": {
+    "fbxSHA256": "dd1d2458e5b38475bde8296bddbd5b901d50ffe3e3e4adccdd53cb251232b173",
+    "maxTriangles": 6200,
+    "parts": 43,
+    "removedDegenerates": 0,
+    "sourceSHA256": "041ff53cfbc2878a507bcbe57fd1b0d2bb224c17a170561165294f4df5aeddec",
+    "triangles": 100032
+  },
+  "Garden": {
+    "fbxSHA256": "a81c105b518ed023faa85af7543c1b0b759cdee9278731b3f95af0d8879b624d",
+    "maxTriangles": 6200,
+    "parts": 36,
+    "removedDegenerates": 0,
+    "sourceSHA256": "9148a0bc23f32a15c626a44cf97b4651273b6483a4f1533a60f9d4989b252341",
+    "triangles": 59352
+  },
+  "Gym": {
+    "fbxSHA256": "501d27a9abef97acd753a9a55ce76a5427517547f5b03c70489e7859708f89fa",
+    "maxTriangles": 824,
+    "parts": 7,
+    "removedDegenerates": 0,
+    "sourceSHA256": "b14f7c06a51a8c00354ebc5fcb4c189b6d26a048a5f43764bd845b5c3898c1be",
+    "triangles": 2408
+  },
+  "LivingRoom": {
+    "fbxSHA256": "5edcf881a7dbe3d90b69b0c1df4da87af3c508646778fb015a5298a0e9af226b",
+    "maxTriangles": 1236,
+    "parts": 8,
+    "removedDegenerates": 0,
+    "sourceSHA256": "e2d2d84c5cc75c483981a97b00c120eaa5d82df9e1346a33d7413425b2a679e9",
+    "triangles": 5248
+  },
+  "Supermarket": {
+    "fbxSHA256": "6a928580b8038e9dca6190fdb234c215c3ef700b034cd57d0b196d72e03a0cc4",
+    "maxTriangles": 1508,
+    "parts": 4,
+    "removedDegenerates": 0,
+    "sourceSHA256": "ebed9c07d076d9d9c9252b180ca279a8b0831cc1ac16aa7e7cee4cb7e1cdf59f",
+    "triangles": 4756
+  }
+}

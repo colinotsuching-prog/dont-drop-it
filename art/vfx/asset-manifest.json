@@ -1,0 +1,409 @@
+{
+  "version": 1,
+  "authoring": "Original Blender Python geometry and texture baking; one generated smoke source",
+  "mesh_units": "1 Blender unit = 1 Roblox stud",
+  "mesh_forward": "local -Z after FBX import",
+  "textures": [
+    {
+      "name": "Spark",
+      "file": "vfx/textures/Spark.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 3678
+    },
+    {
+      "name": "Star",
+      "file": "vfx/textures/Star.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 5310
+    },
+    {
+      "name": "Flash",
+      "file": "vfx/textures/Flash.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 5934
+    },
+    {
+      "name": "Streak",
+      "file": "vfx/textures/Streak.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 30498
+    },
+    {
+      "name": "Wind",
+      "file": "vfx/textures/Wind.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 16518
+    },
+    {
+      "name": "Lightning",
+      "file": "vfx/textures/Lightning.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 17298
+    },
+    {
+      "name": "Frost",
+      "file": "vfx/textures/Frost.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 6090
+    },
+    {
+      "name": "Confetti",
+      "file": "vfx/textures/Confetti.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 726
+    },
+    {
+      "name": "Ring",
+      "file": "vfx/textures/Ring.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 11502
+    },
+    {
+      "name": "SmokeFlipbook",
+      "file": "vfx/textures/SmokeFlipbook.png",
+      "size": [
+        512,
+        512
+      ],
+      "alpha": true,
+      "flipbook_grid": 4,
+      "frames": 16,
+      "local_payload_bytes": 231192
+    },
+    {
+      "name": "ShockwaveFlipbook",
+      "file": "vfx/textures/ShockwaveFlipbook.png",
+      "size": [
+        512,
+        512
+      ],
+      "alpha": true,
+      "flipbook_grid": 4,
+      "frames": 16,
+      "local_payload_bytes": 116292
+    },
+    {
+      "name": "AuraFlipbook",
+      "file": "vfx/textures/AuraFlipbook.png",
+      "size": [
+        512,
+        512
+      ],
+      "alpha": true,
+      "flipbook_grid": 4,
+      "frames": 16,
+      "local_payload_bytes": 156648
+    },
+    {
+      "name": "FireFlipbook",
+      "file": "vfx/textures/FireFlipbook.png",
+      "size": [
+        512,
+        512
+      ],
+      "alpha": true,
+      "flipbook_grid": 4,
+      "frames": 16,
+      "local_payload_bytes": 156210
+    },
+    {
+      "name": "VortexFlipbook",
+      "file": "vfx/textures/VortexFlipbook.png",
+      "size": [
+        1024,
+        1024
+      ],
+      "alpha": true,
+      "flipbook_grid": 8,
+      "frames": 64,
+      "local_payload_bytes": 1208262
+    },
+    {
+      "name": "FrostBloomFlipbook",
+      "file": "vfx/textures/FrostBloomFlipbook.png",
+      "size": [
+        512,
+        512
+      ],
+      "alpha": true,
+      "flipbook_grid": 4,
+      "frames": 16,
+      "local_payload_bytes": 308850
+    },
+    {
+      "name": "ImpactFlipbook",
+      "file": "vfx/textures/ImpactFlipbook.png",
+      "size": [
+        512,
+        512
+      ],
+      "alpha": true,
+      "flipbook_grid": 4,
+      "frames": 16,
+      "local_payload_bytes": 149034
+    },
+    {
+      "name": "Wisp",
+      "file": "vfx/textures/Wisp.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "flipbook_grid": 1,
+      "frames": 1,
+      "local_payload_bytes": 19200
+    }
+  ],
+  "meshes": [
+    {
+      "name": "WindRibbon",
+      "fbx": "meshes/WindRibbon.fbx",
+      "glb": "meshes/WindRibbon.glb",
+      "triangles": 580,
+      "vertices": 292,
+      "uv": true,
+      "watertight": true,
+      "thickness": 0.012,
+      "max_studs": 5.328069686889648,
+      "collision": "disabled; cosmetic only"
+    },
+    {
+      "name": "EnergyTendril",
+      "fbx": "meshes/EnergyTendril.fbx",
+      "glb": "meshes/EnergyTendril.glb",
+      "triangles": 580,
+      "vertices": 292,
+      "uv": true,
+      "watertight": true,
+      "thickness": 0.012,
+      "max_studs": 6.0042572021484375,
+      "collision": "disabled; cosmetic only"
+    },
+    {
+      "name": "CurvedStreak",
+      "fbx": "meshes/CurvedStreak.fbx",
+      "glb": "meshes/CurvedStreak.glb",
+      "triangles": 580,
+      "vertices": 292,
+      "uv": true,
+      "watertight": true,
+      "thickness": 0.012,
+      "max_studs": 5.0041584968566895,
+      "collision": "disabled; cosmetic only"
+    },
+    {
+      "name": "PressureWave",
+      "fbx": "meshes/PressureWave.fbx",
+      "glb": "meshes/PressureWave.glb",
+      "triangles": 580,
+      "vertices": 292,
+      "uv": true,
+      "watertight": true,
+      "thickness": 0.012,
+      "max_studs": 4.800848960876465,
+      "collision": "disabled; cosmetic only"
+    },
+    {
+      "name": "ImpactPetal",
+      "fbx": "meshes/ImpactPetal.fbx",
+      "glb": "meshes/ImpactPetal.glb",
+      "triangles": 580,
+      "vertices": 292,
+      "uv": true,
+      "watertight": true,
+      "thickness": 0.012,
+      "max_studs": 4.004742622375488,
+      "collision": "disabled; cosmetic only"
+    },
+    {
+      "name": "SpiralAura",
+      "fbx": "meshes/SpiralAura.fbx",
+      "glb": "meshes/SpiralAura.glb",
+      "triangles": 868,
+      "vertices": 436,
+      "uv": true,
+      "watertight": true,
+      "thickness": 0.012,
+      "max_studs": 4.346597671508789,
+      "collision": "disabled; cosmetic only"
+    }
+  ],
+  "icons": [
+    {
+      "name": "Shop",
+      "file": "ui/icons/Shop.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    },
+    {
+      "name": "Balloon",
+      "file": "ui/icons/Balloon.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    },
+    {
+      "name": "Inventory",
+      "file": "ui/icons/Inventory.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    },
+    {
+      "name": "Coin",
+      "file": "ui/icons/Coin.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    },
+    {
+      "name": "Settings",
+      "file": "ui/icons/Settings.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    },
+    {
+      "name": "Trophy",
+      "file": "ui/icons/Trophy.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    },
+    {
+      "name": "Play",
+      "file": "ui/icons/Play.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    },
+    {
+      "name": "Ability",
+      "file": "ui/icons/Ability.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    },
+    {
+      "name": "Equip",
+      "file": "ui/icons/Equip.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    },
+    {
+      "name": "Locked",
+      "file": "ui/icons/Locked.png",
+      "size": [
+        128,
+        128
+      ],
+      "alpha": true,
+      "source": "Original rounded Blender icon geometry"
+    }
+  ],
+  "published_ids": {},
+  "manual_import": "FBX and PNG cloud import needs asset:read, asset:write and approved art directory; no IDs invented.",
+  "source": "blender/Arcade-VFX-Library.blend",
+  "generator": "tools/build_vfx_library.py",
+  "import_guide": "IMPORT.md",
+  "runtime": {
+    "geometry": "src/shared/VFXMeshData.lua",
+    "textures": "src/shared/VisualTextureData",
+    "asset_ids": "src/shared/VisualAssets.lua",
+    "publication": "Local Studio verified. No custom cloud uploads; manual import required until asset scopes are enabled.",
+    "local_beam_trail_fallback": "Pooled CurvedStreak MeshParts with original alpha textures; native Beams/Trails are enabled after verified image URI configuration."
+  },
+  "validation": {
+    "report": "validation.json",
+    "checks": 98,
+    "passed": true
+  },
+  "provenance": {
+    "geometry_flipbooks_icons": "Original Blender Python authoring",
+    "smoke_source": "textures/Wisp-Original.png; original imagegen output; details in IMPORT.md"
+  }
+}

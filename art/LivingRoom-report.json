@@ -1,0 +1,2521 @@
+{
+  "name": "Living Room",
+  "mesh_count": 165,
+  "meshes": [
+    {
+      "name": "LivingRoom_oak_000",
+      "triangles": 188,
+      "material": "oak"
+    },
+    {
+      "name": "LivingRoom_oakdark_001",
+      "triangles": 376,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakmid_002",
+      "triangles": 940,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oakpale_003",
+      "triangles": 752,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oakmid_004",
+      "triangles": 188,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oaklight_005",
+      "triangles": 1316,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakmid_006",
+      "triangles": 188,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oaklight_007",
+      "triangles": 940,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oaklight_008",
+      "triangles": 376,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakpale_009",
+      "triangles": 564,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oaklight_010",
+      "triangles": 376,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakpale_011",
+      "triangles": 188,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oakdark_012",
+      "triangles": 188,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakmid_013",
+      "triangles": 6392,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oakpale_014",
+      "triangles": 1128,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oakmid_015",
+      "triangles": 1504,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oakdark_016",
+      "triangles": 1504,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakdark_017",
+      "triangles": 752,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oaklight_018",
+      "triangles": 2068,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakpale_019",
+      "triangles": 376,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oaklight_020",
+      "triangles": 1692,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakdark_021",
+      "triangles": 1128,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakmid_022",
+      "triangles": 376,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oakpale_023",
+      "triangles": 1128,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oakpale_024",
+      "triangles": 752,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oaklight_025",
+      "triangles": 1128,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakdark_026",
+      "triangles": 188,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oaklight_027",
+      "triangles": 752,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakmid_028",
+      "triangles": 564,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oaklight_029",
+      "triangles": 1504,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakmid_030",
+      "triangles": 940,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oaklight_031",
+      "triangles": 1504,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakmid_032",
+      "triangles": 1504,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oaklight_033",
+      "triangles": 1504,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakpale_034",
+      "triangles": 1880,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oakdark_035",
+      "triangles": 1880,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakpale_036",
+      "triangles": 1128,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oakpale_037",
+      "triangles": 752,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oakmid_038",
+      "triangles": 940,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oaklight_039",
+      "triangles": 940,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakdark_040",
+      "triangles": 376,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakdark_041",
+      "triangles": 564,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakmid_042",
+      "triangles": 188,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oakdark_043",
+      "triangles": 188,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakpale_044",
+      "triangles": 188,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oaklight_045",
+      "triangles": 752,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakmid_046",
+      "triangles": 376,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oakdark_047",
+      "triangles": 564,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakpale_048",
+      "triangles": 564,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oakmid_049",
+      "triangles": 188,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oaklight_050",
+      "triangles": 752,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_oakmid_051",
+      "triangles": 376,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oakpale_052",
+      "triangles": 752,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oakdark_053",
+      "triangles": 188,
+      "material": "oakdark"
+    },
+    {
+      "name": "LivingRoom_oakmid_054",
+      "triangles": 188,
+      "material": "oakmid"
+    },
+    {
+      "name": "LivingRoom_oakpale_055",
+      "triangles": 188,
+      "material": "oakpale"
+    },
+    {
+      "name": "LivingRoom_oaklight_056",
+      "triangles": 376,
+      "material": "oaklight"
+    },
+    {
+      "name": "LivingRoom_plaster_057",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "LivingRoom_plaster_058",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "LivingRoom_plaster_059",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "LivingRoom_plaster_060",
+      "triangles": 752,
+      "material": "plaster"
+    },
+    {
+      "name": "LivingRoom_plaster_061",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "LivingRoom_glass_062",
+      "triangles": 24,
+      "material": "glass"
+    },
+    {
+      "name": "LivingRoom_charcoal_063",
+      "triangles": 2068,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_charcoal_064",
+      "triangles": 3008,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_glass_065",
+      "triangles": 12,
+      "material": "glass"
+    },
+    {
+      "name": "LivingRoom_glass_066",
+      "triangles": 24,
+      "material": "glass"
+    },
+    {
+      "name": "LivingRoom_charcoal_067",
+      "triangles": 5388,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_plaster_068",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "LivingRoom_charcoal_069",
+      "triangles": 376,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_charcoal_070",
+      "triangles": 828,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_trim_071",
+      "triangles": 376,
+      "material": "trim"
+    },
+    {
+      "name": "LivingRoom_trim_072",
+      "triangles": 376,
+      "material": "trim"
+    },
+    {
+      "name": "LivingRoom_trim_073",
+      "triangles": 2820,
+      "material": "trim"
+    },
+    {
+      "name": "LivingRoom_trim_074",
+      "triangles": 188,
+      "material": "trim"
+    },
+    {
+      "name": "LivingRoom_ceiling_075",
+      "triangles": 188,
+      "material": "ceiling"
+    },
+    {
+      "name": "LivingRoom_walnut_076",
+      "triangles": 3196,
+      "material": "walnut"
+    },
+    {
+      "name": "LivingRoom_walnut_077",
+      "triangles": 2256,
+      "material": "walnut"
+    },
+    {
+      "name": "LivingRoom_trim_078",
+      "triangles": 188,
+      "material": "trim"
+    },
+    {
+      "name": "LivingRoom_charcoal_079",
+      "triangles": 4400,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_plaster_080",
+      "triangles": 188,
+      "material": "plaster"
+    },
+    {
+      "name": "LivingRoom_trim_081",
+      "triangles": 188,
+      "material": "trim"
+    },
+    {
+      "name": "LivingRoom_linenlight_082",
+      "triangles": 376,
+      "material": "linenlight"
+    },
+    {
+      "name": "LivingRoom_brass_083",
+      "triangles": 592,
+      "material": "brass"
+    },
+    {
+      "name": "LivingRoom_walnut_084",
+      "triangles": 188,
+      "material": "walnut"
+    },
+    {
+      "name": "LivingRoom_charcoal_085",
+      "triangles": 848,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_rug_086",
+      "triangles": 188,
+      "material": "rug"
+    },
+    {
+      "name": "LivingRoom_rugline_087",
+      "triangles": 36,
+      "material": "rugline"
+    },
+    {
+      "name": "LivingRoom_rugline_088",
+      "triangles": 48,
+      "material": "rugline"
+    },
+    {
+      "name": "LivingRoom_rugline_089",
+      "triangles": 12,
+      "material": "rugline"
+    },
+    {
+      "name": "LivingRoom_leather_090",
+      "triangles": 1712,
+      "material": "leather"
+    },
+    {
+      "name": "LivingRoom_leatherlight_091",
+      "triangles": 428,
+      "material": "leatherlight"
+    },
+    {
+      "name": "LivingRoom_leather_092",
+      "triangles": 856,
+      "material": "leather"
+    },
+    {
+      "name": "LivingRoom_leatherdark_093",
+      "triangles": 36,
+      "material": "leatherdark"
+    },
+    {
+      "name": "LivingRoom_leatherlight_094",
+      "triangles": 1284,
+      "material": "leatherlight"
+    },
+    {
+      "name": "LivingRoom_leatherdark_095",
+      "triangles": 72,
+      "material": "leatherdark"
+    },
+    {
+      "name": "LivingRoom_linenlight_096",
+      "triangles": 1284,
+      "material": "linenlight"
+    },
+    {
+      "name": "LivingRoom_walnut_097",
+      "triangles": 944,
+      "material": "walnut"
+    },
+    {
+      "name": "LivingRoom_fabric_098",
+      "triangles": 2996,
+      "material": "fabric"
+    },
+    {
+      "name": "LivingRoom_fabriclight_099",
+      "triangles": 1712,
+      "material": "fabriclight"
+    },
+    {
+      "name": "LivingRoom_fabricdark_100",
+      "triangles": 536,
+      "material": "fabricdark"
+    },
+    {
+      "name": "LivingRoom_linenlight_101",
+      "triangles": 428,
+      "material": "linenlight"
+    },
+    {
+      "name": "LivingRoom_linen_102",
+      "triangles": 616,
+      "material": "linen"
+    },
+    {
+      "name": "LivingRoom_stone_103",
+      "triangles": 380,
+      "material": "stone"
+    },
+    {
+      "name": "LivingRoom_linen_104",
+      "triangles": 856,
+      "material": "linen"
+    },
+    {
+      "name": "LivingRoom_fabric_105",
+      "triangles": 1792,
+      "material": "fabric"
+    },
+    {
+      "name": "LivingRoom_walnut_106",
+      "triangles": 1132,
+      "material": "walnut"
+    },
+    {
+      "name": "LivingRoom_cabinet_107",
+      "triangles": 940,
+      "material": "cabinet"
+    },
+    {
+      "name": "LivingRoom_trim_108",
+      "triangles": 376,
+      "material": "trim"
+    },
+    {
+      "name": "LivingRoom_steel_109",
+      "triangles": 920,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_cabinet_110",
+      "triangles": 3948,
+      "material": "cabinet"
+    },
+    {
+      "name": "LivingRoom_steel_111",
+      "triangles": 760,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_glass_112",
+      "triangles": 188,
+      "material": "glass"
+    },
+    {
+      "name": "LivingRoom_cabinet_113",
+      "triangles": 564,
+      "material": "cabinet"
+    },
+    {
+      "name": "LivingRoom_trim_114",
+      "triangles": 376,
+      "material": "trim"
+    },
+    {
+      "name": "LivingRoom_steel_115",
+      "triangles": 320,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_glass_116",
+      "triangles": 188,
+      "material": "glass"
+    },
+    {
+      "name": "LivingRoom_stone_117",
+      "triangles": 376,
+      "material": "stone"
+    },
+    {
+      "name": "LivingRoom_rugline_118",
+      "triangles": 156,
+      "material": "rugline"
+    },
+    {
+      "name": "LivingRoom_rugline_119",
+      "triangles": 36,
+      "material": "rugline"
+    },
+    {
+      "name": "LivingRoom_rugline_120",
+      "triangles": 24,
+      "material": "rugline"
+    },
+    {
+      "name": "LivingRoom_blackglass_121",
+      "triangles": 376,
+      "material": "blackglass"
+    },
+    {
+      "name": "LivingRoom_charcoal_122",
+      "triangles": 568,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_charcoal_123",
+      "triangles": 3528,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_stone_124",
+      "triangles": 1036,
+      "material": "stone"
+    },
+    {
+      "name": "LivingRoom_steel_125",
+      "triangles": 1236,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_fabricdark_126",
+      "triangles": 5136,
+      "material": "fabricdark"
+    },
+    {
+      "name": "LivingRoom_walnut_127",
+      "triangles": 1880,
+      "material": "walnut"
+    },
+    {
+      "name": "LivingRoom_fabricdark_128",
+      "triangles": 1712,
+      "material": "fabricdark"
+    },
+    {
+      "name": "LivingRoom_linen_129",
+      "triangles": 376,
+      "material": "linen"
+    },
+    {
+      "name": "LivingRoom_brass_130",
+      "triangles": 376,
+      "material": "brass"
+    },
+    {
+      "name": "LivingRoom_stone_131",
+      "triangles": 376,
+      "material": "stone"
+    },
+    {
+      "name": "LivingRoom_charcoal_132",
+      "triangles": 376,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_linen_133",
+      "triangles": 376,
+      "material": "linen"
+    },
+    {
+      "name": "LivingRoom_leaf_134",
+      "triangles": 280,
+      "material": "leaf"
+    },
+    {
+      "name": "LivingRoom_leaflight_135",
+      "triangles": 3136,
+      "material": "leaflight"
+    },
+    {
+      "name": "LivingRoom_stone_136",
+      "triangles": 236,
+      "material": "stone"
+    },
+    {
+      "name": "LivingRoom_leaf_137",
+      "triangles": 80,
+      "material": "leaf"
+    },
+    {
+      "name": "LivingRoom_leaflight_138",
+      "triangles": 896,
+      "material": "leaflight"
+    },
+    {
+      "name": "LivingRoom_leaf_139",
+      "triangles": 60,
+      "material": "leaf"
+    },
+    {
+      "name": "LivingRoom_leaflight_140",
+      "triangles": 672,
+      "material": "leaflight"
+    },
+    {
+      "name": "LivingRoom_charcoal_141",
+      "triangles": 472,
+      "material": "charcoal"
+    },
+    {
+      "name": "LivingRoom_lightwarm_142",
+      "triangles": 188,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_brass_143",
+      "triangles": 448,
+      "material": "brass"
+    },
+    {
+      "name": "LivingRoom_brass_144",
+      "triangles": 72,
+      "material": "brass"
+    },
+    {
+      "name": "LivingRoom_lightwarm_145",
+      "triangles": 472,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_steel_146",
+      "triangles": 852,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_lightwarm_147",
+      "triangles": 852,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_lightwarm_148",
+      "triangles": 284,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_lightwarm_149",
+      "triangles": 568,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_lightwarm_150",
+      "triangles": 284,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_steel_151",
+      "triangles": 568,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_lightwarm_152",
+      "triangles": 568,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_steel_153",
+      "triangles": 568,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_lightwarm_154",
+      "triangles": 568,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_steel_155",
+      "triangles": 568,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_lightwarm_156",
+      "triangles": 568,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_steel_157",
+      "triangles": 284,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_lightwarm_158",
+      "triangles": 284,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_steel_159",
+      "triangles": 284,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_lightwarm_160",
+      "triangles": 284,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_steel_161",
+      "triangles": 284,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_lightwarm_162",
+      "triangles": 284,
+      "material": "lightwarm"
+    },
+    {
+      "name": "LivingRoom_steel_163",
+      "triangles": 284,
+      "material": "steel"
+    },
+    {
+      "name": "LivingRoom_lightwarm_164",
+      "triangles": 284,
+      "material": "lightwarm"
+    }
+  ],
+  "colliders": [
+    {
+      "name": "Floor",
+      "p": [
+        0,
+        -0.3,
+        0
+      ],
+      "s": [
+        80,
+        0.6,
+        80
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Right plaster wall",
+      "p": [
+        40,
+        15,
+        0
+      ],
+      "s": [
+        1,
+        30,
+        80
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Front plaster wall",
+      "p": [
+        0,
+        15,
+        40
+      ],
+      "s": [
+        80,
+        30,
+        1
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back kitchen wall",
+      "p": [
+        7,
+        15,
+        -40
+      ],
+      "s": [
+        66,
+        30,
+        1
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Left upper wall",
+      "p": [
+        -40,
+        27,
+        0
+      ],
+      "s": [
+        1,
+        6,
+        80
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Left sill wall",
+      "p": [
+        -40,
+        1.5,
+        0
+      ],
+      "s": [
+        1,
+        3,
+        80
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Left window boundary",
+      "p": [
+        -40,
+        15,
+        0
+      ],
+      "s": [
+        0.3,
+        30,
+        80
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Rear window boundary",
+      "p": [
+        -33,
+        15,
+        -40
+      ],
+      "s": [
+        14,
+        30,
+        0.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Ceiling",
+      "p": [
+        0,
+        30.25,
+        0
+      ],
+      "s": [
+        81,
+        0.5,
+        81
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Floor mezzanine rear",
+      "p": [
+        0,
+        15.55,
+        -33.5
+      ],
+      "s": [
+        79,
+        1.1,
+        13
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor mezzanine left",
+      "p": [
+        -35,
+        15.55,
+        0
+      ],
+      "s": [
+        9,
+        1.1,
+        54
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Rear gallery rail safety",
+      "p": [
+        -29.05,
+        17.650000000000002,
+        -26.4
+      ],
+      "s": [
+        2.1000000000000014,
+        3.1,
+        0.16
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Rear gallery rail safety",
+      "p": [
+        -17.0,
+        17.650000000000002,
+        -26.4
+      ],
+      "s": [
+        6.0,
+        3.1,
+        0.16
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Left gallery rail safety",
+      "p": [
+        -30.1,
+        17.650000000000002,
+        0.3000000000000007
+      ],
+      "s": [
+        0.16,
+        3.1,
+        53.4
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Left gallery end safety",
+      "p": [
+        -34.55,
+        17.650000000000002,
+        27.0
+      ],
+      "s": [
+        8.899999999999999,
+        3.1,
+        0.16
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Upper kitchen wall",
+      "p": [
+        12.5,
+        23.1,
+        -26.75
+      ],
+      "s": [
+        53,
+        13.8,
+        0.65
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Kitchen soffit",
+      "p": [
+        12.5,
+        15.25,
+        -30
+      ],
+      "s": [
+        53,
+        1.5,
+        20
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Kitchen column",
+      "p": [
+        -14,
+        7.2,
+        -20.1
+      ],
+      "s": [
+        0.65,
+        14.4,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Kitchen column",
+      "p": [
+        39,
+        7.2,
+        -20.1
+      ],
+      "s": [
+        0.65,
+        14.4,
+        0.9
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Floor stair 1",
+      "p": [
+        -24,
+        0.43500000000000005,
+        0.0
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 2",
+      "p": [
+        -24,
+        1.0100000000000002,
+        -0.9642857142857143
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 3",
+      "p": [
+        -24,
+        1.585,
+        -1.9285714285714286
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 4",
+      "p": [
+        -24,
+        2.16,
+        -2.892857142857143
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 5",
+      "p": [
+        -24,
+        2.7350000000000003,
+        -3.857142857142857
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 6",
+      "p": [
+        -24,
+        3.31,
+        -4.821428571428571
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 7",
+      "p": [
+        -24,
+        3.8850000000000002,
+        -5.785714285714286
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 8",
+      "p": [
+        -24,
+        4.460000000000001,
+        -6.75
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 9",
+      "p": [
+        -24,
+        5.035000000000001,
+        -7.714285714285714
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 10",
+      "p": [
+        -24,
+        5.610000000000001,
+        -8.678571428571429
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 11",
+      "p": [
+        -24,
+        6.185000000000001,
+        -9.642857142857142
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 12",
+      "p": [
+        -24,
+        6.760000000000001,
+        -10.607142857142858
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 13",
+      "p": [
+        -24,
+        7.335000000000001,
+        -11.571428571428571
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 14",
+      "p": [
+        -24,
+        7.910000000000001,
+        -12.535714285714286
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 15",
+      "p": [
+        -24,
+        8.485000000000001,
+        -13.5
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 16",
+      "p": [
+        -24,
+        9.06,
+        -14.464285714285715
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 17",
+      "p": [
+        -24,
+        9.635,
+        -15.428571428571429
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 18",
+      "p": [
+        -24,
+        10.21,
+        -16.392857142857142
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 19",
+      "p": [
+        -24,
+        10.785,
+        -17.357142857142858
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 20",
+      "p": [
+        -24,
+        11.360000000000001,
+        -18.321428571428573
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 21",
+      "p": [
+        -24,
+        11.935,
+        -19.285714285714285
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 22",
+      "p": [
+        -24,
+        12.510000000000002,
+        -20.25
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 23",
+      "p": [
+        -24,
+        13.085,
+        -21.214285714285715
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 24",
+      "p": [
+        -24,
+        13.66,
+        -22.17857142857143
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 25",
+      "p": [
+        -24,
+        14.235000000000001,
+        -23.142857142857142
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 26",
+      "p": [
+        -24,
+        14.81,
+        -24.107142857142858
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 27",
+      "p": [
+        -24,
+        15.385000000000002,
+        -25.071428571428573
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair 28",
+      "p": [
+        -24,
+        15.96,
+        -26.035714285714285
+      ],
+      "s": [
+        7,
+        0.28,
+        1.0642857142857143
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Floor stair landing",
+      "p": [
+        -24,
+        15.96,
+        -26.9
+      ],
+      "s": [
+        7,
+        0.28,
+        1.2
+      ],
+      "yaw": 0,
+      "floor": true
+    },
+    {
+      "name": "Stair safety rail",
+      "p": [
+        -27.2,
+        11.35,
+        -13.1
+      ],
+      "s": [
+        0.15,
+        3.1,
+        31.2
+      ],
+      "yaw": 0,
+      "floor": false,
+      "rotation": [
+        0.5349550737860964,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Stair safety rail",
+      "p": [
+        -20.8,
+        11.35,
+        -13.1
+      ],
+      "s": [
+        0.15,
+        3.1,
+        31.2
+      ],
+      "yaw": 0,
+      "floor": false,
+      "rotation": [
+        0.5349550737860964,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "Sofa base",
+      "p": [
+        4,
+        1.25,
+        -7
+      ],
+      "s": [
+        14,
+        1,
+        4.65
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Seat cushion",
+      "p": [
+        4,
+        2,
+        -6.76
+      ],
+      "s": [
+        12.2,
+        0.65,
+        3.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Sofa back",
+      "p": [
+        4,
+        3.03,
+        -8.65
+      ],
+      "s": [
+        12.5,
+        2,
+        0.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Sofa rolled arm",
+      "p": [
+        -2.62,
+        2.2,
+        -7
+      ],
+      "s": [
+        0.8,
+        2.2,
+        4.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Sofa rolled arm",
+      "p": [
+        10.620000000000001,
+        2.2,
+        -7
+      ],
+      "s": [
+        0.8,
+        2.2,
+        4.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Sofa base",
+      "p": [
+        9,
+        1.25,
+        16
+      ],
+      "s": [
+        17,
+        1,
+        4.65
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Seat cushion",
+      "p": [
+        9,
+        2,
+        15.760000000000002
+      ],
+      "s": [
+        15.2,
+        0.65,
+        3.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Sofa back",
+      "p": [
+        9,
+        3.03,
+        17.65
+      ],
+      "s": [
+        15.5,
+        2,
+        0.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Sofa rolled arm",
+      "p": [
+        17.119999999999997,
+        2.2,
+        16
+      ],
+      "s": [
+        0.8,
+        2.2,
+        4.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Sofa rolled arm",
+      "p": [
+        0.8800000000000026,
+        2.2,
+        16
+      ],
+      "s": [
+        0.8,
+        2.2,
+        4.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Sofa base",
+      "p": [
+        3.0,
+        1.45,
+        12.600000000000001
+      ],
+      "s": [
+        4.6,
+        1.7,
+        5
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Coffee table",
+      "p": [
+        0,
+        2.45,
+        4
+      ],
+      "s": [
+        9,
+        0.32,
+        5
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Coffee table side",
+      "p": [
+        -4.2,
+        1.24,
+        4
+      ],
+      "s": [
+        0.55,
+        2.48,
+        5
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Coffee table side",
+      "p": [
+        4.2,
+        1.24,
+        4
+      ],
+      "s": [
+        0.55,
+        2.48,
+        5
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Coffee table lower shelf",
+      "p": [
+        0,
+        0.28,
+        4
+      ],
+      "s": [
+        8,
+        0.24,
+        4.6
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -10,
+        1.98,
+        -7
+      ],
+      "s": [
+        3.8,
+        0.7,
+        3.6
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -10,
+        2.9,
+        -8.5
+      ],
+      "s": [
+        3.8,
+        2.1,
+        0.65
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        -17,
+        1.98,
+        -7
+      ],
+      "s": [
+        3.8,
+        0.7,
+        3.6
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        -17,
+        2.9,
+        -8.5
+      ],
+      "s": [
+        3.8,
+        2.1,
+        0.65
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Bench seat",
+      "p": [
+        -19,
+        2,
+        7
+      ],
+      "s": [
+        5.2,
+        0.85,
+        9
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        -7.0,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        -2.5999999999999996,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        1.8000000000000007,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        6.200000000000001,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        10.600000000000001,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        15.0,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        19.400000000000002,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        23.800000000000004,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        28.200000000000003,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Back cabinet",
+      "p": [
+        32.6,
+        2,
+        -37
+      ],
+      "s": [
+        4.3,
+        4,
+        4.3
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Island body",
+      "p": [
+        12,
+        1.85,
+        -21.8
+      ],
+      "s": [
+        20,
+        3.7,
+        5.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Island countertop",
+      "p": [
+        12,
+        3.95,
+        -21.8
+      ],
+      "s": [
+        21,
+        0.4,
+        6.8
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        5,
+        2.45,
+        -16.8
+      ],
+      "s": [
+        2.2,
+        0.42,
+        2.15
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        5,
+        3.2,
+        -15.9
+      ],
+      "s": [
+        2.2,
+        1.35,
+        0.35
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        9.5,
+        2.45,
+        -16.8
+      ],
+      "s": [
+        2.2,
+        0.42,
+        2.15
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        9.5,
+        3.2,
+        -15.9
+      ],
+      "s": [
+        2.2,
+        1.35,
+        0.35
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        14,
+        2.45,
+        -16.8
+      ],
+      "s": [
+        2.2,
+        0.42,
+        2.15
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        14,
+        3.2,
+        -15.9
+      ],
+      "s": [
+        2.2,
+        1.35,
+        0.35
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Molded chair seat",
+      "p": [
+        18.5,
+        2.45,
+        -16.8
+      ],
+      "s": [
+        2.2,
+        0.42,
+        2.15
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Chair back",
+      "p": [
+        18.5,
+        3.2,
+        -15.9
+      ],
+      "s": [
+        2.2,
+        1.35,
+        0.35
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Dining tabletop",
+      "p": [
+        29,
+        3.2,
+        -6
+      ],
+      "s": [
+        6,
+        0.4,
+        10
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true,
+      "slide": true
+    },
+    {
+      "name": "Dining leg",
+      "p": [
+        26.5,
+        1.5,
+        -9.5
+      ],
+      "s": [
+        0.35,
+        3,
+        0.35
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Dining leg",
+      "p": [
+        26.5,
+        1.5,
+        -2.5
+      ],
+      "s": [
+        0.35,
+        3,
+        0.35
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Dining leg",
+      "p": [
+        31.5,
+        1.5,
+        -9.5
+      ],
+      "s": [
+        0.35,
+        3,
+        0.35
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Dining leg",
+      "p": [
+        31.5,
+        1.5,
+        -2.5
+      ],
+      "s": [
+        0.35,
+        3,
+        0.35
+      ],
+      "yaw": 0,
+      "floor": false
+    },
+    {
+      "name": "Dining seat",
+      "p": [
+        24,
+        1.9,
+        -9
+      ],
+      "s": [
+        2.8,
+        0.45,
+        2.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Dining back",
+      "p": [
+        22.8,
+        2.9,
+        -9
+      ],
+      "s": [
+        0.4,
+        2.1,
+        2.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Dining seat",
+      "p": [
+        24,
+        1.9,
+        -3
+      ],
+      "s": [
+        2.8,
+        0.45,
+        2.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Dining back",
+      "p": [
+        22.8,
+        2.9,
+        -3
+      ],
+      "s": [
+        0.4,
+        2.1,
+        2.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Dining seat",
+      "p": [
+        34,
+        1.9,
+        -9
+      ],
+      "s": [
+        2.8,
+        0.45,
+        2.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Dining back",
+      "p": [
+        35.2,
+        2.9,
+        -9
+      ],
+      "s": [
+        0.4,
+        2.1,
+        2.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Dining seat",
+      "p": [
+        34,
+        1.9,
+        -3
+      ],
+      "s": [
+        2.8,
+        0.45,
+        2.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    },
+    {
+      "name": "Dining back",
+      "p": [
+        35.2,
+        2.9,
+        -3
+      ],
+      "s": [
+        0.4,
+        2.1,
+        2.8
+      ],
+      "yaw": 0,
+      "floor": false,
+      "traverse": true
+    }
+  ],
+  "source_units": "1 source unit = 1 Roblox stud",
+  "orientation": "Kitchen at negative Z; stair at negative X; orange sofa north of coffee table; gray sectional south",
+  "colors": {
+    "cream": "F6E7CB",
+    "wall": "F0CEAA",
+    "teal": "277E85",
+    "navy": "202B50",
+    "wood": "D69A56",
+    "darkwood": "84593F",
+    "gold": "FFC658",
+    "red": "EF365A",
+    "blue": "57BFE6",
+    "green": "589A68",
+    "leaf": "5A7052",
+    "white": "FFF5E1",
+    "metal": "546377",
+    "steel": "9C9C96",
+    "purple": "9861E9",
+    "pink": "F3A4BA",
+    "glass": "BBD6DF",
+    "black": "172335",
+    "orange": "F1A350",
+    "plaster": "E9E5DC",
+    "ceiling": "F7F3EB",
+    "trim": "FCF9F1",
+    "oak": "BAA58A",
+    "oaklight": "CBB9A1",
+    "oakpale": "D2C1AB",
+    "oakmid": "B6A28A",
+    "oakdark": "A8967E",
+    "walnut": "584535",
+    "charcoal": "272A2B",
+    "leather": "BE6C2C",
+    "leatherlight": "CA7938",
+    "leatherdark": "A95721",
+    "linen": "D8D5CC",
+    "linenlight": "EAE6DE",
+    "fabric": "9D9C99",
+    "fabriclight": "B4B3AF",
+    "fabricdark": "858681",
+    "rug": "DAD7CC",
+    "rugline": "C7C6BC",
+    "stone": "ECE8DE",
+    "cabinet": "FAF8EF",
+    "blackglass": "22292A",
+    "leaflight": "83916A",
+    "soil": "55483B",
+    "brass": "A88B53",
+    "lightwarm": "FFF1D1",
+    "lightcool": "D7E7EB"
+  },
+  "style": "Reference-inspired contemporary double-height loft",
+  "bounds": [
+    80,
+    30.5,
+    80
+  ],
+  "avatar_reference_height": 5.6,
+  "seating_height": 2.325,
+  "coffee_table_top_height": 2.61,
+  "dining_table_top_height": 3.4,
+  "mezzanine_floor_height": 16.1,
+  "stair_rise": 0.5750000000000001,
+  "stair_tread": 0.9642857142857143,
+  "light_fixtures": [
+    [
+      -10,
+      14.35,
+      -32
+    ],
+    [
+      -10,
+      14.35,
+      -23
+    ],
+    [
+      10,
+      14.35,
+      -32
+    ],
+    [
+      10,
+      14.35,
+      -23
+    ],
+    [
+      30,
+      14.35,
+      -32
+    ],
+    [
+      30,
+      14.35,
+      -23
+    ]
+  ],
+  "reference": "User supplied living-room photograph; original reconstructed geometry, no photo texture or downloaded assets"
+}

@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "passed": true,
+      "name": "Desk is proportional to 5.6-stud avatar"
+    },
+    {
+      "passed": true,
+      "name": "Nearby clear desk offers vault"
+    },
+    {
+      "passed": true,
+      "name": "Nearby clear desk offers slide underneath"
+    },
+    {
+      "passed": true,
+      "name": "Distant obstacles hide traversal prompts"
+    },
+    {
+      "passed": true,
+      "name": "Server rejects distant traversal request"
+    },
+    {
+      "passed": true,
+      "name": "Facing away hides traversal prompts"
+    },
+    {
+      "passed": true,
+      "name": "Blocked landing rejects vault"
+    },
+    {
+      "passed": true,
+      "name": "Vault server accepts valid route"
+    },
+    {
+      "passed": true,
+      "name": "Vault cannot be spammed"
+    },
+    {
+      "passed": true,
+      "name": "Vault reaches clear landing"
+    },
+    {
+      "passed": true,
+      "name": "Vault restores normal movement"
+    },
+    {
+      "passed": true,
+      "name": "Slide server accepts valid route"
+    },
+    {
+      "passed": true,
+      "name": "Slide cannot be spammed"
+    },
+    {
+      "passed": true,
+      "name": "Slide reaches clear landing"
+    },
+    {
+      "passed": true,
+      "name": "Slide restores normal movement"
+    }
+  ],
+  "date": "2026-11-18",
+  "keyboardVerification": {
+    "vault": "F moved avatar from x=-40 to x=-29.32 and restored movement",
+    "slide": "C moved avatar from x=-40 through the desk to x=-26.07; standing height and running state recovered after the exit"
+  }
+}

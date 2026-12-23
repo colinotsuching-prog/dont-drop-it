@@ -1,0 +1,404 @@
+[
+  {
+    "name": "Floor",
+    "p": [
+      0,
+      -0.35,
+      0
+    ],
+    "s": [
+      88,
+      0.7,
+      84
+    ],
+    "yaw": 0,
+    "floor": true
+  },
+  {
+    "name": "Rear market wall",
+    "p": [
+      0,
+      11,
+      -42
+    ],
+    "s": [
+      88,
+      22,
+      0.6
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Front market wall",
+    "p": [
+      0,
+      11,
+      42
+    ],
+    "s": [
+      88,
+      22,
+      0.6
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Left market wall",
+    "p": [
+      -44,
+      11,
+      0
+    ],
+    "s": [
+      0.6,
+      22,
+      84
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Right market wall",
+    "p": [
+      44,
+      11,
+      0
+    ],
+    "s": [
+      0.6,
+      22,
+      84
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Ceiling",
+    "p": [
+      0,
+      22.1,
+      0
+    ],
+    "s": [
+      88,
+      0.4,
+      84
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Tall rear produce display",
+    "p": [
+      -15,
+      4.2,
+      -38.2
+    ],
+    "s": [
+      16,
+      8.4,
+      5.7
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Tall rear produce display",
+    "p": [
+      3,
+      4.2,
+      -38.2
+    ],
+    "s": [
+      16,
+      8.4,
+      5.7
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Tall rear produce display",
+    "p": [
+      21,
+      4.2,
+      -38.2
+    ],
+    "s": [
+      16,
+      8.4,
+      5.7
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Tall juice shelving",
+    "p": [
+      40.2,
+      4.3,
+      -23
+    ],
+    "s": [
+      3.7,
+      8.6,
+      14
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Tall juice shelving",
+    "p": [
+      40.2,
+      4.3,
+      -7
+    ],
+    "s": [
+      3.7,
+      8.6,
+      14
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Tall juice shelving",
+    "p": [
+      40.2,
+      4.3,
+      9
+    ],
+    "s": [
+      3.7,
+      8.6,
+      14
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Produce island",
+    "p": [
+      -25,
+      1.98,
+      -22
+    ],
+    "s": [
+      12,
+      3.96,
+      8
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Produce island",
+    "p": [
+      0,
+      1.98,
+      -22
+    ],
+    "s": [
+      12,
+      3.96,
+      8
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Produce island",
+    "p": [
+      25,
+      1.98,
+      -22
+    ],
+    "s": [
+      12,
+      3.96,
+      8
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Produce island",
+    "p": [
+      -25,
+      1.98,
+      10
+    ],
+    "s": [
+      12,
+      3.96,
+      8
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Produce island",
+    "p": [
+      0,
+      1.98,
+      2
+    ],
+    "s": [
+      12,
+      3.96,
+      8
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Produce island",
+    "p": [
+      25,
+      1.98,
+      2
+    ],
+    "s": [
+      12,
+      3.96,
+      8
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Produce island",
+    "p": [
+      -25,
+      1.98,
+      26
+    ],
+    "s": [
+      12,
+      3.96,
+      8
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Produce island",
+    "p": [
+      -3.7,
+      1.98,
+      26
+    ],
+    "s": [
+      12,
+      3.96,
+      8
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Produce island",
+    "p": [
+      21.9,
+      1.98,
+      26
+    ],
+    "s": [
+      12,
+      3.96,
+      8
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Tall drink fridge",
+    "p": [
+      33.5,
+      5.5,
+      -38
+    ],
+    "s": [
+      5.5,
+      11,
+      5.3
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Tall drink fridge",
+    "p": [
+      39.5,
+      5.5,
+      -38
+    ],
+    "s": [
+      5.5,
+      11,
+      5.3
+    ],
+    "yaw": 0,
+    "floor": false
+  },
+  {
+    "name": "Checkout counter",
+    "p": [
+      -38,
+      1.63,
+      -31
+    ],
+    "s": [
+      6.2,
+      3.26,
+      10.2
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Checkout counter",
+    "p": [
+      -38,
+      1.63,
+      -8
+    ],
+    "s": [
+      6.2,
+      3.26,
+      10.2
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  },
+  {
+    "name": "Checkout counter",
+    "p": [
+      -38,
+      1.63,
+      25
+    ],
+    "s": [
+      6.2,
+      3.26,
+      10.2
+    ],
+    "yaw": 0,
+    "floor": false,
+    "traverse": true
+  }
+]

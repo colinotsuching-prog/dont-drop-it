@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-03",
+  "artifact": "dist/DontDrop-ReferenceMaps.rbxlx",
+  "bytes": 43779894,
+  "sha256": "e18ee87a74f4d1610e46e5efadbcae65c0f268c0da513e89a6dd8625bdc1fbaf",
+  "manifest_scripts": 709,
+  "saved_scripts": 709,
+  "source_mismatches": [],
+  "extra_scripts": [],
+  "compiled_files": 716,
+  "compile_failures": [],
+  "active_maps": [
+    "Classroom",
+    "Living Room",
+    "Supermarket",
+    "Gym"
+  ],
+  "retired_kitchen_packaged": false,
+  "lighting": "Realistic",
+  "global_shadows": true
+}

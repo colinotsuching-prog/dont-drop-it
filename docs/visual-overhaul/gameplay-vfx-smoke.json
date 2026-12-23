@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "map": "Gym",
+  "training": true,
+  "bots": 3,
+  "observed_effect_events": 34,
+  "events_by_kind": {
+    "Hit": 10,
+    "Bounce": 19,
+    "BalloonLanding": 3,
+    "Elimination": 2
+  },
+  "active_bots_distance_over_5_seconds": {
+    "TestBot1": 30.0519,
+    "TestBot2": 42.9856
+  },
+  "notes": "Normal server events reached the real client effect listener. Human character was idle and eliminated; remaining bots continued the rally. No server gameplay code changed in this pass."
+}

@@ -1,0 +1,9 @@
+{
+  "stages": [
+    "2 simulated clients joined",
+    "A1 1v1 circles, signs, cancellation, vote for Classroom, targeting, rewards, return",
+    "B2 2v2 circles, signs, cancellation, vote for Supermarket, targeting, rewards, return",
+    "A3 3v3 circles, signs, cancellation, vote for Gym, targeting, rewards, return"
+  ],
+  "passed": true
+}

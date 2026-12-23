@@ -1,0 +1,47 @@
+{
+  "BalloonPlaza": {
+    "source": "BalloonPlaza.blend",
+    "sha256": "3c4eaee9eb2e74e5f4d73dd145692ced53c9b9f389af22cab39b212f25ad0c6c",
+    "bytes": 678287,
+    "triangles": 54732,
+    "removedDegenerates": 32,
+    "batches": 23,
+    "chunks": 11
+  },
+  "Gym": {
+    "source": "trim/Gym.blend",
+    "sha256": "eae274370545cdf48c33dbe99311c2a77fe9f212ba69e416dbf81ce49557eb62",
+    "bytes": 30370,
+    "triangles": 2408,
+    "removedDegenerates": 0,
+    "batches": 7,
+    "chunks": 1
+  },
+  "LivingRoom": {
+    "source": "trim/LivingRoom.blend",
+    "sha256": "329706b864e0fedaa4b2e63985157eb2cc187d69188283c2a89175208e4baea8",
+    "bytes": 70058,
+    "triangles": 5248,
+    "removedDegenerates": 0,
+    "batches": 8,
+    "chunks": 2
+  },
+  "Classroom": {
+    "source": "trim/Classroom.blend",
+    "sha256": "ac2349601c9e01440b18b8520ce5d027e7d87605175ab672cebcdec21e9857a8",
+    "bytes": 102958,
+    "triangles": 6452,
+    "removedDegenerates": 0,
+    "batches": 10,
+    "chunks": 2
+  },
+  "Supermarket": {
+    "source": "trim/Supermarket.blend",
+    "sha256": "caf3d4b24f525951cd3ecdbf47179e294c128593cee5a0f97fe2d1bd67ab9068",
+    "bytes": 71194,
+    "triangles": 4756,
+    "removedDegenerates": 0,
+    "batches": 4,
+    "chunks": 2
+  }
+}
