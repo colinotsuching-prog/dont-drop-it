@@ -14,7 +14,8 @@ function Controller:init(ui)
   doors={}
   Showcase:bind(lobby,ui)
   task.defer(function()
-   if lobby.Parent then require(script.Parent.ArenaFinish).mount(lobby,ui) end
+   -- The street brings its own finish. These pieces dress the indoor club.
+   if lobby.Parent and not lobby:GetAttribute("CourtLobby") then require(script.Parent.ArenaFinish).mount(lobby,ui) end
   end)
  end
  local function slide(lobby,root,dt)

@@ -28,6 +28,43 @@ function Trails.new(folder,runtime)
  return setmetatable({Runtime=runtime,Clock=0,Step=0,Anchor=p,A=a,B=b,Trail=trail},Trails)
 end
 
+-- The house trail: one solid ribbon with no texture or particles, so it looks
+-- the same on every client. It starts behind the balloon and stays short.
+function Trails:paint(color)
+ self.Tint=color
+ if self.Id=="Court" then self.Trail.Color=ColorSequence.new(color) end
+end
+local function court(self,position,velocity,factor)
+ local trail=self.Trail
+ local speed=velocity.Magnitude
+ local strength=math.clamp((speed-12)/38,0,1)
+ if factor<=0 or strength<=0 then
+  trail.Enabled=false;self.Active=false;self.LastPosition=nil
+  return
+ end
+ local style=Config.CourtTrail
+ if self.Id~="Court" then
+  self.Id="Court";trail:Clear();trail.Texture=""
+  trail.LightEmission=0;trail.LightInfluence=0
+  trail.Lifetime=style.Life;trail.MaxLength=style.MaxLength
+  trail.WidthScale=NumberSequence.new(1,0)
+  trail.Color=ColorSequence.new(self.Tint or style.Color)
+ end
+ local shade=self.Runtime:transparency(.22)
+ if shade~=self.Shade then
+  self.Shade=shade
+  trail.Transparency=NumberSequence.new(shade,1)
+ end
+ if self.LastPosition and (position-self.LastPosition).Magnitude>12 then trail:Clear() end
+ self.LastPosition=position;self.Active=true
+ local dir=velocity.Unit
+ local side=dir:Cross(math.abs(dir.Y)>.97 and Vector3.zAxis or Vector3.yAxis).Unit
+ local width=style.Width*(.35+.65*strength)*(self.Runtime.Settings().ReducedMotion and .5 or 1)
+ self.Anchor.CFrame=CFrame.fromMatrix(position-dir*.95,side,side:Cross(dir),-dir)
+ self.A.Position=V(-width*.5,0,0);self.B.Position=V(width*.5,0,0)
+ trail.Enabled=true
+end
+
 -- Coordinates perpendicular to travel keep the accents outside the balloon silhouette.
 -- The up vector of a vertical shot needs an alternate reference axis.
 local function axes(dir)
@@ -97,6 +134,7 @@ function Trails:update(dt,position,velocity,visible,id,skin)
  self.Clock+=dt
  local r=self.Runtime
  local factor=visible and r:factor(position) or 0
+ if id=="Court" then court(self,position,velocity,factor);return end
  local speed=velocity.Magnitude
  local strength=math.clamp((speed-8)/40,0,1)
  local enabled=factor>0 and strength>.03

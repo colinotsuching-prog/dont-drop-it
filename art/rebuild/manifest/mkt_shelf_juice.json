@@ -1,0 +1,124 @@
+{
+ "name": "mkt_shelf_juice",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 5710,
+ "size": [
+  14.06,
+  8.6,
+  3.72
+ ],
+ "center": [
+  0.0,
+  4.3,
+  -0.01
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_shelf_juice__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_shelf_juice__metal_yellow.fbx",
+   "tris": 44,
+   "size": [
+    14.06,
+    0.66,
+    0.34
+   ],
+   "center": [
+    0.0,
+    8.27,
+    -1.7
+   ]
+  },
+  {
+   "key": "mkt_shelf_juice__mkt_goods",
+   "material": "mkt_goods",
+   "fbx": "art/rebuild/export/mkt_shelf_juice__mkt_goods.fbx",
+   "tris": 5306,
+   "size": [
+    12.9802,
+    6.7737,
+    0.8195
+   ],
+   "center": [
+    -0.0499,
+    4.4568,
+    -1.3799
+   ]
+  },
+  {
+   "key": "mkt_shelf_juice__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_shelf_juice__mkt_signs.fbx",
+   "tris": 4,
+   "size": [
+    14.03,
+    2.0,
+    2.0
+   ],
+   "center": [
+    0.0,
+    5.6,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_shelf_juice__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_shelf_juice__wood_dark.fbx",
+   "tris": 46,
+   "size": [
+    13.8,
+    8.2,
+    3.68
+   ],
+   "center": [
+    0.0,
+    4.1,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_shelf_juice__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_shelf_juice__wood_paint_green.fbx",
+   "tris": 90,
+   "size": [
+    14.0,
+    8.5,
+    3.7
+   ],
+   "center": [
+    0.0,
+    4.25,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_shelf_juice__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_shelf_juice__wood_warm.fbx",
+   "tris": 220,
+   "size": [
+    14.0,
+    7.8311,
+    3.7
+   ],
+   "center": [
+    0.0,
+    4.6844,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,98 @@
+{
+ "name": "ability_bench_lever",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 612,
+ "size": [
+  0.6929,
+  3.024,
+  0.6823
+ ],
+ "center": [
+  0.0,
+  1.278,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "animated"
+ ],
+ "extra": {
+  "origin": "hinge; rotate about local X",
+  "mount": {
+   "asset": "ability_bench",
+   "pivot": [
+    4.98,
+    2.25,
+    -0.15
+   ],
+   "station": [
+    -4.98,
+    2.25,
+    0.15
+   ]
+  },
+  "rest_deg": -22,
+  "pulled_deg": 48,
+  "knob": [
+   0.0,
+   2.44,
+   0.0
+  ]
+ },
+ "parts": [
+  {
+   "key": "ability_bench_lever__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/ability_bench_lever__metal_brass.fbx",
+   "tris": 140,
+   "size": [
+    0.43,
+    2.22,
+    0.2853
+   ],
+   "center": [
+    0.065,
+    0.99,
+    0.0
+   ]
+  },
+  {
+   "key": "ability_bench_lever__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/ability_bench_lever__metal_red.fbx",
+   "tris": 360,
+   "size": [
+    0.6929,
+    0.7,
+    0.6823
+   ],
+   "center": [
+    0.0,
+    2.44,
+    0.0
+   ]
+  },
+  {
+   "key": "ability_bench_lever__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/ability_bench_lever__metal_steel.fbx",
+   "tris": 112,
+   "size": [
+    0.4,
+    0.468,
+    0.48
+   ],
+   "center": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

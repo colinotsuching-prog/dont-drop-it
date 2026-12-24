@@ -1,0 +1,60 @@
+{
+ "name": "cls_plant_big",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 884,
+ "size": [
+  4.0785,
+  4.0475,
+  4.1996
+ ],
+ "center": [
+  0.0568,
+  2.0237,
+  -0.0432
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_plant_big__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/cls_plant_big__leaf_broad.fbx",
+   "tris": 660,
+   "size": [
+    4.0785,
+    3.0593,
+    4.1996
+   ],
+   "center": [
+    0.0568,
+    2.5178,
+    -0.0432
+   ]
+  },
+  {
+   "key": "cls_plant_big__terracotta",
+   "material": "terracotta",
+   "fbx": "art/rebuild/export/cls_plant_big__terracotta.fbx",
+   "tris": 224,
+   "size": [
+    1.6576,
+    1.147,
+    1.6576
+   ],
+   "center": [
+    0.0,
+    0.5735,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

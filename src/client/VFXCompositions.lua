@@ -1,5 +1,7 @@
 -- Ability choreography. Effect lifetimes come from server time. Only the
 -- renderer owns these envelopes, never the actual velocity, reach or cooldown.
+local Config=require(game.ReplicatedStorage.DontDrop.VFXConfig)
+local P=Config.Palette
 local C={}
 local up=Vector3.yAxis
 local white=Color3.fromHex("FCFBFF")
@@ -42,9 +44,14 @@ function C.spokes(R,cf,color,length,count,lightning)
   R:beam(cf.Position+v*.17,cf.Position+v*reach,color:Lerp(white,i%3*.29),lightning and .68 or .22,.22+i%3*.045,.28,lightning and "ArcFork" or "FluxRibbon")
  end
 end
+function C.dropCharge(fx)
+ if fx.ChargeHalo then fx.ChargeHalo.release();fx.ChargeHalo=nil end
+ fx.ChargeAt=nil;fx.ChargeStage=nil;fx.ChargeActor=nil
+end
 -- A new launch clears all ball effects. Arming the next hit is personal,
 -- so a teammate hitting the ball must not consume somebody else's visuals.
 function C.reset(fx)
+ C.dropCharge(fx)
  fx.Flights={};fx.Hands={};fx.Reach={};fx.BallPosition=nil;fx.BallVelocity=nil
 end
 local function envelope(fx,group,key,duration,interval,locate,step,expire)
@@ -74,23 +81,42 @@ local function envelope(fx,group,key,duration,interval,locate,step,expire)
   if p and expire and R:factor(p)>0 then expire(p) end
  end)
 end
+-- One ring closes around the hand. Its colour is the hit it will make: sky,
+-- sun, red, then grape for an overcharge. Each step ticks, a full charge pops.
+local stages={P.Sky,P.Sun,P.Red,P.Red,P.Grape,P.Grape}
+local function stageOf(power)
+ if power>1 then return power>=2 and 6 or 5 end
+ if power==1 then return 4 end
+ return power>Config.Power.Strong and 3 or power>Config.Power.Medium and 2 or 1
+end
 function C.charge(fx,actor,power,active)
- if not active then fx.ChargeAt=nil;return end
- local hand=getHand(actor)
- if not hand then return end
- local now=os.clock()
- if now-(fx.ChargeAt or -1)<(power>1 and .115 or .17) then return end
- fx.ChargeAt=now
- local function track()return hand.Parent and hand.Position end
- local R,p=fx.Runtime,hand.Position
- local over=power>1
- local c=over and pink:Lerp(violet,power-1) or ice:Lerp(gold,power)
- R:orbit(p,c,.62+.48*power,.23,{Track=track,Axis=Vector3.xAxis,Turns=.69,EndRadius=.05,Phase=now*9,Width=.18+.16*power,Texture="FluxRibbon"})
- R:emit("Star",p,c,2,1,.17+power*.07,.23,up,{Track=track,Opacity=.32,Spread=Vector2.new(155,155)})
- if over then
-  local offset=Vector3.new(math.cos(now*12),.4,math.sin(now*12))*1.4
-  R:beam(p+offset,p,white,.45,.15,.25,"ArcFork")
+ local hand=active and getHand(actor)
+ if not hand then
+  if fx.ChargeAt then C.dropCharge(fx) end
+  return
  end
+ local R,p=fx.Runtime,hand.Position
+ local now=os.clock()
+ local first=not fx.ChargeAt
+ fx.ChargeAt=fx.ChargeAt or now
+ fx.ChargeActor=actor
+ local stage=stageOf(power)
+ local color=stages[stage]
+ local frame=R.facing(p)
+ if stage~=fx.ChargeStage then
+  local function track()return hand.Parent and hand.Position or nil end
+  local full=stage==4 or stage==6
+  if first then R:ring(frame,color,P.Ink,1.3,.2,.1,{From=1.7,Track=track,Minor=true})
+  else R:ring(frame,color,P.Ink,full and 2.1 or 1.6,full and .3 or .2,full and .24 or .14,{Track=track,Minor=not full}) end
+  if full then R:spikes(frame,P.Sun,P.Ink,6,1.25,2.5,.38,.26,{Flash=true,Track=track}) end
+  fx.ChargeStage=stage
+ end
+ -- Low quality can be full for a moment. Try again on a later frame.
+ if not fx.ChargeHalo then fx.ChargeHalo=R:halo(p) end
+ if not fx.ChargeHalo then return end
+ local u=math.clamp(stage>4 and power-1 or power,0,1)
+ local throb=u>=1 and not R.Settings().ReducedMotion and .07*math.sin(now*16) or 0
+ fx.ChargeHalo.draw(frame,color,P.Ink,1.3-.55*u+throb,(stage>4 and .13 or .07)+.13*u)
 end
 local function arm(fx,k,actor,data,duration)
  local R=fx.Runtime
@@ -104,7 +130,10 @@ local function arm(fx,k,actor,data,duration)
  envelope(fx,reach and "Reach" or "Hands",data.UserId or 0,duration,.36,locate,function(p,t,track)
   local d=direction(data.Direction)
   local cf=C.frame(p,d)
-  if t==0 then C.burst(R,p,d,color,2.3,.24) end
+  if t==0 then
+   C.burst(R,p,d,color,2.3,.24)
+   R:ring(R.facing(p),color,P.Ink,1.7,.3,.2,{From=1.5,Track=track})
+  end
   if reach then
    for _,left in {true,false} do
     local wrist=getHand(actor,left)
@@ -230,7 +259,11 @@ function C.activate(fx,data,actor)
   -- PortalLink already handles both mouths. The caster gets a small recoil.
   R:orbit(p,ice,1.6,.42,{Height=-1.7,Width=.33,Turns=1.2,EndRadius=.28})
  elseif k=="Overcharge" then
-  C.charge(fx,actor,1.8,true)
+  local hand=getHand(actor)
+  local at=hand and hand.Position or p
+  local function track()return not hand and at or hand.Parent and hand.Position or nil end
+  R:ring(R.facing(at),P.Grape,P.Ink,1.9,.36,.26,{From=1.6,Track=track})
+  R:spikes(R.facing(at),P.Sun,P.Ink,6,1.2,2.6,.4,.32,{Track=track})
  else return end
  if k~="PortalLink" then fx:sound(k,p,.42,({BalloonFreeze=1.88,GravityFlip=.74,BlackHole=.63,Teleport=1.44,ChaosHit=.86,SuperHit=1.23})[k] or 1.12) end
 end

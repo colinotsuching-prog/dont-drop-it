@@ -1,0 +1,76 @@
+{
+ "name": "mkt_floor_main",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 1278,
+ "size": [
+  87.9,
+  0.16,
+  83.9
+ ],
+ "center": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_floor_main__mkt_floor",
+   "material": "mkt_floor",
+   "fbx": "art/rebuild/export/mkt_floor_main__mkt_floor.fbx",
+   "tris": 2,
+   "size": [
+    87.9,
+    0.0,
+    83.9
+   ],
+   "center": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_floor_main__mkt_wicker",
+   "material": "mkt_wicker",
+   "fbx": "art/rebuild/export/mkt_floor_main__mkt_wicker.fbx",
+   "tris": 44,
+   "size": [
+    4.6,
+    0.16,
+    8.6
+   ],
+   "center": [
+    -40.0,
+    0.0,
+    6.95
+   ]
+  },
+  {
+   "key": "mkt_floor_main__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_floor_main__wood_paint_green.fbx",
+   "tris": 1232,
+   "size": [
+    87.4,
+    0.1,
+    83.4
+   ],
+   "center": [
+    0.0,
+    -0.005,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,102 +1,48 @@
+-- Lobby HUD. PLAY is the one large action, everything else is an equal tile
+-- or a matching card on the same grid. Behaviour lives in UI.lua.
 local UIS=game:GetService("UserInputService")
-local Provider=game:GetService("ContentProvider")
+local Run=game:GetService("RunService")
 local Theme=require(script.Parent.UITheme)
-local Icons=require(script.Parent.UIIcons)
-local Sky=require(script.Parent.SkyTheme)
+local Kit=require(script.Parent.UIKit)
 local Nav={};Nav.__index=Nav
-local px,rel,hex=UDim2.fromOffset,UDim2.fromScale,Color3.fromHex
-local navy,white=hex("07132C"),hex("FFFEFF")
-local make=Theme.make
+local px,rel=UDim2.fromOffset,UDim2.fromScale
+local make,C=Theme.make,Kit.Colors
 local middle=Vector2.new(.5,.5)
-local atlas="rbxassetid://135255255973025"
--- Keep targets wide on phones by shortening the captions before shrinking type.
+-- Short captions keep 14 px type on narrow tiles.
 local buttons={
- {id="Inventory",art="Nav_Inventory",accent="FF9A51",short="Items",tile=Vector2.new(512,0)},
- {id="Abilities",art="Nav_Ability",accent="44C2FF",short="Skills",tile=Vector2.new(0,512)},
- {id="Styles",art="Ability_QuickDash",accent="C389FF"},
- {id="Shop",art="Nav_Shop",accent="FF748B"},
- {id="Career",art="MapEmblem",accent="63EAFF",short="Stats"},
- {id="Leaderboard",art="Nav_Trophy",accent="FFD056",label="Rankings",short="Ranks"},
- {id="Friends",target="Party",accent="50ECAF",short="Party"},
- {id="Settings",art="Nav_Settings",accent="B8C9EE",short="Setup",tile=Vector2.new(512,512)},
+ {id="Inventory",short="Items"},
+ {id="Abilities",short="Skills"},
+ {id="Styles"},
+ {id="Shop"},
+ {id="Career",tiny="Stats"},
+ {id="Leaderboard",label="Rankings",short="Ranks"},
+ {id="Friends",target="Party",tiny="Party"},
+ {id="Settings",tiny="Setup"},
 }
 
-local function gloss(parent,name,pos,size,color,radius)
- local face=make("Frame",{Name=name,Position=pos,Size=size,BackgroundColor3=color},parent)
- Theme.corner(face).CornerRadius=UDim.new(radius,0)
- return face
-end
-local function title(parent,name,str,pos,size)
- local t=Theme.label(parent,name,str,pos,size,17,white,true)
- t.TextScaled=true
- t.TextXAlignment=Enum.TextXAlignment.Center
- return t
-end
-local function finish(parent,stops)
- local keys={}
- for i,stop in ipairs(stops) do keys[i]=ColorSequenceKeypoint.new(stop[1],hex(stop[2])) end
- return make("UIGradient",{Rotation=90,Color=ColorSequence.new(keys)},parent)
-end
-
--- A single repeated twill layer per surface, independent of resolution. Keep
--- plain bevels on clients without support for the newer gradient modes.
-local function weave(parent,radius,scale,opacity)
- local fabric=gloss(parent,"Twill",rel(0,0),rel(1,1),white,radius)
- fabric.BackgroundTransparency=1
- local g=Sky.gradient(fabric,white,white,32)
- g.Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,1),NumberSequenceKeypoint.new(.32,1),
-  NumberSequenceKeypoint.new(.37,0),NumberSequenceKeypoint.new(.84,0),NumberSequenceKeypoint.new(.9,1),
-  NumberSequenceKeypoint.new(1,1),
- })
- local ok=pcall(function()
-  g.Scale=scale
-  g.TileMode=Enum.GradientTileMode.Repeat
- end)
- if ok then fabric.BackgroundTransparency=1-opacity else fabric:Destroy() end
-end
-
-local function depth(obj,offset,softness)
- if not pcall(function()
-  make("UIShadow",{Color=hex("030C26"),BlurRadius=UDim.new(0,softness),Offset=px(0,offset),Transparency=.36},obj)
- end) then
-  local shade=Theme.shadow(obj,offset)
-  shade.BackgroundColor3=navy
-  shade.BackgroundTransparency=.48
+-- Two player figures. No thumbnail fetch or dependency on avatar permissions.
+local function friendsIcon(parent)
+ local pair=Kit.clear(parent,"PartyIcon",{Size=px(48,48),AnchorPoint=middle})
+ local function player(x,y,size,color)
+  local body=Kit.clear(pair,"Member",{Size=rel(size,size),Position=rel(x,y)})
+  local bust=Kit.box(body,"Jersey",{Position=rel(0,.58),Size=rel(1,.42),BackgroundColor3=color})
+  Theme.corner(bust).CornerRadius=UDim.new(.42,0)
+  Kit.outline(bust,2)
+  local head=Kit.box(body,"Head",{Position=rel(.17,0),Size=rel(.66,.66),BackgroundColor3=color:Lerp(C.Paper,.28),ZIndex=bust.ZIndex+1})
+  Theme.corner(head).CornerRadius=UDim.new(.36,0)
+  Kit.outline(head,2)
+  for _,u in {.27,.59} do
+   Theme.corner(Kit.box(head,"Eye",{Position=rel(u,.38),Size=rel(.14,.26),BackgroundColor3=C.Ink})).CornerRadius=UDim.new(.5,0)
+  end
  end
-end
-
--- A pair of enamel player pins. No thumbnail fetch or dependency on avatar
--- permissions, and the silhouette remains legible at 32px.
-local function friendsIcon(button)
- local pair=make("Frame",{Name="PartyIcon",AnchorPoint=middle,BackgroundTransparency=1,ZIndex=7},button)
- local function pin(x,y,size,top,mid,base)
-  local body=make("Frame",{Name="Member",Size=rel(size,size),Position=rel(x,y),BackgroundTransparency=1},pair)
-  local bust=gloss(body,"Jersey",rel(0,.60),rel(1,.4),white,.45)
-  Theme.stroke(bust,navy,1.25,.12)
-  finish(bust,{{0,top},{.3,mid},{1,base}})
-  local head=gloss(body,"Head",rel(.16,0),rel(.68,.68),white,.37)
-  head.ZIndex=bust.ZIndex+1
-  Theme.stroke(head,navy,1.35,.1)
-  finish(head,{{0,top},{.24,mid},{.7,mid},{1,base}})
-  local glint=gloss(head,"Glint",rel(.14,.09),rel(.36,.12),white,.5)
-  glint.BackgroundTransparency=.32
-  for _,u in {.28,.60} do gloss(head,"Eye",rel(u,.36),rel(.12,.25),navy,.5) end
- end
- pin(.36,.05,.61,"CAFCFF","68CAFF","3476E8")
- pin(.04,.16,.76,"EEFFD8","62FFBC","00A880")
+ player(.4,.06,.56,C.Sky)
+ player(.04,.2,.74,C.Go)
  return pair
 end
 
 local function invitationBadge(button,root)
- local disk=gloss(button,"PartyInvites",rel(.78,.13),rel(.256,.256),white,.5)
- disk.ZIndex=12
- disk.AnchorPoint=middle
- make("UIAspectRatioConstraint",{AspectRatio=1},disk)
- make("UISizeConstraint",{MinSize=Vector2.new(15,15),MaxSize=Vector2.new(23,23)},disk)
- Theme.stroke(disk,navy,1.5,.04)
- Sky.gradient(disk,hex("FF7559"),hex("EA2155"))
- local count=title(disk,"Count","",rel(.1,.08),rel(.8,.8))
+ local disk,count=Kit.pill(button,"PartyInvites","",C.Red,{Size=px(24,24),AnchorPoint=middle,Position=UDim2.new(1,-8,0,8),ZIndex=12})
+ Kit.voice(count,"Button",14)
  local function update()
   local n=tonumber(root:GetAttribute("PartyInvites")) or 0
   disk.Visible=n>0
@@ -105,160 +51,70 @@ local function invitationBadge(button,root)
  root:GetAttributeChangedSignal("PartyInvites"):Connect(update)
  update()
 end
+
+-- Older controls were built with a soft drop shadow beside them. The outline
+-- replaces it, so keep the instance and stop drawing it.
+local function flat(object)
+ local shadow=object.Parent and object.Parent:FindFirstChild(object.Name.."Shadow")
+ if shadow then shadow.BackgroundTransparency=1 end
+end
+local function chip(object,color)
+ object:SetAttribute("SkyStyle","kit")
+ local gloss=object:FindFirstChild("Gloss")
+ if gloss then gloss.Visible=false end
+ local wash=object:FindFirstChildOfClass("UIGradient")
+ if wash then wash:Destroy() end
+ object.BackgroundColor3=color or C.Paper
+ object.BackgroundTransparency=0
+ Kit.corner(object)
+ Kit.outline(object)
+ flat(object)
+ if object:IsA("GuiButton") then Kit.focus(object) end
+end
+
 local function lockChip(button)
- button:SetAttribute("SkyStyle","dock")
- Theme.corner(button).CornerRadius=UDim.new(.23,0)
- Theme.stroke(button,hex("A9DDFF"),1.4,.1)
- button.BackgroundColor3=white
- local icon=make("Frame",{Name="Padlock",BackgroundTransparency=1,AnchorPoint=middle,Position=rel(.19,.5),Size=rel(.127,.49)},button)
- make("UIAspectRatioConstraint",{AspectRatio=.87},icon)
- local hook=gloss(icon,"Shackle",rel(.21,.06),rel(.58,.68),white,.47)
- hook.BackgroundTransparency=1;Theme.stroke(hook,white,1.7,0)
- gloss(icon,"Case",rel(0,.41),rel(1,.59),white,.25)
- gloss(icon,"Hole",rel(.426,.59),rel(.148,.25),navy,.5)
- title(button,"State","",rel(.29,.22),rel(.61,.56))
+ chip(button)
+ local icon=Kit.clear(button,"Padlock",{AnchorPoint=middle,Position=UDim2.new(0,24,.5,0),Size=px(18,22)})
+ local hook=Kit.clear(icon,"Shackle",{Position=rel(.18,0),Size=rel(.64,.7)})
+ Theme.corner(hook).CornerRadius=UDim.new(.5,0)
+ Kit.outline(hook,3)
+ local case=Kit.box(icon,"Case",{Position=rel(0,.4),Size=rel(1,.6),BackgroundColor3=C.Sun})
+ Theme.corner(case,4)
+ Kit.outline(case,2)
+ Kit.text(button,"State","","Number",{TextSize=16,Position=px(40,0),Size=UDim2.new(1,-48,1,0)})
 end
 function Nav:setLock(enabled)
  local button=self.UI.ShiftLockToggle
  button.Text=""
  if self.LockOn==enabled then return end
  self.LockOn=enabled
- button.State.Text=enabled and "LOCK: ON" or "LOCK: OFF"
- Sky.gradient(button,enabled and hex("099B91") or hex("28496D"),enabled and hex("00506F") or navy)
- button.Padlock.Case.BackgroundColor3=enabled and hex("74FFCF") or white
+ button.State.Text=enabled and "Lock: On" or "Lock: Off"
+ button.BackgroundColor3=enabled and C.Go or C.Paper
 end
 
-local function highlight(button,callback)
- local over,focused=false,false
- local function update()
-  callback((over or focused) and button.Parent.Visible and button.Visible)
- end
- button.MouseEnter:Connect(function() over=true;update() end)
- button.MouseLeave:Connect(function() over=false;update() end)
- button.SelectionGained:Connect(function() focused=true;update() end)
- button.SelectionLost:Connect(function() focused=false;update() end)
- button.Parent:GetPropertyChangedSignal("Visible"):Connect(function()
-  if not button.Parent.Visible and (over or focused) then
-   over=false
-   focused=false
-   update()
-  end
- end)
-end
-
+-- The balloon tied to the main button is the lobby's signature.
 local function playButton(parent,ui)
- local play=make("TextButton",{Name="FindMatch",Text="",BackgroundColor3=white,AutoButtonColor=false,
-  AnchorPoint=middle,Selectable=true,SelectionOrder=-1},parent)
- Theme.corner(play).CornerRadius=UDim.new(.235,0)
- local rim=Theme.stroke(play,hex("052549"),2,0)
- depth(play,5,8)
- finish(play,{{0,"FAFFEA"},{.36,"85FFED"},{.71,"018FBC"},{1,"02519D"}})
- local face=gloss(play,"Surface",px(2,2),UDim2.new(1,-4,1,-6),white,.2)
- finish(face,{{0,"61FFE5"},{.19,"20E4D8"},{.54,"03B7D9"},{.56,"00A4CD"},{1,"0074D7"}})
- weave(face,.2,.065,.075)
- local gleam=gloss(face,"Specular",rel(.04,.025),rel(.92,.048),white,.5)
- local shine=Sky.gradient(gleam,white,white,0)
- shine.Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,1),NumberSequenceKeypoint.new(.29,.17),NumberSequenceKeypoint.new(.72,.15),NumberSequenceKeypoint.new(1,1),
- })
- local arrows={}
- for _,dir in {-1,1} do
-  local arrow=make("Frame",{Name="Chevron",Position=rel(.5+.37*dir,.5),AnchorPoint=middle,
-   Size=rel(.14,.54),BackgroundTransparency=1},face)
-  make("UIAspectRatioConstraint",{AspectRatio=1},arrow)
-  for i=1,2 do
-   for _,sign in {-1,1} do
-    local side=gloss(arrow,"Wing",rel(.5+(i==1 and -.15 or .23)*dir,.5+.185*sign),
-     rel(.55,.18),i==1 and hex("FFFCA0") or white,.25)
-    side.AnchorPoint=middle
-    side.Rotation=dir*sign*53
-    side.BackgroundTransparency=i==1 and .08 or .55
-   end
-  end
-  arrows[dir]=arrow
- end
- local function lettering(name,y)
-  local t=title(face,name,"PLAY",rel(.215,y),rel(.57,.82))
-  t.FontFace=Font.fromName("Montserrat",Enum.FontWeight.Heavy,Enum.FontStyle.Italic)
-  t.TextStrokeColor3=hex("034C87")
-  t.TextStrokeTransparency=.38
-  return t
- end
- local shadow=lettering("TypeDepth",.133)
- shadow.TextColor3=hex("004981")
- shadow.TextTransparency=.24
- lettering("PlayLabel",.085).ZIndex=shadow.ZIndex+1
- Theme.Motion.button(play)
- highlight(play,function(on)
-  Theme.Motion.tween(rim,{Color=on and hex("FFFDA6") or hex("052549")},.14)
-  if not Theme.Motion.Reduced() then
-   for dir,arrow in pairs(arrows) do
-    Theme.Motion.tween(arrow,{Position=rel(.5+(on and .335 or .37)*dir,.5)},.17)
-   end
-  end
- end)
- play.Activated:Connect(function()ui:open("FindMatch")end)
- return play
+ local play=Kit.button(parent,"FindMatch","PLAY","primary",{TextSize=Kit.Type.Display},function()ui:open("FindMatch")end)
+ play.SelectionOrder=-1
+ local tether=Kit.clear(play,"Tether",{Size=px(48,96),AnchorPoint=Vector2.new(.5,1),Position=px(28,8),ZIndex=1})
+ local balloon=Kit.balloon(tether,"Balloon",56,{String=true,Position=px(24,34)})
+ balloon.Rotation=-6
+ Kit.float(balloon,4,1.7)
+ return play,tether
 end
 
-local function dock(parent)
- local base=gloss(parent,"Dock",rel(0,1),rel(1,1),white,.17)
- base.AnchorPoint=Vector2.new(0,1)
- base.ZIndex=2
- base.BackgroundTransparency=.025
- finish(base,{{0,"304B70"},{.24,"1A3050"},{.7,"0D1C38"},{1,"09142D"}})
- weave(base,.17,.013,.035)
- local edge=Theme.stroke(base,white,1.65,0)
- finish(edge,{{0,"C8F7FF"},{.31,"79B0CD"},{.78,"446BA1"},{1,"121D42"}})
- depth(base,5,9)
- local line=make("Frame",{Name="TopSeam",Position=px(12,2),Size=UDim2.new(1,-24,0,1),BackgroundColor3=white},base)
- line.BackgroundTransparency=.7
- for i=1,#buttons-1 do
-  local divider=make("Frame",{Name="Divider",Position=rel(i/#buttons,.56),AnchorPoint=middle,
-   Size=UDim2.new(0,1,.75,0),Rotation=8,BackgroundColor3=hex("B0CEFF")},base)
-  Sky.gradient(divider,white,white).Transparency=NumberSequence.new({
-   NumberSequenceKeypoint.new(0,1),NumberSequenceKeypoint.new(.5,.61),NumberSequenceKeypoint.new(1,1)})
- end
- return base
-end
-
-local function dockItem(parent,row,i,ui)
- local accent=hex(row.accent)
- local button=make("ImageButton",{Name=row.id,Image="",AutoButtonColor=false,BackgroundTransparency=1,
-  Selectable=true,SelectionOrder=i,LayoutOrder=i,AnchorPoint=Vector2.new(.5,1),
-  Position=rel((i-.5)/#buttons,1),ZIndex=4},parent)
+local function tile(parent,row,i,ui)
+ local button=Kit.card(parent,row.id,{LayoutOrder=i,SelectionOrder=i},true)
  button.Activated:Connect(function() ui:open(row.target or row.id) end)
- local glow=make("Frame",{Name="Halo",Position=rel(.5,.49),Size=rel(1,.93),AnchorPoint=middle,
-  BackgroundColor3=accent,BackgroundTransparency=.72,ZIndex=1},button)
- local wash=Sky.gradient(glow,white,white)
- if not pcall(function() wash.Type=Enum.GradientType.Elliptical end) then
-  Theme.corner(glow).CornerRadius=UDim.new(.5,0)
- end
- wash.Transparency=NumberSequence.new(0,1)
- local stripe=gloss(button,"Accent",rel(.5,.992),rel(.43,.033),accent,.5)
- stripe.AnchorPoint=middle
  local icon
- if row.tile then
-  icon=make("ImageLabel",{Name=row.art.."Icon",BackgroundTransparency=1,ZIndex=button.ZIndex+3,
-   Image=atlas,ImageRectOffset=row.tile,ImageRectSize=Vector2.new(512,512),
-   AnchorPoint=middle,ScaleType=Enum.ScaleType.Fit},button)
- elseif row.id=="Friends" then
+ if row.id=="Friends" then
   icon=friendsIcon(button)
   invitationBadge(button,ui.Gui.Root)
  else
-  icon=Icons.add(button,row.art,UDim2.new(),UDim2.new())
+  icon=Kit.icon(button,row.id,48)
  end
  Theme.Motion.art(button,icon,nil,i%2==0 and 5 or -5)
- local caption=title(button,"NavLabel",row.label or row.id,rel(.5,.788),rel(.94,.239))
- caption.AnchorPoint=middle
- caption.ZIndex=icon.ZIndex+1
- caption.TextStrokeColor3=navy
- caption.TextStrokeTransparency=.34
- highlight(button,function(on)
-  Theme.Motion.tween(glow,{BackgroundTransparency=on and .4 or .72},.17)
-  Theme.Motion.tween(caption,{TextColor3=on and accent:Lerp(white,.45) or white},.14)
-  Theme.Motion.tween(stripe,{Size=rel(on and .82 or .43,on and .05 or .033)},.18)
- end)
+ Kit.text(button,"NavLabel",row.label or row.id,"Number",{TextXAlignment=Enum.TextXAlignment.Center,ZIndex=icon.ZIndex+2})
  return button,icon
 end
 
@@ -267,124 +123,329 @@ function Nav.new(ui)
  self.Root=make("Frame",{Name="Navigation",AnchorPoint=Vector2.new(.5,1),BackgroundTransparency=1},ui.Gui.Root)
  lockChip(ui.ShiftLockToggle)
  self:setLock(false)
- self.Play=playButton(self.Root,ui)
- self.Base=dock(self.Root)
+ self.Play,self.Tether=playButton(self.Root,ui)
+ self.Base=Kit.clear(self.Root,"Dock")
  for i,row in ipairs(buttons) do
-  local button,icon=dockItem(self.Root,row,i,ui)
-  self.Buttons[i]=button
-  self.Icons[i]=icon
-  if i>1 then
-   button.NextSelectionLeft=self.Buttons[i-1]
-   self.Buttons[i-1].NextSelectionRight=button
-  end
+  self.Buttons[i],self.Icons[i]=tile(self.Base,row,i,ui)
  end
- self.Play.NextSelectionDown=self.Buttons[4]
- -- Fall back to the previous approved illustrations if the sheet is
- -- unavailable. The container still owns the press/hover animation.
- task.spawn(function()
-  local loaded=false
-  pcall(function()
-   Provider:PreloadAsync({self.Icons[1]},function(_,status)loaded=status==Enum.AssetFetchStatus.Success end)
-  end)
-  if loaded or not self.Root.Parent then return end
-  for i,row in ipairs(buttons) do
-   if row.tile and not self.Icons[i].IsLoaded then
-    local icon=self.Icons[i]
-    icon.Image=""
-    Icons.add(icon,row.art,UDim2.new(),rel(1,1))
-   end
-  end
- end)
- ui.Remaining.FontFace=Theme.Fonts.Amount
- ui.Remaining.TextWrapped=true
- ui.Remaining.TextXAlignment=Enum.TextXAlignment.Center
- ui.Room.TextXAlignment=Enum.TextXAlignment.Center
- ui.Room.FontFace=Theme.Fonts.Amount;ui.Room.TextColor3=Color3.fromHex('424C60')
- ui.Room.TextScaled=true
- Theme.make("UITextSizeConstraint",{MinTextSize=12,MaxTextSize=15},ui.Room)
  return self
 end
+
+-- The effects lab is a developer tool. VFXLab only builds it in Studio; the
+-- second check keeps it away from players if that ever changes.
 function Nav:attachLab(button)
+ if not Run:IsStudio() then button:Destroy();return end
  self.LabButton=button
- button:SetAttribute("SkyStyle","dock")
- button.BackgroundColor3=navy;button.BackgroundTransparency=.16;button.TextColor3=white
- Theme.stroke(button,hex("B6D6FF"),1,.2)
+ button:SetAttribute("SkyStyle","kit")
+ local rim=button:FindFirstChild("LetterOutline")
+ if rim then rim.Enabled=false end
+ flat(button)
+ button.BackgroundColor3=C.Ink
+ button.BackgroundTransparency=.4
+ button.TextColor3=C.Paper
+ button.TextSize=14
+ Kit.corner(button,8)
  self:resize()
+end
+
+-- Coins, level, daily tasks and the event are owned by CoinCounter, CareerView
+-- and ArenaFeed, which keep writing text and fills. Only the look changes here.
+local function dressCoins(counter)
+ chip(counter.Top)
+ Kit.amount(counter.Amount,20,14)
+ -- CoinCounter still sets a limit on resize; the kit decides the size now.
+ counter.AmountLimit=Instance.new("UITextSizeConstraint")
+ Kit.fit(counter.Coin,"Coin")
+end
+local function dressLevel(career)
+ local level=career.Level.Parent
+ chip(level)
+ local old=level:FindFirstChild("Nav_TrophyIcon")
+ if old then old.Visible=false end
+ Kit.icon(level,"Trophy",32,{Position=UDim2.new(0,24,.5,0)})
+ Kit.voice(career.Level,"Number",16)
+ Kit.voice(career.XP,"Small")
+ Kit.dressMeter(career.Fill.Parent,career.Fill,C.Teal)
+ career.Level.Position,career.Level.Size=px(48,8),px(64,16)
+ career.XP.Position,career.XP.Size=px(108,8),px(80,16)
+ career.Fill.Parent.Position,career.Fill.Parent.Size=px(48,28),px(140,8)
+ local ready=career.Rewards
+ Kit.voice(ready,"Button",14)
+ ready.BackgroundColor3=C.Go
+ ready.AnchorPoint=middle
+ ready.Position,ready.Size=px(4,4),px(32,24)
+ Theme.corner(ready,12)
+ Kit.outline(ready,2)
+end
+local function dressDaily(career)
+ local daily=career.Daily
+ chip(daily)
+ career.DailyAnchor.AnchorPoint=Vector2.zero
+ local page=daily.Calendar
+ page.BackgroundTransparency=0
+ page.BackgroundColor3=C.Paper
+ page.Rotation=0
+ page.AnchorPoint=middle
+ page.Position,page.Size=px(28,28),px(28,28)
+ Theme.corner(page,6)
+ Kit.outline(page,2)
+ for _,mark in page:GetChildren() do if mark:IsA("GuiObject") then mark.Visible=false end end
+ Theme.corner(Kit.box(page,"Band",{Position=px(2,2),Size=px(24,8),BackgroundColor3=C.Red}),4)
+ Kit.mark(page,"Check",14,{Position=px(14,18)},C.Go)
+ Kit.voice(daily.Heading,"Heading",18)
+ local status=career.Status
+ Kit.voice(status,"Number",14)
+ status.TextXAlignment=Enum.TextXAlignment.Center
+ status.BackgroundTransparency=0
+ Theme.corner(status,12)
+ Kit.outline(status,2)
+ local function tint()
+  local claim=status.Text:find("CLAIM")~=nil
+  status.BackgroundColor3=claim and C.Go or C.Mist
+  local wide=claim and 80 or 48
+  status.Position,status.Size=UDim2.new(1,-12-wide,0,16),px(wide,24)
+  daily.Heading.Size=px(240-52-12-wide-4,20)
+ end
+ status:GetPropertyChangedSignal("Text"):Connect(tint)
+ tint()
+ for i,row in ipairs(career.Rows) do
+  local y=48+(i-1)*36
+  local track=row.Fill.Parent
+  for _,name in career.TaskRows:GetChildren() do
+   if name:IsA("TextLabel") and name.Name.."Progress"==row.Value.Name then
+    Kit.voice(name,"Strong",14)
+    name.Position,name.Size=px(12,y),px(140,16)
+   end
+  end
+  Kit.voice(row.Value,"Number",14)
+  row.Value.Size=px(64,16)
+  Kit.voice(row.Check,"Number",16,C.Teal)
+  row.Check.Position,row.Check.Size=px(212,y),px(16,16)
+  local function align() row.Value.Position=px(row.Check.Visible and 140 or 164,y) end
+  row.Check:GetPropertyChangedSignal("Visible"):Connect(align)
+  align()
+  track.Position,track.Size=px(12,y+20),px(216,8)
+  Kit.dressMeter(track,row.Fill,C.Go)
+ end
+end
+local function dressEvent(feed)
+ local card=feed.Title.Parent
+ chip(card)
+ local flake=card:FindFirstChild("Crystal")
+ if flake then
+  flake.Position,flake.Size=px(28,28),px(32,32)
+  for _,ray in flake:GetDescendants() do
+   if ray:IsA("Frame") and ray.BackgroundTransparency<1 then ray.BackgroundColor3=C.Sky end
+  end
+ end
+ Kit.voice(feed.Title,"Heading",18)
+ Kit.voice(feed.Sub,"Small")
+ if card:FindFirstChild("Open") then card.Open.Visible=false end
+ Kit.mark(card,"Chevron",20,{Position=UDim2.new(1,-22,.5,0)},C.Sun)
+ Kit.voice(feed.Reset,"Small")
+end
+local function dressSearch(status)
+ chip(status)
+ local open,leave=status.Open,status.Leave
+ for _,b in {open,leave} do
+  flat(b)
+  b:SetAttribute("SkyStyle","kit")
+  local rim=b:FindFirstChild("LetterOutline")
+  if rim then rim.Enabled=false end
+ end
+ open.BackgroundTransparency=1
+ open:FindFirstChildOfClass("UIStroke").Enabled=false
+ Kit.voice(open,"Number",16)
+ Kit.focus(open)
+ leave.Text=""
+ leave.BackgroundColor3=C.Red
+ Kit.corner(leave)
+ Kit.outline(leave)
+ Kit.focus(leave)
+ Kit.mark(leave,"Close",20)
+end
+-- Lobby notices come up from the bottom. Keep them above PLAY at every scale.
+local function liftToast(self,toast)
+ local function lift()
+  local rest=self.Clearance
+  if not (rest and self.Root.Visible) or self.UI.Panel then return end
+  local at=toast.Position
+  if toast.AnchorPoint.Y==1 and at.Y.Offset>-rest then
+   toast.Position=UDim2.new(at.X.Scale,at.X.Offset,1,-rest)
+  end
+ end
+ toast:GetPropertyChangedSignal("Position"):Connect(lift)
+end
+function Nav:dress()
+ local ui=self.UI
+ self.Dressed=self.Dressed or {}
+ local function once(key,source,fn)
+  if source and not self.Dressed[key] then self.Dressed[key]=true;fn(source) end
+ end
+ once("Coins",ui.Currency,dressCoins)
+ once("Search",ui.SearchStatus,dressSearch)
+ once("Level",ui.Career,dressLevel)
+ once("Daily",ui.Career,dressDaily)
+ once("Event",ui.Arena,dressEvent)
+ once("Toast",ui.Toast,function(toast) liftToast(self,toast) end)
 end
 
 function Nav:refresh(lobby)
  local ui=self.UI
  local playing=ui.State.Phase=="Playing" or ui.State.Phase=="Preparation"
  if lobby~=nil then self.Root.Visible=lobby end
- if ui.SearchStatus then ui.SearchStatus.Open.NextSelectionDown=self.Root.Visible and self.Buttons[4] or nil end
+ if ui.SearchStatus then ui.SearchStatus.Open.NextSelectionDown=self.Root.Visible and self.Buttons[self.Middle or 4] or nil end
  local action=ui.QueueMode~=nil and ui.SearchStatus and ui.SearchStatus.Open or self.Play
  if self.Primary~=action then
   self.Primary=action
   self.Play.Visible=action==self.Play
-  for _,button in ipairs(self.Buttons) do button.NextSelectionUp=action end
+  self:link()
  end
- local w=ui.Gui.Root.AbsoluteSize.X
+ local w=Kit.size(ui.Gui.Root).X
  ui.Top.Visible=not ui.CourtActive and not ui.Panel and not ui.Results.Visible and ui.State.Phase~="Results" and (not playing or w>=670)
  if self.TopLeft then ui.ShiftLockToggle.Position=px(self.TopLeft.X,self.TopLeft.Y) end
 end
 
+-- Controller focus follows the grid, whichever number of columns it has.
+function Nav:link()
+ local columns=self.Columns or #buttons
+ for i,b in ipairs(self.Buttons) do
+  local column=(i-1)%columns
+  b.NextSelectionLeft=column>0 and self.Buttons[i-1] or nil
+  b.NextSelectionRight=column<columns-1 and self.Buttons[i+1] or nil
+  b.NextSelectionUp=i>columns and self.Buttons[i-columns] or self.Primary
+  b.NextSelectionDown=self.Buttons[i+columns]
+ end
+ self.Middle=math.ceil(columns*.5)
+ self.Play.NextSelectionDown=self.Buttons[self.Middle]
+end
+
+-- Left column: lock, daily tasks, event. Right column: coins, level. Both use
+-- one margin and an 8 px gap.
+function Nav:resizeCards(view)
+ local ui,s,margin=self.UI,view.Scale,view.Margin
+ local small=view.Compact
+ local topH=small and 44 or 48
+ local left,top=margin*s,margin*s
+ local chipW=small and 148 or 200
+ local coins=ui.Currency
+ Kit.scale(coins.Top,s)
+ coins.Top.Size=px(chipW,topH)
+ coins.Top.Position=UDim2.new(1,-left,0,top)
+ coins.Coin.AnchorPoint=middle
+ coins.Coin.Position,coins.Coin.Size=px(24,topH*.5),px(32,32)
+ coins.Amount.Position,coins.Amount.Size=px(44,0),UDim2.new(1,-56,1,0)
+ local below=top+(topH+8)*s
+ local career,feed=ui.Career,ui.Arena
+ if career then
+  career.LevelScale.Scale=s
+  -- The level chip always matches the coin chip. The narrow one drops the
+  -- XP numbers; the bar and the level screen still show them.
+  career.LevelAnchor.Size=px(chipW,topH)
+  career.XP.Visible=not small
+  career.Fill.Parent.Size=px(chipW-60,8)
+  career.LevelAnchor.Position=UDim2.new(1,-left,0,below)
+  local short=small
+  -- A portrait phone has no room for both columns side by side.
+  if small and view.Portrait then below+=(topH+8)*s end
+  -- A very short phone moves the event up beside the lock.
+  local beside=small and not view.Portrait and view.H<330
+  if beside then below+=12*s end
+  local height=short and 56 or 176
+  career.DailyScale.Scale=s
+  career.DailyAnchor.Size=px(240,height)
+  career.DailyAnchor.Position=px(left,below)
+  career.TaskRows.Visible=not short
+  local reset=career.Daily:FindFirstChild("Reset")
+  career.Daily.Heading.Position=px(52,short and 8 or 18)
+  if reset then
+   reset.Position,reset.Size=short and px(52,30) or px(12,152),px(160,16)
+  end
+  if feed then
+   feed.EventScale.Scale=s
+   feed.Event.Size=px(240,56)
+   feed.Event.Position=beside and px(left+116*s,top) or px(left,below+(height+8)*s)
+   feed.Title.Position,feed.Title.Size=px(52,8),px(144,20)
+   feed.Sub.Position,feed.Sub.Size=px(52,30),px(144,16)
+  end
+ end
+ return chipW*s
+end
+
 function Nav:resize()
  local ui=self.UI
- local size=ui.Gui.Root.AbsoluteSize
+ local size=Kit.size(ui.Gui.Root)
  local w,h=size.X,size.Y
  if w<1 or h<1 then return end
- local compact=h<510 or w<450
- local small=compact or w<670
- local leftMargin=small and 10 or math.clamp(math.round(w*.023),16,40)
- local topY=small and 7 or 13
- local topH=small and 32 or math.clamp(math.round(h*.046),34,42)
- local lockWidth=math.round(topH*(small and 3.18 or 3.62))
- self.TopLeft=Vector2.new(leftMargin,topY)
- ui.ShiftLockToggle.Size=px(lockWidth,topH)
+ local view=Kit.screen(size)
+ local compact=view.Compact
+ local s=view.Scale
+ self:dress()
  ui.Currency:resize(size)
+ local coinWidth=self:resizeCards(view)
+ local leftMargin=view.Margin*s
+ local topH=compact and 44 or 48
+ local lockWidth=(compact and 108 or 120)*s
+ self.TopLeft=Vector2.new(leftMargin,leftMargin)
+ Kit.scale(ui.ShiftLockToggle,s)
+ ui.ShiftLockToggle.Size=px(lockWidth/s,topH)
 
- -- Fit the illustrated dock between the mobile movement controls.
- local portrait=h>w
- local inset=compact and 10 or math.clamp(math.round(h*.037),16,50)
- if UIS.TouchEnabled and portrait then inset=math.clamp(h*.21,112,184) end
- local labAbove=UIS.TouchEnabled or w<520
- local reserve=UIS.TouchEnabled and not portrait and math.min(.34*w,290) or 16
- if self.LabButton and not labAbove then reserve=math.max(reserve,(leftMargin+102)*2) end
- local available=math.max(w-reserve,math.min(w-16,300))
- local width=math.floor(math.min(available,math.clamp(math.min(w*.62,h*1.06),474,850)))
- local slot=width/#buttons
- local height=math.clamp(math.floor(width*.083),43,70)
- local gap=math.clamp(math.floor(height*.57),21,40)
- local playH=math.clamp(math.floor(height*.86),40,58)
- local playW=math.clamp(math.floor(width*.29),144,234)
- local total=height+gap+playH
- self.Root.Size=px(width,total)
- self.Root.Position=UDim2.new(.5,0,1,-inset)
- self.Base.Size=UDim2.new(1,0,0,height)
+ -- Keep the tiles between the touch movement controls.
+ local portrait=view.Portrait
+ local touch=UIS.TouchEnabled
+ local columns=portrait and compact and 4 or #buttons
+ local rows=#buttons/columns
+ local inset=compact and 12 or 24
+ if touch and portrait then inset=math.clamp(h*.21,112,184) end
+ local reserve=touch and not portrait and math.min(.34*w,290) or view.Margin*2
+ local gap=Kit.Space.S
+ local tileW=math.clamp(math.floor((view.W-reserve/s-gap*(columns-1))/columns),44,84)
+ local tileH=compact and 64 or 80
+ local iconSize=compact and 32 or 48
+ local rowGap=compact and 8 or 16
+ local playW,playH=compact and 176 or 264,compact and 52 or 72
+ local width=tileW*columns+gap*(columns-1)
+ local dock=tileH*rows+gap*(rows-1)
+ Kit.scale(self.Root,s)
+ self.Root.Size=px(width,playH+rowGap+dock)
+ self.Root.Position=UDim2.new(.5,0,1,-inset*s)
+ self.Clearance=(inset+dock+rowGap+playH+8)*s
+ self.Base.Position,self.Base.Size=px(0,playH+rowGap),px(width,dock)
+ self.Play.AnchorPoint=middle
+ self.Play.Position=UDim2.new(.5,0,0,playH*.5)
  self.Play.Size=px(playW,playH)
- self.Play.Position=UDim2.new(.5,0,0,math.floor(playH*.5))
+ Kit.setText(self.Play,"PLAY",compact and 28 or 40)
+ Kit.scale(self.Tether,compact and .7 or 1)
  for i,b in self.Buttons do
-  local bh=math.round(height*1.25)
-  b.Size=UDim2.new(1/#buttons,0,0,bh)
-  local side=math.min(math.round(slot-5),math.round(height*(i==3 and .99 or .87)))
-  self.Icons[i].Position=rel(.5,.315)
-  self.Icons[i].Size=px(side,side)
-  local row=buttons[i]
-  b.NavLabel.Text=(slot<57 and row.short) or row.label or row.id
+  local column,row=(i-1)%columns,math.floor((i-1)/columns)
+  Kit.place(b,column*(tileW+gap),row*(tileH+gap),tileW,tileH)
+  self.Icons[i].Position=px(tileW*.5,8+iconSize*.5)
+  self.Icons[i].Size=px(iconSize,iconSize)
+  local info=buttons[i]
+  b.NavLabel.Text=(tileW<60 and info.tiny) or (tileW<76 and info.short) or info.label or info.id
+  b.NavLabel.TextSize=compact and 14 or 16
+  b.NavLabel.Position,b.NavLabel.Size=px(0,tileH-24),px(tileW,16)
  end
- if ui.SearchStatus then
-  ui.SearchStatus.Position=UDim2.new(.5,0,1,-inset-height-gap)
+ if self.Columns~=columns then self.Columns=columns;self:link() end
+ local status=ui.SearchStatus
+ if status then
+  Kit.scale(status,s)
+  status.Size=px(math.min(344,view.W-view.Margin*2),56)
+  status.Leave.AnchorPoint=middle
+  status.Leave.Position,status.Leave.Size=UDim2.new(1,-30,.5,0),px(44,44)
+  status.Position=UDim2.new(.5,0,1,-(inset+dock+rowGap)*s)
  end
  if self.LabButton then
-  local lab=self.LabButton
-  lab.Size=px(small and 76 or 94,small and 26 or 31)
-  lab.TextSize=small and 12 or 14
-  lab.Position=labAbove and px(leftMargin,topY+topH+7) or UDim2.new(0,leftMargin,1,-inset-32)
+  self.LabButton.AnchorPoint=Vector2.new(0,1)
+  self.LabButton.Size=px(76,24)
+  -- Narrow windows run the dock into the corner, so step up above PLAY.
+  local covered=(w-width*s)*.5<8+76+8
+  self.LabButton.Position=UDim2.new(0,8,1,covered and -self.Clearance or -8)
  end
 
  local match=ui.Hud.MatchTop
  local left=leftMargin+lockWidth+8
- local right=w-(w>=670 and (h<470 and 141 or 182) or 8)
+ local right=w-(w>=670 and coinWidth+leftMargin+8 or 8)
  local barWidth=math.max(1,math.min(336,math.floor(right-left)))
  local barHeight=compact and 44 or 50
  local timerWidth=compact and 74 or 84
@@ -394,9 +455,8 @@ function Nav:resize()
  local showRoom=barWidth>=288
  local timerX=math.floor((barWidth-timerWidth)/(showRoom and 2 or 1))
  ui.Timer.Position=UDim2.fromOffset(timerX,0);ui.Timer.Size=UDim2.fromOffset(timerWidth,barHeight)
- ui.Timer.TextXAlignment=Enum.TextXAlignment.Center;ui.Timer.TextSize=compact and 20 or 23
+ ui.Timer.TextSize=compact and 20 or 24
  ui.Remaining.Position=UDim2.fromOffset(5,0);ui.Remaining.Size=UDim2.fromOffset(timerX-10,barHeight)
- ui.Remaining.TextSize=compact and 13 or 15
  ui.Room.Visible=showRoom
  ui.Room.Position=UDim2.fromOffset(timerX+timerWidth+5,0)
  ui.Room.Size=UDim2.fromOffset(math.max(0,barWidth-timerX-timerWidth-10),barHeight)

@@ -1,0 +1,60 @@
+{
+ "name": "cls_chair_yellow",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 866,
+ "size": [
+  2.4,
+  3.7589,
+  2.26
+ ],
+ "center": [
+  0.0,
+  1.8795,
+  0.01
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_chair_yellow__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/cls_chair_yellow__metal_steel.fbx",
+   "tris": 388,
+   "size": [
+    2.4,
+    3.3003,
+    2.26
+   ],
+   "center": [
+    0.0,
+    1.6502,
+    0.01
+   ]
+  },
+  {
+   "key": "cls_chair_yellow__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/cls_chair_yellow__metal_yellow.fbx",
+   "tris": 478,
+   "size": [
+    2.33,
+    1.9939,
+    2.18
+   ],
+   "center": [
+    0.0,
+    2.762,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

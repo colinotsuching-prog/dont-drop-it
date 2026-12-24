@@ -79,6 +79,12 @@ local function launcher(model,center)
  end
 end
 
+-- The launch pads are gameplay markers, so a kit room gets the same ones.
+function Loft.launchers(model)
+ for _,route in routes do launcher(model,route.center) end
+ model:SetAttribute("LoftLauncherCount",Loft.PadCount)
+end
+
 function Loft.decorate(model,hosted)
  if hosted then
   for _,part in model:GetDescendants() do
@@ -89,9 +95,8 @@ function Loft.decorate(model,hosted)
   return (not hosted or replaced[row[2]]) and retained(row)
  end)
  balcony(model)
- for _,route in routes do launcher(model,route.center) end
+ Loft.launchers(model)
  model:SetAttribute("ArcadeArt",true)
- model:SetAttribute("LoftLauncherCount",Loft.PadCount)
 end
 
 function Loft.addCollision(collision,origin)

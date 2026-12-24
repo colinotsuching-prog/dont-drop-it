@@ -1,0 +1,1000 @@
+{
+ "_doc": "Supermarket match map. Roblox axes, studs, AUTHORING scale relative to the arena origin on the floor: World.build scales it together with the collision (1.08). pos = asset origin, yaw = degrees about Y, scale = uniform scale of that placement (Kit.place takes it as its 4th argument). colliders is empty on purpose: src/shared/CollisionData.lua stays the only collision. castShadow=false must be applied to every part of that placement, or the houses across the street block the sun. The produce wall is -Z, the shop windows are -X (with the door) and +Z.",
+ "includes": [],
+ "spawn": {
+  "pos": [
+   10.5,
+   0,
+   17.5
+  ],
+  "yaw": 40
+ },
+ "bounds": {
+  "room": [
+   87.4,
+   83.4
+  ],
+  "ceiling": 21.9
+ },
+ "sun": {
+  "direction_to_sun": [
+   -0.883,
+   0.393,
+   0.256
+  ],
+  "color": "#FFE0A8",
+  "note": "afternoon sun from the corner between the -X and +Z shop windows"
+ },
+ "arenaLighting": {
+  "_doc": "Suggested Supermarket row for src/shared/ArenaLighting.lua. Colours are RGB 0-255. Sun direction from ClockTime and Latitude matches 'sun' below.",
+  "Fixture": [
+   255,
+   214,
+   154
+  ],
+  "Ambient": [
+   68,
+   69,
+   78
+  ],
+  "Outdoor": [
+   150,
+   154,
+   170
+  ],
+  "ClockTime": 16.13,
+  "Latitude": 56.5,
+  "Brightness": 3.4,
+  "Exposure": -0.12,
+  "Saturation": -0.04,
+  "Contrast": 0.08,
+  "Tint": [
+   255,
+   250,
+   238
+  ],
+  "SunTint": [
+   255,
+   214,
+   150
+  ],
+  "Softness": 0.1,
+  "Specular": 0.6,
+  "Diffuse": 0.22,
+  "Bloom": 0.18,
+  "BloomThreshold": 1.4,
+  "BloomSize": 24,
+  "Rays": 0.06,
+  "Air": {
+   "Density": 0.2,
+   "Offset": 0.1,
+   "Haze": 1.1,
+   "Glare": 0.3,
+   "Color": [
+    232,
+    222,
+    186
+   ],
+   "Decay": [
+    128,
+    130,
+    112
+   ]
+  }
+ },
+ "tris": {
+  "mkt_awnings_rear": 1476,
+  "mkt_awnings_right": 1356,
+  "mkt_beams": 1980,
+  "mkt_board_lamps": 424,
+  "mkt_boards": 1958,
+  "mkt_bunting": 960,
+  "mkt_ceiling": 722,
+  "mkt_checkout": 2200,
+  "mkt_counter_bakery": 2656,
+  "mkt_display_bread": 6586,
+  "mkt_display_greens": 8862,
+  "mkt_display_pantry": 2490,
+  "mkt_floor_main": 1278,
+  "mkt_fridge": 2654,
+  "mkt_hang_fern": 632,
+  "mkt_hang_garlic": 1080,
+  "mkt_isle_berry": 8526,
+  "mkt_isle_bread": 6324,
+  "mkt_isle_citrus": 8202,
+  "mkt_isle_fish": 8180,
+  "mkt_isle_greens": 7616,
+  "mkt_isle_melon": 5544,
+  "mkt_isle_orchard": 8460,
+  "mkt_isle_roots": 8480,
+  "mkt_lamp": 694,
+  "mkt_pinata": 744,
+  "mkt_shelf_breakfast": 1750,
+  "mkt_shelf_juice": 5710,
+  "mkt_shelf_larder": 3270,
+  "mkt_street": 14944,
+  "mkt_wall_front": 2122,
+  "mkt_wall_left": 1990,
+  "mkt_wall_rear": 2949,
+  "mkt_wall_right": 2552,
+  "mkt_windows_front": 4015,
+  "mkt_windows_left": 4593,
+  "placed_total": 165937,
+  "placements": 52,
+  "mesh_parts": 233,
+  "unique_mesh_parts": 171,
+  "largest_mesh": [
+   7794,
+   "mkt_display_greens__mkt_fresh"
+  ]
+ },
+ "placements": [
+  {
+   "asset": "mkt_floor_main",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_wall_rear",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_wall_right",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_wall_left",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_wall_front",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_windows_left",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_windows_front",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_ceiling",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_beams",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_awnings_rear",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_awnings_right",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_boards",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_board_lamps",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_street",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0,
+   "castShadow": false
+  },
+  {
+   "asset": "mkt_isle_bread",
+   "pos": [
+    -25.0,
+    0.0,
+    -22.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_isle_greens",
+   "pos": [
+    0.0,
+    0.0,
+    -22.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_isle_fish",
+   "pos": [
+    25.0,
+    0.0,
+    -22.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_isle_orchard",
+   "pos": [
+    -25.0,
+    0.0,
+    10.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_isle_citrus",
+   "pos": [
+    0.0,
+    0.0,
+    2.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_isle_melon",
+   "pos": [
+    25.0,
+    0.0,
+    2.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_isle_roots",
+   "pos": [
+    -25.0,
+    0.0,
+    26.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_isle_berry",
+   "pos": [
+    -3.7,
+    0.0,
+    26.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_isle_greens",
+   "pos": [
+    21.9,
+    0.0,
+    26.0
+   ],
+   "yaw": 180
+  },
+  {
+   "asset": "mkt_lamp",
+   "pos": [
+    -25.0,
+    21.9,
+    -22.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_lamp",
+   "pos": [
+    0.0,
+    21.9,
+    -22.0
+   ],
+   "yaw": 37
+  },
+  {
+   "asset": "mkt_lamp",
+   "pos": [
+    25.0,
+    21.9,
+    -22.0
+   ],
+   "yaw": 74
+  },
+  {
+   "asset": "mkt_lamp",
+   "pos": [
+    -25.0,
+    21.9,
+    10.0
+   ],
+   "yaw": 111
+  },
+  {
+   "asset": "mkt_lamp",
+   "pos": [
+    0.0,
+    21.9,
+    2.0
+   ],
+   "yaw": 148
+  },
+  {
+   "asset": "mkt_lamp",
+   "pos": [
+    25.0,
+    21.9,
+    2.0
+   ],
+   "yaw": 185
+  },
+  {
+   "asset": "mkt_lamp",
+   "pos": [
+    -25.0,
+    21.9,
+    26.0
+   ],
+   "yaw": 222
+  },
+  {
+   "asset": "mkt_lamp",
+   "pos": [
+    -3.7,
+    21.9,
+    26.0
+   ],
+   "yaw": 259
+  },
+  {
+   "asset": "mkt_lamp",
+   "pos": [
+    21.9,
+    21.9,
+    26.0
+   ],
+   "yaw": 296
+  },
+  {
+   "asset": "mkt_display_bread",
+   "pos": [
+    -15.0,
+    0.0,
+    -38.2
+   ],
+   "yaw": 180
+  },
+  {
+   "asset": "mkt_display_pantry",
+   "pos": [
+    3.0,
+    0.0,
+    -38.2
+   ],
+   "yaw": 180
+  },
+  {
+   "asset": "mkt_display_greens",
+   "pos": [
+    21.0,
+    0.0,
+    -38.2
+   ],
+   "yaw": 180
+  },
+  {
+   "asset": "mkt_shelf_juice",
+   "pos": [
+    40.2,
+    0.0,
+    -23.0
+   ],
+   "yaw": 90
+  },
+  {
+   "asset": "mkt_shelf_breakfast",
+   "pos": [
+    40.2,
+    0.0,
+    -7.0
+   ],
+   "yaw": 90
+  },
+  {
+   "asset": "mkt_shelf_larder",
+   "pos": [
+    40.2,
+    0.0,
+    9.0
+   ],
+   "yaw": 90
+  },
+  {
+   "asset": "mkt_fridge",
+   "pos": [
+    33.5,
+    0.0,
+    -38.0
+   ],
+   "yaw": 180
+  },
+  {
+   "asset": "mkt_fridge",
+   "pos": [
+    39.5,
+    0.0,
+    -38.0
+   ],
+   "yaw": 180
+  },
+  {
+   "asset": "mkt_counter_bakery",
+   "pos": [
+    -38.0,
+    0.0,
+    -31.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_checkout",
+   "pos": [
+    -38.0,
+    0.0,
+    -8.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_checkout",
+   "pos": [
+    -38.0,
+    0.0,
+    25.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_pinata",
+   "pos": [
+    12.5,
+    21.7,
+    -10.5
+   ],
+   "yaw": 0,
+   "scale": 0.8
+  },
+  {
+   "asset": "mkt_bunting",
+   "pos": [
+    0.0,
+    19.6,
+    -13.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_bunting",
+   "pos": [
+    0.0,
+    19.6,
+    14.8
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_hang_fern",
+   "pos": [
+    -12.4,
+    21.2,
+    -8.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_hang_fern",
+   "pos": [
+    13.0,
+    21.2,
+    13.5
+   ],
+   "yaw": 70
+  },
+  {
+   "asset": "mkt_hang_fern",
+   "pos": [
+    -13.0,
+    21.2,
+    18.0
+   ],
+   "yaw": 140
+  },
+  {
+   "asset": "mkt_hang_fern",
+   "pos": [
+    36.0,
+    21.2,
+    20.0
+   ],
+   "yaw": 200
+  },
+  {
+   "asset": "mkt_hang_garlic",
+   "pos": [
+    -31.0,
+    17.6,
+    -36.4
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "mkt_hang_garlic",
+   "pos": [
+    36.0,
+    17.6,
+    27.0
+   ],
+   "yaw": 90
+  }
+ ],
+ "colliders": [],
+ "lights": [
+  {
+   "type": "SpotLight",
+   "name": "Window afternoon",
+   "pos": [
+    -42.8,
+    14.5,
+    20.85
+   ],
+   "color": "#FFE8C4",
+   "range": 56,
+   "brightness": 0.8,
+   "shadows": true,
+   "dir": [
+    0.906,
+    -0.403,
+    -0.131
+   ],
+   "angle": 88
+  },
+  {
+   "type": "SpotLight",
+   "name": "Window afternoon",
+   "pos": [
+    -42.8,
+    14.5,
+    -13.9
+   ],
+   "color": "#FFE8C4",
+   "range": 56,
+   "brightness": 0.8,
+   "shadows": false,
+   "dir": [
+    0.906,
+    -0.403,
+    -0.131
+   ],
+   "angle": 88
+  },
+  {
+   "type": "SpotLight",
+   "name": "Window afternoon",
+   "pos": [
+    -22.0,
+    14.5,
+    40.8
+   ],
+   "color": "#FFE8C4",
+   "range": 50,
+   "brightness": 0.7,
+   "shadows": false,
+   "dir": [
+    -0.515,
+    -0.654,
+    0.554
+   ],
+   "angle": 88
+  },
+  {
+   "type": "SpotLight",
+   "name": "Window afternoon",
+   "pos": [
+    14.5,
+    14.5,
+    40.8
+   ],
+   "color": "#FFE8C4",
+   "range": 50,
+   "brightness": 0.7,
+   "shadows": false,
+   "dir": [
+    -0.515,
+    -0.654,
+    0.554
+   ],
+   "angle": 88
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    -25.0,
+    13.9,
+    -22.0
+   ],
+   "color": "#FFD69A",
+   "range": 22,
+   "brightness": 2.6,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 84
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    0.0,
+    13.9,
+    -22.0
+   ],
+   "color": "#FFD69A",
+   "range": 22,
+   "brightness": 2.6,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 84
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    25.0,
+    13.9,
+    -22.0
+   ],
+   "color": "#FFD69A",
+   "range": 22,
+   "brightness": 2.6,
+   "shadows": true,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 84
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    -25.0,
+    13.9,
+    10.0
+   ],
+   "color": "#FFD69A",
+   "range": 22,
+   "brightness": 1.6,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 84
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    0.0,
+    13.9,
+    2.0
+   ],
+   "color": "#FFD69A",
+   "range": 22,
+   "brightness": 1.6,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 84
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    25.0,
+    13.9,
+    2.0
+   ],
+   "color": "#FFD69A",
+   "range": 22,
+   "brightness": 2.6,
+   "shadows": true,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 84
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    -25.0,
+    13.9,
+    26.0
+   ],
+   "color": "#FFD69A",
+   "range": 22,
+   "brightness": 1.6,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 84
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    -3.7,
+    13.9,
+    26.0
+   ],
+   "color": "#FFD69A",
+   "range": 22,
+   "brightness": 1.6,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 84
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    21.9,
+    13.9,
+    26.0
+   ],
+   "color": "#FFD69A",
+   "range": 22,
+   "brightness": 2.6,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 84
+  },
+  {
+   "type": "PointLight",
+   "name": "Fridge glow",
+   "pos": [
+    36.5,
+    5.4,
+    -33.2
+   ],
+   "color": "#BFEFFF",
+   "range": 20,
+   "brightness": 2.4,
+   "shadows": false
+  },
+  {
+   "type": "PointLight",
+   "name": "Oven glow",
+   "pos": [
+    -33.2,
+    5.8,
+    -38.6
+   ],
+   "color": "#FFB45C",
+   "range": 17,
+   "brightness": 1.7,
+   "shadows": false
+  },
+  {
+   "type": "SpotLight",
+   "name": "Stall wash",
+   "pos": [
+    -15.0,
+    15.5,
+    -31.5
+   ],
+   "color": "#FFDDA6",
+   "range": 24,
+   "brightness": 2.0,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -0.783,
+    -0.622
+   ],
+   "angle": 105
+  },
+  {
+   "type": "SpotLight",
+   "name": "Stall wash",
+   "pos": [
+    3.0,
+    15.5,
+    -31.5
+   ],
+   "color": "#FFDDA6",
+   "range": 24,
+   "brightness": 2.0,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -0.783,
+    -0.622
+   ],
+   "angle": 105
+  },
+  {
+   "type": "SpotLight",
+   "name": "Stall wash",
+   "pos": [
+    21.0,
+    15.5,
+    -31.5
+   ],
+   "color": "#FFDDA6",
+   "range": 24,
+   "brightness": 2.0,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -0.783,
+    -0.622
+   ],
+   "angle": 105
+  },
+  {
+   "type": "SpotLight",
+   "name": "Shelf wash",
+   "pos": [
+    33.5,
+    15.5,
+    -15.0
+   ],
+   "color": "#FFE2B4",
+   "range": 24,
+   "brightness": 1.1,
+   "shadows": false,
+   "dir": [
+    0.622,
+    -0.783,
+    0.0
+   ],
+   "angle": 112
+  },
+  {
+   "type": "SpotLight",
+   "name": "Shelf wash",
+   "pos": [
+    33.5,
+    15.5,
+    1.0
+   ],
+   "color": "#FFE2B4",
+   "range": 24,
+   "brightness": 1.1,
+   "shadows": false,
+   "dir": [
+    0.622,
+    -0.783,
+    0.0
+   ],
+   "angle": 112
+  },
+  {
+   "type": "PointLight",
+   "name": "Sun bounce",
+   "pos": [
+    -20.0,
+    3.2,
+    -4.0
+   ],
+   "color": "#FFE3B0",
+   "range": 30,
+   "brightness": 0.35,
+   "shadows": false
+  },
+  {
+   "type": "PointLight",
+   "name": "Sun bounce",
+   "pos": [
+    4.0,
+    3.2,
+    14.0
+   ],
+   "color": "#FFE3B0",
+   "range": 30,
+   "brightness": 0.35,
+   "shadows": false
+  }
+ ]
+}

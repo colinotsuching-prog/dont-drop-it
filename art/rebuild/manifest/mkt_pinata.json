@@ -1,0 +1,44 @@
+{
+ "name": "mkt_pinata",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 744,
+ "size": [
+  5.0789,
+  11.6926,
+  5.1382
+ ],
+ "center": [
+  -0.0678,
+  -5.8463,
+  0.0145
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_pinata__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_pinata__mkt_fresh.fbx",
+   "tris": 744,
+   "size": [
+    5.0789,
+    11.6926,
+    5.1382
+   ],
+   "center": [
+    -0.0678,
+    -5.8463,
+    0.0145
+   ]
+  }
+ ],
+ "version": 2
+}

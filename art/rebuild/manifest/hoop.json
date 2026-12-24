@@ -1,0 +1,215 @@
+{
+ "name": "hoop",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 1932,
+ "size": [
+  7.391,
+  13.9052,
+  8.9826
+ ],
+ "center": [
+  0.0,
+  6.9326,
+  0.6087
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    3.2,
+    2.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    3.4,
+    6.4,
+    4.8
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    11.3,
+    -0.8
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    7.2,
+    4.8,
+    0.6
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "rim": [
+   0.0,
+   9.55,
+   -2.55
+  ],
+  "rim_radius": 1.22
+ },
+ "parts": [
+  {
+   "key": "hoop__hazard",
+   "material": "hazard",
+   "fbx": "art/rebuild/export/hoop__hazard.fbx",
+   "tris": 10,
+   "size": [
+    3.3,
+    0.5,
+    0.34
+   ],
+   "center": [
+    0.0,
+    0.72,
+    0.36
+   ]
+  },
+  {
+   "key": "hoop__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/hoop__metal_blue.fbx",
+   "tris": 120,
+   "size": [
+    3.1,
+    5.7,
+    4.6571
+   ],
+   "center": [
+    0.0,
+    3.35,
+    2.5715
+   ]
+  },
+  {
+   "key": "hoop__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/hoop__metal_navy.fbx",
+   "tris": 98,
+   "size": [
+    4.4,
+    9.55,
+    6.18
+   ],
+   "center": [
+    0.0,
+    4.775,
+    2.01
+   ]
+  },
+  {
+   "key": "hoop__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/hoop__metal_red.fbx",
+   "tris": 716,
+   "size": [
+    7.391,
+    10.0155,
+    5.3708
+   ],
+   "center": [
+    0.0,
+    8.8775,
+    -1.1972
+   ]
+  },
+  {
+   "key": "hoop__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/hoop__metal_steel.fbx",
+   "tris": 108,
+   "size": [
+    0.84,
+    5.8304,
+    3.8887
+   ],
+   "center": [
+    0.0,
+    8.8991,
+    1.3753
+   ]
+  },
+  {
+   "key": "hoop__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/hoop__metal_yellow.fbx",
+   "tris": 250,
+   "size": [
+    4.0963,
+    4.9593,
+    1.6574
+   ],
+   "center": [
+    1.0805,
+    6.0043,
+    1.4
+   ]
+  },
+  {
+   "key": "hoop__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/hoop__plastic_white.fbx",
+   "tris": 494,
+   "size": [
+    7.0,
+    10.7131,
+    5.2946
+   ],
+   "center": [
+    0.0,
+    8.3435,
+    -1.0876
+   ]
+  },
+  {
+   "key": "hoop__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/hoop__rubber_black.fbx",
+   "tris": 136,
+   "size": [
+    4.8,
+    1.0,
+    0.9511
+   ],
+   "center": [
+    0.0,
+    0.48,
+    0.7
+   ]
+  }
+ ],
+ "version": 2
+}

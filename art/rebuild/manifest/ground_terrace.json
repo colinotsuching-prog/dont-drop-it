@@ -1,0 +1,412 @@
+{
+ "name": "ground_terrace",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 3660,
+ "size": [
+  129.5,
+  21.02,
+  53.1221
+ ],
+ "center": [
+  0.0,
+  10.51,
+  25.4389
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    2.95,
+    5.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    94,
+    6,
+    10
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    5.95,
+    35.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    128,
+    12,
+    34
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -35.15,
+    5.95,
+    14.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    57.7,
+    12,
+    8
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    35.15,
+    5.95,
+    14.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    57.7,
+    12,
+    8
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -35.3,
+    10.3,
+    33.7
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    57.4,
+    20.6,
+    36.6
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    35.3,
+    10.3,
+    33.7
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    57.4,
+    20.6,
+    36.6
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -26.8,
+    7.8,
+    0.1
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    39.6,
+    3.2,
+    0.5
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    26.8,
+    7.8,
+    0.1
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    39.6,
+    3.2,
+    0.5
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "ground"
+ ],
+ "extra": {
+  "deck": 6,
+  "lane": 12,
+  "top": 20.6,
+  "stairs": [
+   {
+    "pos": [
+     0.0,
+     0.0,
+     -8.0
+    ],
+    "yaw": 0
+   },
+   {
+    "pos": [
+     0.0,
+     6.0,
+     10.0
+    ],
+    "yaw": 0
+   }
+  ]
+ },
+ "parts": [
+  {
+   "key": "ground_terrace__asphalt",
+   "material": "asphalt",
+   "fbx": "art/rebuild/export/ground_terrace__asphalt.fbx",
+   "tris": 4,
+   "size": [
+    128.0,
+    0.0,
+    36.6
+   ],
+   "center": [
+    0.0,
+    20.6,
+    33.7
+   ]
+  },
+  {
+   "key": "ground_terrace__brick_painted",
+   "material": "brick_painted",
+   "fbx": "art/rebuild/export/ground_terrace__brick_painted.fbx",
+   "tris": 10,
+   "size": [
+    94.0,
+    12.0,
+    18.0
+   ],
+   "center": [
+    0.0,
+    6.0,
+    9.0
+   ]
+  },
+  {
+   "key": "ground_terrace__brick_red",
+   "material": "brick_red",
+   "fbx": "art/rebuild/export/ground_terrace__brick_red.fbx",
+   "tris": 8,
+   "size": [
+    128.0,
+    20.6,
+    42.0
+   ],
+   "center": [
+    0.0,
+    10.3,
+    31.0
+   ]
+  },
+  {
+   "key": "ground_terrace__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/ground_terrace__concrete.fbx",
+   "tris": 1794,
+   "size": [
+    129.5,
+    21.02,
+    52.9244
+   ],
+   "center": [
+    0.0,
+    10.51,
+    25.5378
+   ]
+  },
+  {
+   "key": "ground_terrace__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/ground_terrace__leaf_broad.fbx",
+   "tris": 1320,
+   "size": [
+    90.2594,
+    19.4588,
+    35.0941
+   ],
+   "center": [
+    0.0807,
+    11.0856,
+    16.4249
+   ]
+  },
+  {
+   "key": "ground_terrace__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/ground_terrace__metal_steel.fbx",
+   "tris": 112,
+   "size": [
+    68.56,
+    0.6566,
+    0.9618
+   ],
+   "center": [
+    0.0,
+    4.35,
+    -0.45
+   ]
+  },
+  {
+   "key": "ground_terrace__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/ground_terrace__metal_teal.fbx",
+   "tris": 380,
+   "size": [
+    93.6,
+    3.055,
+    0.4
+   ],
+   "center": [
+    0.0,
+    7.8525,
+    0.2
+   ]
+  },
+  {
+   "key": "ground_terrace__paver_stone",
+   "material": "paver_stone",
+   "fbx": "art/rebuild/export/ground_terrace__paver_stone.fbx",
+   "tris": 8,
+   "size": [
+    128.0,
+    6.0,
+    52.0
+   ],
+   "center": [
+    0.0,
+    9.0,
+    26.0
+   ]
+  },
+  {
+   "key": "ground_terrace__stucco_coral",
+   "material": "stucco_coral",
+   "fbx": "art/rebuild/export/ground_terrace__stucco_coral.fbx",
+   "tris": 12,
+   "size": [
+    94.0,
+    0.5,
+    0.18
+   ],
+   "center": [
+    0.0,
+    2.45,
+    -0.06
+   ]
+  },
+  {
+   "key": "ground_terrace__stucco_yellow",
+   "material": "stucco_yellow",
+   "fbx": "art/rebuild/export/ground_terrace__stucco_yellow.fbx",
+   "tris": 12,
+   "size": [
+    94.0,
+    1.5,
+    0.14
+   ],
+   "center": [
+    0.0,
+    1.5,
+    -0.05
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,108 @@
+{
+ "name": "mkt_display_pantry",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 2490,
+ "size": [
+  16.1,
+  8.4,
+  5.72
+ ],
+ "center": [
+  0.0,
+  4.2,
+  -0.01
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_display_pantry__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_display_pantry__metal_yellow.fbx",
+   "tris": 44,
+   "size": [
+    16.1,
+    0.62,
+    0.36
+   ],
+   "center": [
+    0.0,
+    8.09,
+    -2.69
+   ]
+  },
+  {
+   "key": "mkt_display_pantry__mkt_goods",
+   "material": "mkt_goods",
+   "fbx": "art/rebuild/export/mkt_display_pantry__mkt_goods.fbx",
+   "tris": 1652,
+   "size": [
+    15.0571,
+    6.9844,
+    0.8689
+   ],
+   "center": [
+    -0.0307,
+    4.5522,
+    -2.3736
+   ]
+  },
+  {
+   "key": "mkt_display_pantry__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_display_pantry__wood_dark.fbx",
+   "tris": 46,
+   "size": [
+    15.7,
+    8.045,
+    2.24
+   ],
+   "center": [
+    0.0,
+    4.0275,
+    -1.72
+   ]
+  },
+  {
+   "key": "mkt_display_pantry__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_display_pantry__wood_paint_green.fbx",
+   "tris": 176,
+   "size": [
+    16.0,
+    8.3,
+    5.7
+   ],
+   "center": [
+    0.0,
+    4.15,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_display_pantry__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_display_pantry__wood_warm.fbx",
+   "tris": 572,
+   "size": [
+    16.0,
+    7.6,
+    5.7
+   ],
+   "center": [
+    0.0,
+    4.6,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

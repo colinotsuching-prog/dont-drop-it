@@ -1,0 +1,60 @@
+{
+ "name": "gym_ceiling",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 1414,
+ "size": [
+  115.4,
+  1.8,
+  103.4
+ ],
+ "center": [
+  0.0,
+  35.0,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_ceiling__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/gym_ceiling__wood_dark.fbx",
+   "tris": 1402,
+   "size": [
+    115.4,
+    1.8,
+    103.4
+   ],
+   "center": [
+    0.0,
+    35.0,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_ceiling__wood_paint_mint",
+   "material": "wood_paint_mint",
+   "fbx": "art/rebuild/export/gym_ceiling__wood_paint_mint.fbx",
+   "tris": 12,
+   "size": [
+    111.8,
+    0.0,
+    99.8
+   ],
+   "center": [
+    0.0,
+    35.0,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

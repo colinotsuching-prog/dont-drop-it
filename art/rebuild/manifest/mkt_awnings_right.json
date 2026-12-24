@@ -1,0 +1,60 @@
+{
+ "name": "mkt_awnings_right",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 1356,
+ "size": [
+  4.68,
+  4.6562,
+  46.7134
+ ],
+ "center": [
+  41.36,
+  16.7536,
+  -6.9835
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_awnings_right__mkt_awning",
+   "material": "mkt_awning",
+   "fbx": "art/rebuild/export/mkt_awnings_right__mkt_awning.fbx",
+   "tris": 1140,
+   "size": [
+    4.68,
+    4.6562,
+    46.4275
+   ],
+   "center": [
+    41.36,
+    16.7536,
+    -6.9862
+   ]
+  },
+  {
+   "key": "mkt_awnings_right__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_awnings_right__wood_dark.fbx",
+   "tris": 216,
+   "size": [
+    4.5039,
+    0.7363,
+    46.7134
+   ],
+   "center": [
+    41.3567,
+    15.5328,
+    -6.9835
+   ]
+  }
+ ],
+ "version": 2
+}

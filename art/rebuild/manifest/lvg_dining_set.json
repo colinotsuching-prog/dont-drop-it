@@ -1,0 +1,156 @@
+{
+ "name": "lvg_dining_set",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 6626,
+ "size": [
+  11.34,
+  4.0521,
+  10.2045
+ ],
+ "center": [
+  29.0,
+  2.019,
+  -5.9976
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_dining_set__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_dining_set__cls_paper.fbx",
+   "tris": 1384,
+   "size": [
+    5.38,
+    1.7295,
+    10.2045
+   ],
+   "center": [
+    29.0,
+    3.0152,
+    -5.9976
+   ]
+  },
+  {
+   "key": "lvg_dining_set__lvg_enamel",
+   "material": "lvg_enamel",
+   "fbx": "art/rebuild/export/lvg_dining_set__lvg_enamel.fbx",
+   "tris": 256,
+   "size": [
+    4.78,
+    0.06,
+    7.94
+   ],
+   "center": [
+    29.0,
+    3.48,
+    -6.0
+   ]
+  },
+  {
+   "key": "lvg_dining_set__lvg_weave_mustard",
+   "material": "lvg_weave_mustard",
+   "fbx": "art/rebuild/export/lvg_dining_set__lvg_weave_mustard.fbx",
+   "tris": 1344,
+   "size": [
+    11.1798,
+    0.3,
+    9.3198
+   ],
+   "center": [
+    29.0,
+    2.0,
+    -6.0
+   ]
+  },
+  {
+   "key": "lvg_dining_set__lvg_weave_teal",
+   "material": "lvg_weave_teal",
+   "fbx": "art/rebuild/export/lvg_dining_set__lvg_weave_teal.fbx",
+   "tris": 202,
+   "size": [
+    2.1178,
+    0.9471,
+    10.1609
+   ],
+   "center": [
+    29.0032,
+    2.9724,
+    -5.9976
+   ]
+  },
+  {
+   "key": "lvg_dining_set__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_dining_set__metal_brass.fbx",
+   "tris": 320,
+   "size": [
+    5.52,
+    0.2,
+    9.0004
+   ],
+   "center": [
+    29.0,
+    0.1,
+    -6.0
+   ]
+  },
+  {
+   "key": "lvg_dining_set__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lvg_dining_set__wood_dark.fbx",
+   "tris": 364,
+   "size": [
+    5.66,
+    3.05,
+    9.1336
+   ],
+   "center": [
+    29.0,
+    1.525,
+    -6.0
+   ]
+  },
+  {
+   "key": "lvg_dining_set__wood_paint_teal",
+   "material": "wood_paint_teal",
+   "fbx": "art/rebuild/export/lvg_dining_set__wood_paint_teal.fbx",
+   "tris": 2624,
+   "size": [
+    11.34,
+    4.0521,
+    9.36
+   ],
+   "center": [
+    29.0,
+    2.019,
+    -6.0
+   ]
+  },
+  {
+   "key": "lvg_dining_set__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lvg_dining_set__wood_warm.fbx",
+   "tris": 132,
+   "size": [
+    5.996,
+    0.4024,
+    9.9973
+   ],
+   "center": [
+    29.0007,
+    3.1992,
+    -6.0011
+   ]
+  }
+ ],
+ "version": 2
+}

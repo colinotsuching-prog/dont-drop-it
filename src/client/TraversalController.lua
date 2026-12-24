@@ -4,7 +4,7 @@ local Controls=require(script.Parent.KeybindController)
 local UIS=game:GetService("UserInputService")
 local RunService=game:GetService("RunService")
 local Probe=require(game.ReplicatedStorage.DontDrop.Traversal)
-local Theme=require(script.Parent.UITheme)
+local Kit=require(script.Parent.UIKit)
 local Motion=require(script.Parent.TraversalMotion)
 local Traversal={Plans={}}
 function Traversal:canMove()
@@ -38,11 +38,23 @@ function Traversal:init(ui,remote)
  end
  for _,o in ipairs(player.PlayerGui:GetDescendants()) do hideNativeJump(o) end
  player.PlayerGui.DescendantAdded:Connect(hideNativeJump)
- local holder=Theme.make("Frame",{Name="NearbyTraversal",BackgroundTransparency=1,Size=UDim2.fromOffset(288,48),AnchorPoint=Vector2.new(.5,1),Position=UDim2.new(.5,0,1,-122)},ui.Gui.Root)
+ -- Only the prompts that apply are shown, side by side in the middle.
+ local holder=Kit.clear(ui.Gui.Root,"NearbyTraversal",{Size=UDim2.fromOffset(312,48),AnchorPoint=Vector2.new(.5,1),Position=UDim2.new(.5,0,1,-122)})
+ local row=Instance.new("UIListLayout")
+ row.FillDirection=Enum.FillDirection.Horizontal
+ row.HorizontalAlignment=Enum.HorizontalAlignment.Center
+ row.VerticalAlignment=Enum.VerticalAlignment.Center
+ row.SortOrder=Enum.SortOrder.LayoutOrder
+ row.Padding=UDim.new(0,Kit.Space.S)
+ row.Parent=holder
  local buttons={}
  for i,kind in ipairs({"Vault","Slide"})do
-  local b=Theme.button(holder,kind,kind=="Vault" and "Vault over" or "Slide under",UDim2.fromOffset((i-1)*150,0),UDim2.fromOffset(138,42),kind=="Vault" and Theme.Colors.Green or Theme.Colors.Blue,function()self:activate(kind)end)
-  b.TextSize=17;b.Visible=false;buttons[kind]=b
+  local vault=kind=="Vault"
+  local b=Kit.button(holder,kind,"",vault and "primary" or "sky",{Mark="Chevron",IconSize=20,TextSize=16},function()self:activate(kind)end)
+  Kit.say(b,vault and "Vault over" or "Slide under")
+  -- The arrow points the way the player will go: up and over, or down and under.
+  Kit.Parts[b].Icon.Rotation=vault and -90 or 90
+  b.Size=UDim2.fromOffset(152,48);b.LayoutOrder=i;b.Visible=false;buttons[kind]=b
  end
  self.Holder=holder;self.Buttons=buttons
  CAS:BindActionAtPriority("DontDropVaultInsteadOfJump",function(_,state)
@@ -70,7 +82,6 @@ function Traversal:init(ui,remote)
   for kind,b in pairs(buttons) do
    self.Plans[kind]=canMove and Probe.find(character,world,kind) or nil
    b.Visible=UIS.TouchEnabled and self.Plans[kind]~=nil
-   b.Text=kind=="Slide" and "Slide under" or "Vault over"
   end
  end)
 end

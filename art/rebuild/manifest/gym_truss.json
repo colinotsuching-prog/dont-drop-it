@@ -1,0 +1,76 @@
+{
+ "name": "gym_truss",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 2244,
+ "size": [
+  1.9,
+  10.3686,
+  99.3
+ ],
+ "center": [
+  0.0,
+  29.0407,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_truss__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/gym_truss__metal_brass.fbx",
+   "tris": 704,
+   "size": [
+    1.9,
+    6.9,
+    97.8
+   ],
+   "center": [
+    0.0,
+    28.3,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_truss__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/gym_truss__metal_navy.fbx",
+   "tris": 660,
+   "size": [
+    0.62,
+    4.7731,
+    98.7257
+   ],
+   "center": [
+    0.0,
+    31.1498,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_truss__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_truss__wood_warm.fbx",
+   "tris": 880,
+   "size": [
+    1.5,
+    10.3686,
+    99.3
+   ],
+   "center": [
+    0.0,
+    29.0407,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

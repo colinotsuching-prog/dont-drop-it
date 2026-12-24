@@ -1,0 +1,76 @@
+{
+ "name": "gym_ballroom",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 2692,
+ "size": [
+  4.92,
+  9.7005,
+  16.4
+ ],
+ "center": [
+  57.84,
+  4.7502,
+  17.4
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_ballroom__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_ballroom__gym_art.fbx",
+   "tris": 1918,
+   "size": [
+    3.2,
+    8.78,
+    13.9284
+   ],
+   "center": [
+    57.8,
+    4.44,
+    17.5763
+   ]
+  },
+  {
+   "key": "gym_ballroom__wood_paint_mint",
+   "material": "wood_paint_mint",
+   "fbx": "art/rebuild/export/gym_ballroom__wood_paint_mint.fbx",
+   "tris": 6,
+   "size": [
+    4.05,
+    9.3,
+    15.8
+   ],
+   "center": [
+    58.275,
+    4.55,
+    17.4
+   ]
+  },
+  {
+   "key": "gym_ballroom__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_ballroom__wood_warm.fbx",
+   "tris": 768,
+   "size": [
+    4.92,
+    9.6105,
+    16.4
+   ],
+   "center": [
+    57.84,
+    4.7952,
+    17.4
+   ]
+  }
+ ],
+ "version": 2
+}

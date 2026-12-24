@@ -1,0 +1,252 @@
+{
+ "name": "lvg_hearth_set",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 6301,
+ "size": [
+  28.55,
+  14.6564,
+  18.34
+ ],
+ "center": [
+  20.725,
+  7.3282,
+  -24.83
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_hearth_set__bark",
+   "material": "bark",
+   "fbx": "art/rebuild/export/lvg_hearth_set__bark.fbx",
+   "tris": 504,
+   "size": [
+    20.8648,
+    2.1824,
+    2.8111
+   ],
+   "center": [
+    19.9383,
+    1.6972,
+    -17.3944
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lvg_hearth_set__bulb_warm.fbx",
+   "tris": 210,
+   "size": [
+    6.9711,
+    0.742,
+    0.1755
+   ],
+   "center": [
+    20.4045,
+    13.06,
+    -20.6
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_hearth_set__cls_paper.fbx",
+   "tris": 768,
+   "size": [
+    25.52,
+    13.4184,
+    4.9359
+   ],
+   "center": [
+    21.84,
+    7.0092,
+    -18.2995
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__lvg_art",
+   "material": "lvg_art",
+   "fbx": "art/rebuild/export/lvg_hearth_set__lvg_art.fbx",
+   "tris": 10,
+   "size": [
+    19.3094,
+    7.6694,
+    0.0
+   ],
+   "center": [
+    20.0087,
+    9.7972,
+    -20.685
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__lvg_brick",
+   "material": "lvg_brick",
+   "fbx": "art/rebuild/export/lvg_hearth_set__lvg_brick.fbx",
+   "tris": 650,
+   "size": [
+    28.48,
+    14.5,
+    15.86
+   ],
+   "center": [
+    20.76,
+    7.25,
+    -26.07
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__lvg_enamel",
+   "material": "lvg_enamel",
+   "fbx": "art/rebuild/export/lvg_hearth_set__lvg_enamel.fbx",
+   "tris": 126,
+   "size": [
+    1.24,
+    1.4,
+    1.2089
+   ],
+   "center": [
+    33.0,
+    8.0,
+    -16.6
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__lvg_plaster",
+   "material": "lvg_plaster",
+   "fbx": "art/rebuild/export/lvg_hearth_set__lvg_plaster.fbx",
+   "tris": 2,
+   "size": [
+    2.54,
+    14.4,
+    0.0
+   ],
+   "center": [
+    33.43,
+    7.2,
+    -17.3
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__lvg_terrazzo",
+   "material": "lvg_terrazzo",
+   "fbx": "art/rebuild/export/lvg_hearth_set__lvg_terrazzo.fbx",
+   "tris": 132,
+   "size": [
+    21.9,
+    0.41,
+    5.58
+   ],
+   "center": [
+    19.95,
+    3.285,
+    -18.45
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__lvg_tile",
+   "material": "lvg_tile",
+   "fbx": "art/rebuild/export/lvg_hearth_set__lvg_tile.fbx",
+   "tris": 21,
+   "size": [
+    12.26,
+    9.8,
+    2.44
+   ],
+   "center": [
+    20.0,
+    5.2,
+    -17.02
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_hearth_set__metal_brass.fbx",
+   "tris": 1660,
+   "size": [
+    14.344,
+    10.9164,
+    3.1794
+   ],
+   "center": [
+    22.588,
+    9.1982,
+    -19.2545
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/lvg_hearth_set__metal_steel.fbx",
+   "tris": 24,
+   "size": [
+    2.04,
+    2.04,
+    0.0
+   ],
+   "center": [
+    20.0,
+    13.1,
+    -20.78
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lvg_hearth_set__wood_dark.fbx",
+   "tris": 886,
+   "size": [
+    24.35,
+    13.8119,
+    18.05
+   ],
+   "center": [
+    18.625,
+    6.906,
+    -24.975
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__wood_paint_teal",
+   "material": "wood_paint_teal",
+   "fbx": "art/rebuild/export/lvg_hearth_set__wood_paint_teal.fbx",
+   "tris": 352,
+   "size": [
+    10.4133,
+    14.48,
+    5.06
+   ],
+   "center": [
+    29.7933,
+    7.24,
+    -18.35
+   ]
+  },
+  {
+   "key": "lvg_hearth_set__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lvg_hearth_set__wood_warm.fbx",
+   "tris": 956,
+   "size": [
+    25.62,
+    11.8,
+    5.1
+   ],
+   "center": [
+    21.89,
+    5.9,
+    -18.25
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -256,19 +256,9 @@ local function makeBalloon()
  balloon=BalloonVisual.create(FX.Folder)
  FX.BalloonTemplate=balloon
  balloon:SetAttribute("Ready",true)
- -- Wait for the actual lobby surfaces and equipped balloon on a cold join.
+ -- Wait for the balloon and the lobby the player is about to stand in.
  -- A packet loss or asset outage must never hold the loading screen forever.
- local function ready() player:SetAttribute("DDBalloonReady",true) end
- task.delay(6,ready)
- task.spawn(function()
-  local pending={balloon}
-  local world=workspace:FindFirstChild("DontDropWorld")
-  local lobby=world and world:FindFirstChild("Lobby")
-  local art=lobby and lobby:FindFirstChild("Art")
-  if art then table.insert(pending,art) end
-  pcall(function()game:GetService("ContentProvider"):PreloadAsync(pending)end)
-  ready()
- end)
+ require(script.Parent.LobbyPreload).start({balloon},function()player:SetAttribute("DDBalloonReady",true)end)
  balloonOutline=BalloonVisual.createOutline(balloon,FX.Folder)
 end
 task.spawn(function()
@@ -446,8 +436,8 @@ RunService:BindToRenderStep("DontDropVisuals",Enum.RenderPriority.Camera.Value+4
  landingMarker.Position=visible and pos and Vector3.new(pos.X,.10,pos.Z) or Vector3.new(0,-150,0)
  if visible then
   local danger=pos.Y<6
-  landingMarker.RingSurface.Ring.ImageColor3=danger and Color3.fromRGB(255,134,183) or Color3.fromRGB(52,48,79)
-  landingMarker.RingSurface.Ring.ImageTransparency=danger and .43+.1*math.sin(stamp()*8) or .78
+  landingMarker.RingSurface.Ring.ImageColor3=danger and Color3.fromRGB(255,59,78) or Color3.fromRGB(23,35,63)
+  landingMarker.RingSurface.Ring.ImageTransparency=danger and .15+.1*math.sin(stamp()*8) or .5
   local diameter=math.clamp(3.5+pos.Y*.12,3.5,7);landingMarker.Size=Vector3.new(diameter,.02,diameter)
  end
  Audio:update(dt,{Recovering=freeze~=nil,Charging=charging,Power=math.min(1,power),Phase=UI.CourtActive and "Playing" or UI.State.Phase,EndsAt=UI.State.EndsAt,BalloonPosition=visible and pos or nil,ReceiverId=receiver})

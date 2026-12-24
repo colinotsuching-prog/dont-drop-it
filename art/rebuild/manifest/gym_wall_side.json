@@ -1,0 +1,92 @@
+{
+ "name": "gym_wall_side",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 2526,
+ "size": [
+  114.8,
+  37.0,
+  2.27
+ ],
+ "center": [
+  0.0,
+  17.5,
+  -50.165
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_wall_side__gym_brick_cream",
+   "material": "gym_brick_cream",
+   "fbx": "art/rebuild/export/gym_wall_side__gym_brick_cream.fbx",
+   "tris": 558,
+   "size": [
+    114.8,
+    37.0,
+    2.02
+   ],
+   "center": [
+    0.0,
+    17.5,
+    -50.29
+   ]
+  },
+  {
+   "key": "gym_wall_side__gym_brick_mint",
+   "material": "gym_brick_mint",
+   "fbx": "art/rebuild/export/gym_wall_side__gym_brick_mint.fbx",
+   "tris": 222,
+   "size": [
+    111.4,
+    1.2,
+    0.78
+   ],
+   "center": [
+    0.0,
+    10.1,
+    -49.64
+   ]
+  },
+  {
+   "key": "gym_wall_side__gym_brick_navy",
+   "material": "gym_brick_navy",
+   "fbx": "art/rebuild/export/gym_wall_side__gym_brick_navy.fbx",
+   "tris": 690,
+   "size": [
+    111.4,
+    28.6538,
+    0.72
+   ],
+   "center": [
+    0.0,
+    14.0269,
+    -49.64
+   ]
+  },
+  {
+   "key": "gym_wall_side__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_wall_side__wood_warm.fbx",
+   "tris": 1056,
+   "size": [
+    111.3937,
+    24.855,
+    0.92
+   ],
+   "center": [
+    -0.0031,
+    12.4225,
+    -49.49
+   ]
+  }
+ ],
+ "version": 2
+}

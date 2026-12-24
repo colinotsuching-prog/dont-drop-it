@@ -1,0 +1,140 @@
+{
+ "name": "lvg_wall_east",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 1074,
+ "size": [
+  0.57,
+  32.0422,
+  68.0
+ ],
+ "center": [
+  34.895,
+  15.999,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_wall_east__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_wall_east__cls_paper.fbx",
+   "tris": 8,
+   "size": [
+    0.0,
+    8.7739,
+    41.1169
+   ],
+   "center": [
+    34.93,
+    13.6,
+    8.8732
+   ]
+  },
+  {
+   "key": "lvg_wall_east__lvg_art",
+   "material": "lvg_art",
+   "fbx": "art/rebuild/export/lvg_wall_east__lvg_art.fbx",
+   "tris": 8,
+   "size": [
+    0.0,
+    7.5609,
+    40.1922
+   ],
+   "center": [
+    34.885,
+    13.6,
+    8.7291
+   ]
+  },
+  {
+   "key": "lvg_wall_east__lvg_brick",
+   "material": "lvg_brick",
+   "fbx": "art/rebuild/export/lvg_wall_east__lvg_brick.fbx",
+   "tris": 2,
+   "size": [
+    0.0,
+    32.0,
+    68.0
+   ],
+   "center": [
+    35.0,
+    16.0,
+    0.0
+   ]
+  },
+  {
+   "key": "lvg_wall_east__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_wall_east__metal_brass.fbx",
+   "tris": 44,
+   "size": [
+    0.34,
+    0.22,
+    4.2
+   ],
+   "center": [
+    34.78,
+    19.25,
+    20.6
+   ]
+  },
+  {
+   "key": "lvg_wall_east__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lvg_wall_east__wood_dark.fbx",
+   "tris": 484,
+   "size": [
+    0.52,
+    32.0422,
+    66.98
+   ],
+   "center": [
+    34.92,
+    15.999,
+    0.49
+   ]
+  },
+  {
+   "key": "lvg_wall_east__wood_paint_teal",
+   "material": "wood_paint_teal",
+   "fbx": "art/rebuild/export/lvg_wall_east__wood_paint_teal.fbx",
+   "tris": 176,
+   "size": [
+    0.3,
+    7.7222,
+    5.4781
+   ],
+   "center": [
+    34.85,
+    13.5,
+    -9.4
+   ]
+  },
+  {
+   "key": "lvg_wall_east__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lvg_wall_east__wood_warm.fbx",
+   "tris": 352,
+   "size": [
+    0.3,
+    10.2292,
+    35.7133
+   ],
+   "center": [
+    34.85,
+    13.6,
+    12.3026
+   ]
+  }
+ ],
+ "version": 2
+}

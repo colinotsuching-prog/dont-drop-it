@@ -1,7 +1,9 @@
 local Theme=require(script.Parent.UITheme)
+local Kit=require(script.Parent.UIKit)
 local Icons=require(script.Parent.UIIcons)
 local Balance=require(script.Parent.CoinBalance)
-local Motion,Colors=Theme.Motion,Theme.Colors
+local Motion=Theme.Motion
+local px=UDim2.fromOffset
 local Counter={}
 Counter.__index=Counter
 
@@ -10,9 +12,9 @@ function Counter:bind(label)
  if self.Labels[label] then return end
  self.Labels[label]=true
  label.FontFace=Theme.Fonts.Amount
- label.TextColor3=Color3.new(0,0,0)
+ label.TextColor3=Kit.Colors.Ink
  label.TextScaled=true
- Theme.make("UITextSizeConstraint",{MinTextSize=9,MaxTextSize=label.TextSize},label)
+ Theme.make("UITextSizeConstraint",{MinTextSize=math.min(14,label.TextSize),MaxTextSize=label.TextSize},label)
  label.Text=self.Balance.Text
 end
 
@@ -20,32 +22,32 @@ function Counter.new(ui)
  local self=setmetatable({
   Balance=Balance.new(),Labels=setmetatable({},{__mode="k"}),Particles={},
  },Counter)
- local top=Theme.frame(ui.Gui.Root,"Top",UDim2.new(1,-18,0,16),UDim2.fromOffset(156,46),Colors.Ink)
- top.AnchorPoint=Vector2.new(1,0)
- require(script.Parent.SkyTheme).pill(top,"plain")
- Theme.shadow(top,3)
+ -- White chip, coin on the left. ArcadeNavigation sets the final size on the
+ -- shared lobby grid.
+ local top=Kit.box(ui.Gui.Root,"Top",{AnchorPoint=Vector2.new(1,0),Position=UDim2.new(1,-16,0,16),Size=px(200,48)})
+ Kit.corner(top)
+ Kit.outline(top)
  self.Top=top
- self.Coin=Icons.add(top,"Coin",UDim2.fromOffset(3,0),UDim2.fromOffset(46,46))
- self.Amount=Theme.label(top,"Coins","—",UDim2.fromOffset(52,0),UDim2.new(1,-65,1,0),22,Colors.Ink)
- self.Amount.TextXAlignment=Enum.TextXAlignment.Center
+ self.Coin=Icons.add(top,"Coin",px(8,8),px(32,32))
+ self.Amount=Kit.text(top,"Coins","","Number",{Position=px(44,0),Size=UDim2.new(1,-56,1,0),TextSize=20,
+  TextXAlignment=Enum.TextXAlignment.Center})
  self:bind(self.Amount)
  self.AmountLimit=self.Amount:FindFirstChildOfClass("UITextSizeConstraint")
  ui.Top,ui.Coins=top,self.Amount
- ui.Level=Theme.label(top,"Level","",UDim2.new(),UDim2.new())
+ ui.Level=Kit.text(top,"Level","","Small",{Size=UDim2.new()})
  ui.Level.Visible=false
  return self
 end
 
 function Counter:resize(size)
- local small=size.X<560 or size.Y<470
- local height=small and 32 or 40
- local width=small and 110 or 138
- self.Top.Size=UDim2.fromOffset(width,height)
- self.Top.Position=UDim2.new(1,small and -10 or -math.clamp(math.round(size.X*.023),16,40),0,small and 8 or 14)
- Icons.place(self.Coin,UDim2.fromOffset(3,0),UDim2.fromOffset(height,height))
- self.Amount.Position=UDim2.fromOffset(height+5,0)
- self.Amount.Size=UDim2.new(1,-height-16,1,0)
- self.AmountLimit.MaxTextSize=small and 18 or 22
+ local view=Kit.screen(size)
+ local height=view.Compact and 44 or 48
+ self.Top.Size=px(view.Compact and 148 or 200,height)
+ self.Top.Position=UDim2.new(1,-view.Margin,0,view.Margin)
+ Icons.place(self.Coin,px(8,(height-32)*.5),px(32,32))
+ self.Amount.Position=px(44,0)
+ self.Amount.Size=UDim2.new(1,-56,1,0)
+ self.AmountLimit.MaxTextSize=20
 end
 
 function Counter:write()
@@ -65,7 +67,6 @@ function Counter:profile(profile)
  elseif difference then
   -- If a reward arrives under the victory sheet, play it on returning to the lobby.
   if difference>0 then self.Pending=true end
-
  end
  self:write()
 end

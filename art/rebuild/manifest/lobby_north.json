@@ -1,0 +1,1768 @@
+{
+ "name": "lobby_north",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 11566,
+ "size": [
+  129.5,
+  37.0088,
+  62.2005
+ ],
+ "center": [
+  0.0,
+  18.5044,
+  -58.7894
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    2.95,
+    -42.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    94,
+    6,
+    10
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    5.95,
+    -72.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    128,
+    12,
+    34
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    35.15,
+    5.95,
+    -51.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    57.7,
+    12,
+    8
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -35.15,
+    5.95,
+    -51.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    57.7,
+    12,
+    8
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    35.3,
+    10.3,
+    -70.7
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    57.4,
+    20.6,
+    36.6
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -35.3,
+    10.3,
+    -70.7
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    57.4,
+    20.6,
+    36.6
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    26.8,
+    7.8,
+    -37.1
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    39.6,
+    3.2,
+    0.5
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -26.8,
+    7.8,
+    -37.1
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    39.6,
+    3.2,
+    0.5
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    0.375,
+    -29.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    0.75,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    0.75,
+    -30.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    1.5,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.125,
+    -31.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    2.25,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.5,
+    -32.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    3.0,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.875,
+    -33.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    3.75,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    2.25,
+    -34.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    4.5,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    2.625,
+    -35.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    5.25,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    3.0,
+    -36.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    6.0,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    5.7,
+    1.6,
+    -28.45
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.5,
+    3.2,
+    1.4
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -5.7,
+    1.6,
+    -28.45
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.5,
+    3.2,
+    1.4
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    5.7,
+    3.6,
+    -33.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.1,
+    7.2,
+    8
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -5.7,
+    3.6,
+    -33.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.1,
+    7.2,
+    8
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    6.375,
+    -47.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    0.75,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    6.75,
+    -48.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    1.5,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    7.125,
+    -49.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    2.25,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    7.5,
+    -50.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    3.0,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    7.875,
+    -51.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    3.75,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    8.25,
+    -52.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    4.5,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    8.625,
+    -53.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    5.25,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    9.0,
+    -54.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.6,
+    6.0,
+    1.0
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    5.7,
+    7.6,
+    -46.45
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.5,
+    3.2,
+    1.4
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -5.7,
+    7.6,
+    -46.45
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.5,
+    3.2,
+    1.4
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    5.7,
+    9.6,
+    -51.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.1,
+    7.2,
+    8
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -5.7,
+    9.6,
+    -51.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.1,
+    7.2,
+    8
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -14.6,
+    16.5,
+    -53.05
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    16,
+    9,
+    1.7
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -30.6,
+    16.5,
+    -53.05
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    16,
+    9,
+    1.7
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    14.6,
+    16.5,
+    -53.05
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    16,
+    9,
+    1.7
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    30.6,
+    16.5,
+    -53.05
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    16,
+    9,
+    1.7
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    46.6,
+    16.5,
+    -53.05
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    16,
+    9,
+    1.7
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -46.6,
+    16.5,
+    -53.05
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    16,
+    9,
+    1.7
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    37.0894,
+    8.8211,
+    -42.3
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.894427,
+    0.447214,
+    0.0,
+    -0.447214,
+    0.894427
+   ],
+   "size": [
+    8,
+    0.4,
+    13.4164
+   ],
+   "surface": "solid",
+   "pitch": 26.56505117707799,
+   "dyaw": 90.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -9.5,
+    7.0,
+    -33.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.2,
+    14,
+    1.2
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -8.6,
+    10.0,
+    -44.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.5,
+    8,
+    1.5
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -63.4,
+    16.5,
+    -49.8
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.0,
+    9,
+    6.4
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -38.8,
+    19.0,
+    -49.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.2,
+    14,
+    1.2
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -46.7,
+    7.8,
+    -42.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.5,
+    3.4,
+    10
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    9.5,
+    7.0,
+    -33.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.2,
+    14,
+    1.2
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    8.6,
+    10.0,
+    -44.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.5,
+    8,
+    1.5
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    63.4,
+    16.5,
+    -49.8
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.0,
+    9,
+    6.4
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    38.8,
+    19.0,
+    -49.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.2,
+    14,
+    1.2
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    46.7,
+    7.8,
+    -42.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.5,
+    3.4,
+    10
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    21.35,
+    -85.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    13,
+    18.7,
+    7
+   ],
+   "surface": "solid",
+   "dyaw": 180.0
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "lobby",
+  "district"
+ ],
+ "extra": {
+  "world": true,
+  "deck": 6,
+  "lane": 12,
+  "top": 20.6,
+  "lights": [
+   {
+    "pos": [
+     0.0,
+     12.0,
+     -33.0
+    ],
+    "color": "#FFB964",
+    "range": 30,
+    "brightness": 2.2
+   }
+  ],
+  "emissive_parts": [
+   "bulb_warm",
+   "window_warm"
+  ]
+ },
+ "parts": [
+  {
+   "key": "lobby_north__brick_painted",
+   "material": "brick_painted",
+   "fbx": "art/rebuild/export/lobby_north__brick_painted.fbx",
+   "tris": 28,
+   "size": [
+    128.0,
+    21.0,
+    42.4
+   ],
+   "center": [
+    0.0,
+    10.5,
+    -67.8
+   ]
+  },
+  {
+   "key": "lobby_north__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lobby_north__bulb_warm.fbx",
+   "tris": 452,
+   "size": [
+    78.76,
+    15.1837,
+    28.1903
+   ],
+   "center": [
+    0.0,
+    20.2219,
+    -44.1436
+   ]
+  },
+  {
+   "key": "lobby_north__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/lobby_north__concrete.fbx",
+   "tris": 6000,
+   "size": [
+    129.5,
+    37.0088,
+    61.6
+   ],
+   "center": [
+    0.0,
+    18.5044,
+    -58.55
+   ]
+  },
+  {
+   "key": "lobby_north__court_blue",
+   "material": "court_blue",
+   "fbx": "art/rebuild/export/lobby_north__court_blue.fbx",
+   "tris": 16,
+   "size": [
+    10.4,
+    9.68,
+    22.118
+   ],
+   "center": [
+    0.0,
+    7.11,
+    -42.929
+   ]
+  },
+  {
+   "key": "lobby_north__court_teal",
+   "material": "court_teal",
+   "fbx": "art/rebuild/export/lobby_north__court_teal.fbx",
+   "tris": 16,
+   "size": [
+    10.4,
+    9.68,
+    22.118
+   ],
+   "center": [
+    0.0,
+    4.86,
+    -39.929
+   ]
+  },
+  {
+   "key": "lobby_north__court_yellow",
+   "material": "court_yellow",
+   "fbx": "art/rebuild/export/lobby_north__court_yellow.fbx",
+   "tris": 32,
+   "size": [
+    10.4,
+    10.43,
+    23.118
+   ],
+   "center": [
+    0.0,
+    5.985,
+    -41.429
+   ]
+  },
+  {
+   "key": "lobby_north__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/lobby_north__leaf_broad.fbx",
+   "tris": 588,
+   "size": [
+    31.7645,
+    13.2545,
+    13.1803
+   ],
+   "center": [
+    0.1821,
+    13.2273,
+    -42.8308
+   ]
+  },
+  {
+   "key": "lobby_north__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/lobby_north__metal_blue.fbx",
+   "tris": 1216,
+   "size": [
+    109.28,
+    26.5253,
+    54.56
+   ],
+   "center": [
+    0.0,
+    15.4126,
+    -55.33
+   ]
+  },
+  {
+   "key": "lobby_north__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lobby_north__metal_brass.fbx",
+   "tris": 36,
+   "size": [
+    0.4066,
+    0.3976,
+    0.3464
+   ],
+   "center": [
+    4.5435,
+    15.1721,
+    -82.32
+   ]
+  },
+  {
+   "key": "lobby_north__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/lobby_north__metal_navy.fbx",
+   "tris": 432,
+   "size": [
+    79.7,
+    13.2,
+    18.1
+   ],
+   "center": [
+    0.0,
+    19.65,
+    -38.6
+   ]
+  },
+  {
+   "key": "lobby_north__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/lobby_north__metal_teal.fbx",
+   "tris": 956,
+   "size": [
+    93.76,
+    27.035,
+    28.7226
+   ],
+   "center": [
+    0.0,
+    14.2175,
+    -43.3637
+   ]
+  },
+  {
+   "key": "lobby_north__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/lobby_north__metal_yellow.fbx",
+   "tris": 1024,
+   "size": [
+    82.381,
+    33.5773,
+    62.2005
+   ],
+   "center": [
+    1.9705,
+    18.6286,
+    -58.7894
+   ]
+  },
+  {
+   "key": "lobby_north__mural_1",
+   "material": "mural_1",
+   "fbx": "art/rebuild/export/lobby_north__mural_1.fbx",
+   "tris": 2,
+   "size": [
+    14.7,
+    7.3,
+    0.0
+   ],
+   "center": [
+    30.6,
+    16.5,
+    -52.38
+   ]
+  },
+  {
+   "key": "lobby_north__mural_2",
+   "material": "mural_2",
+   "fbx": "art/rebuild/export/lobby_north__mural_2.fbx",
+   "tris": 4,
+   "size": [
+    75.9,
+    7.3,
+    0.0
+   ],
+   "center": [
+    16.0,
+    16.5,
+    -52.38
+   ]
+  },
+  {
+   "key": "lobby_north__mural_3",
+   "material": "mural_3",
+   "fbx": "art/rebuild/export/lobby_north__mural_3.fbx",
+   "tris": 4,
+   "size": [
+    75.9,
+    7.3,
+    0.0
+   ],
+   "center": [
+    -16.0,
+    16.5,
+    -52.38
+   ]
+  },
+  {
+   "key": "lobby_north__mural_4",
+   "material": "mural_4",
+   "fbx": "art/rebuild/export/lobby_north__mural_4.fbx",
+   "tris": 2,
+   "size": [
+    14.7,
+    7.3,
+    0.0
+   ],
+   "center": [
+    -30.6,
+    16.5,
+    -52.38
+   ]
+  },
+  {
+   "key": "lobby_north__paver_stone",
+   "material": "paver_stone",
+   "fbx": "art/rebuild/export/lobby_north__paver_stone.fbx",
+   "tris": 12,
+   "size": [
+    128.0,
+    14.6,
+    52.0
+   ],
+   "center": [
+    0.0,
+    13.3,
+    -63.0
+   ]
+  },
+  {
+   "key": "lobby_north__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/lobby_north__plastic_white.fbx",
+   "tris": 180,
+   "size": [
+    11.4144,
+    16.9451,
+    25.365
+   ],
+   "center": [
+    -0.0971,
+    20.4225,
+    -69.9575
+   ]
+  },
+  {
+   "key": "lobby_north__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/lobby_north__rubber_black.fbx",
+   "tris": 48,
+   "size": [
+    14.0378,
+    1.6149,
+    1.1402
+   ],
+   "center": [
+    0.0,
+    27.7675,
+    -57.5
+   ]
+  },
+  {
+   "key": "lobby_north__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/lobby_north__stucco_cream.fbx",
+   "tris": 58,
+   "size": [
+    94.0,
+    13.65,
+    26.55
+   ],
+   "center": [
+    0.0,
+    6.825,
+    -41.725
+   ]
+  },
+  {
+   "key": "lobby_north__stucco_teal",
+   "material": "stucco_teal",
+   "fbx": "art/rebuild/export/lobby_north__stucco_teal.fbx",
+   "tris": 54,
+   "size": [
+    13.3708,
+    9.4005,
+    7.0
+   ],
+   "center": [
+    -0.0673,
+    16.7003,
+    -85.5
+   ]
+  },
+  {
+   "key": "lobby_north__stucco_violet",
+   "material": "stucco_violet",
+   "fbx": "art/rebuild/export/lobby_north__stucco_violet.fbx",
+   "tris": 12,
+   "size": [
+    94.0,
+    0.5,
+    0.18
+   ],
+   "center": [
+    0.0,
+    2.45,
+    -36.94
+   ]
+  },
+  {
+   "key": "lobby_north__stucco_yellow",
+   "material": "stucco_yellow",
+   "fbx": "art/rebuild/export/lobby_north__stucco_yellow.fbx",
+   "tris": 76,
+   "size": [
+    94.0,
+    34.4613,
+    51.9052
+   ],
+   "center": [
+    0.0,
+    17.9806,
+    -62.8326
+   ]
+  },
+  {
+   "key": "lobby_north__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/lobby_north__window_warm.fbx",
+   "tris": 6,
+   "size": [
+    10.5838,
+    13.7984,
+    0.5252
+   ],
+   "center": [
+    -0.163,
+    21.702,
+    -82.4374
+   ]
+  },
+  {
+   "key": "lobby_north__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lobby_north__wood_dark.fbx",
+   "tris": 172,
+   "size": [
+    50.7909,
+    29.4853,
+    51.0604
+   ],
+   "center": [
+    17.7229,
+    20.509,
+    -63.8879
+   ]
+  },
+  {
+   "key": "lobby_north__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lobby_north__wood_warm.fbx",
+   "tris": 140,
+   "size": [
+    20.5948,
+    13.2238,
+    1.9707
+   ],
+   "center": [
+    0.0191,
+    12.6011,
+    -43.579
+   ]
+  }
+ ],
+ "version": 2
+}

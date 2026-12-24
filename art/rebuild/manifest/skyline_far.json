@@ -1,0 +1,272 @@
+{
+ "name": "skyline_far",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 5360,
+ "size": [
+  295.9925,
+  140.2554,
+  107.7252
+ ],
+ "center": [
+  0.0,
+  68.8723,
+  7.2298
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "backdrop"
+ ],
+ "extra": {
+  "cast_shadow": false,
+  "note": "arc centre is 165 studs in front of the origin (asset +Y); no collision; relies on Atmosphere for haze"
+ },
+ "parts": [
+  {
+   "key": "skyline_far__brick_red",
+   "material": "brick_red",
+   "fbx": "art/rebuild/export/skyline_far__brick_red.fbx",
+   "tris": 210,
+   "size": [
+    266.0274,
+    76.4385,
+    89.7039
+   ],
+   "center": [
+    -5.2581,
+    37.0551,
+    6.7673
+   ]
+  },
+  {
+   "key": "skyline_far__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/skyline_far__concrete.fbx",
+   "tris": 568,
+   "size": [
+    288.3618,
+    127.0,
+    101.1136
+   ],
+   "center": [
+    0.4109,
+    63.5,
+    9.963
+   ]
+  },
+  {
+   "key": "skyline_far__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/skyline_far__glass_window.fbx",
+   "tris": 48,
+   "size": [
+    248.941,
+    97.8,
+    41.8479
+   ],
+   "center": [
+    3.7248,
+    76.5,
+    30.9624
+   ]
+  },
+  {
+   "key": "skyline_far__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/skyline_far__leaf_broad.fbx",
+   "tris": 1080,
+   "size": [
+    295.9925,
+    68.4326,
+    95.3132
+   ],
+   "center": [
+    0.0,
+    33.7163,
+    2.3434
+   ]
+  },
+  {
+   "key": "skyline_far__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/skyline_far__metal_blue.fbx",
+   "tris": 468,
+   "size": [
+    262.1961,
+    66.1915,
+    86.8869
+   ],
+   "center": [
+    5.185,
+    42.8605,
+    6.4128
+   ]
+  },
+  {
+   "key": "skyline_far__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/skyline_far__metal_navy.fbx",
+   "tris": 768,
+   "size": [
+    278.2845,
+    68.4628,
+    90.4224
+   ],
+   "center": [
+    -1.5299,
+    37.29,
+    -0.1759
+   ]
+  },
+  {
+   "key": "skyline_far__roof_corrugated",
+   "material": "roof_corrugated",
+   "fbx": "art/rebuild/export/skyline_far__roof_corrugated.fbx",
+   "tris": 84,
+   "size": [
+    268.5288,
+    59.3483,
+    96.2606
+   ],
+   "center": [
+    -0.9503,
+    38.3738,
+    1.93
+   ]
+  },
+  {
+   "key": "skyline_far__roof_tile",
+   "material": "roof_tile",
+   "fbx": "art/rebuild/export/skyline_far__roof_tile.fbx",
+   "tris": 92,
+   "size": [
+    247.2573,
+    60.8807,
+    98.4833
+   ],
+   "center": [
+    -24.1601,
+    38.2081,
+    2.6089
+   ]
+  },
+  {
+   "key": "skyline_far__soil",
+   "material": "soil",
+   "fbx": "art/rebuild/export/skyline_far__soil.fbx",
+   "tris": 88,
+   "size": [
+    278.7836,
+    45.1592,
+    73.746
+   ],
+   "center": [
+    0.0,
+    24.6832,
+    0.627
+   ]
+  },
+  {
+   "key": "skyline_far__stucco_coral",
+   "material": "stucco_coral",
+   "fbx": "art/rebuild/export/skyline_far__stucco_coral.fbx",
+   "tris": 404,
+   "size": [
+    262.0493,
+    100.2216,
+    99.7718
+   ],
+   "center": [
+    1.7942,
+    48.8892,
+    4.3203
+   ]
+  },
+  {
+   "key": "skyline_far__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/skyline_far__stucco_cream.fbx",
+   "tris": 404,
+   "size": [
+    278.631,
+    139.7577,
+    106.1042
+   ],
+   "center": [
+    -4.0665,
+    69.1212,
+    8.0403
+   ]
+  },
+  {
+   "key": "skyline_far__stucco_teal",
+   "material": "stucco_teal",
+   "fbx": "art/rebuild/export/skyline_far__stucco_teal.fbx",
+   "tris": 162,
+   "size": [
+    234.046,
+    67.1068,
+    76.5914
+   ],
+   "center": [
+    2.3753,
+    32.495,
+    13.4849
+   ]
+  },
+  {
+   "key": "skyline_far__stucco_violet",
+   "material": "stucco_violet",
+   "fbx": "art/rebuild/export/skyline_far__stucco_violet.fbx",
+   "tris": 152,
+   "size": [
+    243.0352,
+    76.2315,
+    84.5629
+   ],
+   "center": [
+    -6.7447,
+    36.8604,
+    11.1162
+   ]
+  },
+  {
+   "key": "skyline_far__stucco_yellow",
+   "material": "stucco_yellow",
+   "fbx": "art/rebuild/export/skyline_far__stucco_yellow.fbx",
+   "tris": 356,
+   "size": [
+    291.4877,
+    73.0589,
+    85.1626
+   ],
+   "center": [
+    -1.5223,
+    35.3605,
+    11.5265
+   ]
+  },
+  {
+   "key": "skyline_far__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/skyline_far__window_warm.fbx",
+   "tris": 476,
+   "size": [
+    270.5018,
+    67.1476,
+    89.2556
+   ],
+   "center": [
+    -1.6834,
+    36.6184,
+    0.4035
+   ]
+  }
+ ],
+ "version": 2
+}

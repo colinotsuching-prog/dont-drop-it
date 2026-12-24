@@ -1,0 +1,389 @@
+{
+ "name": "lobby_dress",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 2566,
+ "size": [
+  99.4252,
+  14.9382,
+  94.0
+ ],
+ "center": [
+  2.1874,
+  7.4691,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    42.5,
+    7.0,
+    -17.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.2,
+    14,
+    1.2
+   ],
+   "surface": "solid",
+   "dyaw": 90.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    42.5,
+    7.0,
+    23.4
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.2,
+    14,
+    1.2
+   ],
+   "surface": "solid",
+   "dyaw": 90.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    43.3,
+    1.0,
+    12.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    6.4,
+    2,
+    2.2
+   ],
+   "surface": "solid",
+   "dyaw": 90.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    43.4,
+    0.95,
+    -1.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    5,
+    1.9,
+    2.2
+   ],
+   "surface": "solid",
+   "dyaw": 90.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -45.8,
+    1.0,
+    -18.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    6.4,
+    2,
+    2.2
+   ],
+   "surface": "solid",
+   "dyaw": -90.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -45.9,
+    0.95,
+    22.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    5,
+    1.9,
+    2.0
+   ],
+   "surface": "solid",
+   "dyaw": 90.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -28.5,
+    4.0,
+    16.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.2,
+    8,
+    1.2
+   ],
+   "surface": "solid",
+   "dyaw": -102.0
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "lobby",
+  "district"
+ ],
+ "extra": {
+  "world": true,
+  "lights": [
+   {
+    "pos": [
+     39.5,
+     12.4,
+     -17.6
+    ],
+    "color": "#FFB964",
+    "range": 28,
+    "brightness": 2.0
+   }
+  ],
+  "emissive_parts": [
+   "bulb_warm"
+  ]
+ },
+ "parts": [
+  {
+   "key": "lobby_dress__brick_painted",
+   "material": "brick_painted",
+   "fbx": "art/rebuild/export/lobby_dress__brick_painted.fbx",
+   "tris": 4,
+   "size": [
+    0.8,
+    9.0,
+    94.0
+   ],
+   "center": [
+    51.5,
+    4.5,
+    0.0
+   ]
+  },
+  {
+   "key": "lobby_dress__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lobby_dress__bulb_warm.fbx",
+   "tris": 100,
+   "size": [
+    1.1032,
+    0.72,
+    42.16
+   ],
+   "center": [
+    39.5,
+    12.99,
+    2.9
+   ]
+  },
+  {
+   "key": "lobby_dress__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/lobby_dress__concrete.fbx",
+   "tris": 198,
+   "size": [
+    91.7,
+    1.75,
+    43.85
+   ],
+   "center": [
+    -1.2,
+    0.875,
+    3.325
+   ]
+  },
+  {
+   "key": "lobby_dress__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/lobby_dress__leaf_broad.fbx",
+   "tris": 468,
+   "size": [
+    92.2693,
+    2.4462,
+    30.046
+   ],
+   "center": [
+    -1.3905,
+    2.8231,
+    10.8705
+   ]
+  },
+  {
+   "key": "lobby_dress__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/lobby_dress__metal_blue.fbx",
+   "tris": 28,
+   "size": [
+    80.9529,
+    7.55,
+    94.0
+   ],
+   "center": [
+    11.4236,
+    3.775,
+    0.0
+   ]
+  },
+  {
+   "key": "lobby_dress__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/lobby_dress__metal_navy.fbx",
+   "tris": 320,
+   "size": [
+    91.5093,
+    14.25,
+    45.825
+   ],
+   "center": [
+    -1.25,
+    7.125,
+    1.5375
+   ]
+  },
+  {
+   "key": "lobby_dress__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/lobby_dress__metal_teal.fbx",
+   "tris": 210,
+   "size": [
+    72.2608,
+    14.2382,
+    42.0
+   ],
+   "center": [
+    6.8696,
+    7.8191,
+    2.9
+   ]
+  },
+  {
+   "key": "lobby_dress__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/lobby_dress__metal_yellow.fbx",
+   "tris": 232,
+   "size": [
+    71.8386,
+    10.72,
+    41.84
+   ],
+   "center": [
+    7.0007,
+    7.2,
+    2.9
+   ]
+  },
+  {
+   "key": "lobby_dress__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/lobby_dress__plastic_white.fbx",
+   "tris": 550,
+   "size": [
+    1.3379,
+    3.2136,
+    5.8551
+   ],
+   "center": [
+    -27.9158,
+    7.8068,
+    16.6376
+   ]
+  },
+  {
+   "key": "lobby_dress__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lobby_dress__wood_warm.fbx",
+   "tris": 456,
+   "size": [
+    91.6317,
+    3.4457,
+    47.025
+   ],
+   "center": [
+    -1.2058,
+    1.7229,
+    1.7125
+   ]
+  }
+ ],
+ "version": 2
+}

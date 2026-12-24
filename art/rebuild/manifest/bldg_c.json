@@ -1,0 +1,550 @@
+{
+ "name": "bldg_c",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 4456,
+ "size": [
+  27.3468,
+  23.8024,
+  21.1286
+ ],
+ "center": [
+  -0.3262,
+  11.8512,
+  7.0695
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    5.125,
+    8.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    24,
+    10.25,
+    17
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    14.805,
+    6.7
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    13.6,
+    9.05,
+    15.2
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    6.9,
+    11.6547,
+    0.35
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.2,
+    2.7493,
+    0.7
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    11.65,
+    11.6726,
+    8.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.7,
+    2.7852,
+    16.9
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    6.9,
+    11.6323,
+    16.65
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.2,
+    2.7046,
+    0.7
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    8.6,
+    13.1,
+    13.2
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    3.42,
+    3.4,
+    3.42
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -5.2,
+    10.18,
+    -1.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    14.4,
+    0.6,
+    2.2
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "building"
+ ],
+ "extra": {
+  "opaque": [
+   "glass_window"
+  ],
+  "emissive_parts": [
+   "window_warm",
+   "bulb_warm"
+  ],
+  "note": "glass_window is opaque here: use the texture, not Enum.Material.Glass"
+ },
+ "parts": [
+  {
+   "key": "bldg_c__brick_red",
+   "material": "brick_red",
+   "fbx": "art/rebuild/export/bldg_c__brick_red.fbx",
+   "tris": 174,
+   "size": [
+    24.0973,
+    13.7142,
+    17.4618
+   ],
+   "center": [
+    -0.133,
+    7.1582,
+    8.5656
+   ]
+  },
+  {
+   "key": "bldg_c__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/bldg_c__bulb_warm.fbx",
+   "tris": 252,
+   "size": [
+    8.5096,
+    1.2791,
+    0.5946
+   ],
+   "center": [
+    7.6048,
+    17.7422,
+    1.1069
+   ]
+  },
+  {
+   "key": "bldg_c__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/bldg_c__concrete.fbx",
+   "tris": 708,
+   "size": [
+    25.5632,
+    13.3339,
+    19.493
+   ],
+   "center": [
+    0.1013,
+    6.6328,
+    7.8873
+   ]
+  },
+  {
+   "key": "bldg_c__fabric_navy",
+   "material": "fabric_navy",
+   "fbx": "art/rebuild/export/bldg_c__fabric_navy.fbx",
+   "tris": 16,
+   "size": [
+    22.5826,
+    10.1997,
+    16.9017
+   ],
+   "center": [
+    -0.1994,
+    12.085,
+    7.9753
+   ]
+  },
+  {
+   "key": "bldg_c__fabric_red",
+   "material": "fabric_red",
+   "fbx": "art/rebuild/export/bldg_c__fabric_red.fbx",
+   "tris": 80,
+   "size": [
+    22.3187,
+    14.2228,
+    12.4227
+   ],
+   "center": [
+    0.3652,
+    9.9208,
+    2.7201
+   ]
+  },
+  {
+   "key": "bldg_c__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/bldg_c__glass_window.fbx",
+   "tris": 6,
+   "size": [
+    14.0782,
+    13.8398,
+    12.9323
+   ],
+   "center": [
+    -4.3918,
+    9.8982,
+    9.9
+   ]
+  },
+  {
+   "key": "bldg_c__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/bldg_c__leaf_broad.fbx",
+   "tris": 252,
+   "size": [
+    5.823,
+    10.4281,
+    1.94
+   ],
+   "center": [
+    8.4451,
+    7.8759,
+    -0.8051
+   ]
+  },
+  {
+   "key": "bldg_c__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/bldg_c__metal_blue.fbx",
+   "tris": 498,
+   "size": [
+    26.1523,
+    12.4839,
+    16.8322
+   ],
+   "center": [
+    0.271,
+    8.9957,
+    7.4356
+   ]
+  },
+  {
+   "key": "bldg_c__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/bldg_c__metal_navy.fbx",
+   "tris": 84,
+   "size": [
+    25.6674,
+    3.9994,
+    11.3469
+   ],
+   "center": [
+    -1.1659,
+    16.4401,
+    6.6447
+   ]
+  },
+  {
+   "key": "bldg_c__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/bldg_c__metal_red.fbx",
+   "tris": 294,
+   "size": [
+    19.9982,
+    17.0696,
+    7.0721
+   ],
+   "center": [
+    -0.4209,
+    8.5348,
+    2.3123
+   ]
+  },
+  {
+   "key": "bldg_c__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/bldg_c__metal_steel.fbx",
+   "tris": 258,
+   "size": [
+    26.7622,
+    16.0366,
+    14.1173
+   ],
+   "center": [
+    -0.6149,
+    8.2209,
+    6.5107
+   ]
+  },
+  {
+   "key": "bldg_c__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/bldg_c__metal_yellow.fbx",
+   "tris": 136,
+   "size": [
+    14.6909,
+    4.5701,
+    1.1828
+   ],
+   "center": [
+    -4.9321,
+    14.693,
+    -1.2605
+   ]
+  },
+  {
+   "key": "bldg_c__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/bldg_c__plastic_white.fbx",
+   "tris": 628,
+   "size": [
+    26.3443,
+    17.7421,
+    20.8215
+   ],
+   "center": [
+    -0.7516,
+    8.8211,
+    6.916
+   ]
+  },
+  {
+   "key": "bldg_c__roof_corrugated",
+   "material": "roof_corrugated",
+   "fbx": "art/rebuild/export/bldg_c__roof_corrugated.fbx",
+   "tris": 126,
+   "size": [
+    10.7727,
+    2.6378,
+    10.7573
+   ],
+   "center": [
+    7.7341,
+    19.4717,
+    4.8036
+   ]
+  },
+  {
+   "key": "bldg_c__roof_tile",
+   "material": "roof_tile",
+   "fbx": "art/rebuild/export/bldg_c__roof_tile.fbx",
+   "tris": 284,
+   "size": [
+    17.0433,
+    5.1941,
+    19.2204
+   ],
+   "center": [
+    -5.1711,
+    20.7358,
+    6.6811
+   ]
+  },
+  {
+   "key": "bldg_c__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/bldg_c__stucco_cream.fbx",
+   "tris": 180,
+   "size": [
+    24.6791,
+    9.6735,
+    17.2145
+   ],
+   "center": [
+    -0.0,
+    4.8367,
+    8.5388
+   ]
+  },
+  {
+   "key": "bldg_c__stucco_violet",
+   "material": "stucco_violet",
+   "fbx": "art/rebuild/export/bldg_c__stucco_violet.fbx",
+   "tris": 124,
+   "size": [
+    14.6118,
+    12.6897,
+    15.989
+   ],
+   "center": [
+    -5.2066,
+    16.6131,
+    6.7013
+   ]
+  },
+  {
+   "key": "bldg_c__terracotta",
+   "material": "terracotta",
+   "fbx": "art/rebuild/export/bldg_c__terracotta.fbx",
+   "tris": 182,
+   "size": [
+    24.6006,
+    13.5487,
+    17.0463
+   ],
+   "center": [
+    -0.8629,
+    16.9781,
+    8.655
+   ]
+  },
+  {
+   "key": "bldg_c__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/bldg_c__window_warm.fbx",
+   "tris": 14,
+   "size": [
+    21.6358,
+    14.2203,
+    14.2274
+   ],
+   "center": [
+    0.6847,
+    9.7911,
+    6.698
+   ]
+  },
+  {
+   "key": "bldg_c__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/bldg_c__wood_dark.fbx",
+   "tris": 98,
+   "size": [
+    26.4151,
+    21.2404,
+    18.2208
+   ],
+   "center": [
+    -0.4678,
+    12.5528,
+    6.6777
+   ]
+  },
+  {
+   "key": "bldg_c__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/bldg_c__wood_warm.fbx",
+   "tris": 62,
+   "size": [
+    9.1049,
+    7.2972,
+    13.2944
+   ],
+   "center": [
+    5.6656,
+    13.8657,
+    8.3548
+   ]
+  }
+ ],
+ "version": 2
+}

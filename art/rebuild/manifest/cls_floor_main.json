@@ -1,0 +1,60 @@
+{
+ "name": "cls_floor_main",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 618,
+ "size": [
+  71.9,
+  0.1,
+  83.9
+ ],
+ "center": [
+  0.0,
+  -0.005,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_floor_main__cls_floor",
+   "material": "cls_floor",
+   "fbx": "art/rebuild/export/cls_floor_main__cls_floor.fbx",
+   "tris": 2,
+   "size": [
+    71.9,
+    0.0,
+    83.9
+   ],
+   "center": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_floor_main__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_floor_main__wood_dark.fbx",
+   "tris": 616,
+   "size": [
+    71.17,
+    0.1,
+    83.2
+   ],
+   "center": [
+    0.0,
+    -0.005,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

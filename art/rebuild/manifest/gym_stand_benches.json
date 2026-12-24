@@ -1,0 +1,92 @@
+{
+ "name": "gym_stand_benches",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 11868,
+ "size": [
+  79.43,
+  8.765,
+  14.6197
+ ],
+ "center": [
+  0.0,
+  4.9425,
+  -42.0549
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_stand_benches__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_stand_benches__gym_art.fbx",
+   "tris": 1836,
+   "size": [
+    79.43,
+    8.5418,
+    14.2856
+   ],
+   "center": [
+    0.0,
+    5.0541,
+    -42.0795
+   ]
+  },
+  {
+   "key": "gym_stand_benches__wood_paint_mint",
+   "material": "wood_paint_mint",
+   "fbx": "art/rebuild/export/gym_stand_benches__wood_paint_mint.fbx",
+   "tris": 1200,
+   "size": [
+    79.36,
+    7.4,
+    12.74
+   ],
+   "center": [
+    0.0,
+    5.34,
+    -42.98
+   ]
+  },
+  {
+   "key": "gym_stand_benches__wood_paint_navy",
+   "material": "wood_paint_navy",
+   "fbx": "art/rebuild/export/gym_stand_benches__wood_paint_navy.fbx",
+   "tris": 1488,
+   "size": [
+    79.36,
+    8.4,
+    13.17
+   ],
+   "center": [
+    0.0,
+    4.76,
+    -41.335
+   ]
+  },
+  {
+   "key": "gym_stand_benches__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_stand_benches__wood_warm.fbx",
+   "tris": 7344,
+   "size": [
+    79.34,
+    8.6385,
+    14.6197
+   ],
+   "center": [
+    0.0,
+    4.8793,
+    -42.0549
+   ]
+  }
+ ],
+ "version": 2
+}

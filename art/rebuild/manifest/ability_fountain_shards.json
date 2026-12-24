@@ -1,0 +1,97 @@
+{
+ "name": "ability_fountain_shards",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 1204,
+ "size": [
+  7.4314,
+  10.395,
+  6.9527
+ ],
+ "center": [
+  0.0333,
+  7.8507,
+  -0.2399
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "station",
+  "ability_fountain"
+ ],
+ "extra": {
+  "placement": "Front is +Y (Roblox -Z of the placement frame).",
+  "part_style": {},
+  "emissive_parts": [],
+  "transparent_parts": [],
+  "spin": {
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg_per_s": 4,
+   "bob": 0.13,
+   "period_s": 6.5
+  }
+ },
+ "parts": [
+  {
+   "key": "ability_fountain_shards__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/ability_fountain_shards__concrete.fbx",
+   "tris": 616,
+   "size": [
+    7.4314,
+    10.2339,
+    6.9527
+   ],
+   "center": [
+    0.0333,
+    7.7701,
+    -0.2399
+   ]
+  },
+  {
+   "key": "ability_fountain_shards__crystal",
+   "material": "crystal",
+   "fbx": "art/rebuild/export/ability_fountain_shards__crystal.fbx",
+   "tris": 288,
+   "size": [
+    6.1806,
+    9.6167,
+    4.7079
+   ],
+   "center": [
+    0.5856,
+    8.2398,
+    0.8693
+   ]
+  },
+  {
+   "key": "ability_fountain_shards__mosaic",
+   "material": "mosaic",
+   "fbx": "art/rebuild/export/ability_fountain_shards__mosaic.fbx",
+   "tris": 300,
+   "size": [
+    6.3131,
+    1.9659,
+    6.6401
+   ],
+   "center": [
+    -0.2709,
+    3.9977,
+    -0.1374
+   ]
+  }
+ ],
+ "version": 2
+}

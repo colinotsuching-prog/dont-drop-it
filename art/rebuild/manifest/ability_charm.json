@@ -1,0 +1,102 @@
+{
+ "name": "ability_charm",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 612,
+ "size": [
+  1.545,
+  1.545,
+  0.2
+ ],
+ "center": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "station",
+  "ability_fountain"
+ ],
+ "extra": {
+  "placement": "Front is +Y (Roblox -Z of the placement frame).",
+  "part_style": {
+   "glow_violet": {
+    "material": "Neon",
+    "color": "#B25CFF",
+    "no_surface_appearance": true,
+    "cast_shadow": false
+   },
+   "starwater": {
+    "cast_shadow": false,
+    "double_sided": false,
+    "note": "keep the texture; inside the balloon this mesh faces inwards on purpose"
+   }
+  },
+  "emissive_parts": [
+   "glow_violet"
+  ],
+  "transparent_parts": [],
+  "icon": {
+   "size": 1.02,
+   "offset": 0.13,
+   "faces": "both sides are blank and identical"
+  },
+  "clear_radius": 0.55
+ },
+ "parts": [
+  {
+   "key": "ability_charm__glow_violet",
+   "material": "glow_violet",
+   "fbx": "art/rebuild/export/ability_charm__glow_violet.fbx",
+   "tris": 144,
+   "size": [
+    1.05,
+    1.034,
+    0.15
+   ],
+   "center": [
+    0.0,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "key": "ability_charm__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/ability_charm__metal_yellow.fbx",
+   "tris": 384,
+   "size": [
+    1.545,
+    1.545,
+    0.2
+   ],
+   "center": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "key": "ability_charm__starwater",
+   "material": "starwater",
+   "fbx": "art/rebuild/export/ability_charm__starwater.fbx",
+   "tris": 84,
+   "size": [
+    0.88,
+    0.8579,
+    0.14
+   ],
+   "center": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

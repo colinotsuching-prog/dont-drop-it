@@ -1,0 +1,92 @@
+{
+ "name": "lvg_fire",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 2016,
+ "size": [
+  5.504,
+  3.5745,
+  2.3492
+ ],
+ "center": [
+  19.8917,
+  5.5727,
+  -19.5191
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_fire__bark",
+   "material": "bark",
+   "fbx": "art/rebuild/export/lvg_fire__bark.fbx",
+   "tris": 216,
+   "size": [
+    5.1247,
+    1.1303,
+    2.3492
+   ],
+   "center": [
+    20.0443,
+    4.3506,
+    -19.5191
+   ]
+  },
+  {
+   "key": "lvg_fire__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lvg_fire__bulb_warm.fbx",
+   "tris": 600,
+   "size": [
+    4.9797,
+    1.386,
+    0.7995
+   ],
+   "center": [
+    19.8965,
+    4.753,
+    -19.1841
+   ]
+  },
+  {
+   "key": "lvg_fire__glow_gold",
+   "material": "glow_gold",
+   "fbx": "art/rebuild/export/lvg_fire__glow_gold.fbx",
+   "tris": 600,
+   "size": [
+    5.2328,
+    2.31,
+    0.9665
+   ],
+   "center": [
+    19.8942,
+    5.215,
+    -19.3322
+   ]
+  },
+  {
+   "key": "lvg_fire__lvg_flame",
+   "material": "lvg_flame",
+   "fbx": "art/rebuild/export/lvg_fire__lvg_flame.fbx",
+   "tris": 600,
+   "size": [
+    5.504,
+    3.3,
+    1.3469
+   ],
+   "center": [
+    19.8917,
+    5.71,
+    -19.5916
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,124 @@
+{
+ "name": "mkt_display_bread",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 6586,
+ "size": [
+  16.1,
+  8.4,
+  5.72
+ ],
+ "center": [
+  0.0,
+  4.2,
+  -0.01
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_display_bread__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_display_bread__metal_yellow.fbx",
+   "tris": 44,
+   "size": [
+    16.1,
+    0.62,
+    0.36
+   ],
+   "center": [
+    0.0,
+    8.09,
+    -2.69
+   ]
+  },
+  {
+   "key": "mkt_display_bread__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_display_bread__mkt_fresh.fbx",
+   "tris": 5748,
+   "size": [
+    15.28,
+    6.4743,
+    2.1857
+   ],
+   "center": [
+    0.0,
+    4.4228,
+    -1.7172
+   ]
+  },
+  {
+   "key": "mkt_display_bread__mkt_wicker",
+   "material": "mkt_wicker",
+   "fbx": "art/rebuild/export/mkt_display_bread__mkt_wicker.fbx",
+   "tris": 396,
+   "size": [
+    15.4446,
+    4.5566,
+    0.22
+   ],
+   "center": [
+    -0.0002,
+    3.1905,
+    -2.74
+   ]
+  },
+  {
+   "key": "mkt_display_bread__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_display_bread__wood_dark.fbx",
+   "tris": 46,
+   "size": [
+    15.7,
+    8.045,
+    2.24
+   ],
+   "center": [
+    0.0,
+    4.0275,
+    -1.72
+   ]
+  },
+  {
+   "key": "mkt_display_bread__wood_paint_cream",
+   "material": "wood_paint_cream",
+   "fbx": "art/rebuild/export/mkt_display_bread__wood_paint_cream.fbx",
+   "tris": 176,
+   "size": [
+    16.0,
+    8.3,
+    5.7
+   ],
+   "center": [
+    0.0,
+    4.15,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_display_bread__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_display_bread__wood_warm.fbx",
+   "tris": 176,
+   "size": [
+    16.0,
+    1.98,
+    5.7
+   ],
+   "center": [
+    0.0,
+    7.41,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

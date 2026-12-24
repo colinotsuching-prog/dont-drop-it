@@ -1,0 +1,124 @@
+{
+ "name": "gym_dress_rose",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 2980,
+ "size": [
+  0.85,
+  31.05,
+  92.4
+ ],
+ "center": [
+  -55.365,
+  15.525,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_dress_rose__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/gym_dress_rose__bulb_warm.fbx",
+   "tris": 56,
+   "size": [
+    0.0,
+    1.72,
+    88.77
+   ],
+   "center": [
+    -55.42,
+    5.7,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_dress_rose__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_dress_rose__gym_art.fbx",
+   "tris": 476,
+   "size": [
+    0.84,
+    29.8234,
+    86.2
+   ],
+   "center": [
+    -55.36,
+    15.9488,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_dress_rose__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/gym_dress_rose__metal_brass.fbx",
+   "tris": 880,
+   "size": [
+    0.52,
+    27.46,
+    90.1
+   ],
+   "center": [
+    -55.24,
+    17.32,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_dress_rose__wood_paint_mint",
+   "material": "wood_paint_mint",
+   "fbx": "art/rebuild/export/gym_dress_rose__wood_paint_mint.fbx",
+   "tris": 176,
+   "size": [
+    0.34,
+    7.95,
+    91.04
+   ],
+   "center": [
+    -55.62,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_dress_rose__wood_paint_navy",
+   "material": "wood_paint_navy",
+   "fbx": "art/rebuild/export/gym_dress_rose__wood_paint_navy.fbx",
+   "tris": 176,
+   "size": [
+    0.12,
+    2.3,
+    90.3
+   ],
+   "center": [
+    -55.45,
+    1.55,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_dress_rose__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_dress_rose__wood_warm.fbx",
+   "tris": 1216,
+   "size": [
+    0.53,
+    9.25,
+    92.4
+   ],
+   "center": [
+    -55.525,
+    4.625,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

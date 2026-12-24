@@ -1,0 +1,92 @@
+{
+ "name": "ring_cable",
+ "category": "prop",
+ "area": "ffa_ring",
+ "fbx": "",
+ "tris": 1274,
+ "size": [
+  9.3002,
+  0.8101,
+  3.9549
+ ],
+ "center": [
+  0.3899,
+  0.4149,
+  1.3451
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "ffa_ring"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "ring_cable__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/ring_cable__metal_navy.fbx",
+   "tris": 44,
+   "size": [
+    1.3,
+    0.7,
+    0.8
+   ],
+   "center": [
+    4.35,
+    0.36,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_cable__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/ring_cable__metal_steel.fbx",
+   "tris": 100,
+   "size": [
+    0.88,
+    0.3234,
+    0.12
+   ],
+   "center": [
+    4.35,
+    0.36,
+    -0.45
+   ]
+  },
+  {
+   "key": "ring_cable__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/ring_cable__metal_yellow.fbx",
+   "tris": 316,
+   "size": [
+    7.76,
+    0.8101,
+    0.8546
+   ],
+   "center": [
+    1.16,
+    0.4149,
+    -0.1298
+   ]
+  },
+  {
+   "key": "ring_cable__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/ring_cable__rubber_black.fbx",
+   "tris": 814,
+   "size": [
+    8.1008,
+    0.5455,
+    3.9549
+   ],
+   "center": [
+    -0.2097,
+    0.2828,
+    1.3451
+   ]
+  }
+ ],
+ "version": 2
+}

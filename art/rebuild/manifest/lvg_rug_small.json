@@ -1,0 +1,60 @@
+{
+ "name": "lvg_rug_small",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 552,
+ "size": [
+  13.03,
+  0.09,
+  9.1354
+ ],
+ "center": [
+  0.0,
+  0.045,
+  -0.0009
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_rug_small__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_rug_small__cls_paper.fbx",
+   "tris": 320,
+   "size": [
+    13.03,
+    0.05,
+    8.6834
+   ],
+   "center": [
+    0.0,
+    0.03,
+    0.0057
+   ]
+  },
+  {
+   "key": "lvg_rug_small__lvg_rug",
+   "material": "lvg_rug",
+   "fbx": "art/rebuild/export/lvg_rug_small__lvg_rug.fbx",
+   "tris": 232,
+   "size": [
+    12.1293,
+    0.09,
+    9.1354
+   ],
+   "center": [
+    -0.0007,
+    0.045,
+    -0.0009
+   ]
+  }
+ ],
+ "version": 2
+}

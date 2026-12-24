@@ -1,0 +1,44 @@
+{
+ "name": "lvg_glass_north",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 20,
+ "size": [
+  6.7308,
+  6.8,
+  0.0
+ ],
+ "center": [
+  -22.0,
+  24.6,
+  -34.95
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_glass_north__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/lvg_glass_north__glass_window.fbx",
+   "tris": 20,
+   "size": [
+    6.7308,
+    6.8,
+    0.0
+   ],
+   "center": [
+    -22.0,
+    24.6,
+    -34.95
+   ]
+  }
+ ],
+ "version": 2
+}

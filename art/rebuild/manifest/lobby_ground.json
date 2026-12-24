@@ -1,0 +1,295 @@
+{
+ "name": "lobby_ground",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 1546,
+ "size": [
+  840.0,
+  0.87,
+  900.0
+ ],
+ "center": [
+  0.0,
+  -0.265,
+  30.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    -0.95,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    90,
+    2,
+    90
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    54.5,
+    -0.95,
+    0.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    19,
+    2,
+    95
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -54.5,
+    -0.95,
+    -35.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    19,
+    2,
+    24
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -46.8,
+    -0.95,
+    12.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    3.6,
+    2,
+    71
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -39.0,
+    -0.95,
+    46.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    12.2,
+    2,
+    3.2
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    39.0,
+    -0.95,
+    46.5
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    12.2,
+    2,
+    3.2
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "lobby",
+  "district"
+ ],
+ "extra": {
+  "world": true,
+  "walk_height": 0.05
+ },
+ "parts": [
+  {
+   "key": "lobby_ground__court_blue",
+   "material": "court_blue",
+   "fbx": "art/rebuild/export/lobby_ground__court_blue.fbx",
+   "tris": 176,
+   "size": [
+    70.81,
+    0.12,
+    40.4
+   ],
+   "center": [
+    0.0,
+    0.1,
+    17.1
+   ]
+  },
+  {
+   "key": "lobby_ground__court_teal",
+   "material": "court_teal",
+   "fbx": "art/rebuild/export/lobby_ground__court_teal.fbx",
+   "tris": 22,
+   "size": [
+    74.0,
+    0.08,
+    67.0
+   ],
+   "center": [
+    0.0,
+    0.01,
+    7.5
+   ]
+  },
+  {
+   "key": "lobby_ground__court_yellow",
+   "material": "court_yellow",
+   "fbx": "art/rebuild/export/lobby_ground__court_yellow.fbx",
+   "tris": 292,
+   "size": [
+    70.0,
+    0.12,
+    57.1
+   ],
+   "center": [
+    0.0,
+    0.1,
+    5.35
+   ]
+  },
+  {
+   "key": "lobby_ground__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/lobby_ground__metal_navy.fbx",
+   "tris": 76,
+   "size": [
+    84.6,
+    0.14,
+    54.6
+   ],
+   "center": [
+    0.0,
+    0.05,
+    -6.5
+   ]
+  },
+  {
+   "key": "lobby_ground__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/lobby_ground__metal_steel.fbx",
+   "tris": 226,
+   "size": [
+    84.26,
+    0.09,
+    54.4
+   ],
+   "center": [
+    0.0,
+    0.125,
+    -6.5
+   ]
+  },
+  {
+   "key": "lobby_ground__paint_line",
+   "material": "paint_line",
+   "fbx": "art/rebuild/export/lobby_ground__paint_line.fbx",
+   "tris": 662,
+   "size": [
+    80.455,
+    0.09,
+    65.355
+   ],
+   "center": [
+    -4.1725,
+    0.125,
+    7.5
+   ]
+  },
+  {
+   "key": "lobby_ground__paver_stone",
+   "material": "paver_stone",
+   "fbx": "art/rebuild/export/lobby_ground__paver_stone.fbx",
+   "tris": 92,
+   "size": [
+    840.0,
+    0.7,
+    900.0
+   ],
+   "center": [
+    0.0,
+    -0.35,
+    30.0
+   ]
+  }
+ ],
+ "version": 2
+}

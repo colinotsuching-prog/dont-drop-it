@@ -1,0 +1,49 @@
+{
+ "name": "hero_balloon_string",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 956,
+ "size": [
+  0.4115,
+  4.8413,
+  0.4368
+ ],
+ "center": [
+  -0.0829,
+  -4.3312,
+  -0.0962
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "balloon"
+ ],
+ "extra": {
+  "origin": "balloon body centre",
+  "recolor": {
+   "plastic_white": "#FFFFFF"
+  }
+ },
+ "parts": [
+  {
+   "key": "hero_balloon_string__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/hero_balloon_string__plastic_white.fbx",
+   "tris": 956,
+   "size": [
+    0.4115,
+    4.8413,
+    0.4368
+   ],
+   "center": [
+    -0.0829,
+    -4.3312,
+    -0.0962
+   ]
+  }
+ ],
+ "version": 2
+}

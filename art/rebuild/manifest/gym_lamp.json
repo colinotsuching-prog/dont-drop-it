@@ -1,0 +1,76 @@
+{
+ "name": "gym_lamp",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 1096,
+ "size": [
+  5.6092,
+  11.4698,
+  5.6092
+ ],
+ "center": [
+  0.0,
+  -5.7349,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_lamp__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/gym_lamp__bulb_warm.fbx",
+   "tris": 168,
+   "size": [
+    1.64,
+    1.64,
+    1.64
+   ],
+   "center": [
+    0.0,
+    -9.75,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_lamp__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/gym_lamp__metal_brass.fbx",
+   "tris": 476,
+   "size": [
+    5.6092,
+    10.839,
+    5.6092
+   ],
+   "center": [
+    0.0,
+    -5.4195,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_lamp__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/gym_lamp__metal_navy.fbx",
+   "tris": 452,
+   "size": [
+    5.6,
+    10.8698,
+    5.6
+   ],
+   "center": [
+    0.0,
+    -6.0349,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

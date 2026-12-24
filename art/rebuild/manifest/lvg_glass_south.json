@@ -1,0 +1,44 @@
+{
+ "name": "lvg_glass_south",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 60,
+ "size": [
+  28.345,
+  6.2,
+  0.0
+ ],
+ "center": [
+  0.0,
+  26.4,
+  35.05
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_glass_south__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/lvg_glass_south__glass_window.fbx",
+   "tris": 60,
+   "size": [
+    28.345,
+    6.2,
+    0.0
+   ],
+   "center": [
+    0.0,
+    26.4,
+    35.05
+   ]
+  }
+ ],
+ "version": 2
+}

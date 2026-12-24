@@ -40,12 +40,12 @@ local function fit(label, minSize, maxSize)
 	constraint.MinTextSize, constraint.MaxTextSize, constraint.Parent = minSize, maxSize, label
 end
 
-local function display(folder, origin, spec, roomScale)
+local function display(folder, origin, spec, roomScale, frame)
 	local panel = Instance.new("Part")
 	panel.Name = spec.Part
 	panel.Size = Vector3.new(11.25,12.12,.05)*roomScale
 	local t = math.rad(spec.Angle)
-	panel.CFrame = CFrame.new(origin)*CFrame.Angles(0,-t,0)*CFrame.new(Vector3.new(0,8,-32.64)*roomScale)
+	panel.CFrame = frame or CFrame.new(origin)*CFrame.Angles(0,-t,0)*CFrame.new(Vector3.new(0,8,-32.64)*roomScale)
 	panel.Anchored, panel.Transparency, panel.CastShadow = true, 1, false
 	panel.CanCollide, panel.CanTouch, panel.CanQuery = false, false, false
 	panel.Parent = folder
@@ -116,7 +116,8 @@ local function removePlayer(player)
 	Boards.PlayerConnections[player] = nil
 end
 
-function Boards.init(model, origin)
+-- frames is optional: a CFrame for each display, by part name.
+function Boards.init(model, origin, frames)
 	for _,connection in ipairs(Boards.Connections) do connection:Disconnect() end
 	for player in pairs(Boards.PlayerConnections) do removePlayer(player) end
 	Boards.Generation += 1
@@ -127,7 +128,7 @@ function Boards.init(model, origin)
 	local folder = Instance.new("Folder")
 	folder.Name, folder.Parent = "Leaderboards", model
 	local roomScale = model:GetScale()
-	for _,spec in ipairs(specs) do Boards.Displays[spec.Key] = display(folder, origin, spec, roomScale) end
+	for _,spec in ipairs(specs) do Boards.Displays[spec.Key] = display(folder, origin, spec, roomScale, frames and frames[spec.Part]) end
 	Boards.Leaderboard = Boards.Displays.Wins
 	if not Run:IsRunning() then return end
 	local queued = false

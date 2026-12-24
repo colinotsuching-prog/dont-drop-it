@@ -1,0 +1,76 @@
+{
+ "name": "lvg_rail_blankets",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 1040,
+ "size": [
+  30.7472,
+  2.8854,
+  0.9144
+ ],
+ "center": [
+  -4.6546,
+  18.6727,
+  -16.3982
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_rail_blankets__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_rail_blankets__cls_paper.fbx",
+   "tris": 624,
+   "size": [
+    30.6419,
+    1.4561,
+    0.9144
+   ],
+   "center": [
+    -4.6237,
+    17.958,
+    -16.3982
+   ]
+  },
+  {
+   "key": "lvg_rail_blankets__lvg_knit",
+   "material": "lvg_knit",
+   "fbx": "art/rebuild/export/lvg_rail_blankets__lvg_knit.fbx",
+   "tris": 208,
+   "size": [
+    3.6557,
+    2.5354,
+    0.8844
+   ],
+   "center": [
+    -18.2004,
+    18.8477,
+    -16.3982
+   ]
+  },
+  {
+   "key": "lvg_rail_blankets__lvg_weave_cream",
+   "material": "lvg_weave_cream",
+   "fbx": "art/rebuild/export/lvg_rail_blankets__lvg_weave_cream.fbx",
+   "tris": 208,
+   "size": [
+    3.0383,
+    2.3354,
+    0.8844
+   ],
+   "center": [
+    9.1999,
+    18.9477,
+    -16.3982
+   ]
+  }
+ ],
+ "version": 2
+}

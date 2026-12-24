@@ -1,0 +1,140 @@
+{
+ "name": "cls_wall_rear",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 3886,
+ "size": [
+  72.0,
+  18.287,
+  0.66
+ ],
+ "center": [
+  0.0,
+  8.8565,
+  41.47
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_wall_rear__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/cls_wall_rear__metal_brass.fbx",
+   "tris": 736,
+   "size": [
+    6.7064,
+    9.4429,
+    0.47
+   ],
+   "center": [
+    24.5054,
+    4.9124,
+    41.375
+   ]
+  },
+  {
+   "key": "cls_wall_rear__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/cls_wall_rear__stucco_cream.fbx",
+   "tris": 2,
+   "size": [
+    72.0,
+    18.0,
+    0.0
+   ],
+   "center": [
+    0.0,
+    9.0,
+    41.65
+   ]
+  },
+  {
+   "key": "cls_wall_rear__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/cls_wall_rear__window_warm.fbx",
+   "tris": 108,
+   "size": [
+    5.4398,
+    1.8462,
+    0.06
+   ],
+   "center": [
+    24.575,
+    8.5997,
+    41.52
+   ]
+  },
+  {
+   "key": "cls_wall_rear__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_wall_rear__wood_dark.fbx",
+   "tris": 308,
+   "size": [
+    71.4,
+    18.0,
+    0.5
+   ],
+   "center": [
+    0.0,
+    9.0,
+    41.55
+   ]
+  },
+  {
+   "key": "cls_wall_rear__wood_paint_blue",
+   "material": "wood_paint_blue",
+   "fbx": "art/rebuild/export/cls_wall_rear__wood_paint_blue.fbx",
+   "tris": 1500,
+   "size": [
+    71.4,
+    6.2,
+    0.1559
+   ],
+   "center": [
+    0.0,
+    3.1,
+    41.6097
+   ]
+  },
+  {
+   "key": "cls_wall_rear__wood_paint_teal",
+   "material": "wood_paint_teal",
+   "fbx": "art/rebuild/export/cls_wall_rear__wood_paint_teal.fbx",
+   "tris": 792,
+   "size": [
+    7.2903,
+    10.5614,
+    0.295
+   ],
+   "center": [
+    24.5467,
+    5.3498,
+    41.5525
+   ]
+  },
+  {
+   "key": "cls_wall_rear__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/cls_wall_rear__wood_warm.fbx",
+   "tris": 440,
+   "size": [
+    71.3856,
+    11.952,
+    0.55
+   ],
+   "center": [
+    -0.0002,
+    5.689,
+    41.51
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,60 @@
+{
+ "name": "mkt_hang_garlic",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 1080,
+ "size": [
+  6.8,
+  8.4649,
+  1.0477
+ ],
+ "center": [
+  -0.0,
+  -1.2325,
+  0.0349
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_hang_garlic__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_hang_garlic__mkt_fresh.fbx",
+   "tris": 1056,
+   "size": [
+    6.2482,
+    8.4649,
+    1.0477
+   ],
+   "center": [
+    0.0347,
+    -1.2325,
+    0.0349
+   ]
+  },
+  {
+   "key": "mkt_hang_garlic__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_hang_garlic__wood_dark.fbx",
+   "tris": 24,
+   "size": [
+    6.8,
+    0.2252,
+    0.26
+   ],
+   "center": [
+    -0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

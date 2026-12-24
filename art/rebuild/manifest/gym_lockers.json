@@ -1,0 +1,108 @@
+{
+ "name": "gym_lockers",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 2362,
+ "size": [
+  4.9374,
+  9.7005,
+  16.4
+ ],
+ "center": [
+  57.8313,
+  4.7502,
+  -17.4
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_lockers__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_lockers__gym_art.fbx",
+   "tris": 1940,
+   "size": [
+    3.5874,
+    8.2539,
+    14.3938
+   ],
+   "center": [
+    57.1563,
+    4.6231,
+    -17.3907
+   ]
+  },
+  {
+   "key": "gym_lockers__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/gym_lockers__metal_brass.fbx",
+   "tris": 308,
+   "size": [
+    0.22,
+    0.6464,
+    12.784
+   ],
+   "center": [
+    56.83,
+    3.7983,
+    -16.8549
+   ]
+  },
+  {
+   "key": "gym_lockers__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/gym_lockers__wood_dark.fbx",
+   "tris": 44,
+   "size": [
+    2.2,
+    0.5,
+    14.7
+   ],
+   "center": [
+    57.9,
+    0.25,
+    -17.4
+   ]
+  },
+  {
+   "key": "gym_lockers__wood_paint_mint",
+   "material": "wood_paint_mint",
+   "fbx": "art/rebuild/export/gym_lockers__wood_paint_mint.fbx",
+   "tris": 6,
+   "size": [
+    4.05,
+    9.3,
+    15.8
+   ],
+   "center": [
+    58.275,
+    4.55,
+    -17.4
+   ]
+  },
+  {
+   "key": "gym_lockers__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_lockers__wood_warm.fbx",
+   "tris": 64,
+   "size": [
+    4.92,
+    9.6105,
+    16.4
+   ],
+   "center": [
+    57.84,
+    4.7952,
+    -17.4
+   ]
+  }
+ ],
+ "version": 2
+}

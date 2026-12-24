@@ -1,7 +1,9 @@
 local Lighting=game:GetService("Lighting")
 local Art=require(script.Parent.ArtService)
+local RoomKit=require(script.Parent.RoomKit)
 local Boards=require(script.Parent.LobbyBoards)
 local Plaza=require(script.Parent.ClubLobby)
+local District=require(script.Parent.DistrictLobby)
 local Collisions=require(game.ReplicatedStorage.DontDrop.CollisionData)
 local Config=require(game.ReplicatedStorage.DontDrop.Config)
 local World={LobbyOrigin=Vector3.new(0,0,2000)}
@@ -13,12 +15,12 @@ local mapLighting=require(game.ReplicatedStorage.DontDrop.ArenaLighting)
 local defaultTime=mapLighting.Lobby.ClockTime
 local traversalSurfaces={['Maple rounded desk']=true,['Teacher desk top']=true,['Coffee table']=true,['Molded chair seat']=true,['Chair back']=true,['Sofa base']=true,['Sofa back']=true,['Seat cushion']=true,['Sofa rolled arm']=true,['Steel countertop']=true,['Checkout body']=true,['Bleacher row']=true,['Bench seat']=true,['Bench back']=true}
 for _,name in ipairs({'Island body','Island countertop','Fixed wall storage'})do traversalSurfaces[name]=true end
-local function lobbyPrompts(model,origin)
+local function lobbyPrompts(model,origin,at)
  local stations={
   {"Leaderboard","View leaderboard",Vector3.new(0,4,30.8*model:GetScale())},
  }
  for _,station in ipairs(stations) do
-  local anchor=Instance.new("Part");anchor.Name=station[1].."Interaction";anchor.Size=Vector3.one;anchor.Position=origin+station[3]
+  local anchor=Instance.new("Part");anchor.Name=station[1].."Interaction";anchor.Size=Vector3.one;anchor.Position=at or origin+station[3]
   anchor.Anchored=true;anchor.Transparency=1;anchor.CanCollide=false;anchor.CanTouch=false;anchor.CanQuery=false;anchor.Parent=model
   local prompt=Instance.new("ProximityPrompt");prompt.Name="LobbyPrompt";prompt.ActionText=station[2];prompt.ObjectText="DON'T DROP!"
   prompt:SetAttribute("DontDropPanel",station[1]);prompt.KeyboardKeyCode=Enum.KeyCode.E;prompt.GamepadKeyCode=Enum.KeyCode.ButtonL1
@@ -63,7 +65,9 @@ function World.build(name,origin,parent,boundsScale)
   glow.Color=Color3.fromRGB(255,182,111);glow.Brightness=1.12
   glow.Range=r;glow.Shadows=false;glow.Parent=a
  end
- if name=="Classroom" then
+ if RoomKit.is(template) then
+  RoomKit.light(name,origin,container)
+ elseif name=="Classroom" then
   for _,x in ipairs({-24,0,24})do for _,z in ipairs({-28,-4,20})do
    local anchor=lightAnchor("Classroom fluorescent light",Vector3.new(x,17.38,z),Vector3.new(8,.05,3.7))
    local light=Instance.new("SurfaceLight");light.Face=Enum.NormalId.Bottom;light.Angle=125;light.Range=28;light.Brightness=.43;light.Color=mapLighting[name].Fixture;light.Shadows=true;light.Parent=anchor
@@ -127,6 +131,7 @@ function World.build(name,origin,parent,boundsScale)
  local scale=(baseScale[name] or 1)*arenaScale*(boundsScale or 1)
  container.WorldPivot=CFrame.new(origin)
  container:ScaleTo(scale)
+ RoomKit.scaleLights(container,scale)
  collision:SetAttribute("RoomScale",scale)
  container.Parent=parent;return container,collision
 end
@@ -137,11 +142,13 @@ function World.init()
  shared:SetAttribute("DDServerProgress",.22)
  World.Lobby=World.build("Lobby",World.LobbyOrigin,World.Root)
  World.Lobby.ModelStreamingMode=Enum.ModelStreamingMode.Persistent
- lobbyPrompts(World.Lobby,World.LobbyOrigin)
- require(script.Parent.AbilityStation).build(World.Lobby,World.LobbyOrigin)
- Boards.init(World.Lobby,World.LobbyOrigin)
+ local places=District.places(World.Lobby,World.LobbyOrigin)
+ World.Places=places
+ lobbyPrompts(World.Lobby,World.LobbyOrigin,places and places.Leaderboard)
+ require(script.Parent.AbilityStation).build(World.Lobby,World.LobbyOrigin,places and places.Fountain)
+ Boards.init(World.Lobby,World.LobbyOrigin,places and places.Displays)
  shared:SetAttribute("DDServerProgress",.72)
- require(script.Parent.BalloonVendor).create(World.Lobby,World.LobbyOrigin)
+ require(script.Parent.BalloonVendor).create(World.Lobby,World.LobbyOrigin,places and places.Vendor)
  local spawn=Instance.new("SpawnLocation");spawn.Name="LobbySpawn";spawn.Size=Vector3.new(7,.3,7)
  spawn.Position=World.LobbyOrigin+Vector3.new(0,1,14*World.Lobby:GetScale())
  spawn.Transparency=1;spawn.Anchored=true;spawn.CanCollide=false;spawn.CanQuery=false;spawn.Neutral=true;spawn.Duration=0;spawn.Parent=World.Lobby

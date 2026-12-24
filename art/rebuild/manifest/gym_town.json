@@ -1,0 +1,124 @@
+{
+ "name": "gym_town",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 9490,
+ "size": [
+  150.3255,
+  56.4946,
+  54.8373
+ ],
+ "center": [
+  -0.1463,
+  18.1123,
+  -34.1647
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_town__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_town__gym_art.fbx",
+   "tris": 9250,
+   "size": [
+    150.3255,
+    44.5169,
+    54.8373
+   ],
+   "center": [
+    -0.1463,
+    24.1012,
+    -34.1647
+   ]
+  },
+  {
+   "key": "gym_town__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/gym_town__stucco_cream.fbx",
+   "tris": 48,
+   "size": [
+    96.7883,
+    52.6863,
+    41.8024
+   ],
+   "center": [
+    -1.1119,
+    16.2082,
+    -40.5773
+   ]
+  },
+  {
+   "key": "gym_town__stucco_teal",
+   "material": "stucco_teal",
+   "fbx": "art/rebuild/export/gym_town__stucco_teal.fbx",
+   "tris": 30,
+   "size": [
+    88.0377,
+    48.0504,
+    41.8305
+   ],
+   "center": [
+    5.6723,
+    13.9045,
+    -40.5512
+   ]
+  },
+  {
+   "key": "gym_town__stucco_violet",
+   "material": "stucco_violet",
+   "fbx": "art/rebuild/export/gym_town__stucco_violet.fbx",
+   "tris": 30,
+   "size": [
+    129.8505,
+    36.2865,
+    25.5749
+   ],
+   "center": [
+    -0.7096,
+    8.0865,
+    -32.6922
+   ]
+  },
+  {
+   "key": "gym_town__stucco_yellow",
+   "material": "stucco_yellow",
+   "fbx": "art/rebuild/export/gym_town__stucco_yellow.fbx",
+   "tris": 42,
+   "size": [
+    123.2552,
+    50.7761,
+    41.5914
+   ],
+   "center": [
+    1.9025,
+    15.2737,
+    -40.4768
+   ]
+  },
+  {
+   "key": "gym_town__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/gym_town__window_warm.fbx",
+   "tris": 90,
+   "size": [
+    124.1081,
+    35.3158,
+    30.4486
+   ],
+   "center": [
+    -0.8258,
+    22.5377,
+    -34.695
+   ]
+  }
+ ],
+ "version": 2
+}

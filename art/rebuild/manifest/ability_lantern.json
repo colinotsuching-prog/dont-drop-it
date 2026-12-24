@@ -1,0 +1,84 @@
+{
+ "name": "ability_lantern",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 592,
+ "size": [
+  1.12,
+  4.1775,
+  1.8296
+ ],
+ "center": [
+  0.0,
+  2.0738,
+  -0.7898
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "station",
+  "ability_fountain"
+ ],
+ "extra": {
+  "placement": "Front is +Y (Roblox -Z of the placement frame).",
+  "part_style": {
+   "glow_gold": {
+    "material": "Neon",
+    "color": "#FFC94A",
+    "no_surface_appearance": true,
+    "cast_shadow": false
+   }
+  },
+  "emissive_parts": [
+   "glow_gold"
+  ],
+  "transparent_parts": [],
+  "sway": {
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "deg": 4,
+   "period_s": 4.6
+  }
+ },
+ "parts": [
+  {
+   "key": "ability_lantern__glow_gold",
+   "material": "glow_gold",
+   "fbx": "art/rebuild/export/ability_lantern__glow_gold.fbx",
+   "tris": 228,
+   "size": [
+    1.12,
+    1.3128,
+    1.1091
+   ],
+   "center": [
+    0.0,
+    3.3377,
+    -1.15
+   ]
+  },
+  {
+   "key": "ability_lantern__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/ability_lantern__metal_brass.fbx",
+   "tris": 364,
+   "size": [
+    1.1091,
+    4.1775,
+    1.7839
+   ],
+   "center": [
+    0.0,
+    2.0738,
+    -0.767
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,92 @@
+{
+ "name": "gym_hoop",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 2208,
+ "size": [
+  11.4712,
+  19.3444,
+  10.8884
+ ],
+ "center": [
+  -3.7606,
+  9.6622,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_hoop__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_hoop__gym_art.fbx",
+   "tris": 676,
+   "size": [
+    11.3649,
+    18.234,
+    10.3381
+   ],
+   "center": [
+    -3.7074,
+    10.037,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_hoop__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/gym_hoop__metal_navy.fbx",
+   "tris": 720,
+   "size": [
+    8.305,
+    19.3444,
+    10.8884
+   ],
+   "center": [
+    -2.1975,
+    9.6622,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_hoop__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/gym_hoop__metal_yellow.fbx",
+   "tris": 768,
+   "size": [
+    10.9162,
+    14.6763,
+    3.66
+   ],
+   "center": [
+    -4.0381,
+    7.5682,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_hoop__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_hoop__wood_warm.fbx",
+   "tris": 44,
+   "size": [
+    3.95,
+    0.4,
+    3.59
+   ],
+   "center": [
+    0.0,
+    6.4,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

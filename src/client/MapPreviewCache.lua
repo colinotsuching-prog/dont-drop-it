@@ -3,7 +3,9 @@
 local ContentProvider=game:GetService("ContentProvider")
 local Config=require(game.ReplicatedStorage.DontDrop.Config)
 local Loader=require(script.Parent.VisualAssetLoader)
+local Preload=require(script.Parent.LobbyPreload)
 local Cache={};Cache.__index=Cache
+local warming=false
 local allowed={};for _,name in ipairs(Config.MapNames)do allowed[name:gsub(" ","")]=name end
 function Cache.stillKey(name)
  if name then return "Map"..name:gsub(" ","") end
@@ -55,6 +57,12 @@ function Cache:prepare(model)
  local function attempt()
   entry.Attempts+=1
   local world
+  -- The lobby's own art goes first, then one map at a time. A vote can't open
+  -- sooner than this in practice, and its cards show stills until a scene is in.
+  local patience=os.clock()+60
+  while current()and(Preload.busy()or warming)and os.clock()<patience do task.wait(.25)end
+  if not current()then return end
+  warming=true
   local ok,err=xpcall(function()
    -- Ready attributes can replicate before descendants. Verify both before cloning.
    local deadline=os.clock()+30
@@ -77,6 +85,7 @@ function Cache:prepare(model)
    world.Parent=self.Parking;entry.World=world;entry.Ready=true;entry.Error=nil
    entry.LoadedAt=os.clock()
   end,debug.traceback)
+  warming=false
   if not entry.Ready and world then world:Destroy()end
   if not current()then return end
   if not ok then

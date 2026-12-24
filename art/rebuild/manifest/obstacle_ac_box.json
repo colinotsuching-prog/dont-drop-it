@@ -1,0 +1,202 @@
+{
+ "name": "obstacle_ac_box",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 772,
+ "size": [
+  6.6937,
+  3.2167,
+  4.04
+ ],
+ "center": [
+  0.5468,
+  1.5917,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.6,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    5.5,
+    3.2,
+    3.6
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "top": 3.2,
+  "tag": "DDTraversal"
+ },
+ "parts": [
+  {
+   "key": "obstacle_ac_box__hazard",
+   "material": "hazard",
+   "fbx": "art/rebuild/export/obstacle_ac_box__hazard.fbx",
+   "tris": 12,
+   "size": [
+    5.0,
+    0.3,
+    3.62
+   ],
+   "center": [
+    -0.0,
+    0.58,
+    0.0
+   ]
+  },
+  {
+   "key": "obstacle_ac_box__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/obstacle_ac_box__metal_navy.fbx",
+   "tris": 88,
+   "size": [
+    4.9,
+    2.1,
+    3.62
+   ],
+   "center": [
+    0.0,
+    1.65,
+    0.0
+   ]
+  },
+  {
+   "key": "obstacle_ac_box__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/obstacle_ac_box__metal_red.fbx",
+   "tris": 44,
+   "size": [
+    0.12,
+    1.1,
+    0.9
+   ],
+   "center": [
+    2.72,
+    2.0,
+    0.9
+   ]
+  },
+  {
+   "key": "obstacle_ac_box__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/obstacle_ac_box__metal_steel.fbx",
+   "tris": 396,
+   "size": [
+    5.6,
+    2.63,
+    4.02
+   ],
+   "center": [
+    0.5,
+    1.335,
+    0.0
+   ]
+  },
+  {
+   "key": "obstacle_ac_box__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/obstacle_ac_box__metal_teal.fbx",
+   "tris": 44,
+   "size": [
+    5.6,
+    0.3,
+    3.7
+   ],
+   "center": [
+    0.0,
+    3.05,
+    0.0
+   ]
+  },
+  {
+   "key": "obstacle_ac_box__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/obstacle_ac_box__metal_yellow.fbx",
+   "tris": 48,
+   "size": [
+    2.7,
+    0.4,
+    4.04
+   ],
+   "center": [
+    -0.0,
+    1.65,
+    0.0
+   ]
+  },
+  {
+   "key": "obstacle_ac_box__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/obstacle_ac_box__plastic_white.fbx",
+   "tris": 44,
+   "size": [
+    5.4,
+    2.55,
+    3.5
+   ],
+   "center": [
+    0.0,
+    1.68,
+    0.0
+   ]
+  },
+  {
+   "key": "obstacle_ac_box__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/obstacle_ac_box__rubber_black.fbx",
+   "tris": 76,
+   "size": [
+    5.9037,
+    2.5267,
+    3.68
+   ],
+   "center": [
+    0.9418,
+    1.2467,
+    0.0
+   ]
+  },
+  {
+   "key": "obstacle_ac_box__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/obstacle_ac_box__wood_dark.fbx",
+   "tris": 20,
+   "size": [
+    4.3,
+    0.4,
+    3.7
+   ],
+   "center": [
+    0.0,
+    0.2,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

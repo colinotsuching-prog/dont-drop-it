@@ -18,14 +18,21 @@ local function available(round,p)
  local root=ch and ch:FindFirstChild("HumanoidRootPart")
  if root and hum and hum.Health>0 and (root.Position-World.LobbyOrigin).Magnitude<165 then return root end
 end
+local function checkpoint(index)
+ local places=World.Places and World.Places.Circuit
+ if places then return places[index][1],places[index][2] end
+ local row=route[index]
+ return row[1],World.LobbyOrigin+Vector3.new(row[2],row[3],row[4])*World.Lobby:GetScale()
+end
+local function total()return World.Places and #World.Places.Circuit or #route end
 function Circuit.start(round)
  local remote=Instance.new("RemoteEvent")
  remote.Name="WinterCircuit"
  local runs,requests={},{}
  local function update(p,row)
-  local target=route[row.Index]
-  row.At=World.LobbyOrigin+Vector3.new(target[2],target[3],target[4])*World.Lobby:GetScale()
-  remote:FireClient(p,"Target",row.Index,#route,row.Start,row.At,target[1])
+  local name
+  name,row.At=checkpoint(row.Index)
+  remote:FireClient(p,"Target",row.Index,total(),row.Start,row.At,name)
  end
  local function stop(p,reason)
   runs[p]=nil
@@ -54,7 +61,7 @@ function Circuit.start(round)
    if not root or now-row.Start>300 then
     stop(p,"Run ended. Try again from the lobby.")
    elseif (root.Position-row.At).Magnitude<5.25 then
-    if row.Index<#route then
+    if row.Index<total() then
      row.Index+=1;update(p,row)
     else
      runs[p]=nil

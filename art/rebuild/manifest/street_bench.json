@@ -1,0 +1,147 @@
+{
+ "name": "street_bench",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 1398,
+ "size": [
+  7.2141,
+  3.923,
+  3.18
+ ],
+ "center": [
+  -0.0007,
+  1.9615,
+  0.07
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.0,
+    -0.25
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    7.2,
+    2.02,
+    1.9
+   ],
+   "surface": "wood"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    2.9,
+    1.2
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    7.2,
+    2.0,
+    0.35
+   ],
+   "surface": "wood"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "seat"
+ ],
+ "extra": {
+  "seat_height": 2.02,
+  "faces": "+Y (Roblox look vector)",
+  "seats": [
+   [
+    -2.1,
+    2.02,
+    -0.3
+   ],
+   [
+    0.0,
+    2.02,
+    -0.3
+   ],
+   [
+    2.1,
+    2.02,
+    -0.3
+   ]
+  ]
+ },
+ "parts": [
+  {
+   "key": "street_bench__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/street_bench__metal_steel.fbx",
+   "tris": 270,
+   "size": [
+    5.64,
+    1.2548,
+    2.147
+   ],
+   "center": [
+    0.0,
+    2.6374,
+    0.0329
+   ]
+  },
+  {
+   "key": "street_bench__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/street_bench__metal_teal.fbx",
+   "tris": 820,
+   "size": [
+    5.74,
+    3.92,
+    3.18
+   ],
+   "center": [
+    0.0,
+    1.96,
+    0.07
+   ]
+  },
+  {
+   "key": "street_bench__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/street_bench__wood_warm.fbx",
+   "tris": 308,
+   "size": [
+    7.2141,
+    2.115,
+    2.6459
+   ],
+   "center": [
+    -0.0007,
+    2.8655,
+    0.1241
+   ]
+  }
+ ],
+ "version": 2
+}

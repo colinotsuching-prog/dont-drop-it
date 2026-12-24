@@ -1,0 +1,105 @@
+{
+ "name": "wall_mural_3",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 512,
+ "size": [
+  16.08,
+  9.0858,
+  3.0459
+ ],
+ "center": [
+  0.0,
+  4.4502,
+  1.1271
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    4.5,
+    0.85
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    16,
+    9,
+    1.7
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "repeat": 16
+ },
+ "parts": [
+  {
+   "key": "wall_mural_3__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/wall_mural_3__concrete.fbx",
+   "tris": 430,
+   "size": [
+    16.0,
+    9.0858,
+    3.0459
+   ],
+   "center": [
+    0.0,
+    4.4502,
+    1.1271
+   ]
+  },
+  {
+   "key": "wall_mural_3__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/wall_mural_3__metal_navy.fbx",
+   "tris": 80,
+   "size": [
+    16.08,
+    4.96,
+    0.2
+   ],
+   "center": [
+    0.0,
+    4.3,
+    -0.22
+   ]
+  },
+  {
+   "key": "wall_mural_3__mural_3",
+   "material": "mural_3",
+   "fbx": "art/rebuild/export/wall_mural_3__mural_3.fbx",
+   "tris": 2,
+   "size": [
+    14.7,
+    7.3,
+    0.0
+   ],
+   "center": [
+    0.0,
+    4.5,
+    0.18
+   ]
+  }
+ ],
+ "version": 2
+}

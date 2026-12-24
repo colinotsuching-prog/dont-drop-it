@@ -1,83 +1,62 @@
--- The concourse dispenser and the ability bag share this one loadout screen.
+-- The starlight fountain and the ability bag share this one loadout screen.
+-- Left: the picked ability. Right: four slots, the full list, then the roll.
 local Shared=game.ReplicatedStorage.DontDrop
 local Defs=require(Shared.AbilityDefinitions)
 local Config=require(Shared.Config)
 local Unlocks=require(Shared.AbilityUnlocks)
 local Theme=require(script.Parent.UITheme)
+local Kit=require(script.Parent.UIKit)
 local Icons=require(script.Parent.UIIcons)
 local Loader=require(script.Parent.VisualAssetLoader)
 local Sound=require(script.Parent.AudioController)
 local Input=game:GetService("UserInputService")
 local Gui=game:GetService("GuiService")
-local m,C,Motion=Theme.make,Theme.Colors,Theme.Motion
+local m,C,Motion=Theme.make,Kit.Colors,Theme.Motion
 local px,rel=UDim2.fromOffset,UDim2.fromScale
 local Lucky=require(script.Parent.LuckyRewards)
 local Lab={}
 Lab.__index=Lab
 local function box(o,x,y,w,h)
- o.Position=px(x,y)
- o.Size=px(w,h)
+ o.Position=px(math.round(x),math.round(y))
+ o.Size=px(math.round(w),math.round(h))
 end
 local hex=Color3.fromHex
 local center=Vector2.new(.5,.5)
-local display=Font.fromName("Montserrat",Enum.FontWeight.Heavy,Enum.FontStyle.Italic)
-local bold=Font.fromName("Montserrat",Enum.FontWeight.ExtraBold)
-local bodyFont=Font.fromName("Montserrat",Enum.FontWeight.Bold)
-local navy,ice,frost,subtle=hex("081127"),hex("76EAFF"),hex("EFF8FF"),hex("C4D7F7")
-local accents={Common=hex("BED6FF"),Rare=hex("59D9FF"),Epic=hex("CC96FF"),
- Legendary=hex("FFCD52"),Mythic=hex("FF82D4")}
-local function accent(def)
- return def.Id=="TimeStop" and hex("FFE487") or accents[def.Rarity] or ice
-end
-local function ramp(a,b,c)
- return ColorSequence.new({
-  ColorSequenceKeypoint.new(0,a),ColorSequenceKeypoint.new(.46,b),ColorSequenceKeypoint.new(1,c),
- })
-end
-local function shade(o,a,b,c,angle)
- o.BackgroundColor3=C.White
- return m("UIGradient",{Rotation=angle or 90,Color=ramp(a,b,c)},o)
-end
-local function shine(parent)
- local line=m("Frame",{Name="Sheen",Position=rel(.5,.025),Size=UDim2.new(.89,0,0,2),
-  AnchorPoint=center,BackgroundColor3=C.White},parent)
- m("UIGradient",{Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,1),NumberSequenceKeypoint.new(.39,.45),NumberSequenceKeypoint.new(1,1),
- })},line)
-end
-local function label(parent,name,text,size,color,font)
- local o=m("TextLabel",{Name=name,Text=text,TextColor3=color,BackgroundTransparency=1,
-  FontFace=font or bold,TextScaled=true,TextXAlignment=Enum.TextXAlignment.Left},parent)
- m("UITextSizeConstraint",{MinTextSize=9,MaxTextSize=size},o)
- return o
-end
-local function action(parent,name,title,fn)
- local b=Theme.button(parent,name,title,UDim2.new(),UDim2.new(),C.White,fn)
- Theme.corner(b,12)
- Theme.stroke(b,hex("94B4F3"),1.6,.1)
- -- Keep the bright lettering independent of the button's gradient.
- b.TextTransparency=1
- b.LetterOutline.Enabled=false
- local caption=label(b,"Caption",title,name=="Close" and 30 or 19,C.White,display)
- caption.Position=rel(.04,.05)
- caption.Size=rel(.92,.9)
- caption.TextXAlignment=Enum.TextXAlignment.Center
- caption.TextStrokeTransparency=.36
- caption.TextStrokeColor3=navy
- b:GetPropertyChangedSignal("Text"):Connect(function()caption.Text=b.Text end)
- shine(b)
- shade(b,hex("576DAB"),hex("2C4174"),hex("122448"),72)
- return b
-end
-local function ring(parent,scale,width,angle)
- local orb=m("Frame",{Name="Orbit",Position=rel(.5,.5),AnchorPoint=center,Size=rel(scale,scale),BackgroundTransparency=1},parent)
- Theme.corner(orb,200)
- local stroke=Theme.stroke(orb,C.White,width,.28)
- m("UIGradient",{Rotation=angle,Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,.05),NumberSequenceKeypoint.new(.41,.97),
-  NumberSequenceKeypoint.new(.68,.97),NumberSequenceKeypoint.new(1,.34),
- })},stroke)
- return stroke
+local middle=Enum.TextXAlignment.Center
+local edge=Kit.Line.Card
+local night,dusk=hex("241A5E"),C.Grape
+local tiers={Common=hex("8188C2"),Rare=hex("4088F0"),Epic=hex("9454EE"),Legendary=hex("ECA025"),Mythic=hex("E0489C")}
+
+-- Night sky over the fountain. Star places are fixed, so every card matches
+-- and nothing jumps when the screen opens again.
+local places={{.10,.16,16},{.86,.12,20},{.25,.42,10},{.93,.44,12},{.06,.66,12},{.72,.28,10},{.42,.10,10},{.80,.70,16},{.18,.86,10},{.60,.84,8}}
+local function starlight(parent,count,glow)
+ local g=m("UIGradient",{Rotation=90,Color=ColorSequence.new({ColorSequenceKeypoint.new(0,night),
+  ColorSequenceKeypoint.new(.6,dusk),ColorSequenceKeypoint.new(1,C.Sky)})},parent)
+ parent.BackgroundColor3=C.Paper
+ local stars={}
+ for i=1,count do
+  local s=places[i]
+  local star=Kit.clear(parent,"Star",{AnchorPoint=center,Position=rel(s[1],s[2]),Size=px(s[3],s[3])})
+  for turn=0,1 do
+   local ray=Kit.box(star,"Ray",{AnchorPoint=center,Position=rel(.5,.5),Rotation=turn*90,
+    Size=UDim2.new(1,0,.2,0),BackgroundColor3=i%3==0 and C.Sun or C.Paper})
+   m("UICorner",{CornerRadius=UDim.new(.5,0)},ray)
+  end
+  local core=Kit.box(star,"Core",{AnchorPoint=center,Position=rel(.5,.5),Rotation=45,Size=rel(.38,.38),
+   BackgroundColor3=i%3==0 and C.Sun or C.Paper})
+  Theme.corner(core,2)
+  stars[i]=star
+ end
+ if glow then
+  -- Ripples of the basin under the ability.
+  for i,d in {.55,.85,1.15} do
+   local ripple=Kit.clear(parent,"Ripple",{AnchorPoint=center,Position=rel(.5,.94),Size=rel(d,d*.24)})
+   m("UICorner",{CornerRadius=UDim.new(.5,0)},ripple)
+   m("UIStroke",{Color=C.Paper,Thickness=3,Transparency=.3+i*.17},ripple)
+  end
+ end
+ return stars,g
 end
 local function percent(value)
  if value>0 and value<.0001 then return "<0.01%" end
@@ -88,63 +67,49 @@ local function gamepad()
 end
 function Lab.new(ui)
  local self=setmetatable({UI=ui,Rows={},Slots={},Slot=1,Serial=0,Next=0},Lab)
- self.Root=m("Frame",{Name="AbilityLab",Size=rel(1,1),ZIndex=21,Active=true,Visible=false,BackgroundColor3=navy,BackgroundTransparency=.38},ui.Gui.Root)
- local paper=Theme.frame(self.Root,"Panel",rel(.5,.5),px(940,610),C.White,true)
- paper.AnchorPoint=center
- shade(paper,hex("264384"),hex("101C40"),hex("22164A"),38)
- local edge=Theme.stroke(paper,C.White,2,.05)
- m("UIGradient",{Color=ramp(ice,hex("94ACFE"),hex("C090FF")),Rotation=28},edge)
- self.Paper=paper
- self.Scale=m("UIScale",{},paper)
- self.Title=label(paper,"Title","ABILITY LAB",34,C.White,display)
- m("UIGradient",{Rotation=90,Color=ramp(C.White,frost,ice)},self.Title)
- self.Loadout=label(paper,"Loadout","",15,ice)
- self.Wallet=Theme.frame(paper,"Wallet",UDim2.new(),UDim2.new(),C.White)
- shade(self.Wallet,hex("FFFBD7"),hex("FFE795"),hex("FFBB2F"),25)
- Theme.stroke(self.Wallet,hex("FFDC70"),1.5,.15)
- self.Balance=Theme.label(self.Wallet,"Balance","",px(39,1),UDim2.new(1,-47,1,-2),20,navy,true)
- ui.Currency:bind(self.Balance)
- self.Balance.TextXAlignment=Enum.TextXAlignment.Center
- Icons.add(self.Wallet,"Coin",px(5,3),px(32,32))
- self.Close=action(paper,"Close","×",function()ui:close()end)
- self.Tray=m("Frame",{Name="Slots",BackgroundTransparency=1},paper)
+ self.Root=m("Frame",{Name="AbilityLab",Size=rel(1,1),ZIndex=21,Active=true,Visible=false,BackgroundTransparency=1},ui.Gui.Root)
+ Kit.backdrop(self.Root,hex("3B2A8C"),hex("D9C8FF"),hex("8FA6FF"),.32)
+ local sheet=Kit.panel(self.Root,"Panel",{Title="STARLIGHT FOUNTAIN",Icon="Abilities",Color=C.Grape,OnClose=function()ui:close()end})
+ self.Sheet,self.Paper,self.Title,self.Close=sheet,sheet.Root,sheet.Title,sheet.Close
+ self.Wallet,self.Balance=Kit.coins(self.Paper,"Wallet",ui.Currency)
+
+ self.Tray=Kit.clear(self.Paper,"Slots")
  for i=1,Defs.SlotCount do
-  local b=Theme.button(self.Tray,"Slot"..i,"",UDim2.new(),UDim2.new(),C.White,function()self:pickSlot(i)end)
-  Theme.corner(b,11)
-  local tint=shade(b,navy,navy,navy,56)
-  local icon=m("Frame",{Name="Art",BackgroundTransparency=1},b)
-  local number=label(b,"Slot","",12,subtle)
-  local title=label(b,"Ability","",17,frost)
-  self.Slots[i]={Button=b,Art=icon,Number=number,Title=title,Tint=tint}
+  local b=Kit.card(self.Tray,"Slot"..i,nil,true)
+  b.Activated:Connect(function()self:pickSlot(i)end)
+  local art=Kit.clear(b,"Art",{AnchorPoint=center})
+  local number=Kit.text(b,"Slot","","Small")
+  local title=Kit.text(b,"Ability","","Number",{TextSize=16,TextTruncate=Enum.TextTruncate.AtEnd})
+  self.Slots[i]={Button=b,Art=art,Number=number,Title=title}
  end
- self.Hero=Theme.frame(paper,"Preview",UDim2.new(),UDim2.new(),C.White)
- self.Hero.ClipsDescendants=true
- self.HeroTint=shade(self.Hero,C.Blue,navy,navy,65)
- self.Rings=m("Frame",{Name="OrbitArt",BackgroundTransparency=1,AnchorPoint=center},self.Hero)
- self.Inner=ring(self.Rings,.94,3,-27)
- self.Outer=ring(self.Rings,1.13,1.4,36)
- self.Socket=m("Frame",{Name="Socket",BackgroundTransparency=1,AnchorPoint=center},self.Hero)
- self.Rarity=label(self.Hero,"Rarity","",14,ice)
- self.Name=label(self.Hero,"Ability","",28,C.White,display)
- self.Description=label(self.Hero,"Description","",16,frost,bodyFont)
- self.Description.TextWrapped=true
- self.Description.TextYAlignment=Enum.TextYAlignment.Top
- self.Equip=action(paper,"Equip","Equip",function()self:equip()end)
- self.Try=action(paper,"Practice","Try in practice",function()self:practice()end)
- self.List=m("ScrollingFrame",{Name="Abilities",ScrollBarThickness=4,ScrollingDirection=Enum.ScrollingDirection.Y,
-  BackgroundTransparency=1,ScrollBarImageColor3=ice,CanvasSize=UDim2.new()},paper)
+
+ self.Hero=Kit.card(self.Paper,"Preview")
+ self.Sky=Kit.box(self.Hero,"Sky",{Position=px(edge,edge),ClipsDescendants=true})
+ self.Stars,self.HeroTint=starlight(self.Sky,8,true)
+ self.HeroRule=Kit.box(self.Hero,"Rule",{BackgroundColor3=C.Ink})
+ self.Socket=Kit.clear(self.Hero,"Socket",{AnchorPoint=center,ZIndex=self.Sky.ZIndex+4})
+ self.Tier,self.Rarity=Kit.pill(self.Hero,"Tier","",C.Grape,{Size=px(104,28),ZIndex=self.Sky.ZIndex+6})
+ Theme.corner(self.Tier,14)
+ Kit.voice(self.Rarity,"Button",14)
+ self.Name=Kit.text(self.Hero,"Ability","","Heading",{TextSize=24})
+ self.Cooldown=Kit.text(self.Hero,"Cooldown","","Small")
+ self.Description=Kit.text(self.Hero,"Description","","Body",{TextWrapped=true,TextYAlignment=Enum.TextYAlignment.Top})
+ self.Equip=Kit.button(self.Paper,"Equip","Equip","sky",nil,function()self:equip()end)
+ self.Try=Kit.button(self.Paper,"Practice","Try free","secondary",nil,function()self:practice()end)
+
+ self.List=m("ScrollingFrame",{Name="Abilities",ScrollBarThickness=8,ScrollingDirection=Enum.ScrollingDirection.Y,
+  BackgroundTransparency=1,ScrollBarImageColor3=C.Ink,CanvasSize=UDim2.new()},self.Paper)
  self.Layout=m("UIGridLayout",{SortOrder=Enum.SortOrder.LayoutOrder,CellPadding=px(8,8)},self.List)
- m("UIPadding",{PaddingTop=UDim.new(0,3),PaddingLeft=UDim.new(0,3)},self.List)
- self.Layout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
-  self.List.CanvasSize=px(0,self.Layout.AbsoluteContentSize.Y/self.Scale.Scale+9)
- end)
- self.Odds=label(paper,"Odds","",14,subtle,bodyFont)
- self.Policy=label(paper,"Policy","",17,frost)
- self.Policy.TextWrapped=true
- self.Lucky,self.LuckyText=Lucky.button(paper,"Ability",function()self:roll(true)end,function()
+ m("UIPadding",{PaddingTop=UDim.new(0,4),PaddingLeft=UDim.new(0,4),PaddingBottom=UDim.new(0,4)},self.List)
+
+ self.Policy=Kit.text(self.Paper,"Policy","","Strong",{TextTruncate=Enum.TextTruncate.AtEnd})
+ self.Odds=Kit.text(self.Paper,"Odds","","Small",{TextWrapped=true,TextYAlignment=Enum.TextYAlignment.Top})
+ self.Lucky=Kit.clear(self.Paper,"LuckyAbility")
+ self.LuckySpin=Kit.button(self.Lucky,"LuckySpin","","sun",{Mark="Star",IconSize=24},function()self:roll(true)end)
+ self.LuckyPlus=Kit.button(self.Lucky,"GetLuckySpins","+","secondary",{TextSize=24},function()
   if not self.Reel then Lucky.open(ui,"Ability") end
  end)
- self.Roll=action(paper,"Roll","Roll",function()self:roll()end)
+ self.Roll=Kit.button(self.Paper,"Roll","ROLL","primary",{TextSize=24},function()self:roll()end)
  self.Root.Destroying:Connect(function()self:hide()end)
  self.Root:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()self:resize()end)
  return self
@@ -152,102 +117,159 @@ end
 function Lab:buildRows()
  if #self.Rows>0 then return end
  for i,def in Defs.List do
-  local b=Theme.button(self.List,def.Id,"",UDim2.new(),UDim2.new(),C.Paper,function()self:select(def.Id)end)
-  Theme.corner(b,13)
-  b.LayoutOrder=i
-  local gradient=shade(b,navy,navy,navy,55)
-  local a=Icons.add(b,Icons.AbilityNames[def.Id],px(0,0),px(44,44))
-  Motion.art(b,a)
-  local name=label(b,"Ability",def.Name,17,frost)
-  local tier=label(b,"Tier",def.Rarity,13,accents[def.Rarity])
-  local tag=label(b,"Chance","",13,subtle)
-  tag.TextXAlignment=Enum.TextXAlignment.Right
-  local check=Icons.add(b,"Equip",px(0,0),px(17,17))
-  self.Rows[i]={Button=b,Check=check,Icon=a,Name=name,Tier=tier,Tag=tag,Def=def,Gradient=gradient}
+  local b=Kit.card(self.List,def.Id,{LayoutOrder=i},true)
+  b.Activated:Connect(function()self:select(def.Id)end)
+  local art=Icons.add(b,Icons.AbilityNames[def.Id],px(0,0),px(48,48))
+  Motion.art(b,art)
+  local name=Kit.text(b,"Ability",def.Name,"Number",{TextTruncate=Enum.TextTruncate.AtEnd})
+  local dot=Kit.box(b,"RarityDot",{Size=px(12,12),BackgroundColor3=tiers[def.Rarity]})
+  Theme.corner(dot,6)
+  Kit.outline(dot,2)
+  local tier=Kit.text(b,"Tier",def.Rarity,"Small")
+  local tag=Kit.text(b,"Chance","","Number",{TextSize=14,TextXAlignment=Enum.TextXAlignment.Right})
+  local check=Kit.mark(b,"Check",16,{Visible=false},C.Go)
+  self.Rows[i]={Button=b,Check=check,Icon=art,Name=name,Tier=tier,Dot=dot,Tag=tag,Def=def}
  end
 end
 function Lab:resize()
- local v=self.Root.AbsoluteSize
+ local v=Kit.size(self.Root)
  if v.X<1 or v.Y<1 then return end
- local portrait=v.X<590 and v.Y>v.X
- local scale=math.min(1,(v.X-16)/(portrait and 356 or 660),(v.Y-16)/(portrait and 552 or 412))
- scale=math.max(.3,scale)
- local w=math.floor(math.min((v.X-16)/scale,portrait and 530 or 964))
- local h=math.floor(math.min((v.Y-16)/scale,portrait and 814 or 680))
- self.Scale.Scale=scale
- self.Paper.Size=px(w,h)
- local tight=h<485 or portrait
- local pad=tight and 13 or 23
- local top=tight and 60 or 78
- local foot=tight and 93 or 120
- local bh=tight and 40 or 48
- local walletWidth=portrait and 109 or 134
- local headerWidth=w-2*pad-walletWidth-58
- box(self.Title,pad,tight and 5 or 9,headerWidth,tight and 28 or 38)
- box(self.Loadout,pad,tight and 33 or 47,headerWidth,18)
- box(self.Wallet,w-pad-walletWidth-51,tight and 9 or 16,walletWidth,38)
- box(self.Close,w-pad-40,tight and 8 or 15,40,40)
- local height=tight and 46 or 61
- local gap=portrait and 6 or 10
- box(self.Tray,pad,top,w-pad*2,height)
- local width=math.floor((w-pad*2-gap*(Defs.SlotCount-1))/Defs.SlotCount)
- for i,item in self.Slots do
-  box(item.Button,(i-1)*(width+gap),0,width,height)
-  local compact=width<135
-  local icon=height-10
-  item.Art.Visible=not compact
-  box(item.Art,5,5,icon,icon)
-  local x=compact and 3 or icon+10
-  local align=compact and Enum.TextXAlignment.Center or Enum.TextXAlignment.Left
-  item.Title.TextXAlignment=align
-  item.Number.TextXAlignment=align
-  box(item.Number,x,math.floor(height*.12),width-x-5,math.floor(height*.32))
-  box(item.Title,x,math.floor(height*.46),width-x-5,math.floor(height*.42))
+ local view=Kit.screen(v)
+ local portrait,compact,gap=view.Portrait,view.Compact,view.Gap
+ local margin=compact and 8 or 24
+ local w=math.floor(math.min(view.W-margin*2,portrait and 720 or 1120))
+ local h=math.floor(math.min(view.H-margin*2,portrait and 1040 or compact and 480 or 632))
+ self.Zoom=view.Scale
+ Kit.scale(self.Paper,view.Scale)
+ local x,y,bw,bh=self.Sheet:layout(w,h,compact)
+ local band,close=self.Sheet.Band,self.Sheet.CloseSize
+ local purse=compact and 112 or 152
+ self.Wallet.Visible=w>=340
+ Kit.place(self.Wallet,w-4-view.Pad-close-gap-purse,4+(band-close)*.5,purse,close)
+ self.Title.Text=w<620 and "FOUNTAIN" or "STARLIGHT FOUNTAIN"
+ if w<390 then self.Title.TextSize=20 end
+
+ local pad=compact and 12 or 16
+ local bar=compact and 44 or 48
+ local left=portrait and bw or compact and 216 or 312
+ local hero=portrait and math.clamp(math.floor(bh*.22),136,200) or bh-bar-gap
+ -- The picked ability: picture, name, one line of facts, what it does.
+ box(self.Hero,x,y,left,hero)
+ self.Name.TextSize=compact and 20 or 24
+ self.Description.TextSize=compact and 14 or 16
+ local pw,ph,tx,ty,tw
+ local low=false
+ if portrait then
+  pw,ph=math.floor(left*.36),hero-edge*2
+  tx,ty=edge*2+pw+pad,pad
+  tw=left-tx-pad
+  box(self.HeroRule,edge+pw,edge,edge,ph)
+ else
+  local copy=pad+28+20+(compact and 4 or 8)+(compact and 56 or 80)+pad
+  pw,ph=left-edge*2,hero-edge*3-copy
+  -- Too short for a picture: a low strip holds the tag and the icon.
+  low=ph<72
+  if low then ph=44 end
+  tx,ty,tw=pad,edge*2+ph+(low and 4 or pad),left-pad*2
+  box(self.HeroRule,edge,edge+ph,pw,edge)
  end
- top+=height+(tight and 12 or 17)
- local left=portrait and w-2*pad or math.floor(w*.36)
- local body=h-top-foot
- local hero=portrait and math.min(160,math.floor(h*.23)) or body-bh-12
- box(self.Hero,pad,top,left,hero)
- local wide=not portrait and hero>280
- local icon=wide and math.min(hero-146,204) or math.min(104,math.floor(left*.3))
+ self.Sky.Size=px(pw,ph)
+ Kit.cap(self.Sky,portrait and "Left" or "Top")
+ for _,star in self.Stars do star.Visible=not low end
+ local icon=math.floor(math.clamp(math.min(pw,ph)*.72,40,192))
  self.Socket.Size=px(icon,icon)
- self.Socket.Position=px(wide and left*.5 or 10+icon*.5,wide and icon*.5+11 or hero*.5)
- self.Rings.Position=self.Socket.Position
- self.Rings.Size=self.Socket.Size
- local tx=wide and 20 or icon+14
- local ty=wide and icon+17 or math.max(9,(hero-148)*.36)
- local tw=left-tx-(wide and 20 or 10)
- box(self.Rarity,tx,ty,tw,18)
- box(self.Name,tx,ty+21,tw,wide and 36 or 28)
- local dy=ty+(wide and 62 or 51)
- box(self.Description,tx,dy,tw,hero-dy-8)
- box(self.Equip,pad,top+hero+9,math.floor(left*.42),bh)
- box(self.Try,pad+math.floor(left*.42)+8,top+hero+9,left-math.floor(left*.42)-8,bh)
- local gx=portrait and pad or left+2*pad
- local gy=portrait and top+hero+bh+29 or top
- local gw=w-gx-pad
- box(self.List,gx,gy,gw,h-gy-foot)
- local columns=if gw>=407 then 2 else 1
- local cw=math.floor((gw-12-8*(columns-1))/columns)
- local ch=tight and 62 or 76
- self.Layout.CellSize=px(cw,ch)
- self.List.CanvasSize=px(0,math.ceil(#self.Rows/columns)*(ch+8)+1)
- for _,row in self.Rows do
-  local s=math.min(ch-12,math.floor(cw*.25))
-  Icons.place(row.Icon,px(7,(ch-s)/2),px(s,s))
-  Icons.place(row.Check,px(cw-24,ch/2-20),px(16,16))
-  box(row.Name,s+15,ch/2-23,cw-s-41,23)
-  box(row.Tier,s+15,ch/2+4,cw-s-89,18)
-  box(row.Tag,cw-79,ch/2+4,69,18)
+ self.Socket.Position=px(low and edge+pw-icon*.5-12 or edge+pw*.5,edge+ph*(portrait and .58 or .52))
+ self.Tier.Position=px(edge+8,edge+8)
+ box(self.Name,tx,ty,tw,28)
+ box(self.Cooldown,tx,ty+28,tw,20)
+ local dy=ty+48+(low and 0 or compact and 4 or 8)
+ box(self.Description,tx,dy,tw,hero-dy-(low and 4 or 8))
+ local half=math.floor((left-gap)/2)
+ local by=y+hero+gap
+ local text=half<130 and 14 or 18
+ Kit.place(self.Equip,x,by,half,bar)
+ Kit.place(self.Try,x+half+gap,by,left-half-gap,bar)
+ Kit.setText(self.Equip,self.Equip.Text,text)
+ Kit.setText(self.Try,"Try free",text)
+
+ local gx=portrait and x or x+left+view.Pad
+ local gw=portrait and bw or bw-left-view.Pad
+ local top=portrait and by+bar+gap or y
+ local tall=compact and 48 or 72
+ -- On phones the odds sit beside the slots, which leaves the list its height.
+ local beside=not portrait and compact and gw>=440
+ local tray=beside and math.floor(gw*.56) or gw
+ box(self.Tray,gx,top,tray,tall)
+ local cw=math.floor((tray-gap*(Defs.SlotCount-1))/Defs.SlotCount)
+ for i,item in self.Slots do
+  Kit.place(item.Button,(i-1)*(cw+gap),0,cw,tall)
+  -- Narrow slots show the number over the picture; the card at the top
+  -- already names the picked ability.
+  local wide=cw>=136
+  local size=wide and tall-24 or tall-24
+  item.Title.Visible=wide
+  if wide then
+   item.Art.Position,item.Art.Size=px(12+size*.5,tall*.5),px(size,size)
+   box(item.Number,size+20,tall*.5-20,cw-size-28,18)
+   box(item.Title,size+20,tall*.5,cw-size-28,20)
+  else
+   item.Art.Position,item.Art.Size=px(cw*.5+10,tall*.5),px(size+8,size+8)
+   box(item.Number,10,4,20,20)
+  end
  end
- local rollWidth=portrait and math.floor(w*.46) or math.floor(w*.315)
- local bottom=tight and 33 or 43
- box(self.Policy,pad,h-foot+9,w-2*pad-rollWidth-12,tight and 29 or 38)
- box(self.Odds,pad,h-foot+(tight and 41 or 54),w-2*pad-rollWidth-12,tight and 39 or 48)
- self.Odds.TextWrapped=true
- box(self.Lucky,w-pad-rollWidth,h-foot+8,rollWidth,bottom)
- box(self.Roll,w-pad-rollWidth,h-foot+bottom+17,rollWidth,bottom)
+ self.WideSlots=cw>=136
+ -- The roll strip: what it costs and what it can do, then the two buttons.
+ local roll=compact and 48 or 60
+ local bottom=portrait and y+bh or y+bh
+ local lines=portrait and 60 or 0
+ local ry=bottom-roll
+ local luckyW=portrait and math.floor((gw-gap)*.44) or compact and 144 or 188
+ local rollW=portrait and gw-luckyW-gap or compact and 152 or 220
+ box(self.Lucky,gx+gw-rollW-gap-luckyW,ry,luckyW,roll)
+ Kit.place(self.LuckySpin,0,0,luckyW-52,roll)
+ Kit.place(self.LuckyPlus,luckyW-44,0,44,roll)
+ Kit.place(self.Roll,gx+gw-rollW,ry,rollW,roll)
+ local small=rollW<190
+ Kit.setText(self.LuckySpin,self.LuckySpin.Text,compact and 16 or 20)
+ Kit.Parts[self.LuckySpin].Icon.Visible=luckyW>=170
+ self.RollSize=small and 16 or 24
+ Kit.setText(self.Roll,self.Roll.Text,self.RollSize)
+ local tight=not portrait and gw-rollW-luckyW-gap*2<220
+ self.Policy.TextWrapped=beside
+ if beside then
+  box(self.Policy,gx,ry+4,gw-rollW-luckyW-gap*2,roll-8)
+  box(self.Odds,gx+tray+gap,top,gw-tray-gap,tall)
+ elseif portrait or tight then
+  -- Not enough room beside the buttons, so the odds sit above them.
+  lines=tight and 40 or 60
+  box(self.Policy,gx,ry-gap-lines,gw,20)
+  box(self.Odds,gx,ry-gap-lines+20,gw,lines-20)
+ else
+  local tw2=gw-rollW-luckyW-gap*2
+  box(self.Policy,gx,ry,tw2,20)
+  box(self.Odds,gx,ry+20,tw2,roll-20)
+ end
+ self.ShortOdds=tight
+ local ly=top+tall+gap
+ local lh=ry-gap-ly-(lines>0 and lines+(compact and 4 or gap) or 0)
+ box(self.List,gx-4,ly-4,gw+8,lh+8)
+ local columns=math.max(1,math.floor((gw-12+8)/((compact and 196 or 224)+8)))
+ local rw=math.floor((gw-12-8*(columns-1))/columns)
+ local rh=beside and 52 or compact and 60 or 72
+ self.Layout.CellSize=px(rw,rh)
+ self.List.CanvasSize=px(0,math.ceil(#self.Rows/columns)*(rh+8))
+ local s=compact and 40 or 48
+ for _,row in self.Rows do
+  Icons.place(row.Icon,px(10,(rh-s)/2),px(s,s))
+  local rx=s+20
+  row.Name.TextSize=compact and 16 or 18
+  row.Check.Position=px(rw-18,rh*.5-11)
+  box(row.Name,rx,rh*.5-22,rw-rx-32,22)
+  row.Dot.Position=px(rx,rh*.5+5)
+  box(row.Tier,rx+18,rh*.5+2,rw-rx-88,18)
+  box(row.Tag,rw-70,rh*.5+2,60,18)
+ end
+ if self.Selected then self:refresh() end
 end
 function Lab:select(id)
  local def=Defs.ById[id]
@@ -258,14 +280,30 @@ function Lab:select(id)
  self.Preview=Icons.add(self.Socket,Icons.AbilityNames[id],UDim2.new(),rel(1,1))
  self.Name.Text=def.Name
  self.Description.Text=def.Description
- local tint=accent(def)
- self.Rarity.TextColor3=accents[def.Rarity]
- self.Rarity.Text=def.Rarity:upper().."   ·   "..(def.Passive and "PASSIVE" or def.Cooldown.."s cooldown")
- self.HeroTint.Color=ramp(hex("22355F"):Lerp(tint,.49),hex("142245"):Lerp(tint,.10),navy)
- self.Inner.Color=tint
- self.Outer.Color=tint:Lerp(C.White,.36)
- Theme.stroke(self.Hero,tint,2,.12)
+ local tint=tiers[def.Rarity]
+ self.Tier.BackgroundColor3=tint
+ self.Rarity.Text=def.Rarity:upper()
+ self.Cooldown.Text=def.Passive and "Always on" or def.Cooldown.."s cooldown"
+ self.HeroTint.Color=ColorSequence.new({ColorSequenceKeypoint.new(0,night),
+  ColorSequenceKeypoint.new(.6,dusk:Lerp(tint,.45)),ColorSequenceKeypoint.new(1,C.Sky:Lerp(tint,.2))})
  self:refresh()
+end
+-- Stars breathe while the screen is open. They rest with Reduced motion.
+function Lab:twinkle()
+ self.Twinkle=(self.Twinkle or 0)+1
+ local serial=self.Twinkle
+ task.spawn(function()
+  local beat=0
+  while self.Twinkle==serial and self.Root.Visible do
+   beat+=1
+   for i,star in self.Stars do
+    local up=(i+beat)%3==0 and not Motion.Reduced()
+    local size=places[i][3]*(up and 1.7 or 1)
+    Motion.tween(star,{Size=px(size,size),Rotation=up and 20 or 0},.7,Enum.EasingStyle.Sine,"twinkle")
+   end
+   task.wait(.8)
+  end
+ end)
 end
 -- Selecting a slot only changes the target. Save with Equip or roll into it.
 function Lab:pickSlot(slot)
@@ -280,30 +318,25 @@ function Lab:refresh()
  local odds=Unlocks.options(Defs.List,Config.Rarities,p.RarityWeights or Config.RarityWeights)
  local slots=p.AbilitySlots or {p.Equipped}
  local active=p.AbilitySlot or 1
- local equipped=Defs.ById[p.Equipped]
- self.Loadout.Text="Equipped  ·  "..(equipped and equipped.Name or "None")
  for i,item in self.Slots do
   local def=Defs.ById[slots[i]]
   local picked=self.Slot==i
   local live=active==i
-  local tint=live and hex("61FFCF") or picked and ice or hex("9FAFE3")
   if item.Id~=slots[i] then
    item.Id=slots[i]
    item.Art:ClearAllChildren()
    if def then
     Icons.add(item.Art,Icons.AbilityNames[def.Id],UDim2.new(),rel(1,1))
    else
-    local empty=label(item.Art,"Empty","+",24,hex("899ECC"))
-    empty.Size=rel(1,1)
-    empty.TextXAlignment=Enum.TextXAlignment.Center
+    Kit.text(item.Art,"Empty","+","Number",{TextSize=24,TextXAlignment=middle,TextColor3=C.Muted})
    end
   end
-  item.Number.Text=live and ("ACTIVE  "..i) or ("SLOT  0"..i)
-  item.Number.TextColor3=tint
+  item.Number.Text=not self.WideSlots and tostring(i) or live and "Equipped" or "Slot "..i
+  item.Number.TextColor3=C.Muted
   item.Title.Text=def and def.Name or "Empty"
-  item.Title.TextColor3=(def or picked) and C.White or hex("96A9D0")
-  item.Tint.Color=ramp(navy:Lerp(tint,picked and .55 or .2),navy:Lerp(tint,picked and .21 or .06),navy)
-  Theme.stroke(item.Button,tint,picked and 2.5 or 1.2,picked and 0 or live and .25 or .62)
+  item.Title.TextColor3=def and C.Ink or C.Muted
+  item.Button.BackgroundColor3=live and C.Go:Lerp(C.Paper,.5) or picked and C.Sun:Lerp(C.Paper,.35) or C.Paper
+  item.Button.UIStroke.Thickness=picked and 5 or edge
  end
  local count=0
  for _,row in self.Rows do
@@ -314,32 +347,28 @@ function Lab:refresh()
   row.Tag.Text=percent(odds[id])
   row.Check.Visible=owned
   row.Owned=owned
-  local tint=accent(row.Def)
-  row.Gradient.Color=ramp(hex("213864"):Lerp(tint,picked and .46 or .15),
-   hex("0E1C39"):Lerp(tint,picked and .14 or .055),navy)
-  Theme.stroke(row.Button,tint,picked and 2.5 or 1.1,picked and 0 or .53)
+  row.Button.BackgroundColor3=picked and C.Sun:Lerp(C.Paper,.35) or owned and C.Paper or C.Mist
+  row.Button.UIStroke.Thickness=picked and 5 or edge
+  row.Icon.ImageTransparency=owned and 0 or .35
  end
  local price=p.RollCost or Config.RollCost
  local free=p.NormalAbilitySpins or 0
- self.LuckyText.Text="Lucky Spins  ·  "..(p.LuckyAbilitySpins or 0)
+ Kit.say(self.LuckySpin,"Lucky "..(p.LuckyAbilitySpins or 0))
  self.CanRoll=p.ProfileLoaded~=false and (free>0 or p.UnlimitedGold or (p.Coins or 0)>=price)
- self.Roll.Text=free>0 and ("Spin  ·  "..free.." left") or (p.UnlimitedGold and "Roll  ·  ∞" or "Roll  ·  "..price.." coins")
- self.Roll.UIGradient.Color=self.CanRoll and ramp(hex("94DB3E"),hex("20B74D"),hex("05704F"))
-  or ramp(hex("54618A"),hex("313D65"),hex("1F2746"))
- Theme.stroke(self.Roll,self.CanRoll and hex("A5FFAE") or C.Muted,1.6,.1)
+ Kit.say(self.Roll,free>0 and ("ROLL: "..free.." left") or (p.UnlimitedGold and "ROLL: ∞" or "ROLL: "..price.." coins"),self.RollSize)
+ Kit.setStyle(self.Roll,self.CanRoll and "primary" or "secondary")
  local slot=self.Slot
- self.Policy.Text="Roll into slot "..slot.."  ·  Repeats possible"
- self.Odds.Text=count.." / "..#Defs.List.." owned   ·   Normal odds shown\nLucky spins guarantee Rare or higher."
+ self.Policy.Text="Roll into slot "..slot..". Repeats possible."
+ self.Odds.Text=self.ShortOdds and "Normal odds shown. Lucky is Rare or higher."
+  or count.." / "..#Defs.List.." owned. Normal odds shown.\nLucky spins guarantee Rare or higher."
  local id=self.Selected
  local saved=table.find(slots,id)
  local title="Equip in "..slot
  if not p.Owned[id] then title="Locked"
  elseif saved==slot then title=active==slot and "Equipped" or "Equip"
  elseif saved then title=(Defs.ById[slots[slot]] and "Swap with " or "Move to ")..slot end
- self.Equip.Text=title
- self.Equip.UIGradient.Color=p.Owned[id] and ramp(hex("40CFF6"),hex("1F79D7"),hex("2140A2"))
-  or ramp(hex("485881"),hex("2E3C66"),hex("192541"))
- Theme.stroke(self.Equip,p.Owned[id] and ice or subtle,1.6,.12)
+ Kit.say(self.Equip,title)
+ Kit.setStyle(self.Equip,p.Owned[id] and title~="Equipped" and "sky" or "secondary")
 end
 function Lab:show()
  self:buildRows()
@@ -349,6 +378,7 @@ function Lab:show()
  self:select(self.UI.Profile.Equipped or "DoubleJump")
  self.List.CanvasPosition=Vector2.zero
  Motion.pop(self.Paper,rel(.5,.5))
+ self:twinkle()
  if gamepad() then Gui.SelectedObject=self.Rows[1].Button end
 end
 function Lab:hide()
@@ -391,33 +421,30 @@ end
 -- The server has already saved the unlock. The reel only cycles eligible
 -- artwork, and the result is shown after the motion settles.
 local function reelCard(stage)
- local card=Theme.frame(stage,"Candidate",rel(.5,.5),rel(.392,.81),C.White)
- card.AnchorPoint=center
- local surface=shade(card,ice,navy,navy,55)
- shine(card)
- local socket=m("Frame",{Name="Art",AnchorPoint=center,Position=rel(.5,.368),
-  Size=rel(.78,.64),BackgroundTransparency=1},card)
- local name=label(card,"Ability","",27,frost,display)
- name.TextXAlignment=Enum.TextXAlignment.Center
- name.Size=rel(.92,.139)
- name.Position=rel(.04,.707)
- local tier=label(card,"Tier","",16,ice)
- tier.TextXAlignment=Enum.TextXAlignment.Center
- tier.Size=rel(.91,.096)
- tier.Position=rel(.045,.855)
- return {Panel=card,Tint=surface,Socket=socket,Name=name,Tier=tier}
+ local card=Kit.card(stage,"Candidate",{Position=rel(.5,.5),Size=rel(.392,.81),AnchorPoint=center})
+ local sky=Kit.box(card,"Sky",{Position=px(edge,edge),Size=UDim2.new(1,-edge*2,.7,-edge),ClipsDescendants=true})
+ Kit.cap(sky,"Top")
+ starlight(sky,8)
+ Kit.box(card,"Rule",{Position=UDim2.new(0,edge,.7,0),Size=UDim2.new(1,-edge*2,0,edge),BackgroundColor3=C.Ink})
+ local socket=Kit.clear(card,"Art",{AnchorPoint=center,Position=rel(.5,.36),Size=rel(.7,.56),ZIndex=sky.ZIndex+4})
+ local function line(name,voice,y,h,size)
+  local label=Kit.text(card,name,"",voice,{TextXAlignment=middle,Position=rel(.05,y),Size=rel(.9,h)})
+  label.TextScaled=true
+  m("UITextSizeConstraint",{MinTextSize=10,MaxTextSize=size},label)
+  return label
+ end
+ return {Panel=card,Sky=sky,Socket=socket,Name=line("Ability","Heading",.735,.13,26),Tier=line("Tier","Number",.87,.085,16)}
 end
 local function face(card,d)
  if card.Id==d.Id then return end
  card.Id=d.Id
- local tint=accent(d)
  card.Socket:ClearAllChildren()
  Icons.add(card.Socket,Icons.AbilityNames[d.Id],UDim2.new(),rel(1,1))
  card.Name.Text=d.Name
  card.Tier.Text=d.Rarity:upper()
- card.Tier.TextColor3=accents[d.Rarity]
- card.Tint.Color=ramp(navy:Lerp(tint,.6),navy:Lerp(tint,.18),navy)
- Theme.stroke(card.Panel,tint,2,.06)
+ card.Tier.TextColor3=tiers[d.Rarity]
+ card.Sky.UIGradient.Color=ColorSequence.new({ColorSequenceKeypoint.new(0,night),
+  ColorSequenceKeypoint.new(.6,dusk:Lerp(tiers[d.Rarity],.5)),ColorSequenceKeypoint.new(1,C.Sky)})
 end
 local function bounce(card,slot)
  local focus=slot==0
@@ -442,14 +469,15 @@ function Lab:reveal(result)
  self.Pending=nil
  self:clearReel()
  if not self.Root.Visible or Motion.Reduced() then self:award(result);return end
- local layer=m("Frame",{Name="AbilityReveal",BackgroundTransparency=.08,
+ local layer=m("Frame",{Name="AbilityReveal",BackgroundTransparency=.04,
   Active=true,ZIndex=60,Size=rel(1,1)},self.Root)
- shade(layer,hex("242969"),navy,hex("211545"),43)
+ starlight(layer,10)
  local reel={Layer=layer}
  self.Reel=reel
- local close=action(layer,"Close","×",function()self.UI:close()end)
- close.Position=UDim2.new(1,-52,0,12)
- close.Size=px(40,40)
+ local close=Kit.close(layer,function()self.UI:close()end)
+ close.AnchorPoint=center
+ close.Position=UDim2.new(1,-40,0,40)
+ close.Size=px(48,48)
  close.ZIndex=100
  local frame=m("Frame",{Name="Stage",AnchorPoint=center,Position=rel(.5,.515),
   Size=rel(.94,.9),BackgroundTransparency=1},layer)
@@ -457,11 +485,9 @@ function Lab:reveal(result)
  local stage=m("Frame",{Name="Carousel",AnchorPoint=center,Position=rel(.5,.5),
   Size=rel(1,1),BackgroundTransparency=1},frame)
  m("UIAspectRatioConstraint",{AspectRatio=1.86},stage)
- local rail=m("Frame",{Name="Rail",Position=rel(.185,.965),Size=rel(.63,.013),BackgroundColor3=hex("364673")},stage)
- Theme.corner(rail,5)
- local progress=m("Frame",{Name="Progress",Size=rel(0,1)},rail)
- Theme.corner(progress,5)
- shade(progress,hex("7761FF"),hex("46CBFF"),hex("ABFFF9"),0)
+ local rail=Kit.box(stage,"Rail",{Position=rel(.185,.955),Size=UDim2.new(.63,0,0,10)})
+ local progress=Kit.box(rail,"Progress",{Size=rel(0,1)})
+ Kit.dressMeter(rail,progress,C.Sun)
  local options={}
  for _,row in self.Rows do
   if not result.Lucky or row.Def.Rarity~="Common" then
@@ -529,15 +555,15 @@ function Lab:award(result)
  local d=Defs.ById[result.Id]
  self.Last={Id=d.Id,Time=os.clock()}
  self.Slot=result.Slot or self.UI.Profile.AbilitySlot or self.Slot
- local message=d.Name..(result.Duplicate and "  ·  Repeat" or " unlocked").."  ·  Slot "..self.Slot
+ local message=d.Name..(result.Duplicate and ": repeat" or " unlocked!").." Slot "..self.Slot
  if not self.Root.Visible then self.UI:toast(message,"green");return end
  self:select(d.Id)
  local serial=self.Serial
  self.Policy.Text=message
- self.Equip.UIGradient.Color=ramp(hex("55E5CD"),hex("009F8A"),hex("145E68"))
+ Kit.setStyle(self.Equip,"primary")
  for _,row in self.Rows do
   if row.Def==d then
-   local delta=(row.Button.AbsolutePosition.Y-self.List.AbsolutePosition.Y)/self.Scale.Scale
+   local delta=(row.Button.AbsolutePosition.Y-self.List.AbsolutePosition.Y)/((self.Zoom or 1)*(self.Root:GetAttribute("UIKitZoom") or 1))
    self.List.CanvasPosition=Vector2.new(0,math.max(0,self.List.CanvasPosition.Y+delta-6))
   end
  end
@@ -556,7 +582,7 @@ function Lab:award(result)
  Motion.tween(scale,{Scale=1},.41,Enum.EasingStyle.Back)
  Motion.tween(art,{Rotation=0},.34)
  if (self.UI.Profile.Settings or {}).LowEffects then return end
- local tint=self.Rarity.TextColor3
+ local tint=C.Sun:Lerp(tiers[d.Rarity],.35)
  for i=1,spec[2] do
   local a=math.pi*2*i/spec[2]
   local offset=Vector2.new(math.cos(a),math.sin(a))

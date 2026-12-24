@@ -1,0 +1,188 @@
+{
+ "name": "ring_floor",
+ "category": "feature",
+ "area": "ffa_ring",
+ "fbx": "",
+ "tris": 4874,
+ "size": [
+  38.2,
+  0.4,
+  38.2
+ ],
+ "center": [
+  0.0,
+  -0.05,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "ffa_ring"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "ring_floor__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/ring_floor__concrete.fbx",
+   "tris": 616,
+   "size": [
+    23.6893,
+    0.0969,
+    23.6893
+   ],
+   "center": [
+    0.0,
+    0.0884,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_floor__court_blue",
+   "material": "court_blue",
+   "fbx": "art/rebuild/export/ring_floor__court_blue.fbx",
+   "tris": 272,
+   "size": [
+    29.7049,
+    0.055,
+    29.7049
+   ],
+   "center": [
+    0.0,
+    0.0675,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_floor__court_red",
+   "material": "court_red",
+   "fbx": "art/rebuild/export/ring_floor__court_red.fbx",
+   "tris": 427,
+   "size": [
+    29.7049,
+    0.088,
+    29.7049
+   ],
+   "center": [
+    0.0,
+    0.084,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_floor__court_teal",
+   "material": "court_teal",
+   "fbx": "art/rebuild/export/ring_floor__court_teal.fbx",
+   "tris": 216,
+   "size": [
+    21.89,
+    0.03,
+    21.89
+   ],
+   "center": [
+    0.0,
+    0.045,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_floor__court_yellow",
+   "material": "court_yellow",
+   "fbx": "art/rebuild/export/ring_floor__court_yellow.fbx",
+   "tris": 640,
+   "size": [
+    20.8786,
+    0.03,
+    20.8786
+   ],
+   "center": [
+    0.0,
+    0.068,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_floor__paint_line",
+   "material": "paint_line",
+   "fbx": "art/rebuild/export/ring_floor__paint_line.fbx",
+   "tris": 1220,
+   "size": [
+    21.15,
+    0.1,
+    21.15
+   ],
+   "center": [
+    0.0,
+    0.1,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_floor__paver_stone",
+   "material": "paver_stone",
+   "fbx": "art/rebuild/export/ring_floor__paver_stone.fbx",
+   "tris": 360,
+   "size": [
+    38.2,
+    0.3,
+    38.2
+   ],
+   "center": [
+    0.0,
+    -0.1,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_floor__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/ring_floor__rubber_black.fbx",
+   "tris": 243,
+   "size": [
+    6.78,
+    0.036,
+    10.3215
+   ],
+   "center": [
+    0.0,
+    0.088,
+    0.3851
+   ]
+  },
+  {
+   "key": "ring_floor__sand_court",
+   "material": "sand_court",
+   "fbx": "art/rebuild/export/ring_floor__sand_court.fbx",
+   "tris": 544,
+   "size": [
+    29.0237,
+    0.04,
+    29.0237
+   ],
+   "center": [
+    0.0,
+    0.1,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_floor__soil",
+   "material": "soil",
+   "fbx": "art/rebuild/export/ring_floor__soil.fbx",
+   "tris": 336,
+   "size": [
+    23.95,
+    0.035,
+    23.95
+   ],
+   "center": [
+    0.0,
+    0.0575,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,44 @@
+{
+ "name": "lvg_cat",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 954,
+ "size": [
+  1.3548,
+  1.0464,
+  2.5566
+ ],
+ "center": [
+  0.1156,
+  0.5148,
+  -0.135
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_cat__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_cat__cls_paper.fbx",
+   "tris": 954,
+   "size": [
+    1.3548,
+    1.0464,
+    2.5566
+   ],
+   "center": [
+    0.1156,
+    0.5148,
+    -0.135
+   ]
+  }
+ ],
+ "version": 2
+}

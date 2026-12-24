@@ -1,0 +1,76 @@
+{
+ "name": "cls_curtains",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 2752,
+ "size": [
+  0.5728,
+  11.0568,
+  82.5136
+ ],
+ "center": [
+  35.2964,
+  11.4784,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_curtains__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_curtains__cls_paper.fbx",
+   "tris": 960,
+   "size": [
+    0.4056,
+    0.1809,
+    82.0302
+   ],
+   "center": [
+    35.38,
+    9.2805,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_curtains__fabric_mustard",
+   "material": "fabric_mustard",
+   "fbx": "art/rebuild/export/cls_curtains__fabric_mustard.fbx",
+   "tris": 1152,
+   "size": [
+    0.3298,
+    10.75,
+    81.6
+   ],
+   "center": [
+    35.3756,
+    11.325,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_curtains__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/cls_curtains__metal_brass.fbx",
+   "tris": 640,
+   "size": [
+    0.54,
+    0.5136,
+    82.5136
+   ],
+   "center": [
+    35.28,
+    16.75,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

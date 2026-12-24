@@ -1,0 +1,140 @@
+{
+ "name": "ability_fountain_water",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 1460,
+ "size": [
+  7.8,
+  3.0926,
+  7.8
+ ],
+ "center": [
+  0.0,
+  3.7463,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "station",
+  "ability_fountain"
+ ],
+ "extra": {
+  "placement": "Front is +Y (Roblox -Z of the placement frame).",
+  "part_style": {
+   "starwater": {
+    "cast_shadow": false,
+    "double_sided": false,
+    "note": "keep the texture; inside the balloon this mesh faces inwards on purpose"
+   },
+   "glow_teal": {
+    "material": "Neon",
+    "color": "#2FE6D0",
+    "no_surface_appearance": true,
+    "cast_shadow": false
+   },
+   "glow_gold": {
+    "material": "Neon",
+    "color": "#FFC94A",
+    "no_surface_appearance": true,
+    "cast_shadow": false
+   },
+   "glow_violet": {
+    "material": "Neon",
+    "color": "#B25CFF",
+    "no_surface_appearance": true,
+    "cast_shadow": false
+   }
+  },
+  "emissive_parts": [
+   "glow_teal",
+   "glow_gold",
+   "glow_violet"
+  ],
+  "transparent_parts": [],
+  "spin": {
+   "pivot": [
+    0,
+    0,
+    0
+   ],
+   "axis": [
+    0,
+    1,
+    0
+   ],
+   "deg_per_s": -26,
+   "note": "arms wind inwards and up, so this direction reads as climbing water"
+  }
+ },
+ "parts": [
+  {
+   "key": "ability_fountain_water__glow_gold",
+   "material": "glow_gold",
+   "fbx": "art/rebuild/export/ability_fountain_water__glow_gold.fbx",
+   "tris": 160,
+   "size": [
+    6.1086,
+    3.0342,
+    6.4041
+   ],
+   "center": [
+    0.3669,
+    3.7571,
+    -0.1045
+   ]
+  },
+  {
+   "key": "ability_fountain_water__glow_teal",
+   "material": "glow_teal",
+   "fbx": "art/rebuild/export/ability_fountain_water__glow_teal.fbx",
+   "tris": 328,
+   "size": [
+    7.315,
+    3.0526,
+    5.0675
+   ],
+   "center": [
+    0.0149,
+    3.7663,
+    0.6966
+   ]
+  },
+  {
+   "key": "ability_fountain_water__glow_violet",
+   "material": "glow_violet",
+   "fbx": "art/rebuild/export/ability_fountain_water__glow_violet.fbx",
+   "tris": 216,
+   "size": [
+    5.3118,
+    3.0526,
+    6.3164
+   ],
+   "center": [
+    0.1146,
+    3.7663,
+    -0.0081
+   ]
+  },
+  {
+   "key": "ability_fountain_water__starwater",
+   "material": "starwater",
+   "fbx": "art/rebuild/export/ability_fountain_water__starwater.fbx",
+   "tris": 756,
+   "size": [
+    7.8,
+    2.88,
+    7.8
+   ],
+   "center": [
+    0.0,
+    3.64,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

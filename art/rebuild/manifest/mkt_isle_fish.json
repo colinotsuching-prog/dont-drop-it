@@ -1,0 +1,108 @@
+{
+ "name": "mkt_isle_fish",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 8180,
+ "size": [
+  12.15,
+  5.3892,
+  8.15
+ ],
+ "center": [
+  0.0,
+  2.6946,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_isle_fish__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_isle_fish__metal_yellow.fbx",
+   "tris": 176,
+   "size": [
+    12.02,
+    0.62,
+    8.02
+   ],
+   "center": [
+    0.0,
+    3.62,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_fish__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_isle_fish__mkt_fresh.fbx",
+   "tris": 7660,
+   "size": [
+    12.14,
+    4.4173,
+    8.14
+   ],
+   "center": [
+    0.0,
+    3.0207,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_fish__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_isle_fish__mkt_signs.fbx",
+   "tris": 28,
+   "size": [
+    12.15,
+    3.9781,
+    8.15
+   ],
+   "center": [
+    0.0,
+    3.339,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_fish__mkt_tile",
+   "material": "mkt_tile",
+   "fbx": "art/rebuild/export/mkt_isle_fish__mkt_tile.fbx",
+   "tris": 8,
+   "size": [
+    11.9,
+    3.8,
+    7.9
+   ],
+   "center": [
+    0.0,
+    1.9,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_fish__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_isle_fish__wood_dark.fbx",
+   "tris": 308,
+   "size": [
+    12.02,
+    5.3892,
+    8.02
+   ],
+   "center": [
+    0.0,
+    2.6946,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

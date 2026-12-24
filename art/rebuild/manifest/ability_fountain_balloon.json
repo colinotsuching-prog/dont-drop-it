@@ -1,0 +1,129 @@
+{
+ "name": "ability_fountain_balloon",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 2152,
+ "size": [
+  5.6922,
+  10.353,
+  5.6946
+ ],
+ "center": [
+  0.0,
+  6.9091,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "station",
+  "ability_fountain"
+ ],
+ "extra": {
+  "placement": "Front is +Y (Roblox -Z of the placement frame).",
+  "part_style": {
+   "balloon_dream": {
+    "alpha_mode": "Transparency",
+    "cast_shadow": false,
+    "double_sided": false
+   },
+   "starwater": {
+    "cast_shadow": false,
+    "double_sided": false,
+    "note": "keep the texture; inside the balloon this mesh faces inwards on purpose"
+   },
+   "glow_gold": {
+    "material": "Neon",
+    "color": "#FFC94A",
+    "no_surface_appearance": true,
+    "cast_shadow": false
+   }
+  },
+  "emissive_parts": [
+   "glow_gold"
+  ],
+  "transparent_parts": [
+   "balloon_dream"
+  ],
+  "bob": {
+   "height": 0.22,
+   "period_s": 5.2,
+   "sway_deg": 1.6,
+   "pivot": [
+    0.0,
+    5.6,
+    0.0
+   ]
+  }
+ },
+ "parts": [
+  {
+   "key": "ability_fountain_balloon__balloon_dream",
+   "material": "balloon_dream",
+   "fbx": "art/rebuild/export/ability_fountain_balloon__balloon_dream.fbx",
+   "tris": 924,
+   "size": [
+    5.6922,
+    6.5658,
+    5.6946
+   ],
+   "center": [
+    0.0,
+    8.8027,
+    0.0
+   ]
+  },
+  {
+   "key": "ability_fountain_balloon__glow_gold",
+   "material": "glow_gold",
+   "fbx": "art/rebuild/export/ability_fountain_balloon__glow_gold.fbx",
+   "tris": 184,
+   "size": [
+    1.855,
+    3.5391,
+    2.9131
+   ],
+   "center": [
+    -0.5072,
+    3.5021,
+    0.4559
+   ]
+  },
+  {
+   "key": "ability_fountain_balloon__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/ability_fountain_balloon__metal_brass.fbx",
+   "tris": 120,
+   "size": [
+    0.7989,
+    0.6965,
+    0.7601
+   ],
+   "center": [
+    -0.208,
+    5.3557,
+    0.1735
+   ]
+  },
+  {
+   "key": "ability_fountain_balloon__starwater",
+   "material": "starwater",
+   "fbx": "art/rebuild/export/ability_fountain_balloon__starwater.fbx",
+   "tris": 924,
+   "size": [
+    5.6068,
+    6.4673,
+    5.6092
+   ],
+   "center": [
+    0.0,
+    8.8071,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

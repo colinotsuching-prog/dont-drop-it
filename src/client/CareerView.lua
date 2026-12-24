@@ -2,43 +2,63 @@ local Players=game:GetService("Players")
 local player=Players.LocalPlayer
 local Progression=require(game.ReplicatedStorage.DontDrop.Progression)
 local Styles=require(game.ReplicatedStorage.DontDrop.StyleConfig)
-local CloudArt=require(game.ReplicatedStorage.DontDrop.CloudArt)
 local Theme=require(script.Parent.UITheme)
-local Sky=require(script.Parent.SkyTheme)
-local Icons=require(script.Parent.UIIcons)
+local Kit=require(script.Parent.UIKit)
 local FavoritePrompt=require(script.Parent.FavoritePrompt)
 local Career={}
 Career.__index=Career
-local px,rel,hex=UDim2.fromOffset,UDim2.fromScale,Color3.fromHex
-local Colors=Theme.Colors
-local mint=hex("52EAAC")
-local cyan=hex("57DFFF")
-local function text(parent,name,value,pos,size,points,color,align)
- local l=Theme.label(parent,name,tostring(value),pos,size,points,color or Sky.Ink,true)
- l.TextScaled=true
- l.TextXAlignment=align or Enum.TextXAlignment.Left
- Theme.make("UITextSizeConstraint",{MinTextSize=9,MaxTextSize=points},l)
- return l
+local px,rel=UDim2.fromOffset,UDim2.fromScale
+local C=Kit.Colors
+local middle=Vector2.new(.5,.5)
+local mid,right=Enum.TextXAlignment.Center,Enum.TextXAlignment.Right
+local ellipsis=Enum.TextTruncate.AtEnd
+local side=136 -- right column of every card: the prize, then the claim button
+
+-- Profile updates redraw these pages, so bars show their value at once.
+local function meter(parent,position,size,fraction,color)
+ local track=Kit.meter(parent,"Track",{Position=position,Size=size},color)
+ track.Fill.Size=rel(math.clamp(fraction,0,1),1)
+ return track.Fill
 end
-local function line(parent,pos,size,fraction,color)
- local track=Theme.make("Frame",{Name="Track",Position=pos,Size=size,BackgroundColor3=hex("0D1639"),BackgroundTransparency=.18},parent)
- Theme.corner(track,20)
- local fill=Theme.make("Frame",{Name="Fill",Size=rel(math.clamp(fraction,0,1),1),BackgroundColor3=color},track)
- Theme.corner(fill,20)
- return fill
+-- Only something you can claim looks like a button. The rest is a quiet tag.
+local function action(parent,name,value,ready,claimed,y,callback)
+ if ready then
+  local b=Kit.button(parent,name,value,"primary",nil,callback)
+  b.AnchorPoint=middle
+  b.Position=UDim2.new(1,-12-side*.5,0,y)
+  b.Size=px(side,44)
+  return b
+ end
+ local tag,_,set=Kit.state(parent,name,{AnchorPoint=middle,Position=UDim2.new(1,-12-side*.5,0,y)})
+ set(claimed and "Equipped" or "Owned",value)
+ tag.BackgroundColor3=C.Mist
+ return tag
 end
-local function card(parent,name,pos,size,dark)
- local f=Theme.frame(parent,name,pos,size,Colors.White)
- Theme.stroke(f,dark and hex("6084DA") or Sky.Edge,1.5,.08)
- Sky.gradient(f,dark and hex("202259") or Sky.White,dark and hex("263E74") or hex("E6EBFF"),63)
+local function prize(parent,coins,y)
+ local row=Kit.clear(parent,"Prize",{AnchorPoint=middle,Position=UDim2.new(1,-12-side*.5,0,y),Size=px(side,24)})
+ Theme.make("UIListLayout",{FillDirection=Enum.FillDirection.Horizontal,HorizontalAlignment=Enum.HorizontalAlignment.Center,
+  VerticalAlignment=Enum.VerticalAlignment.Center,Padding=UDim.new(0,4),SortOrder=Enum.SortOrder.LayoutOrder},row)
+ Kit.icon(row,"Coin",24,{LayoutOrder=1})
+ Kit.text(row,"Amount","+"..coins,"Number",{LayoutOrder=2,AutomaticSize=Enum.AutomaticSize.X,Size=UDim2.new(0,0,1,0)})
+end
+-- One goal: what to do and how far along on the left, reward and claim on the
+-- right. Daily tasks, hard quests and the milestone all use this card.
+local function goal(list,q)
+ local extra=q.Tall and 18 or 0
+ local f=Kit.card(list,q.Name,{Size=UDim2.new(1,0,0,96+extra),LayoutOrder=q.Order,BackgroundColor3=q.Color or C.Paper})
+ local room=UDim2.new(1,-16-side-32,0,24)
+ Kit.text(f,"Title",q.Title,"Number",{Position=px(16,10),Size=room,TextTruncate=ellipsis})
+ local left=16
+ if q.Tag then
+  Kit.pill(f,"Difficulty",q.Tag,q.TagColor,{Position=px(16,36),Size=px(72,22)})
+  left=96
+ end
+ Kit.text(f,"Detail",q.Detail,"Small",{Position=px(left,37),Size=UDim2.new(1,-left-side-32,0,20+extra),
+  TextWrapped=q.Tall==true,TextTruncate=ellipsis,TextColor3=q.Color and C.Ink or nil})
+ meter(f,px(18,68+extra),UDim2.new(1,-20-side-32,0,14),q.Fraction,q.Fraction>=1 and C.Go or C.Sky)
+ prize(f,q.Coins,22+extra*.5)
+ action(f,q.Button or "Claim",q.Label,q.Ready,q.Claimed,62+extra*.5,q.Click)
  return f
-end
-local function button(parent,name,value,pos,size,style,fn)
- local b=Theme.button(parent,name,value,pos,size,Colors.Paper,fn)
- Sky.pill(b,style)
- b.TextScaled=true
- Theme.make("UITextSizeConstraint",{MinTextSize=10,MaxTextSize=19},b)
- return b
 end
 local function timeText(profile)
  local sec=math.floor(math.max(profile.PlaytimeSeconds or 0,player:GetAttribute("DDPlaytimeSeconds") or 0))
@@ -84,22 +104,25 @@ end
 function Career:renderFavorite()
  local ui=self.UI
  ui.Title.Text="LIKE AND FAVORITE"
- local parent=ui.Content
- local center=Enum.TextXAlignment.Center
  local claimed=ui.Profile.FavoriteClaimed
- local banner=Theme.frame(parent,"Bonus",UDim2.new(0,5,0,6),UDim2.new(1,-12,.29,0),Sky.White)
- CloudArt.banner(banner)
- Theme.stroke(banner,Sky.White,3,0)
- local amount=text(banner,"Amount",claimed and "CLAIMED" or "+"..Progression.FavoriteCoins.." COINS",UDim2.fromScale(.04,.06),rel(.92,.49),38,Colors.Gold,center)
- Theme.Lettering.outline(amount,.08).Color=Sky.Ink
- amount.TextColor3=Colors.Gold
- text(banner,"Info","One reward per account",rel(.04,.55),rel(.92,.35),19,Sky.Ink,center)
- text(parent,"Like",claimed and "Thanks for playing!" or "Favorite to claim your coins. Likes are optional.",rel(.01,.325),rel(.98,.095),18,Sky.Ink,center)
+ local page=Kit.clear(ui.Content,"Offer",{AnchorPoint=middle,Position=rel(.5,.5),Size=UDim2.new(1,-8,1,-8)})
+ Theme.make("UISizeConstraint",{MaxSize=Vector2.new(720,300)},page)
+ local bonus=Kit.card(page,"Bonus",{Size=UDim2.new(claimed and 1 or .4,0,1,0),BackgroundColor3=C.Sun})
+ local stack=Kit.clear(bonus,"Stack",{AnchorPoint=middle,Position=rel(.5,.5),Size=UDim2.new(1,-24,0,164)})
+ Kit.icon(stack,"Coin",72,{Position=UDim2.new(.5,0,0,36)})
+ Kit.text(stack,"Amount",claimed and "CLAIMED" or "+"..Progression.FavoriteCoins.." COINS","Title",{TextXAlignment=mid,
+  Position=px(0,80),Size=UDim2.new(1,0,0,36)})
+ Kit.text(stack,"Info",(claimed and "Thanks for playing! " or "").."One reward per account","Strong",{TextXAlignment=mid,TextWrapped=true,
+  Position=px(0,120),Size=UDim2.new(1,0,0,40)})
  if claimed then return end
- button(parent,"Favorite","Favorite on Roblox",rel(.075,.45),rel(.85,.185),"purple",function()self:startFavorite(false)end)
- button(parent,"Check","Already a favorite? Check",rel(.075,.69),rel(.85,.155),"plain",function()self:startFavorite(true)end)
- local note=text(parent,"Access","Checking an existing favorite asks for inventory access. We only check this game.",rel(.04,.855),rel(.92,.14),16,Sky.Muted,center)
- note.TextWrapped=true
+ local column=Kit.clear(page,"Actions",{AnchorPoint=Vector2.new(1,.5),Position=rel(1,.5),Size=UDim2.new(.6,-16,0,220)})
+ Kit.text(column,"Like","Favorite to claim your coins. Likes are optional.","Strong",{TextWrapped=true,TextXAlignment=mid,Size=UDim2.new(1,0,0,40)})
+ local go=Kit.button(column,"Favorite","Favorite on Roblox","primary",{TextSize=20},function()self:startFavorite(false)end)
+ go.AnchorPoint=middle;go.Position=UDim2.new(.5,0,0,76);go.Size=UDim2.new(1,-8,0,56)
+ local check=Kit.button(column,"Check","Already a favorite? Check","secondary",{TextSize=16},function()self:startFavorite(true)end)
+ check.AnchorPoint=middle;check.Position=UDim2.new(.5,0,0,134);check.Size=UDim2.new(1,-8,0,44)
+ Kit.text(column,"Access","Checking an existing favorite asks for inventory access. We only check this game.","Small",{TextWrapped=true,
+  TextXAlignment=mid,TextYAlignment=Enum.TextYAlignment.Top,Position=px(0,164),Size=UDim2.new(1,0,0,54)})
 end
 
 function Career:bindBoard()
@@ -110,18 +133,24 @@ function Career:bindBoard()
  if not board then return end
  local face=Theme.make("SurfaceGui",{Name="ClubBonus",Face=Enum.NormalId.Front,CanvasSize=Vector2.new(1260,680),
   SizingMode=Enum.SurfaceGuiSizingMode.FixedSize,LightInfluence=.05,MaxDistance=115,ZIndexBehavior=Enum.ZIndexBehavior.Sibling},board)
- local f=Theme.frame(face,"Offer",px(24,24),px(1212,632),Sky.White)
- CloudArt.banner(f)
- Theme.stroke(f,Sky.White,9,0);Theme.corner(f,53)
- local center=Enum.TextXAlignment.Center
- local heading=text(f,"Heading","LIKE AND FAVORITE",px(54,38),px(1104,131),114,Sky.White,center)
- Theme.Lettering.outline(heading,.074).Color=Sky.Ink
- text(f,"Thanks","Favorite this game to claim",px(54,180),px(1104,74),61,Sky.Ink,center)
- Icons.add(f,"Coin",px(207,276),px(187,187))
- local reward=text(f,"Reward",Progression.FavoriteCoins.." COINS",px(420,279),px(642,165),116,Colors.Gold,center)
- Theme.Lettering.outline(reward,.074).Color=Sky.Ink
- reward.TextColor3=Colors.Gold
- self.BoardStatus=text(f,"Status","",px(55,503),px(1102,81),65,Sky.Ink,center)
+ local f=Kit.box(face,"Offer",{Position=px(16,16),Size=px(1228,648),BackgroundColor3=C.Mist})
+ Kit.corner(f,56)
+ Kit.outline(f,14)
+ local band=Kit.box(f,"Header",{Position=px(14,14),Size=px(1200,170),BackgroundColor3=C.Sky})
+ Kit.cap(band,"Top",42)
+ local texture=Kit.clear(band,"Print",{Size=rel(1/3,1/3)})
+ Kit.scale(texture,3)
+ Kit.pattern(texture,{Balloons=false})
+ Kit.box(f,"HeaderLine",{Position=px(14,184),Size=px(1200,12),BackgroundColor3=C.Ink})
+ Kit.text(band,"Heading","LIKE AND FAVORITE","Display",{TextSize=96,TextXAlignment=mid,ZIndex=8})
+ Kit.text(f,"Thanks","Favorite this game to claim","Number",{TextSize=60,TextXAlignment=mid,Position=px(54,212),Size=px(1120,76)})
+ Kit.balloon(f,"Balloon",170,{Position=px(220,392)}).Rotation=-8
+ Kit.icon(f,"Coin",180,{Position=px(430,392)})
+ Kit.text(f,"Reward",Progression.FavoriteCoins.." COINS","Display",{TextSize=100,TextColor3=C.Sun,Position=px(540,310),Size=px(640,164)})
+ local status=Kit.box(f,"StatusPlate",{Position=px(134,510),Size=px(960,100)})
+ Kit.corner(status,50)
+ Kit.outline(status,8)
+ self.BoardStatus=Kit.text(status,"Status","","Number",{TextSize=56,TextXAlignment=mid})
  self.Prompt=board:WaitForChild("Interaction"):WaitForChild("FavoriteBonus")
  self.Prompt.Triggered:Connect(function()
   if self.Root.Visible and self.BonusAvailable then self.UI:open("Favorite bonus") end
@@ -143,45 +172,29 @@ function Career.new(ui)
  end
  self.LevelAnchor,self.LevelScale=anchor("LevelAnchor",1,0)
  self.LevelAnchor.Size=px(288,56)
- local level=Theme.button(self.LevelAnchor,"Levels","",px(0,0),rel(1,1),Sky.White,function()ui:open("Levels")end)
- Theme.corner(level,9)
- Sky.gradient(level,hex("1D2E55"),hex("080F27"),68)
- Theme.stroke(level,hex("87DEFF"),1.5,.05)
- Icons.add(level,"Nav_Trophy",px(5,5),px(46,46))
- self.Level=text(level,"Level","LVL 1",px(57,5),px(83,23),19,Sky.White)
- self.XP=text(level,"XP","",px(141,6),px(129,21),15,hex("4AFBFF"),Enum.TextXAlignment.Right)
- self.Fill=line(level,px(56,33),px(214,10),0,Sky.White)
- Sky.gradient(self.Fill,hex("03D3EF"),hex("32FFF0"),0)
- Theme.stroke(self.Fill.Parent,hex("3873A6"),1,.35)
- self.Rewards=text(level,"Rewards","",px(-6,-6),px(32,22),14,hex("0B193B"),Enum.TextXAlignment.Center)
- self.Rewards.BackgroundColor3=mint
- self.Rewards.BackgroundTransparency=0
- Theme.corner(self.Rewards,11)
+ -- ArcadeNavigation places these two cards and sets their type sizes.
+ local level=Kit.card(self.LevelAnchor,"Levels",{Size=rel(1,1)},true)
+ level.Activated:Connect(function()ui:open("Levels")end)
+ self.Level=Kit.text(level,"Level","LVL 1","Number")
+ self.XP=Kit.text(level,"XP","","Small",{TextXAlignment=right})
+ self.Fill=meter(level,px(48,28),px(140,8),0,C.Teal)
+ self.Rewards=Kit.text(level,"Rewards","","Button",{TextSize=14,TextXAlignment=mid,BackgroundTransparency=0})
  self.DailyAnchor,self.DailyScale=anchor("DailyAnchor",0,.5)
- local daily=Theme.button(self.DailyAnchor,"Daily","",px(0,0),rel(1,1),Sky.White,function()ui:open("Quests")end)
+ local daily=Kit.card(self.DailyAnchor,"Daily",{Size=rel(1,1)},true)
+ daily.Activated:Connect(function()ui:open("Quests")end)
  self.Daily=daily
- Theme.corner(daily,10)
- Sky.gradient(daily,hex("233960"),hex("090F26"),75)
- Theme.stroke(daily,hex("87DEFF"),1.5,.09)
- local calendar=Theme.make("Frame",{Name="Calendar",Position=px(16,12),Size=px(21,21),Rotation=8,BackgroundTransparency=1},daily)
- Theme.corner(calendar,3)
- Theme.stroke(calendar,Sky.White,2,0)
- for i=0,2 do
-  Theme.make("Frame",{Position=px(3+i*6,-4),Size=px(2,8),BackgroundColor3=Sky.White},calendar)
-  for j=0,1 do Theme.make("Frame",{Position=px(3+i*6,7+j*6),Size=px(4,3),BackgroundColor3=Sky.White},calendar)end
- end
- text(daily,"Heading","Daily Tasks",px(49,8),px(122,27),21,Sky.White)
- self.Status=text(daily,"Status","",px(169,8),px(61,27),14,mint,Enum.TextXAlignment.Right)
- local rows=Theme.make("Frame",{Name="Rows",Size=rel(1,1),BackgroundTransparency=1},daily)
+ Kit.clear(daily,"Calendar")
+ Kit.text(daily,"Heading","Daily Tasks","Heading")
+ self.Status=Kit.text(daily,"Status","","Number",{TextSize=14,TextXAlignment=mid})
+ local rows=Kit.clear(daily,"Rows",{Size=rel(1,1)})
  self.TaskRows=rows
  for i,taskInfo in ipairs(Progression.Tasks)do
-  local y=43+(i-1)*47
   local title=({Hits="Successful hits",Matches="Play matches",Wins="Win matches"})[taskInfo.Id]
-  text(rows,taskInfo.Id,title,px(16,y),px(139,22),16,Sky.White)
+  Kit.text(rows,taskInfo.Id,title,"Strong")
   self.Rows[i]={
-   Value=text(rows,taskInfo.Id.."Progress","",px(153,y),px(54,22),15,Sky.White,Enum.TextXAlignment.Right),
-   Check=text(rows,taskInfo.Id.."Done","✓",px(209,y),px(26,24),22,hex("49FB79"),Enum.TextXAlignment.Center),
-   Fill=line(rows,px(16,y+25),px(191,10),0,hex("17E6EB"))
+   Value=Kit.text(rows,taskInfo.Id.."Progress","","Number",{TextXAlignment=right}),
+   Check=Kit.text(rows,taskInfo.Id.."Done","✓","Number",{TextXAlignment=mid}),
+   Fill=meter(rows,px(12,68+(i-1)*36),px(216,8),0,C.Go)
   }
  end
  player:GetAttributeChangedSignal("DDPlaytimeSeconds"):Connect(function()
@@ -231,6 +244,10 @@ function Career:update()
  self.Status.Text=remaining>0 and "CLAIM "..remaining or complete.." / "..#Progression.Tasks
 end
 
+-- The strip above a list: a short fact on the left, one control on the right.
+local function strip(list)
+ return Kit.clear(list,"Strip",{Size=UDim2.new(1,0,0,44),LayoutOrder=-2})
+end
 local function tasks(ui,body)
  local p=ui.Profile
  local ready=0
@@ -238,87 +255,91 @@ local function tasks(ui,body)
   local row=(p.LuckyQuests or {})[period]
   if row and not row.Claimed and row.Wins>=q.Goal then ready+=1 end
  end
- text(body,"Schedule","Daily reset at midnight UTC",px(6,2),UDim2.new(.53,-9,0,31),16,Sky.Muted)
- button(body,"LuckyQuests",ready>0 and "Lucky Spins  ·  Claim "..ready or "Lucky quests & codes",UDim2.new(.54,0,0,1),UDim2.new(.46,-13,0,32),ready>0 and "green" or "plain",function()
+ local top=strip(body)
+ Kit.text(top,"Schedule","Daily reset at midnight UTC","Strong",{Position=px(4,0),Size=UDim2.new(1,-244,1,0),TextColor3=C.Muted,TextTruncate=ellipsis})
+ local lucky=Kit.button(top,"LuckyQuests",ready>0 and "Lucky Spins  ·  Claim "..ready or "Lucky quests & codes",ready>0 and "sun" or "secondary",{TextSize=16},function()
   require(script.Parent.LuckyRewards).open(ui,"Style")
  end)
+ lucky.AnchorPoint=middle
+ lucky.Position=UDim2.new(1,-116,.5,0)
+ lucky.Size=px(232,44)
+ local colors={Easy=C.Go,Medium=C.Sun,Hard=C.Grape:Lerp(C.Paper,.45)}
  for i,t in ipairs(Progression.Tasks) do
-  local f=card(body,t.Id,UDim2.fromOffset(4,42+(i-1)*117),UDim2.new(1,-16,0,103),false)
   local n=math.min(t.Goal,(p.Daily or {})[t.Id] or 0)
   local complete=n>=t.Goal
   local claimed=(p.Claimed or {})[t.Id]
-  text(f,"Objective",t.Description,px(16,7),UDim2.new(.68,-20,0,34),23)
-  local tierColor=({Easy="207759",Medium="365BA5",Hard="914192"})[t.Difficulty]
-  text(f,"Difficulty",t.Difficulty:upper(),UDim2.new(.69,0,0,5),UDim2.new(.31,-14,0,19),14,hex(tierColor),Enum.TextXAlignment.Center)
-  text(f,"Prize","+"..t.Coins.." coins   ·   +"..t.XP.." XP",px(16,41),UDim2.new(.68,-22,0,24),17,Sky.Purple)
-  line(f,px(16,78),UDim2.new(.68,-26,0,10),n/t.Goal,complete and mint or cyan)
-  local b=button(f,"Claim",claimed and "Claimed" or complete and "Claim" or n.." / "..t.Goal,UDim2.new(.69,0,.5,-15),UDim2.new(.31,-14,0,42),complete and not claimed and "green" or "plain",function()
-   if complete and not claimed then claim(ui,t.Id)end
-  end)
-  b.Active=complete and not claimed;b.Selectable=b.Active
+  goal(body,{Name=t.Id,Order=i,Title=t.Description,Tag=t.Difficulty:upper(),TagColor=colors[t.Difficulty],Detail="+"..t.XP.." XP",
+   Coins=t.Coins,Fraction=n/t.Goal,Ready=complete and not claimed,Claimed=claimed,
+   Label=claimed and "Claimed" or complete and "Claim" or n.." / "..t.Goal,
+   Click=function()
+    if complete and not claimed then claim(ui,t.Id)end
+   end})
  end
- return 402
 end
-local function milestone(ui,body,y)
+-- Sits on top while coins are waiting, otherwise below the goals.
+local function milestone(ui,body,narrow)
  local p=ui.Profile
  local level=Progression.level(p.XP)
  local earned,due=Styles.milestone(level,p.StyleMilestone)
- local f=card(body,"Milestone",px(4,y),UDim2.new(1,-16,0,95),true)
- text(f,"Label",Styles.MilestoneCoins.." coins every 5 levels",px(15,6),UDim2.new(.68,-22,0,31),22,Sky.White)
- text(f,"Details",due>0 and "Earned through level "..earned or "Next reward at level "..(earned+5),px(15,34),UDim2.new(.68,-22,0,18),15,cyan)
- text(f,"SpinBonus","Level rewards also give "..Progression.LuckyPerMilestone.." of each Lucky Spin",px(15,53),UDim2.new(.68,-22,0,17),14,mint)
- line(f,px(15,76),UDim2.new(.68,-27,0,9),due>0 and 1 or (level%5)/5,due>0 and mint or cyan)
- local b=button(f,"Redeem",due>0 and "Claim +"..due or (earned>0 and "Claimed" or "Locked"),UDim2.new(.68,0,.5,-21),UDim2.new(.32,-14,0,42),due>0 and "green" or "plain",function()
-  if due>0 then ui.Remote:FireServer("ClaimMilestone",{}) end
- end)
- b.Active=due>0;b.Selectable=b.Active
+ goal(body,{Name="Milestone",Order=due>0 and -1 or 1000,Color=C.Sun:Lerp(C.Paper,.65),Tall=true,Button="Redeem",
+  Title=Styles.MilestoneCoins.." coins every 5 levels",
+  Detail=(due>0 and "Earned through level "..earned or "Next reward at level "..(earned+5))..(narrow and ". " or "\n")
+   .."Level rewards also give "..Progression.LuckyPerMilestone.." of each Lucky Spin",
+  Coins=due>0 and due or Styles.MilestoneCoins,Fraction=due>0 and 1 or (level%5)/5,Ready=due>0,Claimed=earned>0,
+  Label=due>0 and "Claim +"..due or (earned>0 and "Claimed" or "Locked"),
+  Click=function()
+   if due>0 then ui.Remote:FireServer("ClaimMilestone",{}) end
+  end})
 end
-local function hard(ui,body)
+local function hard(ui,body,narrow)
  local p=ui.Profile
- text(body,"Progress","Multiplayer  ·  No daily reset",px(6,2),UDim2.new(.60,-9,0,30),17,Sky.Muted)
- text(body,"Balance",(p.UnlimitedGold and "∞" or tostring(p.Coins or 0)).." coins",UDim2.new(.60,0,0,2),UDim2.new(.4,-18,0,30),18,Color3.new(),Enum.TextXAlignment.Right)
- milestone(ui,body,41)
+ local top=strip(body)
+ Kit.text(top,"Progress","Multiplayer  ·  No daily reset","Strong",{Position=px(4,0),Size=UDim2.new(1,-164,1,0),TextColor3=C.Muted,TextTruncate=ellipsis})
+ local _,_,balance=Kit.state(top,"Balance",{AnchorPoint=Vector2.new(1,.5),Position=rel(1,.5)})
+ balance("Price",(p.UnlimitedGold and "∞" or tostring(p.Coins or 0)).." coins")
+ milestone(ui,body,narrow)
  for i,q in ipairs(Styles.Quests) do
   local n=math.min(q.Goal,(p.HardQuests or {})[q.Id] or 0)
   local complete=n==q.Goal
   local claimed=(p.HardClaimed or {})[q.Id]
-  local f=card(body,q.Id,px(4,148+(i-1)*119),UDim2.new(1,-16,0,107),false)
-  text(f,"Name",q.Name,px(16,6),UDim2.new(.66,-18,0,33),23)
-  text(f,"Description",q.Description,px(16,40),UDim2.new(.66,-20,0,36),16,Sky.Muted).TextWrapped=true
-  text(f,"Prize","+"..q.Coins.." coins",UDim2.new(.68,0,0,9),UDim2.new(.32,-14,0,23),16,Sky.Purple,Enum.TextXAlignment.Center)
-  line(f,px(16,84),UDim2.new(.66,-24,0,10),n/q.Goal,complete and mint or cyan)
-  local b=button(f,"Claim",claimed and "Claimed" or complete and "Claim" or n.." / "..q.Goal,UDim2.new(.68,0,0,43),UDim2.new(.32,-14,0,42),complete and not claimed and "green" or "plain",function()
-   if complete and not claimed then ui.Remote:FireServer("ClaimHardQuest",{Id=q.Id}) end
-  end)
-  b.Active=complete and not claimed;b.Selectable=b.Active
+  -- Rewards to collect come first, finished quests last.
+  goal(body,{Name=q.Id,Order=i+(claimed and 200 or complete and 0 or 100),Title=q.Name,Detail=q.Description,Tall=narrow,
+   Coins=q.Coins,Fraction=n/q.Goal,Ready=complete and not claimed,Claimed=claimed,
+   Label=claimed and "Claimed" or complete and "Claim" or n.." / "..q.Goal,
+   Click=function()
+    if complete and not claimed then ui.Remote:FireServer("ClaimHardQuest",{Id=q.Id}) end
+   end})
  end
- return 148+#Styles.Quests*119
 end
 
-local function levels(ui,body)
+local function levels(ui,body,narrow)
  local p=ui.Profile
- local level,done,goal=Progression.level(p.XP)
+ local level,done,needed=Progression.level(p.XP)
  local nextLevel=(p.LevelClaimed or 1)+1
- local header=card(body,"YourLevel",px(5,5),UDim2.new(1,-17,0,90),true)
- text(header,"Level","LEVEL "..level,px(18,10),UDim2.new(.5,-18,0,37),27,Sky.White)
- text(header,"Progress",done.." / "..goal.." XP",UDim2.new(.5,0,0,12),UDim2.new(.5,-18,0,35),19,cyan,Enum.TextXAlignment.Right)
- line(header,px(18,58),UDim2.new(1,-36,0,14),done/goal,cyan)
- milestone(ui,body,107)
+ local header=Kit.card(body,"YourLevel",{Size=UDim2.new(1,0,0,88),LayoutOrder=-2,BackgroundColor3=C.Teal})
+ Kit.icon(header,"Trophy",48,{Position=UDim2.new(0,40,.5,0)})
+ Kit.text(header,"Level","LEVEL "..level,"Title",{Position=px(76,12),Size=UDim2.new(.5,-76,0,32)})
+ Kit.text(header,"Progress",done.." / "..needed.." XP","Button",{TextXAlignment=right,Position=UDim2.new(.5,0,0,12),Size=UDim2.new(.5,-20,0,32)})
+ meter(header,px(78,54),UDim2.new(1,-98,0,16),done/needed,C.Sun)
+ milestone(ui,body,narrow)
  for i=0,4 do
   local target=nextLevel+i
-  local f=card(body,"Level"..target,px(5,214+i*78),UDim2.new(1,-17,0,68),false)
   local bonus=target%5==0
-  text(f,"Label","Level "..target,px(13,bonus and 2 or 9),UDim2.new(.29,-10,0,bonus and 34 or 50),21)
-  if bonus then text(f,"LuckyBonus","+"..Progression.LuckyPerMilestone.." Lucky Style & Ability Spins each",px(13,40),UDim2.new(.65,-18,0,21),15,Sky.Purple) end
-  Icons.add(f,"Coin",UDim2.new(.30,0,.5,bonus and -32 or -18),px(36,36))
-  text(f,"Prize","+"..Progression.reward(target),UDim2.new(.30,37,0,bonus and 1 or 9),UDim2.new(.33,-38,0,bonus and 34 or 50),20,Sky.Purple)
   local ready=level>=target and i==0
-  local b=button(f,"Claim",ready and "Claim" or level>=target and "Up next" or "Locked",UDim2.new(.65,0,0,12),UDim2.new(.35,-12,0,44),ready and "green" or "plain",function()
+  local height=bonus and 80 or 64
+  local f=Kit.card(body,"Level"..target,{Size=UDim2.new(1,0,0,height),LayoutOrder=i+1})
+  local y=bonus and 10 or 20
+  Kit.text(f,"Label","Level "..target,"Number",{Position=px(16,y),Size=px(104,24)})
+  Kit.icon(f,"Coin",32,{Position=px(140,y+12)})
+  Kit.text(f,"Prize","+"..Progression.reward(target),"Number",{Position=px(164,y),Size=UDim2.new(1,-164-side-24,0,24)})
+  if bonus then
+   Kit.text(f,"LuckyBonus","+"..Progression.LuckyPerMilestone.." Lucky Style & Ability Spins each","Small",{Position=px(16,44),
+    Size=UDim2.new(1,-side-44,0,20),TextTruncate=ellipsis})
+  end
+  action(f,"Claim",ready and "Claim" or level>=target and "Up next" or "Locked",ready,false,height*.5,function()
    if ready then claim(ui,"Level",target)end
   end)
-  b.Active=ready;b.Selectable=ready
  end
- return 612
 end
 
 function Career:stats(body)
@@ -329,35 +350,58 @@ function Career:stats(body)
   {"Win streak",p.WinStreak},{"Best streak",p.BestStreak},{"Best rally",p.BestRally},
   {"Perfect hits",p.Perfect},{"Forfeits",p.Forfeits},{"Total XP",p.XP},
  }
+ if self.BonusAvailable then
+  local slot=Kit.clear(body,"BonusSlot",{Size=UDim2.new(1,0,0,52),LayoutOrder=-1})
+  local b=Kit.button(slot,"FavoriteBonus","Like and favorite   ·   +"..Progression.FavoriteCoins.." coins","sun",{Icon="Coin",IconSize=32},function()
+   self.UI:open("Favorite bonus")
+  end)
+  b.AnchorPoint=middle;b.Position=rel(.5,.5);b.Size=rel(1,1)
+ end
+ -- The three headline numbers are big and bright; the rest are quiet facts.
  local cols=self.UI.Gui.Root.AbsoluteSize.X<590 and 2 or 3
- local height=math.ceil(#stats/cols)*89+12
+ local colors={C.Sky,C.Sun,C.Go}
+ local line
  for i,row in ipairs(stats) do
-  local f=card(body,"Stat"..i,UDim2.new(((i-1)%cols)/cols,5,0,4+math.floor((i-1)/cols)*89),UDim2.new(1/cols,-15,0,78),i<=3)
-  text(f,"Stat",row[1],px(13,6),UDim2.new(1,-24,0,23),16,i<=3 and cyan or Sky.Muted)
-  local amount=text(f,"Value",row[2] or 0,px(13,27),UDim2.new(1,-24,0,43),28,i<=3 and Sky.White or Sky.Ink)
+  local column=(i-1)%cols
+  local top=i<=3
+  if column==0 then
+   line=Kit.clear(body,"StatRow"..i,{Size=UDim2.new(1,0,0,top and 80 or 64),LayoutOrder=i})
+  end
+  local f=Kit.card(line,"Stat"..i,{Position=UDim2.new(column/cols,column*8/cols,0,0),Size=UDim2.new(1/cols,-8*(cols-1)/cols,1,0),
+   BackgroundColor3=top and colors[i] or C.Paper})
+  local left=16
+  if top then
+   left=68
+   if i==3 then Kit.balloon(f,"HitsIcon",42,{Position=UDim2.new(0,36,.5,0)})
+   else Kit.icon(f,i==1 and "Play" or "Trophy",48,{Position=UDim2.new(0,36,.5,0)}) end
+  end
+  local amount=Kit.text(f,"Value",tostring(row[2] or 0),"Number",{TextSize=top and 24 or 20,TextTruncate=ellipsis,
+   Position=UDim2.new(0,left,.5,-24),Size=UDim2.new(1,-left-12,0,26)})
+  Kit.text(f,"Stat",row[1],"Small",{Position=UDim2.new(0,left,.5,3),Size=UDim2.new(1,-left-12,0,18),
+   TextColor3=top and C.Ink or C.Muted,TextTruncate=ellipsis})
   if i==1 then self.Time=amount end
  end
  if (p.Unclassified or 0)>0 then
-  text(body,"History",p.Unclassified.." older results have no loss or draw record.",px(6,height),UDim2.new(1,-12,0,32),15,Sky.Muted)
-  height+=36
+  Kit.text(body,"History",p.Unclassified.." older results have no loss or draw record.","Small",{Size=UDim2.new(1,0,0,20),LayoutOrder=100})
  end
- if self.BonusAvailable then
-  button(body,"FavoriteBonus","Like and favorite   ·   +"..Progression.FavoriteCoins.." coins",px(5,height),UDim2.new(1,-18,0,44),"gold",function()self.UI:open("Favorite bonus")end)
-  height+=58
- end
- return height
 end
 function Career:render(kind)
  local ui=self.UI
  local parent=ui.Content
- for i,tab in ipairs({{"Career","Career"},{"Quests","Daily"},{"Hard Quests","Hard Quests"},{"Levels","Levels"}}) do
-  button(parent,tab[1].."Tab",tab[2],UDim2.new((i-1)/4,5,0,5),UDim2.new(.25,-12,0,44),kind==tab[1] and "purple" or "plain",function()
-   if kind~=tab[1] then ui:open(tab[1])end
+ local bar=Kit.tabs(parent,"Tabs",{{"CareerTab","Career"},{"QuestsTab","Daily"},{"Hard QuestsTab","Hard Quests"},{"LevelsTab","Levels"}},
+  kind.."Tab",function(id)
+   local picked=id:gsub("Tab$","")
+   if kind~=picked then ui:open(picked)end
   end)
- end
- local body=Theme.make("ScrollingFrame",{Name="Body",Position=px(0,62),Size=UDim2.new(1,0,1,-62),BorderSizePixel=0,BackgroundTransparency=1,
-  ScrollBarImageColor3=Sky.Purple,ScrollBarThickness=5,ScrollingDirection=Enum.ScrollingDirection.Y},parent)
- local h=kind=="Hard Quests" and hard(ui,body) or kind=="Quests" and tasks(ui,body) or kind=="Levels" and levels(ui,body) or self:stats(body)
- body.CanvasSize=px(0,h)
+ bar.Position=px(8,4)
+ bar.Size=UDim2.new(1,-24,0,44)
+ local body=Kit.list(parent,"Body",8)
+ body.Position=px(0,52)
+ body.Size=UDim2.new(1,0,1,-52)
+ local narrow=Kit.size(ui.Gui.Root).X<660
+ if kind=="Hard Quests" then hard(ui,body,narrow)
+ elseif kind=="Quests" then tasks(ui,body)
+ elseif kind=="Levels" then levels(ui,body,narrow)
+ else self:stats(body) end
 end
 return Career

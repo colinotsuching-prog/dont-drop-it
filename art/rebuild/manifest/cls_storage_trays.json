@@ -1,0 +1,76 @@
+{
+ "name": "cls_storage_trays",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 2554,
+ "size": [
+  6.8,
+  3.6,
+  4.1
+ ],
+ "center": [
+  0.0,
+  1.8,
+  -0.04
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_storage_trays__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_storage_trays__cls_paper.fbx",
+   "tris": 2112,
+   "size": [
+    6.22,
+    2.594,
+    1.725
+   ],
+   "center": [
+    0.0,
+    1.885,
+    -1.0825
+   ]
+  },
+  {
+   "key": "cls_storage_trays__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_storage_trays__wood_dark.fbx",
+   "tris": 46,
+   "size": [
+    6.74,
+    3.5,
+    3.84
+   ],
+   "center": [
+    0.0,
+    1.75,
+    0.03
+   ]
+  },
+  {
+   "key": "cls_storage_trays__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/cls_storage_trays__wood_warm.fbx",
+   "tris": 396,
+   "size": [
+    6.8,
+    3.6,
+    4.1
+   ],
+   "center": [
+    0.0,
+    1.8,
+    -0.04
+   ]
+  }
+ ],
+ "version": 2
+}

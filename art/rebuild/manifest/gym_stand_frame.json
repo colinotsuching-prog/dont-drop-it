@@ -1,0 +1,92 @@
+{
+ "name": "gym_stand_frame",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 2040,
+ "size": [
+  90.28,
+  8.7,
+  14.88
+ ],
+ "center": [
+  0.0,
+  4.35,
+  -41.94
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_stand_frame__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_stand_frame__gym_art.fbx",
+   "tris": 256,
+   "size": [
+    90.28,
+    8.66,
+    14.86
+   ],
+   "center": [
+    0.0,
+    4.37,
+    -41.95
+   ]
+  },
+  {
+   "key": "gym_stand_frame__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/gym_stand_frame__wood_dark.fbx",
+   "tris": 96,
+   "size": [
+    89.98,
+    8.12,
+    14.88
+   ],
+   "center": [
+    0.0,
+    4.06,
+    -41.94
+   ]
+  },
+  {
+   "key": "gym_stand_frame__wood_paint_mint",
+   "material": "wood_paint_mint",
+   "fbx": "art/rebuild/export/gym_stand_frame__wood_paint_mint.fbx",
+   "tris": 280,
+   "size": [
+    90.16,
+    8.12,
+    14.88
+   ],
+   "center": [
+    0.0,
+    4.06,
+    -41.94
+   ]
+  },
+  {
+   "key": "gym_stand_frame__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_stand_frame__wood_warm.fbx",
+   "tris": 1408,
+   "size": [
+    88.5,
+    8.1,
+    13.96
+   ],
+   "center": [
+    0.0,
+    4.61,
+    -42.4
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -148,7 +148,19 @@ local function favoriteBoard(labels,origin)
  prompt.Parent=socket
 end
 
+-- ScaleTo moves the sensors but leaves numeric attributes unchanged.
+local function measurePads(lobby)
+ for _,pad in ipairs(lobby.MatchPads:GetChildren()) do
+  local mark=pad.Circle1
+  pad:SetAttribute("CircleRadius",mark.Size.X*.5)
+  pad:SetAttribute("CircleOffset",math.abs(mark.Position.Z-pad.Position.Z))
+ end
+end
 function Plaza.build(origin,parent)
+ local District=require(script.Parent.DistrictLobby)
+ if District.ready()then
+  return District.build(origin,parent,{group=group,resize=resize,training=training,favoriteBoard=favoriteBoard,measurePads=measurePads,scale=lobbyScale})
+ end
  local lobby=group(nil,"Lobby",true)
  local collision=group(lobby,"Collision")
  local art=group(lobby,"Art")
@@ -184,12 +196,7 @@ function Plaza.build(origin,parent)
  resize(lobby,origin)
  lobby:SetAttribute("LobbyScale",lobbyScale)
  collision:SetAttribute("RoomScale",lobbyScale)
- -- ScaleTo moves the sensors but leaves numeric attributes unchanged.
- for _,pad in ipairs(lobby.MatchPads:GetChildren()) do
-  local mark=pad.Circle1
-  pad:SetAttribute("CircleRadius",mark.Size.X*.5)
-  pad:SetAttribute("CircleOffset",math.abs(mark.Position.Z-pad.Position.Z))
- end
+ measurePads(lobby)
  lobby.Parent=parent
  if RunService:IsRunning() then task.defer(swap,lobby,base,origin)end
  return lobby,collision

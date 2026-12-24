@@ -1,0 +1,76 @@
+{
+ "name": "cls_storage_doors",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 984,
+ "size": [
+  6.8,
+  3.6,
+  4.1431
+ ],
+ "center": [
+  0.0,
+  1.8,
+  -0.0416
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_storage_doors__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_storage_doors__wood_dark.fbx",
+   "tris": 236,
+   "size": [
+    6.78,
+    2.1955,
+    3.9631
+   ],
+   "center": [
+    0.0,
+    1.0977,
+    -0.1316
+   ]
+  },
+  {
+   "key": "cls_storage_doors__wood_paint_teal",
+   "material": "wood_paint_teal",
+   "fbx": "art/rebuild/export/cls_storage_doors__wood_paint_teal.fbx",
+   "tris": 660,
+   "size": [
+    6.5354,
+    2.6773,
+    0.21
+   ],
+   "center": [
+    -0.0033,
+    1.8,
+    -1.895
+   ]
+  },
+  {
+   "key": "cls_storage_doors__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/cls_storage_doors__wood_warm.fbx",
+   "tris": 88,
+   "size": [
+    6.8,
+    3.6,
+    4.12
+   ],
+   "center": [
+    0.0,
+    1.8,
+    -0.03
+   ]
+  }
+ ],
+ "version": 2
+}

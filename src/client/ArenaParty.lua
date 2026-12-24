@@ -7,28 +7,16 @@ local Input = game:GetService("UserInputService")
 local Run = game:GetService("RunService")
 local StarterGui = game:GetService("StarterGui")
 local Theme = require(script.Parent.UITheme)
-local make, label, motion = Theme.make, Theme.label, Theme.Motion
-local px, scale, hex = UDim2.fromOffset, UDim2.fromScale, Color3.fromHex
+local Kit = require(script.Parent.UIKit)
+local make, motion, C = Theme.make, Theme.Motion, Kit.Colors
+local px, scale = UDim2.fromOffset, UDim2.fromScale
 local me = Players.LocalPlayer
 local center = Vector2.new(.5,.5)
-local navy, board, muted = hex("08162E"), hex("152B4B"), hex("B3CBE3")
-local mint, gold, white = hex("62F0CD"), hex("FFC861"), hex("F2FAFF")
 local Party = {}
 Party.__index = Party
 
 local function host(player)
  return player:GetAttribute("DDArenaPartyLeader")
-end
-
-local function action(parent, key, text, right, y, w, color, callback)
- local b = make("TextButton", {Name=key,Text=text,FontFace=Theme.Fonts.Heading,TextSize=17,
-  AnchorPoint=center,Position=UDim2.new(1,-right-w/2,0,y),Size=px(w,44),BackgroundColor3=color,
-  AutoButtonColor=false,TextColor3=color == board and white or navy}, parent)
- Theme.corner(b,7)
- Theme.stroke(b, white, 1, .78)
- motion.button(b)
- b.Activated:Connect(callback)
- return b
 end
 
 local function isPad()
@@ -51,11 +39,11 @@ function Party:find(player)
  end
  if not position() then self:notice("Teammate unavailable in the lobby.");return end
  self.UI:close()
- local tag = label(self.Root, "PartyBeacon", player.DisplayName, UDim2.new(),px(144,30),16,mint)
- tag.BackgroundColor3, tag.BackgroundTransparency, tag.AnchorPoint = navy, .06, center
- tag.TextXAlignment, tag.TextTruncate = Enum.TextXAlignment.Center, Enum.TextTruncate.AtEnd
- Theme.corner(tag,6)
- Theme.stroke(tag,mint,1.5,0)
+ local tag = Kit.pill(self.Root,"PartyBeacon",player.DisplayName,C.Go,{AnchorPoint=center,Size=px(152,36)})
+ Theme.corner(tag,18)
+ local words = tag.Label
+ words.TextSize, words.TextTruncate = 16, Enum.TextTruncate.AtEnd
+ words.Position, words.Size = px(12,0), UDim2.new(1,-24,1,0)
  local finish = os.clock()+10
  local connection
  connection = Run.RenderStepped:Connect(function()
@@ -75,14 +63,14 @@ function Party:find(player)
   end
   local bx, by = math.min(84,screen.X*.5), math.min(54,screen.Y*.3)
   tag.Position = px(math.clamp(x,bx,screen.X-bx),math.clamp(y,by,screen.Y-2*by))
-  tag.Text = (x < bx and "<  " or "") .. player.DisplayName .. (x > screen.X-bx and "  >" or "")
+  words.Text = (x < bx and "<  " or "") .. player.DisplayName .. (x > screen.X-bx and "  >" or "")
  end)
 end
 
 function Party:notice(text)
  if self.Layer.Visible then
   self.Note.Text = text
-  self.Note.TextColor3 = gold
+  self.Note.BackgroundColor3 = C.Sun
   self.Expiry = os.clock()+3
   task.delay(3,function()
    if os.clock() >= self.Expiry then self:hint() end
@@ -96,7 +84,7 @@ function Party:hint()
  self.Note.Text = host(me) and "Meet at a match pad to play together."
   or self.RowCount == 1 and "Bring a friend here, then invite them to your party."
   or "Invite a player here to start a party."
- self.Note.TextColor3 = muted
+ self.Note.BackgroundColor3 = C.Paper
 end
 
 local function priority(self, player)
@@ -108,57 +96,60 @@ local function priority(self, player)
  return 6
 end
 
-function Party:addRow(player,y)
+-- One player: portrait, name, what they are to you, then what you can do.
+function Party:addRow(player,order)
  local myHost, theirHost = host(me), host(player)
  local member = myHost and myHost == theirHost
  local friend = self.Friends[player]
  local id = player.UserId
  local incoming = table.find(self.Incoming,id)
- local row = make("Frame",{Name="Player_"..id,Position=px(0,y),Size=UDim2.new(1,-8,0,66),
-  BackgroundColor3=member and hex("123D46") or board},self.List)
- Theme.corner(row,7)
- local avatar = make("ImageLabel",{Name="Portrait",Position=px(10,9),Size=px(48,48),
-  BackgroundColor3=navy,Image="rbxthumb://type=AvatarHeadShot&id="..id.."&w=100&h=100"},row)
- Theme.corner(avatar,24)
- Theme.stroke(avatar,incoming and gold or member and mint or muted,1.5,.26)
+ local tint = incoming and C.Sun or member and C.Go
+ local row = Kit.card(self.List,"Player_"..id,{Size=UDim2.new(1,0,0,64),LayoutOrder=order,
+  BackgroundColor3=tint and tint:Lerp(C.Paper,.65) or C.Paper})
+ local avatar = make("ImageLabel",{Name="Portrait",Position=px(12,10),Size=px(44,44),
+  BackgroundColor3=tint or C.Sky,Image="rbxthumb://type=AvatarHeadShot&id="..id.."&w=100&h=100"},row)
+ Theme.corner(avatar,22)
+ Kit.outline(avatar,2)
  local status = incoming and "Party invite" or theirHost == id and "Host" or member and "In party"
   or player == me and "You" or theirHost and "In another party"
   or table.find(self.Platform,id) and "Roblox party" or friend and "Friend" or "Player"
  local actions = 0
- local function add(key, text, color, callback)
-  local b = action(row,key,text,10+actions,33,88,color,callback or function()
+ local function add(key, style, callback)
+  local b = Kit.button(row,key.."_"..id,key,style,{TextSize=16},callback or function()
    self.Remote:FireServer(key,player)
   end)
-  b.Name = key.."_"..id
-  actions += 96
+  b.AnchorPoint, b.Size = center, px(96,44)
+  b.Position = UDim2.new(1,-12-actions-48,.5,0)
+  actions += 104
  end
  if player == me then
-  if member then add("Leave","Leave",board,function() self.Remote:FireServer("Leave") end) end
+  if member then add("Leave","secondary",function() self.Remote:FireServer("Leave") end) end
  elseif incoming then
-  add("Accept","Accept",mint)
-  add("Decline","Decline",board)
+  add("Accept","primary")
+  add("Decline","secondary")
  elseif table.find(self.Outgoing,id) then
-  add("Cancel","Cancel",board)
+  add("Cancel","secondary")
   status = "Invite sent"
  elseif member then
-  add("Find","Find",mint,function() self:find(player) end)
-  if myHost == me.UserId then add("Remove","Remove",board) end
+  add("Find","sky",function() self:find(player) end)
+  if myHost == me.UserId then add("Remove","secondary") end
  elseif not theirHost and (not myHost or myHost == me.UserId) then
-  add("Invite","Invite",mint)
+  add("Invite","sky")
  end
- local nameWidth = UDim2.new(1,-82-actions,0,24)
- local name = label(row,"Display",player.DisplayName,px(70,10),nameWidth,19,white)
- name.TextTruncate = Enum.TextTruncate.AtEnd
- local info = label(row,"PlayerInfo",status.."   ·   @"..player.Name,px(70,33),nameWidth,14,
-  incoming and gold or member and mint or muted)
- info.TextTruncate = Enum.TextTruncate.AtEnd
+ local width = -68-12-actions
+ Kit.text(row,"Display",player.DisplayName,"Number",{Position=px(68,10),Size=UDim2.new(1,width,0,24),
+  TextTruncate=Enum.TextTruncate.AtEnd})
+ Kit.text(row,"PlayerInfo",status.."  ·  @"..player.Name,"Small",{Position=px(68,34),Size=UDim2.new(1,width,0,20),
+  TextColor3=tint and C.Ink or C.Muted,TextTruncate=Enum.TextTruncate.AtEnd})
 end
 
 function Party:render()
  if not self.Layer.Visible then return end
  local selected = Gui.SelectedObject
  local focus = selected and selected:IsDescendantOf(self.List) and selected.Name
- self.List:ClearAllChildren()
+ for _,child in ipairs(self.List:GetChildren()) do
+  if child:IsA("GuiObject") then child:Destroy() end
+ end
  local rows = {}
  local count = 0
  for _,player in ipairs(Players:GetPlayers()) do
@@ -172,22 +163,36 @@ function Party:render()
   if x == y then return a.Name < b.Name end
   return x < y
  end)
- self.Summary.Text = count > 0 and ("YOUR PARTY   /   "..count) or "THIS SERVER   /   "..#rows
- for i,player in ipairs(rows) do self:addRow(player,(i-1)*72) end
- self.List.CanvasSize = px(0,#rows*72)
+ self.Summary.Text = count > 0 and "YOUR PARTY" or "THIS SERVER"
+ self.Count.Text = tostring(count > 0 and count or #rows)
+ for i,player in ipairs(rows) do self:addRow(player,i) end
  self.RowCount = #rows
  if os.clock() >= self.Expiry then self:hint() end
  self:resize()
  if focus and isPad() then Gui.SelectedObject = self.List:FindFirstChild(focus,true) or self.Invite end
 end
 
+-- As tall as the roster needs, up to five players or the screen.
 function Party:resize()
- local view = self.Root.AbsoluteSize
- local factor = math.clamp((view.X-20)/428,.5,math.clamp((view.Y-18)/240,.5,1.22))
- local w = math.min(568,math.floor((view.X-20)/factor))
- local h = math.min(176+math.min(self.RowCount,5)*72,math.floor((view.Y-18)/factor))
- self.Scale.Scale = factor
- self.Panel.Size = px(math.max(408,w),math.max(230,h))
+ local size = Kit.size(self.Root)
+ if size.X < 1 or size.Y < 1 then return end
+ local view = Kit.screen(size)
+ local compact, gap = view.Compact, view.Gap
+ local w = math.floor(math.min(view.W-(compact and 16 or 48),720))
+ local bar, note = 48, compact and 32 or 40
+ local frame = (compact and 60+12*2 or 72+16*2)+Kit.Line.Panel*3
+ local wanted = frame+bar+note+gap*2+math.clamp(self.RowCount,3,5)*72+8
+ local h = math.floor(math.min(view.H-(compact and 16 or 48),wanted))
+ Kit.scale(self.Panel,view.Scale)
+ local x,y,bw,bh = self.Sheet:layout(w,h,compact)
+ if self.Emblem then self.Emblem.Size = px(compact and 32 or 48,compact and 32 or 48) end
+ local invite = 208
+ Kit.place(self.Invite,x+bw-invite,y,invite,bar)
+ self.Summary.Position, self.Summary.Size = px(x,y), px(144,bar)
+ self.CountPill.Position = px(x+148,y+bar*.5-14)
+ self.List.Position = px(x-8,y+bar+gap-8)
+ self.List.Size = px(bw+16,bh-bar-note-gap*2+12)
+ self.Note.Position, self.Note.Size = px(x,y+bh-note), px(bw,note)
 end
 
 function Party:updateBlocked()
@@ -229,28 +234,33 @@ function Party.new(ui)
   Friends={},RowCount=1,Expiry=0},Party)
  self.Remote = game.ReplicatedStorage.DontDrop:WaitForChild("ArenaParty")
  self.Layer = make("Frame",{Name="ArenaParty",Visible=false,Active=true,ZIndex=16,Size=scale(1,1),
-  BackgroundColor3=navy,BackgroundTransparency=.4,SelectionGroup=true},self.Root)
- local panel = make("Frame",{Name="Panel",AnchorPoint=center,Position=scale(.5,.5),BackgroundColor3=navy},self.Layer)
+  BackgroundTransparency=1,SelectionGroup=true},self.Root)
+ Kit.backdrop(self.Layer)
+ -- The header wears the same two figures as the lobby button.
+ local source = self.Root:FindFirstChild("PartyIcon",true)
+ local sheet = Kit.panel(self.Layer,"Panel",{Title="FRIENDS & PARTY",Color=C.Go,OnClose=function() ui:close() end,
+  Art=function(header)
+   if not source then return Kit.icon(header,"Career",48) end
+   local icon = source:Clone()
+   icon.Rotation, icon.ZIndex, icon.Parent = 0,6,header
+   self.Emblem = icon
+   return icon
+  end})
+ self.Sheet = sheet
+ local panel = sheet.Root
  self.Panel = panel
- self.Scale = make("UIScale",{},panel)
- Theme.corner(panel,12)
- Theme.stroke(panel,hex("559EC7"),1.6,.1)
- local stripe = make("Frame",{Name="Stripe",Position=px(20,0),Size=px(124,4),BackgroundColor3=mint},panel)
- make("UIGradient",{Color=ColorSequence.new(mint,hex("47B3FA"))},stripe)
- local emblem = self.Root:FindFirstChild("PartyIcon",true)
- if emblem then
-  local icon = emblem:Clone()
-  icon.Size,icon.Position,icon.Parent = px(45,45),px(40,33),panel
- end
- label(panel,"Heading","Friends & party",px(emblem and 72 or 20,8),UDim2.new(1,-140,0,50),28,white)
- action(panel,"Close","×",14,33,44,board,function() ui:close() end).TextSize = 30
- self.Summary = label(panel,"Summary","",px(20,67),px(198,44),16,gold)
- self.Invite = action(panel,"Friends","+  Invite friends",18,89,166,mint,function() self:inviteFriends() end)
- self.List = make("ScrollingFrame",{Name="Roster",Position=px(16,124),Size=UDim2.new(1,-26,1,-166),
-  BackgroundTransparency=1,ScrollBarThickness=4,ScrollBarImageColor3=mint,CanvasSize=UDim2.new(),
-  ScrollingDirection=Enum.ScrollingDirection.Y},panel)
- self.Note = label(panel,"Status","",UDim2.new(0,20,1,-40),UDim2.new(1,-40,0,36),15,muted)
- self.Note.TextWrapped = true
+ self.Summary = Kit.text(panel,"Summary","","Heading")
+ self.CountPill, self.Count = Kit.pill(panel,"Count","",C.Sun,{Size=px(44,28)})
+ Theme.corner(self.CountPill,14)
+ self.Count.TextSize = 16
+ self.Invite = Kit.button(panel,"Friends","+  Invite friends","primary",nil,function() self:inviteFriends() end)
+ self.List = Kit.list(panel,"Roster",8)
+ -- Rows line up with the button above; the bar runs in the margin beside them.
+ self.List:FindFirstChildOfClass("UIPadding").PaddingRight = UDim.new(0,8)
+ self.Note = Kit.text(panel,"Status","","Strong",{BackgroundTransparency=0,BackgroundColor3=C.Paper,TextSize=14,
+  TextXAlignment=Enum.TextXAlignment.Center,TextTruncate=Enum.TextTruncate.AtEnd})
+ Kit.corner(self.Note)
+ Kit.outline(self.Note,Kit.Line.Fine)
  self.Root:GetPropertyChangedSignal("AbsoluteSize"):Connect(function() if self.Layer.Visible then self:resize() end end)
  self.Remote.OnClientEvent:Connect(function(incoming,outgoing,platform,message)
   local previous = self.Incoming

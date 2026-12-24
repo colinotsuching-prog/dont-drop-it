@@ -1,0 +1,92 @@
+{
+ "name": "cls_dress_front",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 658,
+ "size": [
+  51.9565,
+  12.2339,
+  0.41
+ ],
+ "center": [
+  -5.4791,
+  11.133,
+  -41.455
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_dress_front__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_dress_front__cls_paper.fbx",
+   "tris": 46,
+   "size": [
+    21.8591,
+    4.3367,
+    0.135
+   ],
+   "center": [
+    9.5695,
+    14.7416,
+    -41.4675
+   ]
+  },
+  {
+   "key": "cls_dress_front__cls_posters",
+   "material": "cls_posters",
+   "fbx": "art/rebuild/export/cls_dress_front__cls_posters.fbx",
+   "tris": 8,
+   "size": [
+    51.4611,
+    8.5244,
+    0.11
+   ],
+   "center": [
+    -5.3707,
+    9.5955,
+    -41.535
+   ]
+  },
+  {
+   "key": "cls_dress_front__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/cls_dress_front__metal_brass.fbx",
+   "tris": 252,
+   "size": [
+    3.4,
+    3.4,
+    0.38
+   ],
+   "center": [
+    0.0,
+    15.55,
+    -41.44
+   ]
+  },
+  {
+   "key": "cls_dress_front__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_dress_front__wood_dark.fbx",
+   "tris": 352,
+   "size": [
+    15.4997,
+    9.1575,
+    0.26
+   ],
+   "center": [
+    -23.7075,
+    9.5948,
+    -41.53
+   ]
+  }
+ ],
+ "version": 2
+}

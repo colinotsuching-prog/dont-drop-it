@@ -3,27 +3,24 @@
 local Players = game:GetService("Players")
 local Run = game:GetService("RunService")
 local Theme = require(script.Parent.UITheme)
-local make, px, hex = Theme.make, UDim2.fromOffset, Color3.fromHex
+local Kit = require(script.Parent.UIKit)
+local make, px = Theme.make, UDim2.fromOffset
 local me = Players.LocalPlayer
 local center = Vector2.new(.5,.5)
-local ink, white = hex("08172E"), hex("FAFDFF")
-local mint, aqua, gold = hex("62F0CD"), hex("74CCFF"), hex("FFCA50")
+local C = Kit.Colors
 local none = Enum.HumanoidDisplayDistanceType.None
 local Names = {}
 
 -- Draw the medal without depending on platform emoji or a thumbnail request.
+-- Three crossed bars read as a snowflake at this size.
 local function snowflake(row)
- local disc = make("Frame",{Name="WinterMedal",BackgroundColor3=ink,LayoutOrder=3,Size=px(24,24)},row)
+ local disc = make("Frame",{Name="WinterMedal",BackgroundColor3=C.Sun,LayoutOrder=3,Size=px(24,24)},row)
  Theme.corner(disc,12)
- Theme.stroke(disc,gold,1,0)
- for a = 0,300,60 do
-  local arm = make("Frame",{Name="Branch",Size=px(20,20),Position=UDim2.fromScale(.5,.5),
-   AnchorPoint=center,Rotation=a,BackgroundTransparency=1},disc)
-  make("Frame",{Name="Ice",Position=px(9,1),Size=px(2,10),BackgroundColor3=gold},arm)
-  for _,side in ipairs({-1,1}) do
-   make("Frame",{Name="Tip",Position=px(10+side*1.5,3.5),AnchorPoint=center,
-    Size=px(2,5),Rotation=side*46,BackgroundColor3=white},arm)
-  end
+ Kit.outline(disc,Kit.Line.Fine)
+ for angle = 0,120,60 do
+  local bar = make("Frame",{Name="Branch",Size=px(3,14),Position=UDim2.fromScale(.5,.5),
+   AnchorPoint=center,Rotation=angle,BackgroundColor3=C.Paper},disc)
+  Theme.corner(bar,2)
  end
  return disc
 end
@@ -38,19 +35,12 @@ local function newPlate(folder,player,head,humanoid)
  make("UIListLayout",{FillDirection=Enum.FillDirection.Horizontal,SortOrder=Enum.SortOrder.LayoutOrder,
   HorizontalAlignment=Enum.HorizontalAlignment.Center,VerticalAlignment=Enum.VerticalAlignment.Center,
   Padding=UDim.new(0,6)},row)
- local level = Theme.label(row,"Level","",UDim2.new(),px(0,21),14,ink)
- level.LayoutOrder = 1
- level.AutomaticSize = Enum.AutomaticSize.X
- level.TextXAlignment = Enum.TextXAlignment.Center
- level.BackgroundTransparency = 0
- make("UIPadding",{PaddingLeft=UDim.new(0,6),PaddingRight=UDim.new(0,6)},level)
- Theme.corner(level,5)
- Theme.stroke(level,ink,2,0)
- make("UIGradient",{Color=ColorSequence.new(white,hex("CADFF2")),Rotation=90},level)
- local name = Theme.label(row,"Username","@"..player.Name,UDim2.new(),px(0,26),18,white)
- name.AutomaticSize = Enum.AutomaticSize.X
- name.LayoutOrder = 2
- Theme.Lettering.outline(name,.118,ink)
+ local level = Kit.text(row,"Level","","Number",{Size=px(0,24),AutomaticSize=Enum.AutomaticSize.X,LayoutOrder=1,
+  TextSize=16,TextXAlignment=Enum.TextXAlignment.Center,BackgroundTransparency=0,BackgroundColor3=C.Sky})
+ make("UIPadding",{PaddingLeft=UDim.new(0,8),PaddingRight=UDim.new(0,8)},level)
+ Theme.corner(level,8)
+ Kit.outline(level,Kit.Line.Fine)
+ Kit.text(row,"Username","@"..player.Name,"Button",{Size=px(0,26),AutomaticSize=Enum.AutomaticSize.X,LayoutOrder=2})
  local entry = {Gui=gui,Row=row,Zoom=zoom,Level=level,Humanoid=humanoid,Original=humanoid.DisplayDistanceType}
  humanoid.DisplayDistanceType = none
  return entry
@@ -137,8 +127,9 @@ function Names.start(ui)
    tag.Level.Visible = level ~= nil
    tag.Level.Text = "LV "..tostring(level or 1)
    local party = group and player:GetAttribute("DDArenaPartyLeader") == group
-   tag.Level.BackgroundColor3 = (player == me or party) and mint or aqua
-   tag.Zoom.Scale = math.round(20*factor*math.clamp(1.13-distance*.006,.76,1))/20
+   tag.Level.BackgroundColor3 = (player == me or party) and C.Go or C.Sky
+   -- Never below .9, so the 16 px level stays above 14 px on a phone.
+   tag.Zoom.Scale = math.max(.9,math.round(20*factor*math.clamp(1.13-distance*.006,.76,1))/20)
    local earned = (tonumber(player:GetAttribute("DDWinterBest")) or 0) > 0
    if earned and not tag.Medal then tag.Medal = snowflake(tag.Row) end
    if tag.Medal then tag.Medal.Visible = earned end

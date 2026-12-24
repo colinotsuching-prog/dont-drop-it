@@ -1,0 +1,60 @@
+{
+ "name": "mkt_ceiling",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 722,
+ "size": [
+  88.0,
+  0.1695,
+  84.0
+ ],
+ "center": [
+  0.0,
+  21.9552,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_ceiling__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_ceiling__wood_dark.fbx",
+   "tris": 2,
+   "size": [
+    88.0,
+    0.0,
+    84.0
+   ],
+   "center": [
+    0.0,
+    22.04,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_ceiling__wood_paint_cream",
+   "material": "wood_paint_cream",
+   "fbx": "art/rebuild/export/mkt_ceiling__wood_paint_cream.fbx",
+   "tris": 720,
+   "size": [
+    87.52,
+    0.1493,
+    83.8
+   ],
+   "center": [
+    0.0,
+    21.9451,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

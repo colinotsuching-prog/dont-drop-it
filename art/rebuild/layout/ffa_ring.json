@@ -1,0 +1,952 @@
+{
+ "_doc": "FFA ring, Roblox axes, studs, relative to the ring centre at ground level. pos = asset origin (use each manifest's part centers); yaw = degrees for CFrame.Angles(0, rad(yaw), 0). Emblem is upright when seen looking toward -Z. Wall assets face the centre with their LookVector.",
+ "sensorRadius": 10.925,
+ "walkRadius": 16.0,
+ "floorRadius": 18.6,
+ "outerRadius": 24.5,
+ "floorTop": 0.12,
+ "gateClearWidth": 7.34,
+ "gates": [
+  {
+   "name": "N",
+   "pos": [
+    0.0,
+    0.0,
+    -16.5
+   ]
+  },
+  {
+   "name": "W",
+   "pos": [
+    -16.5,
+    0.0,
+    -0.0
+   ]
+  },
+  {
+   "name": "S",
+   "pos": [
+    -0.0,
+    0.0,
+    16.5
+   ]
+  },
+  {
+   "name": "E",
+   "pos": [
+    16.5,
+    0.0,
+    -0.0
+   ]
+  }
+ ],
+ "tris": {
+  "ring_floor": 4874,
+  "ring_barrier_red": 2188,
+  "ring_barrier_blue": 2188,
+  "ring_gate": 2720,
+  "ring_mast": 2456,
+  "ring_plant": 925,
+  "placed_total": 48772
+ },
+ "placements": [
+  {
+   "asset": "ring_floor",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "ring_gate",
+   "pos": [
+    0.0,
+    0.0,
+    -16.5
+   ],
+   "yaw": -180.0
+  },
+  {
+   "asset": "ring_gate",
+   "pos": [
+    -16.5,
+    0.0,
+    -0.0
+   ],
+   "yaw": 90.0
+  },
+  {
+   "asset": "ring_gate",
+   "pos": [
+    -0.0,
+    0.0,
+    16.5
+   ],
+   "yaw": 0.0
+  },
+  {
+   "asset": "ring_gate",
+   "pos": [
+    16.5,
+    0.0,
+    0.0
+   ],
+   "yaw": -90.0
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "pos": [
+    7.693,
+    0.0,
+    -15.251
+   ],
+   "yaw": 153.23
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "pos": [
+    12.078,
+    0.0,
+    -12.078
+   ],
+   "yaw": 135.0
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "pos": [
+    15.251,
+    0.0,
+    -7.693
+   ],
+   "yaw": 116.77
+  },
+  {
+   "asset": "ring_barrier_red",
+   "pos": [
+    15.251,
+    0.0,
+    7.693
+   ],
+   "yaw": 63.23
+  },
+  {
+   "asset": "ring_barrier_red",
+   "pos": [
+    12.078,
+    0.0,
+    12.078
+   ],
+   "yaw": 45.0
+  },
+  {
+   "asset": "ring_barrier_red",
+   "pos": [
+    7.693,
+    0.0,
+    15.251
+   ],
+   "yaw": 26.77
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "pos": [
+    -7.693,
+    0.0,
+    15.251
+   ],
+   "yaw": -26.77
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "pos": [
+    -12.078,
+    0.0,
+    12.078
+   ],
+   "yaw": -45.0
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "pos": [
+    -15.251,
+    0.0,
+    7.693
+   ],
+   "yaw": -63.23
+  },
+  {
+   "asset": "ring_barrier_red",
+   "pos": [
+    -15.251,
+    0.0,
+    -7.693
+   ],
+   "yaw": -116.77
+  },
+  {
+   "asset": "ring_barrier_red",
+   "pos": [
+    -12.078,
+    0.0,
+    -12.078
+   ],
+   "yaw": -135.0
+  },
+  {
+   "asset": "ring_barrier_red",
+   "pos": [
+    -7.693,
+    0.0,
+    -15.251
+   ],
+   "yaw": -153.23
+  },
+  {
+   "asset": "ring_plant",
+   "pos": [
+    13.784,
+    0.0,
+    -15.309
+   ],
+   "yaw": -147.52
+  },
+  {
+   "asset": "ring_plant",
+   "pos": [
+    -13.784,
+    0.0,
+    -15.309
+   ],
+   "yaw": 10.97
+  },
+  {
+   "asset": "ring_mast",
+   "pos": [
+    36.5,
+    0.0,
+    -18.5
+   ],
+   "yaw": 116.88
+  },
+  {
+   "asset": "ring_mast",
+   "pos": [
+    -36.5,
+    0.0,
+    -18.5
+   ],
+   "yaw": -116.88
+  }
+ ],
+ "colliders": [
+  {
+   "asset": "ring_gate",
+   "index": 1,
+   "shape": "Block",
+   "pos": [
+    4.5,
+    3.3,
+    -16.5
+   ],
+   "yaw": -180.0,
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_gate",
+   "index": 1,
+   "shape": "Block",
+   "pos": [
+    -4.5,
+    3.3,
+    -16.5
+   ],
+   "yaw": -180.0,
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_gate",
+   "index": 2,
+   "shape": "Block",
+   "pos": [
+    -16.5,
+    3.3,
+    4.5
+   ],
+   "yaw": 90.0,
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_gate",
+   "index": 2,
+   "shape": "Block",
+   "pos": [
+    -16.5,
+    3.3,
+    -4.5
+   ],
+   "yaw": 90.0,
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_gate",
+   "index": 3,
+   "shape": "Block",
+   "pos": [
+    -4.5,
+    3.3,
+    16.5
+   ],
+   "yaw": 0.0,
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_gate",
+   "index": 3,
+   "shape": "Block",
+   "pos": [
+    4.5,
+    3.3,
+    16.5
+   ],
+   "yaw": 0.0,
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_gate",
+   "index": 4,
+   "shape": "Block",
+   "pos": [
+    16.5,
+    3.3,
+    -4.5
+   ],
+   "yaw": -90.0,
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_gate",
+   "index": 4,
+   "shape": "Block",
+   "pos": [
+    16.5,
+    3.3,
+    4.5
+   ],
+   "yaw": -90.0,
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 5,
+   "shape": "Block",
+   "pos": [
+    7.693,
+    1.78,
+    -15.251
+   ],
+   "yaw": 153.23,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 5,
+   "shape": "Block",
+   "pos": [
+    7.693,
+    5.7,
+    -15.251
+   ],
+   "yaw": 153.23,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 6,
+   "shape": "Block",
+   "pos": [
+    12.078,
+    1.78,
+    -12.078
+   ],
+   "yaw": 135.0,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 6,
+   "shape": "Block",
+   "pos": [
+    12.078,
+    5.7,
+    -12.078
+   ],
+   "yaw": 135.0,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 7,
+   "shape": "Block",
+   "pos": [
+    15.251,
+    1.78,
+    -7.693
+   ],
+   "yaw": 116.77,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 7,
+   "shape": "Block",
+   "pos": [
+    15.251,
+    5.7,
+    -7.693
+   ],
+   "yaw": 116.77,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 8,
+   "shape": "Block",
+   "pos": [
+    15.251,
+    1.78,
+    7.693
+   ],
+   "yaw": 63.23,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 8,
+   "shape": "Block",
+   "pos": [
+    15.251,
+    5.7,
+    7.693
+   ],
+   "yaw": 63.23,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 9,
+   "shape": "Block",
+   "pos": [
+    12.078,
+    1.78,
+    12.078
+   ],
+   "yaw": 45.0,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 9,
+   "shape": "Block",
+   "pos": [
+    12.078,
+    5.7,
+    12.078
+   ],
+   "yaw": 45.0,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 10,
+   "shape": "Block",
+   "pos": [
+    7.693,
+    1.78,
+    15.251
+   ],
+   "yaw": 26.77,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 10,
+   "shape": "Block",
+   "pos": [
+    7.693,
+    5.7,
+    15.251
+   ],
+   "yaw": 26.77,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 11,
+   "shape": "Block",
+   "pos": [
+    -7.693,
+    1.78,
+    15.251
+   ],
+   "yaw": -26.77,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 11,
+   "shape": "Block",
+   "pos": [
+    -7.693,
+    5.7,
+    15.251
+   ],
+   "yaw": -26.77,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 12,
+   "shape": "Block",
+   "pos": [
+    -12.078,
+    1.78,
+    12.078
+   ],
+   "yaw": -45.0,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 12,
+   "shape": "Block",
+   "pos": [
+    -12.078,
+    5.7,
+    12.078
+   ],
+   "yaw": -45.0,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 13,
+   "shape": "Block",
+   "pos": [
+    -15.251,
+    1.78,
+    7.693
+   ],
+   "yaw": -63.23,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_blue",
+   "index": 13,
+   "shape": "Block",
+   "pos": [
+    -15.251,
+    5.7,
+    7.693
+   ],
+   "yaw": -63.23,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 14,
+   "shape": "Block",
+   "pos": [
+    -15.251,
+    1.78,
+    -7.693
+   ],
+   "yaw": -116.77,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 14,
+   "shape": "Block",
+   "pos": [
+    -15.251,
+    5.7,
+    -7.693
+   ],
+   "yaw": -116.77,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 15,
+   "shape": "Block",
+   "pos": [
+    -12.078,
+    1.78,
+    -12.078
+   ],
+   "yaw": -135.0,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 15,
+   "shape": "Block",
+   "pos": [
+    -12.078,
+    5.7,
+    -12.078
+   ],
+   "yaw": -135.0,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 16,
+   "shape": "Block",
+   "pos": [
+    -7.693,
+    1.78,
+    -15.251
+   ],
+   "yaw": -153.23,
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_barrier_red",
+   "index": 16,
+   "shape": "Block",
+   "pos": [
+    -7.693,
+    5.7,
+    -15.251
+   ],
+   "yaw": -153.23,
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "kind": "fence"
+  },
+  {
+   "asset": "ring_mast",
+   "index": 19,
+   "shape": "Block",
+   "pos": [
+    36.5,
+    0.95,
+    -18.5
+   ],
+   "yaw": 116.88,
+   "size": [
+    4.2,
+    1.9,
+    4.2
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_mast",
+   "index": 19,
+   "shape": "Block",
+   "pos": [
+    36.5,
+    11.5,
+    -18.5
+   ],
+   "yaw": 116.88,
+   "size": [
+    2.0,
+    19.2,
+    2.0
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_mast",
+   "index": 19,
+   "shape": "Block",
+   "pos": [
+    35.965,
+    23.7,
+    -18.229
+   ],
+   "yaw": 116.88,
+   "size": [
+    10.4,
+    5.6,
+    3.4
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_mast",
+   "index": 20,
+   "shape": "Block",
+   "pos": [
+    -36.5,
+    0.95,
+    -18.5
+   ],
+   "yaw": -116.88,
+   "size": [
+    4.2,
+    1.9,
+    4.2
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_mast",
+   "index": 20,
+   "shape": "Block",
+   "pos": [
+    -36.5,
+    11.5,
+    -18.5
+   ],
+   "yaw": -116.88,
+   "size": [
+    2.0,
+    19.2,
+    2.0
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_mast",
+   "index": 20,
+   "shape": "Block",
+   "pos": [
+    -35.965,
+    23.7,
+    -18.229
+   ],
+   "yaw": -116.88,
+   "size": [
+    10.4,
+    5.6,
+    3.4
+   ],
+   "kind": "solid"
+  },
+  {
+   "asset": "ring_floor",
+   "index": 0,
+   "shape": "Cylinder",
+   "pos": [
+    0,
+    -0.44,
+    0
+   ],
+   "yaw": 0,
+   "axis": "Y",
+   "height": 1.12,
+   "radius": 18.6,
+   "size": [
+    37.2,
+    1.12,
+    37.2
+   ],
+   "kind": "floor",
+   "note": "Y-up size; StreetCourt turns it onto the X axis. Top is y = 0.12."
+  }
+ ],
+ "lights": [
+  {
+   "type": "SpotLight",
+   "index": 19,
+   "pos": [
+    34.359,
+    23.2,
+    -17.415
+   ],
+   "dir": [
+    -0.764,
+    -0.516,
+    0.387
+   ],
+   "color": "#FFC27A",
+   "range": 60,
+   "angle": 70,
+   "brightness": 9,
+   "shadows": false
+  },
+  {
+   "type": "SpotLight",
+   "index": 20,
+   "pos": [
+    -34.359,
+    23.2,
+    -17.415
+   ],
+   "dir": [
+    0.764,
+    -0.516,
+    0.387
+   ],
+   "color": "#FFC27A",
+   "range": 60,
+   "angle": 70,
+   "brightness": 9,
+   "shadows": false
+  }
+ ]
+}

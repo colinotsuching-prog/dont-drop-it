@@ -1,97 +1,103 @@
+-- The map vote. Three equal pictures, one Vote button each, one shared clock.
 local Theme=require(script.Parent.UITheme)
-local Sky=require(script.Parent.SkyTheme)
+local Kit=require(script.Parent.UIKit)
 local Motion=Theme.Motion
 local UIS=game:GetService("UserInputService")
 local RunService=game:GetService("RunService")
 local GuiService=game:GetService("GuiService")
 local View={}
 local make=Theme.make
-local Colors=Theme.Colors
+local C=Kit.Colors
+local px,rel=UDim2.fromOffset,UDim2.fromScale
+local center=Vector2.new(.5,.5)
+local edge=Kit.Line.Card
 local Loader=require(script.Parent.VisualAssetLoader)
-local lavender=Color3.fromHex("E6E3FF")
-local accents={Classroom=Colors.Gold,["Living Room"]=Color3.fromRGB(228,178,195),Supermarket=Color3.fromRGB(144,201,175),Gym=Color3.fromRGB(151,189,217)}
-local function label(parent,name,text,size,color)
- local obj=Theme.label(parent,name,text,UDim2.new(),UDim2.new(),size,color or Sky.Ink,true)
- obj.TextXAlignment=Enum.TextXAlignment.Center;return obj
+-- Loading color behind each arena, taken from its own walls.
+local accents={Classroom=C.Sun,["Living Room"]=Color3.fromRGB(228,178,195),Supermarket=Color3.fromRGB(144,201,175),Gym=Color3.fromRGB(151,189,217)}
+
+local function mapCard(self,i,choose)
+ local card=Kit.card(self.Sheet.Root,"Choice"..i,{AnchorPoint=center},true)
+ local window=Kit.box(card,"PreviewWindow",{Position=px(edge,edge),BackgroundColor3=C.Track,ClipsDescendants=true})
+ local preview=make("ViewportFrame",{Name="Preview",Size=rel(1.08,1.08),Position=rel(-.04,-.04),BackgroundColor3=C.Sky,
+  Ambient=Color3.fromRGB(189,197,214),LightColor=Color3.fromRGB(255,249,236),LightDirection=Vector3.new(-.4,-1,-.25),Active=false},window)
+ local camera=make("Camera",{FieldOfView=62},preview)
+ preview.CurrentCamera=camera
+ local still=make("ImageLabel",{Name="BlenderRender",Size=rel(1,1),BackgroundTransparency=1,ScaleType=Enum.ScaleType.Crop,ZIndex=22,Active=false},window)
+ local function showReadyImage()
+  -- Keep a live viewport underneath until the image is painted, then stop
+  -- drawing it. This also keeps the 3D fallback out of the rounded corners.
+  preview.Visible=not (still.Visible and still.IsLoaded and still:GetAttribute("DDMissingImage")==false)
+ end
+ still:GetAttributeChangedSignal("DDMissingImage"):Connect(showReadyImage)
+ still:GetPropertyChangedSignal("IsLoaded"):Connect(showReadyImage)
+ still:GetPropertyChangedSignal("Visible"):Connect(showReadyImage)
+ local dim=Kit.box(window,"UnselectedTint",{Size=rel(1,1),BackgroundColor3=C.Ink,BackgroundTransparency=1,Active=false,ZIndex=23})
+ local reveal=Kit.box(window,"Reveal",{Size=rel(1,1),ZIndex=24,Active=false})
+ local rule=Kit.box(card,"Rule",{BackgroundColor3=C.Ink})
+ local name=Kit.text(card,"MapName","","Heading",{TextSize=24,TextTruncate=Enum.TextTruncate.AtEnd})
+ local chosen=Kit.pill(card,"Chosen","Your vote",C.Go,{Size=px(88,24),AnchorPoint=Vector2.new(1,0),Visible=false,ZIndex=26})
+ local count=Kit.text(card,"Count","0 votes","Strong")
+ -- One block per voter, so a glance shows how close the vote is.
+ local barsHolder=Kit.box(card,"VoteBars",{BackgroundColor3=C.Track})
+ Theme.corner(barsHolder,6)
+ Kit.outline(barsHolder,2)
+ local bars={}
+ for n=1,16 do bars[n]=Kit.box(barsHolder,"Voter",{BackgroundColor3=C.Go,Visible=false}) end
+ local play=Kit.button(card,"Vote","Vote","primary")
+ Kit.say(play,"Vote")
+ -- A controller focuses the whole card. Mouse and touch can use either target.
+ play.Selectable=false
+ local cover=Kit.box(preview,"PreviewLoading",{Size=rel(1,1),BackgroundColor3=C.Mist})
+ local waiting=Kit.text(cover,"Preparing","Preparing preview…","Strong",{Position=rel(.08,.2),Size=rel(.84,.62),TextWrapped=true,
+  TextXAlignment=Enum.TextXAlignment.Center})
+ local item={Still=still,Reveal=reveal,Button=card,Play=play,Window=window,Preview=preview,Camera=camera,Name=name,Count=count,
+  Chosen=chosen,Rule=rule,Loading=cover,LoadingLabel=waiting,Dim=dim,Bars=bars,BarsHolder=barsHolder}
+ local function hover(value)item.Hovered=value;self:styleCard(item)end
+ card.MouseEnter:Connect(function()hover(true)end);card.MouseLeave:Connect(function()hover(false)end)
+ card.SelectionGained:Connect(function()hover(true)end);card.SelectionLost:Connect(function()hover(false)end)
+ card.Activated:Connect(function()choose(item)end)
+ play.Activated:Connect(function()choose(item)end)
+ return item
 end
 
 function View:init(ui)
  self.UI=ui;self.Cards={};self.SelectionId=nil
- self.Root=make("Frame",{Name="MapSelection",Size=UDim2.fromScale(1,1),BackgroundTransparency=1,Visible=false,Active=true,ZIndex=14},ui.Gui.Root)
- -- Fill the side and top insets while keeping the vote targets in the safe area.
- Sky.backdrop(self.Root)
- self.Layout=make("Frame",{Name="Layout",AnchorPoint=Vector2.new(.5,.5),Position=UDim2.fromScale(.5,.5),Size=UDim2.fromOffset(1120,800),BackgroundTransparency=1},self.Root)
- self.Layout.ZIndex=15
- self.Scale=make("UIScale",{Scale=1},self.Layout)
- self.Heading=label(self.Layout,"Title","VOTE FOR A MAP",48,Colors.White)
- Theme.Lettering.outline(self.Heading,.127).Color=Sky.Ink
- self.Balloons=make("ImageLabel",{Name="Emblem",AnchorPoint=Vector2.new(.5,.5),BackgroundTransparency=1,ScaleType=Enum.ScaleType.Fit},self.Layout)
- Loader.apply(self.Balloons,"ImageContent","MapEmblem",function(label,name)
-  require(script.Parent.StickerFallback).show(label,name)
- end)
- self.Mode=label(self.Layout,"ModeStatus","Multiplayer",24,Colors.White)
- self.Mode.BackgroundTransparency=.05
- Theme.corner(self.Mode,90)
- Theme.stroke(self.Mode,Sky.White,2,.25)
- self.Timer=label(self.Layout,"Countdown","",20,Sky.Ink)
- self.Timer.BackgroundColor3=Colors.Gold;self.Timer.BackgroundTransparency=0;Theme.corner(self.Timer,90);Theme.stroke(self.Timer,Sky.White,2,0)
- for i=1,3 do
-  local card=make("TextButton",{Name="Choice"..i,Text="",AutoButtonColor=false,BackgroundColor3=Sky.White,AnchorPoint=Vector2.new(.5,.5)},self.Layout)
-  card.SelectionImageObject=make("ImageLabel",{Name="FocusOverlay",Size=UDim2.fromScale(1,1),BackgroundTransparency=1,Image=""},card)
-  Theme.corner(card,36)
-  local border=Theme.stroke(card,Sky.White,3,0)
-  Motion.button(card)
-  Theme.shadow(card,7).BackgroundColor3=Sky.Purple
-  make("UIGradient",{Color=ColorSequence.new(Sky.White,lavender),Rotation=90},card)
-  local window=make("Frame",{Name="PreviewWindow",BackgroundTransparency=1,ClipsDescendants=true},card);Theme.corner(window,16)
-  local preview=make("ViewportFrame",{Name="Preview",Size=UDim2.fromScale(1.08,1.08),Position=UDim2.fromScale(-.04,-.04),BackgroundColor3=Colors.Sky,Ambient=Color3.fromRGB(189,197,214),LightColor=Color3.fromRGB(255,249,236),LightDirection=Vector3.new(-.4,-1,-.25),Active=false},window);Theme.corner(preview,16)
-  local camera=make("Camera",{FieldOfView=62},preview);preview.CurrentCamera=camera
-  local still=make("ImageLabel",{Name="BlenderRender",Size=UDim2.fromScale(1,1),BackgroundTransparency=1,ScaleType=Enum.ScaleType.Crop,ZIndex=22,Active=false},window)
-  Theme.corner(still,22)
-  local function showReadyImage()
-   -- Keep a live viewport underneath until the image is painted, then stop
-   -- drawing it. This also keeps the 3D fallback out of the rounded corners.
-   preview.Visible=not (still.Visible and still.IsLoaded and still:GetAttribute("DDMissingImage")==false)
-  end
-  still:GetAttributeChangedSignal("DDMissingImage"):Connect(showReadyImage)
-  still:GetPropertyChangedSignal("IsLoaded"):Connect(showReadyImage)
-  still:GetPropertyChangedSignal("Visible"):Connect(showReadyImage)
-  local dim=make("Frame",{Name="UnselectedTint",Size=UDim2.fromScale(1,1),BackgroundColor3=Sky.Ink,BackgroundTransparency=1,Active=false,ZIndex=23},window);Theme.corner(dim,22)
-  local index=label(card,"Index",tostring(i),17)
-  index.ZIndex=26;index.BackgroundTransparency=0;Theme.corner(index,70);Theme.stroke(index,Sky.White,3,0)
-  local name=label(card,"MapName","",29);name.TextWrapped=false
-  local chosen=label(card,"Chosen","Your vote",14,Sky.White)
-  chosen.ZIndex=26;chosen.BackgroundColor3=Sky.Purple;chosen.BackgroundTransparency=0
-  Theme.corner(chosen,90);Theme.stroke(chosen,Sky.White,2,0);chosen.Visible=false
-  local barsHolder=make("Frame",{Name="VoteBars",BackgroundTransparency=1},card);local bars={}
-  for n=1,16 do bars[n]=make("Frame",{Size=UDim2.new(1/16,-3,1,0),Position=UDim2.fromScale((n-1)/16,0),BackgroundColor3=Colors.Soft},barsHolder);Theme.corner(bars[n],5)end
-  local count=label(card,"Count","0 votes",17,Sky.Muted)
-  local play=Theme.button(card,"Vote","Vote",UDim2.new(),UDim2.fromOffset(128,44),Sky.Purple)
-  Theme.Lettering.outline(play)
-  -- A controller focuses the whole card. Mouse and touch can use either target.
-  play.Selectable=false
-  local cover=make("Frame",{Name="PreviewLoading",Size=UDim2.fromScale(1,1),BackgroundColor3=lavender},preview)
-  local waiting=label(cover,"Preparing","Preparing preview…",16);waiting.Position=UDim2.fromScale(.08,.2);waiting.Size=UDim2.fromScale(.84,.62);waiting.TextWrapped=true
-  local reveal=make("Frame",{Name="Reveal",Size=UDim2.fromScale(1,1),BackgroundColor3=Sky.White,BorderSizePixel=0,ZIndex=24,Active=false},window)
-  local item={Still=still,Reveal=reveal,Button=card,Play=play,Window=window,Preview=preview,Camera=camera,Index=index,Name=name,Count=count,Chosen=chosen,Border=border,Loading=cover,LoadingLabel=waiting,Dim=dim,Bars=bars,BarsHolder=barsHolder}
-  self.Cards[i]=item
-  local function hover(value)item.Hovered=value;self:styleCard(item)end
-  card.MouseEnter:Connect(function()hover(true)end);card.MouseLeave:Connect(function()hover(false)end)
-  card.SelectionGained:Connect(function()hover(true)end);card.SelectionLost:Connect(function()hover(false)end)
-  local function choose()
-   local state=ui.State
-   if not self.Root.Visible or not item.Map or state.Phase~="Voting" or state.SelectedMap or state.SelectionId~=self.SelectionId or workspace:GetServerTimeNow()>=state.EndsAt then return end
-   -- Both controls may see the same touch when the nested button is pressed.
-   local stamp=os.clock()
-   if item.LastActivation and stamp-item.LastActivation<.14 then return end
-   item.LastActivation=stamp
-   ui.Remote:FireServer("Vote",{Map=item.Map,SelectionId=state.SelectionId,MatchId=state.MatchId})
-  end
-  card.Activated:Connect(choose)
-  play.Activated:Connect(choose)
+ self.Root=make("Frame",{Name="MapSelection",Size=rel(1,1),BackgroundTransparency=1,Visible=false,Active=true,ZIndex=14},ui.Gui.Root)
+ Kit.backdrop(self.Root)
+ local sheet=Kit.panel(self.Root,"Layout",{Title="VOTE FOR A MAP",Color=C.Sky,
+  Art=function(header)
+   self.Balloons=Kit.balloon(header,"Emblem",44,{Line=3})
+   return self.Balloons
+  end})
+ self.Sheet=sheet
+ self.Layout=sheet.Root
+ self.Heading=sheet.Title
+ self.ModePill,self.Mode=Kit.pill(self.Layout,"ModeStatus","Multiplayer",C.Grape,{Size=px(176,32)})
+ Theme.corner(self.ModePill,16)
+ Kit.voice(self.Mode,"Button",16)
+ self.TimerPill,self.Timer=Kit.pill(self.Layout,"Countdown","",C.Sun)
+ Kit.corner(self.TimerPill)
+ Kit.outline(self.TimerPill)
+ Kit.voice(self.Timer,"Number",24)
+ self.Progress=Kit.text(self.Layout,"VoteProgress","","Number",{TextXAlignment=Enum.TextXAlignment.Right})
+ local function choose(item)
+  local state=ui.State
+  if not self.Root.Visible or not item.Map or state.Phase~="Voting" or state.SelectedMap or state.SelectionId~=self.SelectionId or workspace:GetServerTimeNow()>=state.EndsAt then return end
+  -- Both controls may see the same touch when the nested button is pressed.
+  local stamp=os.clock()
+  if item.LastActivation and stamp-item.LastActivation<.14 then return end
+  item.LastActivation=stamp
+  ui.Remote:FireServer("Vote",{Map=item.Map,SelectionId=state.SelectionId,MatchId=state.MatchId})
  end
- self.Progress=label(self.Layout,"VoteProgress","",21,Sky.White)
- Theme.Lettering.outline(self.Progress,.09).Color=Sky.Ink
+ for i=1,3 do self.Cards[i]=mapCard(self,i,choose) end
+ for i=1,3 do
+  local b=self.Cards[i].Button
+  local back,ahead=self.Cards[i-1],self.Cards[i+1]
+  b.NextSelectionLeft=back and back.Button or b
+  b.NextSelectionRight=ahead and ahead.Button or b
+  b.NextSelectionUp=back and back.Button or b
+  b.NextSelectionDown=ahead and ahead.Button or b
+ end
  self.Cache=require(script.Parent.MapPreviewCache).new(self.Root,function()
   self:update(ui.State)
  end)
@@ -124,28 +130,35 @@ function View:modeStatus()
  local total=0
  for _,votes in pairs(state.Votes or {}) do total+=votes end
  local team=state.Team=="A" and "Blue" or "Red"
- self.Mode.Text=state.FFA and "FREE FOR ALL" or size>0 and (size.."v"..size.."   •   Team "..team) or state.BotsEnabled and "Bot Practice" or "Solo Practice"
- self.Mode.BackgroundColor3=size==0 and Sky.Purple or state.Team=="B" and Color3.fromHex("B33B66") or Color3.fromHex("355AC4")
- self.Progress.Text=state.SelectedMap and ("Next up   •   "..state.SelectedMap) or ("%d / %d votes in"):format(total,state.Voters or 0)
+ self.Mode.Text=state.FFA and "FREE FOR ALL" or size>0 and (size.."v"..size.."  •  Team "..team) or state.BotsEnabled and "Bot Practice" or "Solo Practice"
+ self.ModePill.BackgroundColor3=(state.FFA or size==0) and C.Grape or state.Team=="B" and C.TeamRed or C.TeamBlue
+ self.Progress.Text=state.SelectedMap and "Next up: "..state.SelectedMap or ("%d / %d votes in"):format(total,state.Voters or 0)
  self.Heading.Text=state.SelectedMap and "MAP SELECTED" or "VOTE FOR A MAP"
 end
 
 function View:styleCard(card)
- local winner=self.UI.State.SelectedMap
+ local state=self.UI.State
+ local winner=state.SelectedMap
  local selected=card.Map~=nil and (winner or self.Selected)==card.Map
- local accent=accents[card.Map]or Colors.Blue
- card.Index.BackgroundColor3=accent;card.Chosen.Visible=selected
- card.Chosen.Text=winner and "Selected" or "Your vote"
- card.Play.Text=winner and (selected and "Winner" or "Closed") or selected and "Voted" or "Vote"
- local style=selected and "green" or winner and "plain" or "purple"
- if card.VoteStyle~=style then
-  card.VoteStyle=style
-  Sky.pill(card.Play,style)
+ local canVote=state.Phase=="Voting" and not winner and card.Map~=nil
+ card.Chosen.Visible=selected
+ card.Chosen.Label.Text=winner and "Selected" or "Your vote"
+ card.Window.BackgroundColor3=accents[card.Map] or C.Track
+ card.Button.BackgroundColor3=selected and C.Go:Lerp(C.Paper,.55) or C.Paper
+ local caption=winner and (selected and "Winner" or "Closed") or selected and "Voted" or "Vote"
+ local style=winner and selected and "sun" or (selected or not self.Selected) and "primary" or "secondary"
+ local look=caption..style
+ if card.Look~=look then
+  card.Look=look
+  Kit.say(card.Play,caption)
+  Kit.setStyle(card.Play,style)
+  Kit.setEnabled(card.Play,caption~="Closed")
  end
- card.Border.Thickness=selected and 5 or card.Hovered and 4 or 3
- card.Border.Color=selected and Sky.Purple or card.Hovered and Color3.fromHex("AB9AFF") or Sky.White
- card.Count.TextColor3=selected and Sky.Ink or Sky.Muted
- local alpha=(winner or self.Selected) and not selected and not card.Hovered and .86 or 1
+ card.Play.Selectable=false
+ card.Play.Active=canVote
+ card.Button.Active=canVote
+ card.Count.TextColor3=selected and C.Ink or C.Muted
+ local alpha=(winner or self.Selected) and not selected and not card.Hovered and .7 or 1
  if card.LastAlpha~=alpha then
   card.LastAlpha=alpha
   Motion.tween(card.Dim,{BackgroundTransparency=alpha},.2,Enum.EasingStyle.Quad,"choice")
@@ -240,8 +253,8 @@ function View:update(state)
   for n,bar in ipairs(card.Bars)do
    bar.Visible=n<=capacity
    if bar.Visible then
-    bar.Size=UDim2.new(1/capacity,-3,1,0);bar.Position=UDim2.fromScale((n-1)/capacity,0)
-    bar.BackgroundColor3=n<=votes and Sky.Purple or Sky.Ink;bar.BackgroundTransparency=n<=votes and 0 or .86
+    bar.Size=UDim2.new(1/capacity,n<capacity and -2 or 0,1,0);bar.Position=rel((n-1)/capacity,0)
+    bar.BackgroundColor3=n<=votes and C.Go or C.Track
    end
   end
   self:styleCard(card)
@@ -249,18 +262,23 @@ function View:update(state)
  end
  self:modeStatus()
  self.Root:SetAttribute("PreviewsReady",self:isReady())
- for _,card in ipairs(self.Cards)do
-  local canVote=state.Phase=="Voting" and not state.SelectedMap and card.Map~=nil
-  card.Play.Active=canVote;card.Button.Active=canVote
- end
  self:tick()
 end
 function View:tick()
  if not self.Root.Visible then return end
  local state=self.UI.State
  local seconds=math.max(0,math.ceil((state.EndsAt or 0)-workspace:GetServerTimeNow()))
- self.Timer.Visible=not state.SelectedMap
- self.Timer.Text=seconds.."s"
+ self.TimerPill.Visible=not state.SelectedMap
+ local hurry=seconds<=5
+ if self.Seconds~=seconds then
+  self.Seconds=seconds
+  self.Timer.Text=seconds.."s"
+  if self.Hurry~=hurry then
+   self.Hurry=hurry
+   self.TimerPill.BackgroundColor3=hurry and C.Red or C.Sun
+   Kit.voice(self.Timer,hurry and "Button" or "Number",24)
+  end
+ end
  local t=os.clock()-(self.OpenedAt or os.clock())
  self.Balloons.Rotation=Motion.Reduced()and 0 or 3*math.sin(t*1.7)
  for i,card in ipairs(self.Cards)do
@@ -270,68 +288,65 @@ function View:tick()
   card.Preview.Position=Motion.Reduced()and UDim2.fromScale(-.04,-.04)or UDim2.fromScale(-.04+math.sin(t*.18+i)*.012,-.04+math.sin(t*.14+i)*.006)
  end
 end
+-- Three pictures side by side, or stacked in portrait. Type keeps its size;
+-- only the pictures give way on small screens.
 function View:resize(size)
+ size=size/(self.Root:GetAttribute("UIKitZoom") or 1)
  if size.X<128 or size.Y<160 then return end
- local portrait=size.Y>size.X*1.06
- local compact=not portrait and (size.Y<560 or size.X<920)
+ local view=Kit.screen(size)
+ local portrait,compact=view.Portrait,view.Compact
  self.Compact=portrait or compact
- -- A single design scale keeps card lettering and image proportions intact on TV.
- local width=portrait and 420 or compact and 912 or 1536
- local height=portrait and 745 or compact and 475 or 866
- self.Scale.Scale=math.min(size.X/(width*1.08),size.Y/(height*1.023),portrait and 1.85 or 1.6)
- self.Layout.Size=UDim2.fromOffset(width,height)
- local function px(desktop,phone,narrow)
-  return portrait and narrow or compact and phone or desktop
+ local margin=compact and 8 or 24
+ local gap=view.Gap
+ local w=math.floor(math.min(view.W-margin*2,portrait and 560 or 1120))
+ local h=math.floor(math.min(view.H-margin*2,portrait and 960 or compact and 440 or 600))
+ self.Layout.Position=rel(.5,.5)
+ Kit.scale(self.Layout,view.Scale)
+ local x,y,bw,bh=self.Sheet:layout(w,h,compact)
+ local band,tall=self.Sheet.Band,self.Sheet.CloseSize
+ Kit.place(self.TimerPill,w-4-view.Pad-72,4+(band-tall)*.5,72,tall)
+ local foot=compact and 28 or 32
+ local pill=compact and 160 or 192
+ Kit.place(self.ModePill,x,y+bh-foot,pill,foot)
+ self.Progress.TextSize=compact and 16 or 18
+ self.Progress.Position,self.Progress.Size=px(x+pill+gap,y+bh-foot),px(bw-pill-gap,foot)
+ local columns=portrait and 1 or 3
+ local rows=3/columns
+ local cw=math.floor((bw-gap*(columns-1))/columns)
+ local ch=math.floor((bh-foot-gap*rows)/rows)
+ -- A short wide card puts the picture on the left instead of on top.
+ local side=portrait and ch<200
+ local pad=compact and 8 or 12
+ local bh2=compact and 44 or 48
+ for i,card in ipairs(self.Cards) do
+  local cx,cy=x+(portrait and 0 or (i-1)*(cw+gap)),y+(portrait and (i-1)*(ch+gap) or 0)
+  Kit.place(card.Button,cx,cy,cw,ch)
+  card.BasePosition=card.Button.Position
+  local copy=pad+28+(compact and 4 or 8)+bh2+pad
+  local pw=side and math.floor(cw*.44) or cw-edge*2
+  local ph=side and ch-edge*2 or ch-copy-edge*2
+  card.Window.Size=px(pw,ph)
+  for _,part in {card.Window,card.Still,card.Dim,card.Reveal} do Kit.cap(part,side and "Left" or "Top") end
+  card.Rule.Position=side and px(edge+pw,edge) or px(edge,edge+ph)
+  card.Rule.Size=side and px(edge,ch-edge*2) or px(cw-edge*2,edge)
+  card.Chosen.Position=px(edge+pw-8,edge+8)
+  local left=side and pw+edge*2+pad or pad+edge
+  local inner=cw-left-pad-edge
+  local top=side and math.max(edge+pad,math.floor((ch-(28+20+4+12+12+bh2))*.5)) or edge*2+ph+pad
+  card.Name.TextSize=compact and 20 or 24
+  card.Name.Position,card.Name.Size=px(left,top),px(inner,28)
+  if side then
+   card.Count.Position,card.Count.Size=px(left,top+28),px(inner,20)
+   card.BarsHolder.Position,card.BarsHolder.Size=px(left,top+52),px(inner,12)
+   Kit.place(card.Play,left,top+76,inner,bh2)
+  else
+   local button=compact and 92 or 128
+   local row=top+28+(compact and 4 or 8)
+   card.Count.TextSize=compact and 14 or 16
+   card.Count.Position,card.Count.Size=px(left,row+math.floor((bh2-36)*.5)),px(inner-button-pad,20)
+   card.BarsHolder.Position,card.BarsHolder.Size=px(left,row+math.floor((bh2-36)*.5)+24),px(inner-button-pad,12)
+   Kit.place(card.Play,left+inner-button,row,button,bh2)
+  end
  end
- local function rect(gui,x,y,w,h,text)
-  gui.Position=UDim2.fromOffset(x,y);gui.Size=UDim2.fromOffset(w,h)
-  if text then gui.TextSize=text end
- end
- local top=px(151,80,95)
- local gap=px(26,15,15)
- local cw=portrait and width or (width-gap*2)/3
- local ch=px(592,330,183)
- local badge=px(108,62,53)
- local title=px(66,38,32)
- rect(self.Heading,0,0,width,px(86,46,49),title)
- rect(self.Balloons,width*.5-px(346,205,174),px(56,32,26),badge,badge)
- local modeWidth=px(413,262,265)
- rect(self.Mode,(width-modeWidth)*.5,px(86,47,52),modeWidth,px(42,25,29),px(30,18,19))
- rect(self.Timer,width*.5+px(290,174,145),px(18,9,8),px(79,55,52),px(50,29,31),px(29,18,18))
- for i,card in ipairs(self.Cards)do
-  local x=portrait and 0 or (i-1)*(cw+gap)
-  local y=top+(portrait and (i-1)*(ch+gap) or 0)
-  card.BasePosition=UDim2.fromOffset(x+cw/2,y+ch/2)
-  card.Button.Position=card.BasePosition;card.Button.Size=UDim2.fromOffset(cw,ch)
-  local pad=px(12,8,8)
-  local pictureWidth=portrait and 180 or cw-2*pad
-  local pictureHeight=portrait and ch-2*pad or ch-px(166,102,0)
-  rect(card.Window,pad,pad,pictureWidth,pictureHeight)
-  local radius=px(23,14,14)
-  Theme.corner(card.Button,px(35,22,21));Theme.corner(card.Window,radius);Theme.corner(card.Still,radius);Theme.corner(card.Dim,radius)
-  local edge=px(23,14,14)
-  local bubble=px(62,37,32)
-  rect(card.Index,edge,edge,bubble,bubble,px(36,23,19))
-  local badgeWidth=px(142,95,89)
-  rect(card.Chosen,pad+pictureWidth-badgeWidth-9,edge,badgeWidth,bubble*.88,px(22,15,14))
-  local left=portrait and 190 or 0
-  local w=cw-left
-  local base=portrait and 11 or pad+pictureHeight
-  local nameHeight=px(61,40,47)
-  rect(card.Name,left+2,base,w-4,nameHeight,px(38,23,21))
-  local bh=px(65,39,46)
-  local bw=px(211,118,182)
-  local bx=portrait and left+(w-bw)/2 or cw-bw-px(24,15,0)
-  local by=portrait and 118 or base+nameHeight+px(5,3,0)
-  rect(card.Play,bx,by,bw,bh,px(38,23,26))
-  local vw=portrait and 170 or bx-px(59,34,0)
-  local vx=portrait and left+(w-vw)/2 or px(30,17,0)
-  local vy=portrait and 55 or by
-  local countHeight=px(41,25,29)
-  rect(card.Count,vx,vy,vw,countHeight,px(29,18,20))
-  rect(card.BarsHolder,vx,vy+countHeight+3,vw,px(12,8,8))
- end
- local y=height-px(95,50,54)
- rect(self.Progress,0,y,width,px(68,42,46),px(32,21,20))
 end
 return View

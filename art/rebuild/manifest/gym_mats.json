@@ -1,0 +1,44 @@
+{
+ "name": "gym_mats",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 176,
+ "size": [
+  8.4147,
+  0.14,
+  11.9285
+ ],
+ "center": [
+  0.0,
+  0.05,
+  0.1067
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_mats__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_mats__gym_art.fbx",
+   "tris": 176,
+   "size": [
+    8.4147,
+    0.14,
+    11.9285
+   ],
+   "center": [
+    0.0,
+    0.05,
+    0.1067
+   ]
+  }
+ ],
+ "version": 2
+}

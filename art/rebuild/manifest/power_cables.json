@@ -1,0 +1,91 @@
+{
+ "name": "power_cables",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 604,
+ "size": [
+  32.1193,
+  10.053,
+  5.17
+ ],
+ "center": [
+  0.45,
+  16.355,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "span": 32,
+  "ends": [
+   [
+    -15.55,
+    21.3,
+    0.0
+   ],
+   [
+    16.45,
+    21.3,
+    0.0
+   ]
+  ]
+ },
+ "parts": [
+  {
+   "key": "power_cables__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/power_cables__metal_red.fbx",
+   "tris": 88,
+   "size": [
+    1.5524,
+    0.6147,
+    0.8342
+   ],
+   "center": [
+    5.35,
+    11.7907,
+    -0.3
+   ]
+  },
+  {
+   "key": "power_cables__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/power_cables__plastic_white.fbx",
+   "tris": 36,
+   "size": [
+    1.671,
+    2.1205,
+    0.9485
+   ],
+   "center": [
+    5.33,
+    12.3887,
+    -0.3
+   ]
+  },
+  {
+   "key": "power_cables__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/power_cables__rubber_black.fbx",
+   "tris": 480,
+   "size": [
+    32.1193,
+    8.5015,
+    5.17
+   ],
+   "center": [
+    0.45,
+    17.1307,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

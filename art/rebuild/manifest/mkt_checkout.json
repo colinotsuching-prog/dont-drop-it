@@ -1,0 +1,156 @@
+{
+ "name": "mkt_checkout",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 2200,
+ "size": [
+  6.34,
+  5.15,
+  10.26
+ ],
+ "center": [
+  0.0,
+  2.575,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_checkout__metal_green",
+   "material": "metal_green",
+   "fbx": "art/rebuild/export/mkt_checkout__metal_green.fbx",
+   "tris": 88,
+   "size": [
+    1.5,
+    1.375,
+    1.75
+   ],
+   "center": [
+    -1.4,
+    3.9275,
+    -3.2
+   ]
+  },
+  {
+   "key": "mkt_checkout__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_checkout__metal_yellow.fbx",
+   "tris": 334,
+   "size": [
+    6.26,
+    2.1476,
+    10.26
+   ],
+   "center": [
+    0.0,
+    3.5538,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_checkout__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_checkout__mkt_fresh.fbx",
+   "tris": 440,
+   "size": [
+    3.4005,
+    1.56,
+    8.43
+   ],
+   "center": [
+    0.4497,
+    3.99,
+    0.385
+   ]
+  },
+  {
+   "key": "mkt_checkout__mkt_goods",
+   "material": "mkt_goods",
+   "fbx": "art/rebuild/export/mkt_checkout__mkt_goods.fbx",
+   "tris": 82,
+   "size": [
+    1.0171,
+    1.45,
+    1.7228
+   ],
+   "center": [
+    0.7549,
+    4.035,
+    3.897
+   ]
+  },
+  {
+   "key": "mkt_checkout__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_checkout__mkt_signs.fbx",
+   "tris": 16,
+   "size": [
+    6.34,
+    4.1524,
+    7.7448
+   ],
+   "center": [
+    0.0,
+    3.0238,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_checkout__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_checkout__wood_dark.fbx",
+   "tris": 228,
+   "size": [
+    6.24,
+    5.15,
+    10.24
+   ],
+   "center": [
+    0.0,
+    2.575,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_checkout__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_checkout__wood_paint_green.fbx",
+   "tris": 704,
+   "size": [
+    6.2138,
+    1.9,
+    10.1885
+   ],
+   "center": [
+    0.0006,
+    1.62,
+    -0.0043
+   ]
+  },
+  {
+   "key": "mkt_checkout__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_checkout__wood_warm.fbx",
+   "tris": 308,
+   "size": [
+    6.32,
+    2.4184,
+    10.2
+   ],
+   "center": [
+    0.0,
+    2.0308,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

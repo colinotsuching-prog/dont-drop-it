@@ -1,0 +1,124 @@
+{
+ "name": "mkt_isle_melon",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 5544,
+ "size": [
+  12.14,
+  5.51,
+  8.14
+ ],
+ "center": [
+  0.0,
+  2.765,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_isle_melon__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_isle_melon__mkt_fresh.fbx",
+   "tris": 3484,
+   "size": [
+    11.4,
+    1.7771,
+    7.6674
+   ],
+   "center": [
+    0.0,
+    4.6314,
+    0.0188
+   ]
+  },
+  {
+   "key": "mkt_isle_melon__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_isle_melon__mkt_signs.fbx",
+   "tris": 28,
+   "size": [
+    12.14,
+    4.0628,
+    8.14
+   ],
+   "center": [
+    0.0,
+    3.2967,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_melon__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_isle_melon__wood_dark.fbx",
+   "tris": 316,
+   "size": [
+    12.02,
+    5.3793,
+    8.02
+   ],
+   "center": [
+    0.0,
+    2.6996,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_melon__wood_paint_cream",
+   "material": "wood_paint_cream",
+   "fbx": "art/rebuild/export/mkt_isle_melon__wood_paint_cream.fbx",
+   "tris": 880,
+   "size": [
+    11.9889,
+    2.6,
+    8.0062
+   ],
+   "center": [
+    -0.0056,
+    1.95,
+    -0.006
+   ]
+  },
+  {
+   "key": "mkt_isle_melon__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_isle_melon__wood_paint_green.fbx",
+   "tris": 176,
+   "size": [
+    12.04,
+    0.44,
+    8.04
+   ],
+   "center": [
+    0.0,
+    3.36,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_melon__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_isle_melon__wood_warm.fbx",
+   "tris": 660,
+   "size": [
+    12.12,
+    2.8497,
+    8.12
+   ],
+   "center": [
+    0.0,
+    2.5551,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

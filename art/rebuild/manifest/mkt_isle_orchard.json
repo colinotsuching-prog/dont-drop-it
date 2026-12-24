@@ -1,0 +1,124 @@
+{
+ "name": "mkt_isle_orchard",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 8460,
+ "size": [
+  12.1146,
+  5.3704,
+  8.176
+ ],
+ "center": [
+  0.0006,
+  2.6952,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_isle_orchard__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_isle_orchard__metal_yellow.fbx",
+   "tris": 88,
+   "size": [
+    1.9937,
+    1.9937,
+    8.16
+   ],
+   "center": [
+    0.0,
+    1.98,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_orchard__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_isle_orchard__mkt_fresh.fbx",
+   "tris": 5532,
+   "size": [
+    11.4611,
+    1.5923,
+    7.5356
+   ],
+   "center": [
+    0.0018,
+    4.539,
+    -0.0472
+   ]
+  },
+  {
+   "key": "mkt_isle_orchard__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_isle_orchard__mkt_signs.fbx",
+   "tris": 16,
+   "size": [
+    8.7356,
+    4.1805,
+    8.176
+   ],
+   "center": [
+    -0.0093,
+    3.2295,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_orchard__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_isle_orchard__wood_dark.fbx",
+   "tris": 756,
+   "size": [
+    12.04,
+    5.3704,
+    8.04
+   ],
+   "center": [
+    0.0,
+    2.6952,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_orchard__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_isle_orchard__wood_paint_green.fbx",
+   "tris": 1760,
+   "size": [
+    12.1146,
+    3.8261,
+    8.1037
+   ],
+   "center": [
+    0.0006,
+    1.9523,
+    0.0026
+   ]
+  },
+  {
+   "key": "mkt_isle_orchard__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_isle_orchard__wood_warm.fbx",
+   "tris": 308,
+   "size": [
+    11.98,
+    0.52,
+    7.96
+   ],
+   "center": [
+    0.0,
+    3.72,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

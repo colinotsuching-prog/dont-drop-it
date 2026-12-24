@@ -3,33 +3,13 @@
 local Players=game:GetService("Players")
 local Gui=game:GetService("GuiService")
 local Input=game:GetService("UserInputService")
-local Theme=require(script.Parent.UITheme)
-local Sky=require(script.Parent.SkyTheme)
-local Loader=require(script.Parent.VisualAssetLoader)
-local make, motion=Theme.make, Theme.Motion
-local px, rel, hex=UDim2.fromOffset, UDim2.fromScale, Color3.fromHex
-local center=Vector2.new(.5,.5)
-local heavy=Theme.Fonts.Heading
-local white,ink,muted=Sky.White,Sky.Ink,Sky.Muted
-local paper=Sky.Paper
+local Kit=require(script.Parent.UIKit)
+local motion=Kit.Motion
+local C=Kit.Colors
+local px,rel=UDim2.fromOffset,UDim2.fromScale
+local middle=Vector2.new(.5,.5)
 local View={}
 View.__index=View
-
-local function label(parent,name,text,position,size,font,color)
- return make("TextLabel",{Name=name,Text=text,Position=position,Size=size,TextScaled=true,
-  FontFace=font or heavy,TextColor3=color or ink,BackgroundTransparency=1,
-  TextXAlignment=Enum.TextXAlignment.Left},parent)
-end
-
-local function button(parent,name,text,position,size,primary,callback)
- local b=make("TextButton",{Name=name,Text=text,Position=position,Size=size,AnchorPoint=center,
-  FontFace=heavy,TextSize=18,TextColor3=primary and white or ink,
-  AutoButtonColor=false,Selectable=true},parent)
- Sky.pill(b,primary and "purple" or "plain")
- motion.button(b)
- b.Activated:Connect(callback)
- return b
-end
 
 local function link(left,right)
  left.NextSelectionRight=right
@@ -54,64 +34,58 @@ function View.new(ui)
    ui.Remote:FireServer("Spectate",{MatchId=s.MatchId,RoundId=s.RoundId})
   end
  end
- local root=make("Frame",{Name="Elimination",Visible=false,Active=true,BackgroundTransparency=1,
-  Size=rel(1,1),ZIndex=45},ui.Gui.Root)
+  -- Let the arena stay visible until the player chooses whether to spectate.
+ local root=Kit.clear(ui.Gui.Root,"Elimination",{Visible=false,Active=true,Size=rel(1,1),ZIndex=45})
  self.Root=root
- -- Let the arena stay visible until the player chooses whether to spectate.
- make("Frame",{Name="Shade",ZIndex=1,BackgroundColor3=ink,BackgroundTransparency=.48,
-  Position=px(-144,-144),Size=UDim2.new(1,288,1,288),Active=true},root)
- local panel=make("Frame",{Name="Panel",BackgroundColor3=paper,Size=px(524,274),
-  Position=rel(.5,.5),AnchorPoint=center},root)
- Sky.panel(panel)
- self.Scale=make("UIScale",{},panel)
- local art=make("ImageLabel",{Name="Illustration",Size=px(365,184),Position=px(157,2),
-  ImageRectSize=Vector2.new(756,382),
-  BackgroundColor3=paper,ScaleType=Enum.ScaleType.Crop,ImageTransparency=.05},panel)
- Theme.corner(art,18)
- local fade=make("Frame",{Name="Fade",Size=rel(1,1),BackgroundColor3=paper},art)
- Theme.corner(fade,18)
- make("UIGradient",{Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,0),NumberSequenceKeypoint.new(.46,.03),
-  NumberSequenceKeypoint.new(.72,.9),NumberSequenceKeypoint.new(1,.95)})},fade)
- local base=make("Frame",{Name="Base",Position=rel(0,.55),Size=rel(1,.45),BackgroundColor3=paper},art)
- make("UIGradient",{Rotation=90,Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,1),NumberSequenceKeypoint.new(.63,.05),NumberSequenceKeypoint.new(1,0)})},base)
- self.Meta=label(panel,"Match","",px(26,25),px(280,17),heavy,Sky.Purple)
- local title=label(panel,"Title","YOU'RE OUT!",px(22,49),px(307,59),heavy)
- Theme.Lettering.title(title).Color=ink
- self.Reason=label(panel,"Reason","",px(26,120),px(332,23),Theme.Fonts.Amount,ink)
- self.Count=label(panel,"Remaining","",px(26,157),px(445,19),Theme.Fonts.Amount,muted)
- self.Watch=button(panel,"Spectate","Spectate",px(138,221),px(225,64),true,spectate)
- self.Leave=button(panel,"Leave","Back to Lobby",px(385,221),px(225,64),false,leave)
- self.Watch.TextSize=23
- self.Leave.TextSize=21
+ Kit.backdrop(root)
+ self.Sheet=Kit.panel(root,"Panel",{Title="YOU'RE OUT!",Icon="Career",Color=C.Red})
+ local panel=self.Sheet.Root
+ self.Scale=Instance.new("UIScale");self.Scale.Parent=panel
+ self.Reason=Kit.text(panel,"Reason","","Number",{TextSize=20,TextWrapped=true})
+ self.MetaBox,self.Meta=Kit.pill(panel,"Match","",C.Paper)
+ self.CountBox,self.Count=Kit.pill(panel,"Remaining","",C.Sun)
+ self.Note=Kit.text(panel,"Note","","Small",{TextWrapped=true})
+ self.Watch=Kit.button(panel,"Spectate","Spectate","primary",{TextSize=20},spectate)
+ self.Leave=Kit.button(panel,"Leave","Back to lobby","secondary",{TextSize=18},leave)
  link(self.Watch,self.Leave)
 
- local bar=make("Frame",{Name="Spectating",Visible=false,AnchorPoint=Vector2.new(.5,1),
-  Size=px(490,72),Position=UDim2.new(.5,0,1,-20),BackgroundColor3=paper,ZIndex=30},ui.Gui.Root)
+ local bar=Kit.card(ui.Gui.Root,"Spectating",{Visible=false,AnchorPoint=Vector2.new(.5,1),ZIndex=30})
  self.Bar=bar
- Theme.corner(bar,22);Theme.stroke(bar,white,2,0)
- Theme.shadow(bar,4).BackgroundColor3=Sky.Purple
- self.BarScale=make("UIScale",{},bar)
- local dot=make("Frame",{Name="Live",Size=px(9,9),Position=px(17,17),BackgroundColor3=hex("FF5263")},bar)
- Theme.corner(dot,9)
- label(bar,"Header","SPECTATING",px(33,14),px(147,15),heavy,muted)
- self.Actor=label(bar,"Actor","",px(16,32),px(187,26),heavy)
- self.Next=button(bar,"Next","Next player",px(272,36),px(121,50),false,function()
+ self.Header=Kit.text(bar,"Header","Spectating","Small",{TextColor3=C.Muted})
+ self.Actor=Kit.text(bar,"Actor","","Number",{TextSize=20,TextTruncate=Enum.TextTruncate.AtEnd})
+ self.Next=Kit.button(bar,"Next","Next player","sky",{TextSize=16},function()
   if self.Bar.Visible then self:track(true) end
  end)
- self.Exit=button(bar,"Leave","Back to Lobby",px(411,36),px(140,50),true,leave)
- self.Next.TextSize=16;self.Exit.TextSize=16
+ self.Exit=Kit.button(bar,"Leave","Lobby","secondary",{TextSize=16},leave)
  link(self.Next,self.Exit)
- self.ResultLeave=button(ui.Results,"Leave","Back to Lobby",px(345,501),px(406,62),true,leave)
- self.ResultLeave.TextSize=24
+ self.ResultLeave=Kit.button(ui.Results,"Leave","BACK TO LOBBY","primary",{TextSize=24},leave)
  return self
 end
 
 function View:resize(available)
- self.Scale.Scale=math.clamp(math.min((available.X-24)/524,(available.Y-26)/274),.35,1.15)
- self.BarScale.Scale=math.clamp((available.X-18)/490,.4,1)
- self.Bar.Position=UDim2.new(.5,0,1,Input.TouchEnabled and -24 or -18)
+ local view=Kit.screen(available)
+ self.Scale.Scale=view.Scale
+ local w,h=math.min(view.W-16,520),math.min(view.H-16,view.Compact and 264 or 320)
+ local x,y,bw,bh=self.Sheet:layout(w,h,view.Compact)
+ local button=view.Compact and 48 or 60
+ local gap=view.Gap
+ Kit.place(self.Reason,x,y,bw,26)
+ local half=math.floor((bw-gap)*.5)
+ Kit.place(self.MetaBox,x,y+26+gap,half,32)
+ Kit.place(self.CountBox,x+half+gap,y+26+gap,half,32)
+ local top=y+26+gap+32+4
+ Kit.place(self.Note,x,top,bw,math.max(18,y+bh-button-gap-top))
+ Kit.place(self.Watch,x,y+bh-button,half,button)
+ Kit.place(self.Leave,x+half+gap,y+bh-button,half,button)
+ local wide=math.min(available.X-16,520)
+ local exit,after=wide<440 and 88 or 104,wide<440 and 116 or 136
+ self.Bar.Size=px(wide,68)
+ self.Bar.Position=UDim2.new(.5,0,1,Input.TouchEnabled and -24 or -16)
+ Kit.place(self.Exit,wide-10-exit,10,exit,48)
+ Kit.place(self.Next,wide-18-exit-after,10,after,48)
+ local name=wide-18-exit-after-28
+ Kit.place(self.Header,16,10,name,18)
+ Kit.place(self.Actor,16,30,name,26)
 end
 
 local function restoreSubject()
@@ -132,9 +106,7 @@ function View:track(advance)
  end
  table.sort(live,function(a,b)return a.Id<b.Id end)
  if #live<=1 and Gui.SelectedObject==self.Next then Gui.SelectedObject=self.Exit end
- self.Next.Active=#live>1
- self.Next.Selectable=self.Next.Active
- self.Next.TextTransparency=self.Next.Active and 0 or .48
+ if self.Next.Active~=(#live>1) then Kit.setEnabled(self.Next,#live>1) end
  local start=1
  for i,e in ipairs(live) do
   if e.Id==chosen then start=advance and i%#live+1 or i;break end
@@ -184,20 +156,15 @@ function View:show(state)
  end
  local size=state.PadMode or 0
  local mode=size>0 and (size.."v"..size) or "Practice"
- self.Meta.Text=state.FFA and "FREE FOR ALL" or string.upper(mode).."   /   ROUND "..(state.RoundNumber or 1).." OF "..(state.TotalRounds or 3)
+ self.Meta.Text=state.FFA and "Free for all" or mode.."  ·  Round "..(state.RoundNumber or 1).."/"..(state.TotalRounds or 3)
  self.Reason.Text=state.EliminationReason or "The balloon touched the floor."
  local count=state.Remaining or 0
- self.Count.Text=("%d %s still playing"):format(count,count==1 and "player" or "players")
+ self.Count.Text=("%d still playing"):format(count)
+ self.Note.Text=""
  if (state.RoundNumber or 1)<(state.TotalRounds or 1) then
-  self.Count.Text..=size>1 and "   /   Stay to rejoin if your team advances" or "   /   Waiting for the result"
- elseif size>1 then self.Count.Text..="   /   Leaving counts as a loss" end
+  self.Note.Text=size>1 and "Stay to rejoin if your team advances." or "Stay for the next round."
+ elseif size>1 then self.Note.Text="Leaving counts as a loss." end
  if changed then
-  if not self.Loaded then
-   self.Loaded=true
-   Loader.apply(self.Root.Panel.Illustration,"ImageContent","Mode5",function()
-    require(script.Parent.UIIcons).add(self.Root.Panel,"MapEmblem",px(357,20),px(134,127))
-   end)
-  end
   motion.pop(self.Root.Panel,rel(.5,.5))
   focus(self.Watch)
  end

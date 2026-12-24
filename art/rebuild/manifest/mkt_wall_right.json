@@ -1,0 +1,156 @@
+{
+ "name": "mkt_wall_right",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 2552,
+ "size": [
+  0.63,
+  22.2888,
+  83.8
+ ],
+ "center": [
+  43.585,
+  10.8556,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_wall_right__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/mkt_wall_right__metal_brass.fbx",
+   "tris": 176,
+   "size": [
+    0.21,
+    5.585,
+    7.0142
+   ],
+   "center": [
+    43.455,
+    3.0121,
+    23.7904
+   ]
+  },
+  {
+   "key": "mkt_wall_right__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_wall_right__metal_yellow.fbx",
+   "tris": 736,
+   "size": [
+    0.48,
+    3.0961,
+    83.3808
+   ],
+   "center": [
+    43.61,
+    8.1213,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_wall_right__mkt_plaster",
+   "material": "mkt_plaster",
+   "fbx": "art/rebuild/export/mkt_wall_right__mkt_plaster.fbx",
+   "tris": 2,
+   "size": [
+    0.0,
+    12.6,
+    83.8
+   ],
+   "center": [
+    43.7,
+    15.7,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_wall_right__mkt_tile",
+   "material": "mkt_tile",
+   "fbx": "art/rebuild/export/mkt_wall_right__mkt_tile.fbx",
+   "tris": 2,
+   "size": [
+    0.0,
+    9.4,
+    83.8
+   ],
+   "center": [
+    43.7,
+    4.7,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_wall_right__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/mkt_wall_right__window_warm.fbx",
+   "tris": 96,
+   "size": [
+    0.07,
+    1.9931,
+    5.7598
+   ],
+   "center": [
+    43.565,
+    7.6997,
+    23.7328
+   ]
+  },
+  {
+   "key": "mkt_wall_right__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_wall_right__wood_dark.fbx",
+   "tris": 572,
+   "size": [
+    0.58,
+    1.0137,
+    83.8
+   ],
+   "center": [
+    43.6,
+    0.4931,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_wall_right__wood_paint_cream",
+   "material": "wood_paint_cream",
+   "fbx": "art/rebuild/export/mkt_wall_right__wood_paint_cream.fbx",
+   "tris": 88,
+   "size": [
+    0.19,
+    10.7642,
+    7.612
+   ],
+   "center": [
+    43.655,
+    5.4498,
+    23.7524
+   ]
+  },
+  {
+   "key": "mkt_wall_right__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_wall_right__wood_paint_green.fbx",
+   "tris": 880,
+   "size": [
+    0.63,
+    22.2697,
+    83.8
+   ],
+   "center": [
+    43.585,
+    10.8461,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,134 @@
+{
+ "name": "plant_snake",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 2826,
+ "size": [
+  2.5754,
+  5.2214,
+  2.4737
+ ],
+ "center": [
+  0.1117,
+  2.6307,
+  -0.0372
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Cylinder",
+   "pos": [
+    0.0,
+    0.925,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.85,
+    2.4,
+    2.4
+   ],
+   "surface": "pot"
+  }
+ ],
+ "rail_path": [],
+ "tags": [],
+ "extra": {
+  "height": 5.2
+ },
+ "parts": [
+  {
+   "key": "plant_snake__bark",
+   "material": "bark",
+   "fbx": "art/rebuild/export/plant_snake__bark.fbx",
+   "tris": 176,
+   "size": [
+    1.1644,
+    0.1616,
+    1.4553
+   ],
+   "center": [
+    -0.0378,
+    1.65,
+    -0.0536
+   ]
+  },
+  {
+   "key": "plant_snake__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/plant_snake__leaf_broad.fbx",
+   "tris": 1930,
+   "size": [
+    2.5051,
+    3.7398,
+    2.4737
+   ],
+   "center": [
+    0.1469,
+    3.3715,
+    -0.0372
+   ]
+  },
+  {
+   "key": "plant_snake__soil",
+   "material": "soil",
+   "fbx": "art/rebuild/export/plant_snake__soil.fbx",
+   "tris": 60,
+   "size": [
+    1.84,
+    0.2091,
+    1.84
+   ],
+   "center": [
+    0.0,
+    1.6095,
+    0.0
+   ]
+  },
+  {
+   "key": "plant_snake__stucco_teal",
+   "material": "stucco_teal",
+   "fbx": "art/rebuild/export/plant_snake__stucco_teal.fbx",
+   "tris": 180,
+   "size": [
+    2.0794,
+    1.38,
+    2.0794
+   ],
+   "center": [
+    0.0,
+    0.79,
+    0.0
+   ]
+  },
+  {
+   "key": "plant_snake__terracotta",
+   "material": "terracotta",
+   "fbx": "art/rebuild/export/plant_snake__terracotta.fbx",
+   "tris": 480,
+   "size": [
+    2.352,
+    1.83,
+    2.352
+   ],
+   "center": [
+    0.0,
+    0.935,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

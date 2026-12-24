@@ -1,0 +1,220 @@
+{
+ "name": "lvg_nook",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 2066,
+ "size": [
+  14.4,
+  10.2,
+  3.73
+ ],
+ "center": [
+  26.2,
+  7.2,
+  35.635
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_nook__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lvg_nook__bulb_warm.fbx",
+   "tris": 120,
+   "size": [
+    0.663,
+    0.68,
+    0.6305
+   ],
+   "center": [
+    29.8,
+    8.88,
+    35.8
+   ]
+  },
+  {
+   "key": "lvg_nook__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_nook__cls_paper.fbx",
+   "tris": 216,
+   "size": [
+    8.8479,
+    2.8737,
+    2.3154
+   ],
+   "center": [
+    28.1447,
+    4.9,
+    35.5981
+   ]
+  },
+  {
+   "key": "lvg_nook__lvg_enamel",
+   "material": "lvg_enamel",
+   "fbx": "art/rebuild/export/lvg_nook__lvg_enamel.fbx",
+   "tris": 96,
+   "size": [
+    1.7,
+    1.0,
+    1.7
+   ],
+   "center": [
+    29.8,
+    9.2,
+    35.8
+   ]
+  },
+  {
+   "key": "lvg_nook__lvg_knit",
+   "material": "lvg_knit",
+   "fbx": "art/rebuild/export/lvg_nook__lvg_knit.fbx",
+   "tris": 144,
+   "size": [
+    2.7007,
+    2.6401,
+    1.1468
+   ],
+   "center": [
+    21.5,
+    4.85,
+    36.4
+   ]
+  },
+  {
+   "key": "lvg_nook__lvg_weave_cream",
+   "material": "lvg_weave_cream",
+   "fbx": "art/rebuild/export/lvg_nook__lvg_weave_cream.fbx",
+   "tris": 144,
+   "size": [
+    2.3327,
+    2.2784,
+    1.1084
+   ],
+   "center": [
+    29.4,
+    4.7,
+    36.2
+   ]
+  },
+  {
+   "key": "lvg_nook__lvg_weave_mustard",
+   "material": "lvg_weave_mustard",
+   "fbx": "art/rebuild/export/lvg_nook__lvg_weave_mustard.fbx",
+   "tris": 384,
+   "size": [
+    12.7889,
+    1.0,
+    2.7889
+   ],
+   "center": [
+    26.2,
+    3.2,
+    35.75
+   ]
+  },
+  {
+   "key": "lvg_nook__lvg_weave_teal",
+   "material": "lvg_weave_teal",
+   "fbx": "art/rebuild/export/lvg_nook__lvg_weave_teal.fbx",
+   "tris": 144,
+   "size": [
+    2.8487,
+    2.787,
+    1.1626
+   ],
+   "center": [
+    31.1,
+    4.9,
+    36.4
+   ]
+  },
+  {
+   "key": "lvg_nook__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_nook__metal_brass.fbx",
+   "tris": 10,
+   "size": [
+    0.0724,
+    2.7,
+    0.0761
+   ],
+   "center": [
+    29.8038,
+    10.95,
+    35.8
+   ]
+  },
+  {
+   "key": "lvg_nook__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/lvg_nook__stucco_cream.fbx",
+   "tris": 346,
+   "size": [
+    13.3,
+    10.2,
+    1.8
+   ],
+   "center": [
+    26.2,
+    7.2,
+    36.6
+   ]
+  },
+  {
+   "key": "lvg_nook__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/lvg_nook__window_warm.fbx",
+   "tris": 66,
+   "size": [
+    3.8,
+    3.7613,
+    0.06
+   ],
+   "center": [
+    25.6,
+    8.4,
+    37.27
+   ]
+  },
+  {
+   "key": "lvg_nook__wood_paint_teal",
+   "material": "wood_paint_teal",
+   "fbx": "art/rebuild/export/lvg_nook__wood_paint_teal.fbx",
+   "tris": 352,
+   "size": [
+    4.2157,
+    4.1728,
+    0.48
+   ],
+   "center": [
+    25.6,
+    8.4,
+    37.2
+   ]
+  },
+  {
+   "key": "lvg_nook__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lvg_nook__wood_warm.fbx",
+   "tris": 44,
+   "size": [
+    14.4,
+    0.55,
+    3.7
+   ],
+   "center": [
+    26.2,
+    2.52,
+    35.62
+   ]
+  }
+ ],
+ "version": 2
+}

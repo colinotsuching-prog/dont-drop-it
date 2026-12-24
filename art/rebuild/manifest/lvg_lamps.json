@@ -1,0 +1,108 @@
+{
+ "name": "lvg_lamps",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 7128,
+ "size": [
+  64.1875,
+  23.25,
+  67.96
+ ],
+ "center": [
+  2.8862,
+  20.375,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_lamps__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lvg_lamps__bulb_warm.fbx",
+   "tris": 1856,
+   "size": [
+    63.3388,
+    15.0,
+    67.96
+   ],
+   "center": [
+    3.3106,
+    17.12,
+    0.0
+   ]
+  },
+  {
+   "key": "lvg_lamps__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_lamps__cls_paper.fbx",
+   "tris": 1680,
+   "size": [
+    64.11,
+    22.1511,
+    67.92
+   ],
+   "center": [
+    2.905,
+    20.5756,
+    0.0
+   ]
+  },
+  {
+   "key": "lvg_lamps__lvg_enamel",
+   "material": "lvg_enamel",
+   "fbx": "art/rebuild/export/lvg_lamps__lvg_enamel.fbx",
+   "tris": 576,
+   "size": [
+    31.4575,
+    1.735,
+    9.1232
+   ],
+   "center": [
+    -13.4788,
+    12.9125,
+    -22.1276
+   ]
+  },
+  {
+   "key": "lvg_lamps__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_lamps__metal_brass.fbx",
+   "tris": 1976,
+   "size": [
+    63.325,
+    23.25,
+    67.96
+   ],
+   "center": [
+    3.3175,
+    20.375,
+    0.0
+   ]
+  },
+  {
+   "key": "lvg_lamps__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/lvg_lamps__metal_teal.fbx",
+   "tris": 1040,
+   "size": [
+    40.4,
+    1.9,
+    23.3606
+   ],
+   "center": [
+    4.5,
+    24.2,
+    2.0
+   ]
+  }
+ ],
+ "version": 2
+}
