@@ -1,0 +1,140 @@
+{
+ "name": "lvg_sofa_teal",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 6188,
+ "size": [
+  19.48,
+  4.6596,
+  6.2836
+ ],
+ "center": [
+  0.0,
+  2.2799,
+  -0.0718
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_sofa_teal__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_sofa_teal__cls_paper.fbx",
+   "tris": 1656,
+   "size": [
+    19.1331,
+    2.8178,
+    6.2836
+   ],
+   "center": [
+    0.0,
+    3.0583,
+    -0.0718
+   ]
+  },
+  {
+   "key": "lvg_sofa_teal__lvg_knit",
+   "material": "lvg_knit",
+   "fbx": "art/rebuild/export/lvg_sofa_teal__lvg_knit.fbx",
+   "tris": 304,
+   "size": [
+    3.8616,
+    2.6106,
+    1.8207
+   ],
+   "center": [
+    4.5996,
+    3.3044,
+    -2.2736
+   ]
+  },
+  {
+   "key": "lvg_sofa_teal__lvg_weave_cream",
+   "material": "lvg_weave_cream",
+   "fbx": "art/rebuild/export/lvg_sofa_teal__lvg_weave_cream.fbx",
+   "tris": 144,
+   "size": [
+    1.9229,
+    1.9191,
+    0.7649
+   ],
+   "center": [
+    -6.7,
+    3.465,
+    -1.62
+   ]
+  },
+  {
+   "key": "lvg_sofa_teal__lvg_weave_mustard",
+   "material": "lvg_weave_mustard",
+   "fbx": "art/rebuild/export/lvg_sofa_teal__lvg_weave_mustard.fbx",
+   "tris": 144,
+   "size": [
+    1.7156,
+    1.7126,
+    0.759
+   ],
+   "center": [
+    -5.0,
+    3.35,
+    -1.62
+   ]
+  },
+  {
+   "key": "lvg_sofa_teal__lvg_weave_teal",
+   "material": "lvg_weave_teal",
+   "fbx": "art/rebuild/export/lvg_sofa_teal__lvg_weave_teal.fbx",
+   "tris": 3256,
+   "size": [
+    19.48,
+    3.85,
+    6.06
+   ],
+   "center": [
+    0.0,
+    2.555,
+    -0.03
+   ]
+  },
+  {
+   "key": "lvg_sofa_teal__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_sofa_teal__metal_brass.fbx",
+   "tris": 320,
+   "size": [
+    18.3167,
+    0.1931,
+    5.2962
+   ],
+   "center": [
+    0.0,
+    0.08,
+    0.0
+   ]
+  },
+  {
+   "key": "lvg_sofa_teal__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lvg_sofa_teal__wood_dark.fbx",
+   "tris": 364,
+   "size": [
+    19.0,
+    0.8541,
+    5.6
+   ],
+   "center": [
+    0.0,
+    0.3772,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

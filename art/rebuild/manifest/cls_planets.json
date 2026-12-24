@@ -1,0 +1,60 @@
+{
+ "name": "cls_planets",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 1150,
+ "size": [
+  4.9874,
+  3.7,
+  5.5244
+ ],
+ "center": [
+  -0.0594,
+  -1.85,
+  0.0913
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_planets__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_planets__cls_paper.fbx",
+   "tris": 880,
+   "size": [
+    4.9874,
+    2.4,
+    5.5244
+   ],
+   "center": [
+    -0.0594,
+    -2.5,
+    0.0913
+   ]
+  },
+  {
+   "key": "cls_planets__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/cls_planets__metal_brass.fbx",
+   "tris": 270,
+   "size": [
+    4.7141,
+    1.3485,
+    4.7141
+   ],
+   "center": [
+    0.0,
+    -0.6743,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

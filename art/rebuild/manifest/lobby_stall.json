@@ -1,0 +1,300 @@
+{
+ "name": "lobby_stall",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 2370,
+ "size": [
+  14.379,
+  11.6907,
+  8.5429
+ ],
+ "center": [
+  -0.9595,
+  5.8426,
+  1.9285
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.65,
+    1.05
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.4,
+    3.3,
+    2.2
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    3.3,
+    5.4
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    9.6,
+    6.6,
+    1.4
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    5.55,
+    2.0,
+    2.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.3,
+    4,
+    1.3
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -6.3,
+    0.85,
+    1.8
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    2.2,
+    1.7,
+    2.0
+   ],
+   "surface": "solid",
+   "dyaw": 0.0
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "lobby",
+  "district"
+ ],
+ "extra": {
+  "counter": 3.3,
+  "vendor": [
+   0.0,
+   0.0,
+   3.25
+  ],
+  "lights": [
+   {
+    "pos": [
+     0.0,
+     7.4,
+     2.4
+    ],
+    "color": "#FFB964",
+    "range": 14,
+    "brightness": 1.4
+   }
+  ],
+  "emissive_parts": [
+   "bulb_warm"
+  ]
+ },
+ "parts": [
+  {
+   "key": "lobby_stall__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lobby_stall__bulb_warm.fbx",
+   "tris": 180,
+   "size": [
+    8.48,
+    0.83,
+    0.4157
+   ],
+   "center": [
+    0.0,
+    7.825,
+    0.2
+   ]
+  },
+  {
+   "key": "lobby_stall__fabric_mustard",
+   "material": "fabric_mustard",
+   "fbx": "art/rebuild/export/lobby_stall__fabric_mustard.fbx",
+   "tris": 70,
+   "size": [
+    10.44,
+    2.6525,
+    7.2103
+   ],
+   "center": [
+    -0.58,
+    9.1737,
+    2.5948
+   ]
+  },
+  {
+   "key": "lobby_stall__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/lobby_stall__metal_blue.fbx",
+   "tris": 288,
+   "size": [
+    14.379,
+    10.088,
+    7.0055
+   ],
+   "center": [
+    -0.9595,
+    6.644,
+    1.713
+   ]
+  },
+  {
+   "key": "lobby_stall__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/lobby_stall__metal_red.fbx",
+   "tris": 446,
+   "size": [
+    12.3378,
+    10.162,
+    6.7928
+   ],
+   "center": [
+    -0.2589,
+    6.115,
+    1.8193
+   ]
+  },
+  {
+   "key": "lobby_stall__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/lobby_stall__metal_teal.fbx",
+   "tris": 162,
+   "size": [
+    11.8543,
+    9.036,
+    8.0429
+   ],
+   "center": [
+    -0.9772,
+    4.518,
+    1.6785
+   ]
+  },
+  {
+   "key": "lobby_stall__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/lobby_stall__metal_yellow.fbx",
+   "tris": 354,
+   "size": [
+    13.959,
+    9.688,
+    6.2055
+   ],
+   "center": [
+    -0.7695,
+    4.844,
+    2.113
+   ]
+  },
+  {
+   "key": "lobby_stall__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/lobby_stall__plastic_white.fbx",
+   "tris": 598,
+   "size": [
+    13.1316,
+    10.0677,
+    7.95
+   ],
+   "center": [
+    -0.7658,
+    5.8338,
+    2.225
+   ]
+  },
+  {
+   "key": "lobby_stall__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lobby_stall__wood_dark.fbx",
+   "tris": 132,
+   "size": [
+    10.6,
+    10.5527,
+    7.325
+   ],
+   "center": [
+    0.0,
+    5.2736,
+    2.1625
+   ]
+  },
+  {
+   "key": "lobby_stall__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lobby_stall__wood_warm.fbx",
+   "tris": 140,
+   "size": [
+    12.5211,
+    5.72,
+    5.3273
+   ],
+   "center": [
+    -1.2105,
+    2.86,
+    2.8364
+   ]
+  }
+ ],
+ "version": 2
+}

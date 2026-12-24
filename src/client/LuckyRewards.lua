@@ -1,46 +1,30 @@
 -- Both menus share this balance button and the same quest / code sheet.
 local P=require(game.ReplicatedStorage.DontDrop.Progression)
 local Theme=require(script.Parent.UITheme)
+local Kit=require(script.Parent.UIKit)
+local C=Kit.Colors
 local make=Theme.make
 local px,rel,hex=UDim2.fromOffset,UDim2.fromScale,Color3.fromHex
-local white,violet,ice,mint=hex("FFFFFF"),hex("DC99FF"),hex("8FE4FF"),hex("8BF8BF")
-local bg,muted=hex("171435"),hex("C3BDE5")
-local heavy=Font.fromName("Montserrat",Enum.FontWeight.ExtraBold)
-local display=Font.fromName("Montserrat",Enum.FontWeight.Heavy,Enum.FontStyle.Italic)
+local Rarity=require(script.Parent.SkyTheme).Rarities
+local middle=Vector2.new(.5,.5)
+local center=Enum.TextXAlignment.Center
+local good,bad=hex("136432"),hex("A52745")
 local Lucky={}
-local function fill(node,a,b,angle)
- node.BackgroundColor3=white
- return make("UIGradient",{Rotation=angle or 90,Color=ColorSequence.new(a,b)},node)
+local function box(object,x,y,w,h)
+ object.Position=px(math.round(x),math.round(y))
+ object.Size=px(math.round(w),math.round(h))
 end
-local function label(parent,name,value,x,y,w,h,color,size)
- local l=make("TextLabel",{Name=name,Position=px(x,y),Size=px(w,h),Text=value,TextScaled=true,
-  BackgroundTransparency=1,TextColor3=color,FontFace=heavy,TextXAlignment=Enum.TextXAlignment.Left},parent)
- make("UITextSizeConstraint",{MaxTextSize=size or 18,MinTextSize=9},l)
- return l
-end
-local function button(parent,name,value,x,y,w,h,color,callback)
- local b=make("TextButton",{Name=name,Position=px(x,y),Size=px(w,h),BackgroundColor3=color,
-  Text=value,TextColor3=bg,TextScaled=true,FontFace=heavy,AutoButtonColor=true},parent)
- Theme.corner(b,10)
- make("UITextSizeConstraint",{MinTextSize=9,MaxTextSize=18},b)
- make("UIPadding",{PaddingRight=UDim.new(.05,0),PaddingLeft=UDim.new(.05,0)},b)
- b.Activated:Connect(callback)
- return b
-end
+-- A spin button with its balance, and a plus that opens this sheet.
 function Lucky.button(parent,kind,onSpin,onInfo)
- local group=make("Frame",{Name="Lucky"..kind,BackgroundTransparency=1},parent)
- local spin=button(group,"LuckySpin","",0,0,1,1,white,onSpin)
- spin.Size=rel(.803,1)
- fill(spin,hex("6923CA"),hex("D32DF4"),75)
- Theme.stroke(spin,hex("E690FF"),2,0)
- local title=label(spin,"Balance","",0,0,1,1,white,26)
- title.Size=rel(1,1);title.TextXAlignment=Enum.TextXAlignment.Center
- title.FontFace=display;title.TextStrokeTransparency=.3;title.TextStrokeColor3=bg
- local plus=button(group,"GetLuckySpins","+",0,0,1,1,bg,onInfo)
- plus.Position=rel(.835,0);plus.Size=rel(.165,1)
- plus.TextColor3=violet
- plus:FindFirstChildOfClass("UITextSizeConstraint").MaxTextSize=34
- Theme.stroke(plus,hex("BE5BFF"),2,0)
+ local group=Kit.clear(parent,"Lucky"..kind)
+ local spin=Kit.button(group,"LuckySpin","","sun",{Mark="Star",IconSize=24},onSpin)
+ spin.AnchorPoint=middle
+ spin.Position,spin.Size=UDim2.new(.5,-26,.5,0),UDim2.new(1,-52,1,0)
+ local title=Kit.Parts[spin].Label
+ title.Visible=true
+ local plus=Kit.button(group,"GetLuckySpins","+","secondary",{TextSize=24},onInfo)
+ plus.AnchorPoint=middle
+ plus.Position,plus.Size=UDim2.new(1,-22,.5,0),UDim2.new(0,44,1,0)
  return group,title
 end
 
@@ -55,18 +39,21 @@ function Lucky.update(ui)
  local view=ui.LuckySheet
  if not view then return end
  local p=ui.Profile
- view.Style.Text="STYLE    "..(p.LuckyStyleSpins or 0)
- view.Ability.Text="ABILITY    "..(p.LuckyAbilitySpins or 0)
+ view.Style.Text="Style  "..(p.LuckyStyleSpins or 0)
+ view.Ability.Text="Ability  "..(p.LuckyAbilitySpins or 0)
  for period,q in P.LuckyQuests do
   local row=view[period]
   local state=(p.LuckyQuests or {})[period] or {}
   local wins=math.min(q.Goal,state.Wins or 0)
   local ready=wins==q.Goal and not state.Claimed
   row.Track.Size=rel(wins/q.Goal,1)
-  row.Claim.Text=state.Claimed and "Claimed" or ready and "Claim" or wins.." / "..q.Goal
-  row.Claim.BackgroundColor3=ready and mint or hex("393659")
-  row.Claim.TextColor3=ready and bg or state.Claimed and mint or white
-  row.Claim.Active=ready;row.Claim.Selectable=ready
+  row.Track.BackgroundColor3=wins==q.Goal and C.Go or row.Color
+  -- Only a finished quest shows a button. Until then the count sits there.
+  Kit.setEnabled(row.Claim,ready)
+  row.Claim.Visible=ready
+  row.Tag.Visible=not ready
+  row.SetTag(state.Claimed and "Equipped" or "Owned",state.Claimed and "Claimed" or wins.." / "..q.Goal)
+  row.Tag.BackgroundColor3=C.Mist
  end
 end
 -- Both entry points share the server's per-player rate limit.
@@ -84,67 +71,127 @@ function Lucky.message(ui,result)
  if not ui.LuckySheet then ui:toast(result.Text,result.Success and "green" or "gold");return end
  local view=ui.LuckySheet
  view.Status.Text=result.Text
- view.Status.TextColor3=result.Success and mint or hex("FFC49B")
+ view.Status.TextColor3=result.Success and good or bad
  if result.Success and result.Action=="RedeemLuckyCode" then view.Code.Text="" end
 end
 function Lucky.open(ui,kind)
  if ui.LuckySheet or ui.State.InMatch or ui.CourtActive then return end
- local root=make("TextButton",{Name="LuckyRewards",Text="",AutoButtonColor=false,BackgroundColor3=hex("06051A"),
-  BackgroundTransparency=.27,Size=rel(1,1),Active=true,ZIndex=50},ui.Gui.Root)
+ local root=make("TextButton",{Name="LuckyRewards",Text="",AutoButtonColor=false,BackgroundTransparency=1,
+  Size=rel(1,1),Active=true,ZIndex=50},ui.Gui.Root)
  local view={Root=root};ui.LuckySheet=view
- local sheet=make("Frame",{Name="Rewards",Size=px(552,458),Position=rel(.5,.5),AnchorPoint=Vector2.new(.5,.5),Active=true},root)
- Theme.corner(sheet,22);Theme.stroke(sheet,hex("AF82FC"),2,0)
- fill(sheet,hex("302256"),hex("12122D"),63)
- local scale=make("UIScale",{},sheet)
- local function fit()
-  local s=root.AbsoluteSize
-  scale.Scale=math.max(.25,math.min(1.15,(s.X-20)/552,(s.Y-18)/458))
- end
- root:GetPropertyChangedSignal("AbsoluteSize"):Connect(fit);fit()
+ Kit.backdrop(root)
+ local sheet=Kit.panel(root,"Rewards",{Title="LUCKY SPINS",Color=C.Grape,OnClose=function()Lucky.close(ui)end,
+  Art=function(header) return Kit.mark(header,"Star",32,{ZIndex=6},C.Sun) end})
+ local panel=sheet.Root
  root.Activated:Connect(function()Lucky.close(ui)end)
- label(sheet,"Heading","LUCKY SPINS",24,12,289,38,white,31).FontFace=display
- view.Style=label(sheet,"Style","",258,15,108,33,violet,16)
- view.Ability=label(sheet,"Ability","",373,15,117,33,ice,16)
- button(sheet,"Close","×",492,13,40,36,hex("D9CCFF"),function()Lucky.close(ui)end)
- local odds={}
- for _,tier in P.LuckyTiers do table.insert(odds,tier.Name.." "..tier.Weight.."%") end
- label(sheet,"Odds",table.concat(odds,"    ·    "),24,57,504,24,white,17)
- label(sheet,"Guarantee",kind=="Ability" and "Rare or higher. All rolls can repeat."
-  or "Rare or higher. A style spin replaces the selected slot.",24,84,505,21,muted,15)
+ local style,styleText=Kit.pill(panel,"Style","",C.Paper)
+ local ability,abilityText=Kit.pill(panel,"Ability","",C.Paper)
+ view.Style,view.Ability=styleText,abilityText
+ for _,text in {styleText,abilityText} do text.TextSize=16 end
+
+ -- What a lucky spin can give, before any way to earn one.
+ local facts=Kit.card(panel,"Facts")
+ Kit.text(facts,"Heading","Lucky odds","Number",{Position=px(16,8),Size=UDim2.new(1,-32,0,22)})
+ local odds=Kit.clear(facts,"Odds",{Position=px(16,32),Size=UDim2.new(1,-32,0,40)})
+ for i,tier in P.LuckyTiers do
+  local cell=Kit.clear(odds,tier.Name,{Position=rel((i-1)%2*.5,math.floor((i-1)/2)*.5),Size=rel(.5,.5)})
+  local dot=Kit.box(cell,"Dot",{AnchorPoint=middle,Position=UDim2.new(0,7,.5,0),Size=px(14,14),BackgroundColor3=hex(Rarity[tier.Name])})
+  Theme.corner(dot,7)
+  Kit.outline(dot,2)
+  Kit.text(cell,"Chance",tier.Name.." "..tier.Weight.."%","Strong",{TextSize=14,Position=px(20,0),Size=UDim2.new(1,-20,1,0)})
+ end
+ Kit.text(facts,"Guarantee",kind=="Ability" and "Rare or higher. All rolls can repeat."
+  or "Rare or higher. A style spin replaces the selected slot.","Small",{Position=px(16,74),Size=UDim2.new(1,-32,1,-80),
+  TextWrapped=true,TextYAlignment=Enum.TextYAlignment.Top})
+
+ local quests={}
  for i,period in {"Daily","Weekly"} do
   local q=P.LuckyQuests[period]
-  local color=period=="Daily" and violet or ice
-  local panel=make("Frame",{Name=period,Position=px(20,118+(i-1)*86),Size=px(512,78),BackgroundColor3=hex("100F2B")},sheet)
-  Theme.corner(panel,13)
-  label(panel,"Quest",period:upper().."   /   Win "..q.Goal.." multiplayer matches",15,6,366,24,white,17)
-  label(panel,"Reward","+"..q.Amount.." Lucky "..q.Currency.." Spins",15,31,355,23,color,17)
-  local track=make("Frame",{Position=px(15,61),Size=px(348,6),BackgroundColor3=hex("37334F")},panel)
-  Theme.corner(track,6)
-  local line=make("Frame",{BackgroundColor3=color},track);Theme.corner(line,6)
-  local claim=button(panel,"Claim","",380,18,116,42,white,function()
+  local card=Kit.card(panel,period)
+  local color=period=="Daily" and C.Grape or C.TeamBlue
+  local copy=Kit.clear(card,"Copy",{AnchorPoint=Vector2.new(0,.5),Position=rel(0,.5),Size=UDim2.new(1,-136,0,64)})
+  Kit.text(copy,"Reward","+"..q.Amount.." Lucky "..q.Currency.." Spins","Number",{Position=px(16,0),Size=UDim2.new(1,-16,0,22),
+   TextTruncate=Enum.TextTruncate.AtEnd})
+  Kit.text(copy,"Quest",period..": win "..q.Goal.." multiplayer matches","Small",{Position=px(16,23),Size=UDim2.new(1,-16,0,18),
+   TextTruncate=Enum.TextTruncate.AtEnd})
+  local track=Kit.meter(copy,"Track",{Position=px(18,48),Size=UDim2.new(1,-20,0,12)},color)
+  local claim=Kit.button(card,"Claim","Claim","primary",nil,function()
    local state=(ui.Profile.LuckyQuests or {})[period]
    if state and state.Wins>=q.Goal and not state.Claimed then
     ui.Remote:FireServer("ClaimLuckyQuest",{Period=period,Stamp=state.Stamp})
    end
   end)
-  view[period]={Track=line,Claim=claim}
+  claim.AnchorPoint=middle
+  local tag,_,set=Kit.state(card,"Progress",{AnchorPoint=middle})
+  quests[i]={Card=card,Copy=copy,Claim=claim,Tag=tag}
+  view[period]={Track=track.Fill,Claim=claim,Tag=tag,SetTag=set,Color=color}
  end
- label(sheet,"Level","Every 5 levels   /   +"..P.LuckyPerMilestone.." of each Lucky Spin",25,294,362,37,mint,16)
- button(sheet,"Levels","Levels  ›",400,293,116,38,mint,function()
+ local level=Kit.card(panel,"Level",{BackgroundColor3=C.Sun:Lerp(C.Paper,.65)})
+ Kit.text(level,"Label","Every 5 levels: +"..P.LuckyPerMilestone.." of each Lucky Spin","Strong",{TextSize=14,TextWrapped=true,
+  Position=px(16,0),Size=UDim2.new(1,-152,1,0)})
+ local levels=Kit.button(level,"Levels","Levels","secondary",{TextSize=16},function()
   Lucky.close(ui)
   if ui.Panel~="Levels" then ui:open("Levels") end
  end)
- local code=make("TextBox",{Name="Code",Text="",PlaceholderText="Enter a reward code",ClearTextOnFocus=false,FontFace=heavy,
-  TextSize=17,TextColor3=white,PlaceholderColor3=muted,BackgroundColor3=hex("0D0C25"),Size=px(362,46),Position=px(21,345)},sheet)
- Theme.corner(code,10);Theme.stroke(code,hex("696192"),1,.1)
+ levels.AnchorPoint=middle
+ levels.Position,levels.Size=UDim2.new(1,-66,.5,0),px(108,44)
+
+ local code=make("TextBox",{Name="Code",Text="",PlaceholderText="Enter a reward code",ClearTextOnFocus=false,FontFace=Kit.Fonts.Display,
+  TextSize=16,TextColor3=C.Ink,PlaceholderColor3=C.Muted,BackgroundColor3=C.Paper},panel)
+ Kit.corner(code)
+ local rim=Kit.outline(code)
+ code.Focused:Connect(function() rim.Color=C.TeamBlue end)
  view.Code=code
  local function submit()
   if ui.LuckySheet==view then Lucky.submitCode(ui,code) end
  end
- code.FocusLost:Connect(function(enter) if enter then submit() end end)
- button(sheet,"Redeem","Redeem",398,345,134,46,violet,submit)
- view.Status=label(sheet,"Status","Daily reset at midnight UTC   ·   Weekly reset on Monday",23,405,506,30,muted,15)
- view.Status.TextXAlignment=Enum.TextXAlignment.Center
+ code.FocusLost:Connect(function(enter)
+  rim.Color=C.Ink
+  if enter then submit() end
+ end)
+ local redeem=Kit.button(panel,"Redeem","Redeem","sky",nil,submit)
+ view.Status=Kit.text(panel,"Status","Daily reset at midnight UTC. Weekly reset on Monday.","Small",{TextWrapped=true,TextXAlignment=center})
+
+ -- Ways to earn on the left; odds and codes on the right.
+ local function layout()
+  local size=Kit.size(root)
+  if size.X<1 or size.Y<1 then return end
+  local screen=Kit.screen(size)
+  local compact,gap=screen.Compact,screen.Gap
+  local w=math.floor(math.min(screen.W-(compact and 16 or 48),840))
+  local h=math.floor(math.min(screen.H-(compact and 16 or 48),compact and 400 or 456))
+  Kit.scale(panel,screen.Scale)
+  local x,y,bw,bh=sheet:layout(w,h,compact)
+  local pw=compact and 96 or 120
+  local edge=w-4-screen.Pad-sheet.CloseSize-gap-pw
+  for i,tag in {ability,style} do
+   box(tag,edge-(i-1)*(pw+8),4+(sheet.Band-32)*.5,pw,32)
+   Theme.corner(tag,16)
+  end
+  -- Small phones give the quests more room and a slimmer claim button.
+  local slim=w<700
+  local act=slim and 88 or 108
+  local left=math.floor((bw-screen.Pad)*(slim and .6 or .56))
+  local right=bw-screen.Pad-left
+  local foot=compact and 52 or 64
+  local each=math.floor((bh-foot-gap*2)/2)
+  for i,quest in quests do
+   box(quest.Card,x,y+(i-1)*(each+gap),left,each)
+   quest.Copy.Size=UDim2.new(1,-act-24,0,64)
+   quest.Claim.Position,quest.Claim.Size=UDim2.new(1,-12-act*.5,.5,0),px(act,44)
+   quest.Tag.Position=quest.Claim.Position
+  end
+  box(level,x,y+bh-foot,left,foot)
+  local rx=x+left+screen.Pad
+  local note,bar=36,compact and 44 or 48
+  box(view.Status,rx,y+bh-note,right,note)
+  local cy=y+bh-note-4-bar
+  box(code,rx,cy,right-112,bar)
+  Kit.place(redeem,rx+right-104,cy,104,bar)
+  box(facts,rx,y,right,cy-gap-y)
+ end
+ root:GetPropertyChangedSignal("AbsoluteSize"):Connect(layout)
+ layout()
  Lucky.update(ui)
 end
 return Lucky

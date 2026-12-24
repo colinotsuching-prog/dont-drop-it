@@ -1,6 +1,7 @@
 local Icons=require(script.Parent.UIIcons)
 local Motion=require(script.Parent.UIMotion)
 local FX=require(script.Parent.Effects)
+local Fountain=require(script.Parent.AbilityFountainView)
 local View={}
 local demo={"QuickDash","BalloonFreeze","SuperHit","Teleport","BlackHole","BalloonSplit","GravityFlip","Curveball","Overcharge"}
 local function plate(station,offset,size)
@@ -30,6 +31,8 @@ local function plate(station,offset,size)
  return {Part=part,Frame=frame,Rest=part.CFrame}
 end
 function View.step(ui,lobby,root,dt)
+ local placed=lobby:FindFirstChild("AbilityStation")
+ if placed and placed:GetAttribute("Fountain")then return Fountain.step(ui,placed,root,dt)end
  View.Elapsed=(View.Elapsed or 0)+dt
  if View.Elapsed<1/24 then return end
  View.Elapsed=0

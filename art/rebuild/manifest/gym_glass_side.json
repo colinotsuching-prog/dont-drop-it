@@ -1,0 +1,76 @@
+{
+ "name": "gym_glass_side",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 1086,
+ "size": [
+  105.34,
+  13.2428,
+  0.65
+ ],
+ "center": [
+  0.0,
+  21.1014,
+  -50.425
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_glass_side__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/gym_glass_side__glass_window.fbx",
+   "tris": 66,
+   "size": [
+    104.1,
+    12.0,
+    0.0
+   ],
+   "center": [
+    0.0,
+    21.1,
+    -50.56
+   ]
+  },
+  {
+   "key": "gym_glass_side__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_glass_side__gym_art.fbx",
+   "tris": 264,
+   "size": [
+    93.3,
+    0.7,
+    0.3
+   ],
+   "center": [
+    0.5,
+    15.9,
+    -50.25
+   ]
+  },
+  {
+   "key": "gym_glass_side__wood_paint_mint",
+   "material": "wood_paint_mint",
+   "fbx": "art/rebuild/export/gym_glass_side__wood_paint_mint.fbx",
+   "tris": 756,
+   "size": [
+    105.34,
+    13.2428,
+    0.5
+   ],
+   "center": [
+    0.0,
+    21.1014,
+    -50.5
+   ]
+  }
+ ],
+ "version": 2
+}

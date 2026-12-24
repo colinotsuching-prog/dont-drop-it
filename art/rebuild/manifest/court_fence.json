@@ -1,0 +1,204 @@
+{
+ "name": "court_fence",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 424,
+ "size": [
+  12.4,
+  11.3,
+  1.0
+ ],
+ "center": [
+  0.0,
+  5.63,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    5.5,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    12,
+    11,
+    0.5
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "repeat": 12,
+  "cutout_parts": [
+   "chainlink"
+  ]
+ },
+ "parts": [
+  {
+   "key": "court_fence__chainlink",
+   "material": "chainlink",
+   "fbx": "art/rebuild/export/court_fence__chainlink.fbx",
+   "tris": 4,
+   "size": [
+    11.2,
+    9.6,
+    0.02
+   ],
+   "center": [
+    0.0,
+    5.6,
+    0.01
+   ]
+  },
+  {
+   "key": "court_fence__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/court_fence__concrete.fbx",
+   "tris": 20,
+   "size": [
+    12.4,
+    0.34,
+    1.0
+   ],
+   "center": [
+    0.0,
+    0.15,
+    0.0
+   ]
+  },
+  {
+   "key": "court_fence__fabric_navy",
+   "material": "fabric_navy",
+   "fbx": "art/rebuild/export/court_fence__fabric_navy.fbx",
+   "tris": 16,
+   "size": [
+    2.5,
+    3.1,
+    0.06
+   ],
+   "center": [
+    2.4,
+    7.85,
+    -0.13
+   ]
+  },
+  {
+   "key": "court_fence__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/court_fence__metal_navy.fbx",
+   "tris": 72,
+   "size": [
+    11.92,
+    7.7,
+    0.52
+   ],
+   "center": [
+    0.0,
+    5.9,
+    0.0
+   ]
+  },
+  {
+   "key": "court_fence__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/court_fence__metal_red.fbx",
+   "tris": 98,
+   "size": [
+    0.7871,
+    1.0668,
+    0.24
+   ],
+   "center": [
+    2.4,
+    8.0858,
+    -0.24
+   ]
+  },
+  {
+   "key": "court_fence__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/court_fence__metal_steel.fbx",
+   "tris": 24,
+   "size": [
+    2.32,
+    0.3,
+    0.34
+   ],
+   "center": [
+    2.4,
+    9.45,
+    -0.02
+   ]
+  },
+  {
+   "key": "court_fence__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/court_fence__metal_teal.fbx",
+   "tris": 76,
+   "size": [
+    11.8,
+    10.8,
+    0.4
+   ],
+   "center": [
+    0.0,
+    5.5,
+    0.0
+   ]
+  },
+  {
+   "key": "court_fence__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/court_fence__metal_yellow.fbx",
+   "tris": 92,
+   "size": [
+    11.98,
+    0.44,
+    0.58
+   ],
+   "center": [
+    0.0,
+    11.06,
+    0.0
+   ]
+  },
+  {
+   "key": "court_fence__paint_line",
+   "material": "paint_line",
+   "fbx": "art/rebuild/export/court_fence__paint_line.fbx",
+   "tris": 22,
+   "size": [
+    0.1036,
+    0.222,
+    0.27
+   ],
+   "center": [
+    2.5776,
+    8.3516,
+    -0.255
+   ]
+  }
+ ],
+ "version": 2
+}

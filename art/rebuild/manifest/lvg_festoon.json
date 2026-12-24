@@ -1,0 +1,60 @@
+{
+ "name": "lvg_festoon",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 1852,
+ "size": [
+  68.0202,
+  3.137,
+  0.48
+ ],
+ "center": [
+  0.0,
+  -1.5195,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_festoon__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lvg_festoon__bulb_warm.fbx",
+   "tris": 1360,
+   "size": [
+    61.1467,
+    2.676,
+    0.48
+   ],
+   "center": [
+    0.0,
+    -1.75,
+    0.0
+   ]
+  },
+  {
+   "key": "lvg_festoon__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_festoon__cls_paper.fbx",
+   "tris": 492,
+   "size": [
+    68.0202,
+    2.649,
+    0.1732
+   ],
+   "center": [
+    0.0,
+    -1.2755,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

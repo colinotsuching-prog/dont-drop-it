@@ -1,0 +1,76 @@
+{
+ "name": "lvg_windows",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 3303,
+ "size": [
+  0.71,
+  24.883,
+  60.9125
+ ],
+ "center": [
+  -37.805,
+  14.7815,
+  -0.7683
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_windows__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/lvg_windows__glass_window.fbx",
+   "tris": 47,
+   "size": [
+    0.0,
+    24.8,
+    60.8
+   ],
+   "center": [
+    -37.9,
+    14.8,
+    -0.8
+   ]
+  },
+  {
+   "key": "lvg_windows__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_windows__metal_brass.fbx",
+   "tris": 176,
+   "size": [
+    0.2,
+    0.9,
+    23.24
+   ],
+   "center": [
+    -37.55,
+    7.1,
+    10.0
+   ]
+  },
+  {
+   "key": "lvg_windows__wood_paint_teal",
+   "material": "wood_paint_teal",
+   "fbx": "art/rebuild/export/lvg_windows__wood_paint_teal.fbx",
+   "tris": 3080,
+   "size": [
+    0.62,
+    24.883,
+    60.9125
+   ],
+   "center": [
+    -37.85,
+    14.7815,
+    -0.7683
+   ]
+  }
+ ],
+ "version": 2
+}

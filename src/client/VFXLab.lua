@@ -3,6 +3,7 @@ local Run=game:GetService("RunService")
 local Players=game:GetService("Players")
 local UIS=game:GetService("UserInputService")
 local Theme=require(script.Parent.UITheme)
+local Kit=require(script.Parent.UIKit)
 local Visual=require(script.Parent.BalloonVisual)
 local Court=require(script.Parent.CourtMotion)
 local Definitions=require(game.ReplicatedStorage.DontDrop.AbilityDefinitions)
@@ -10,13 +11,17 @@ local Split=require(script.Parent.BalloonSplitController)
 local Scores=require(script.Parent.ScoreEffects)
 local ScoreStage=require(script.Parent.ScoreStage)
 local GameConfig=require(game.ReplicatedStorage.DontDrop.Config)
+local K=Kit.Colors
+local Rules=require(game.ReplicatedStorage.DontDrop.Rules)
+local Look={Panel=K.Mist,Ink=K.Ink,Muted=K.Muted,White=K.Paper,Paper=K.Paper,Soft=K.Track,
+ Purple=K.Grape,Pink=K.Red,Blue=K.Go,Sky=K.Sky,Gold=K.Sun}
 local Lab={Open=false,Clock=0,Id=-880077,Origin=Vector3.new(0,6,-1500),Effect="Normal hit",Intensity=1,Angle=1,Clean=false}
 local movement={"Normal hit","Medium hit","Maximum hit","Perfect save","PowerHit","MidairHit","Charge","Balloon pop","Enhanced bounce",
  "Idle","Walk","Run","Sprint","Jump","Landing","Dash","Slide","Vault","Ability","Stumble","Victory","Defeat"}
 function Lab:init(ui,fx,motion)
  if not Run:IsStudio()then return end
  self.UI=ui;self.FX=fx;self.Motion=motion;ui.Lab=self
- self.Button=Theme.button(ui.Gui.Root,"VFXLabButton","VFX LAB",UDim2.new(0,16,1,-60),UDim2.fromOffset(108,42),Theme.Colors.Purple,function()self:open()end)
+ self.Button=Theme.button(ui.Gui.Root,"VFXLabButton","VFX LAB",UDim2.new(0,16,1,-60),UDim2.fromOffset(108,42),Look.Purple,function()self:open()end)
  ui.Navigation:attachLab(self.Button)
  UIS.InputBegan:Connect(function(input,processed)
   if processed then return end
@@ -29,15 +34,15 @@ function Lab:init(ui,fx,motion)
    elseif input.KeyCode==Enum.KeyCode.V then self:setAngle(self.Angle%#ScoreStage.Angles+1) end
   end
  end)
- self.Root=Theme.make("Frame",{Name="VFXLabControls",Size=UDim2.fromOffset(270,550),Position=UDim2.fromOffset(14,15),BackgroundColor3=Theme.Colors.Panel,Visible=false,ZIndex=50},ui.Gui.Root);Theme.corner(self.Root,22)
+ self.Root=Theme.make("Frame",{Name="VFXLabControls",Size=UDim2.fromOffset(270,550),Position=UDim2.fromOffset(14,15),BackgroundColor3=Look.Panel,Visible=false,ZIndex=50},ui.Gui.Root);Kit.corner(self.Root,Kit.Radius.Panel);Kit.outline(self.Root,Kit.Line.Panel)
  self.Scale=Theme.make("UIScale",{Scale=1},self.Root)
- self.Title=Theme.label(self.Root,"Title","VFX STUDIO",UDim2.fromOffset(16,12),UDim2.fromOffset(235,35),26,Theme.Colors.Ink,true)
- self.Hint=Theme.label(self.Root,"Hint","Local previews · F8 closes",UDim2.fromOffset(16,46),UDim2.fromOffset(198,25),13,Theme.Colors.Muted,false)
- self.CameraButton=Theme.button(self.Root,"Angle","",UDim2.fromOffset(16,48),UDim2.new(.55,-20,0,30),Theme.Colors.Sky,function()
+ self.Title=Theme.label(self.Root,"Title","VFX STUDIO",UDim2.fromOffset(16,12),UDim2.fromOffset(235,35),26,Look.Ink,true)
+ self.Hint=Theme.label(self.Root,"Hint","Local previews · F8 closes",UDim2.fromOffset(16,46),UDim2.fromOffset(198,25),13,Look.Muted,false)
+ self.CameraButton=Theme.button(self.Root,"Angle","",UDim2.fromOffset(16,48),UDim2.new(.55,-20,0,30),Look.Sky,function()
   self:setAngle(self.Angle%#ScoreStage.Angles+1)
  end)
  self.CameraButton.TextSize=13
- self.CleanButton=Theme.button(self.Root,"Clean",UIS.TouchEnabled and "Hide UI" or "C · Hide UI",UDim2.new(.55,4,0,48),UDim2.new(.45,-20,0,30),Theme.Colors.Soft,function()self:setClean(true)end)
+ self.CleanButton=Theme.button(self.Root,"Clean",UIS.TouchEnabled and "Hide UI" or "C · Hide UI",UDim2.new(.55,4,0,48),UDim2.new(.45,-20,0,30),Look.Soft,function()self:setClean(true)end)
  self.CleanButton.TextSize=13
  self.CameraButton.Visible=false
  self.CleanButton.Visible=false
@@ -48,17 +53,17 @@ function Lab:init(ui,fx,motion)
  self.Choices=choices
  self.ScoreButtons={}
  for i,name in Scores.Names do
-  local b=Theme.button(self.List,"Score"..i,"Score  ·  "..name,UDim2.fromOffset(4,(i-1)*46),UDim2.new(1,-12,0,40),Theme.Colors.Soft,function()self:play(name)end)
+  local b=Theme.button(self.List,"Score"..i,"Score  ·  "..name,UDim2.fromOffset(4,(i-1)*46),UDim2.new(1,-12,0,40),Look.Soft,function()self:play(name)end)
   b.TextSize=14
   self.ScoreButtons[i]=b
  end
- for i,name in choices do Theme.button(self.List,"Effect"..i,name,UDim2.fromOffset(4,(i-1+#Scores.Names)*46),UDim2.new(1,-12,0,40),Theme.Colors.Paper,function()self:play(name)end).TextSize=14 end
- self.Replay=Theme.button(self.Root,"Replay","REPLAY",UDim2.new(0,16,1,-147),UDim2.fromOffset(110,42),Theme.Colors.Blue,function()self:play(self.Effect)end)
- self.Auto=Theme.button(self.Root,"Auto","LOOP: OFF",UDim2.new(0,137,1,-147),UDim2.fromOffset(118,42),Theme.Colors.Soft,function()self:setLoop(not self.Looping)end)
- self.Quality=Theme.button(self.Root,"Quality","QUALITY: HIGH",UDim2.new(0,16,1,-98),UDim2.fromOffset(239,38),Theme.Colors.Soft,function()local list={"Low","Medium","High"};self.QualityIndex=(self.QualityIndex or 3)%3+1;self.FX.Settings.LowEffects=false;self.FX.Settings.VFXQuality=list[self.QualityIndex];self.Quality.Text="QUALITY: "..list[self.QualityIndex]:upper()end);self.Quality.TextSize=13
- self.Strength=Theme.button(self.Root,"Intensity","INTENSITY: 100%",UDim2.new(0,16,1,-53),UDim2.fromOffset(165,38),Theme.Colors.Soft,function()local list={.35,.65,1};self.StrengthIndex=(self.StrengthIndex or 3)%3+1;self.Intensity=list[self.StrengthIndex];self.FX.Settings.VFXIntensity=self.Intensity;self.Strength.Text="INTENSITY: "..math.floor(self.Intensity*100).."%"end);self.Strength.TextSize=12
- self.CloseButton=Theme.button(self.Root,"Close","×",UDim2.new(1,-62,1,-53),UDim2.fromOffset(44,38),Theme.Colors.Pink,function()self:close()end)
- self.Metrics=Theme.label(ui.Gui.Root,"VFXMetrics","",UDim2.new(.5,-140,1,-58),UDim2.fromOffset(500,38),14,Theme.Colors.White,false);self.Metrics.Visible=false;self.Metrics.ZIndex=52
+ for i,name in choices do Theme.button(self.List,"Effect"..i,name,UDim2.fromOffset(4,(i-1+#Scores.Names)*46),UDim2.new(1,-12,0,40),Look.Paper,function()self:play(name)end).TextSize=14 end
+ self.Replay=Theme.button(self.Root,"Replay","REPLAY",UDim2.new(0,16,1,-147),UDim2.fromOffset(110,42),Look.Blue,function()self:play(self.Effect)end)
+ self.Auto=Theme.button(self.Root,"Auto","LOOP: OFF",UDim2.new(0,137,1,-147),UDim2.fromOffset(118,42),Look.Soft,function()self:setLoop(not self.Looping)end)
+ self.Quality=Theme.button(self.Root,"Quality","QUALITY: HIGH",UDim2.new(0,16,1,-98),UDim2.fromOffset(239,38),Look.Soft,function()local list={"Low","Medium","High"};self.QualityIndex=(self.QualityIndex or 3)%3+1;self.FX.Settings.LowEffects=false;self.FX.Settings.VFXQuality=list[self.QualityIndex];self.Quality.Text="QUALITY: "..list[self.QualityIndex]:upper()end);self.Quality.TextSize=13
+ self.Strength=Theme.button(self.Root,"Intensity","INTENSITY: 100%",UDim2.new(0,16,1,-53),UDim2.fromOffset(165,38),Look.Soft,function()local list={.35,.65,1};self.StrengthIndex=(self.StrengthIndex or 3)%3+1;self.Intensity=list[self.StrengthIndex];self.FX.Settings.VFXIntensity=self.Intensity;self.Strength.Text="INTENSITY: "..math.floor(self.Intensity*100).."%"end);self.Strength.TextSize=12
+ self.CloseButton=Theme.button(self.Root,"Close","×",UDim2.new(1,-62,1,-53),UDim2.fromOffset(44,38),Look.Pink,function()self:close()end)
+ self.Metrics=Theme.label(ui.Gui.Root,"VFXMetrics","",UDim2.new(.5,-140,1,-58),UDim2.fromOffset(500,38),14,Look.White,false);self.Metrics.Visible=false;self.Metrics.ZIndex=52
  local hook=Instance.new("BindableFunction");hook.Name="DontDropVFXLabQA";hook.Parent=script.Parent
  hook.OnInvoke=function(command,value)
   if command=="Open"then self:open()elseif command=="Play"then self:play(value)elseif command=="Close"then self:close()
@@ -195,7 +200,7 @@ function Lab:play(name)
  self.CameraButton.Visible=index~=nil
  self.CleanButton.Visible=index~=nil
  self.Hint.Visible=index==nil
- for i,b in self.ScoreButtons do b.BackgroundColor3=i==index and Theme.Colors.Gold or Theme.Colors.Soft end
+ for i,b in self.ScoreButtons do b.BackgroundColor3=i==index and Look.Gold or Look.Soft end
  self.FX:resetEffects()
  self.SplitPreview:clear()
  self.SplitState,self.ImpactAt,self.ImpactPower=nil,nil,nil
@@ -280,6 +285,7 @@ function Lab:stepSwing(t,now)
  end
  if not swing.Started then
   swing.Started=true
+  self.FX:charge(self.Character,0,false)
   self.Motion:play(self.Id,"Hit",swing.Power)
   return
  end
@@ -322,11 +328,14 @@ function Lab:stepBall(dt,t,now)
  local name=self.Effect
  local position=self.Target
  local velocity=Vector3.zero
+ local launch
  if self.ImpactAt then
   local age=now-self.ImpactAt
   local offset=arc(age,self.ImpactPower,name)
   position+=offset
   velocity=(arc(age+.005,self.ImpactPower,name)-offset)*200
+  -- The preview arc is slower than a rally. Give the trail the real shot speed.
+  if velocity.Magnitude>.1 then launch=velocity.Unit*Rules.speed(self.ImpactPower)*math.exp(-GameConfig.Drag*age) end
   if name=="WallBounce" and velocity.Z>0 and not self.Bounced then
    self.Bounced=true
    self.FX:play({Kind="Bounce",Position=position,Normal=-forward,Contact=position+forward*1.5,Enhanced=true,Power=1})
@@ -353,7 +362,7 @@ function Lab:stepBall(dt,t,now)
  elseif name=="BlackHole" then position+=forward*math.max(0,4-t*4)
  elseif name=="Portal" and t<.15 then position+=forward*6 end
  local visible=not self.Popped and not pace[name] and name~="Dash" and name~="Slide" and name~="Vault" and name~="DoubleJump"
- self.FX:trackBall(position,visible)
+ self.FX:trackBall(position,visible,launch)
  if visible then
   Visual.flight(self.Balloon,position,velocity,self.FX.Stasis and self.FX.Stasis.Started or now,self.ImpactAt,self.ImpactPower,self.ImpactDirection,self.FX.Settings.ReducedMotion)
  elseif self.Balloon.Parent then self.Balloon.Parent=nil end
@@ -431,7 +440,7 @@ function Lab:update(dt)
   self:stepSwing(elapsed,now)
   self:stepBall(dt,elapsed,now)
  end
- local stats=self.FX.Runtime:stats();self.Metrics.Text=self.Effect.."  ·  "..stats.Active.." emitters  ·  "..stats.Meshes.." meshes  ·  "..stats.Lights.." lights"
+ local stats=self.FX.Runtime:stats();self.Metrics.Text=self.Effect.."  ·  "..stats.Active.." emitters  ·  "..stats.Shapes.." shapes  ·  "..stats.Scraps.." scraps  ·  "..stats.Meshes.." meshes  ·  "..stats.Lights.." lights"
  if self.Looping and self.LoopAt and elapsed>self.LoopAt then self:play(self.Effect)end
 end
 function Lab:close()

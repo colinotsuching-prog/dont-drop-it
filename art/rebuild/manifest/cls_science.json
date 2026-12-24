@@ -1,0 +1,92 @@
+{
+ "name": "cls_science",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 2212,
+ "size": [
+  7.1744,
+  3.229,
+  3.4608
+ ],
+ "center": [
+  0.3072,
+  1.6145,
+  0.436
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_science__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/cls_science__bulb_warm.fbx",
+   "tris": 144,
+   "size": [
+    0.585,
+    0.5875,
+    0.5999
+   ],
+   "center": [
+    -0.55,
+    2.5365,
+    1.0832
+   ]
+  },
+  {
+   "key": "cls_science__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_science__cls_paper.fbx",
+   "tris": 894,
+   "size": [
+    7.0944,
+    2.5084,
+    3.2888
+   ],
+   "center": [
+    0.3472,
+    1.2542,
+    0.35
+   ]
+  },
+  {
+   "key": "cls_science__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/cls_science__glass_window.fbx",
+   "tris": 434,
+   "size": [
+    2.44,
+    1.56,
+    2.627
+   ],
+   "center": [
+    -2.06,
+    0.78,
+    0.1006
+   ]
+  },
+  {
+   "key": "cls_science__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/cls_science__metal_brass.fbx",
+   "tris": 740,
+   "size": [
+    2.5196,
+    3.229,
+    2.894
+   ],
+   "center": [
+    -0.3402,
+    1.6145,
+    0.7194
+   ]
+  }
+ ],
+ "version": 2
+}

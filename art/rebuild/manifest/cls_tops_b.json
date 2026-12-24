@@ -1,0 +1,44 @@
+{
+ "name": "cls_tops_b",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 580,
+ "size": [
+  6.7323,
+  3.0659,
+  2.1304
+ ],
+ "center": [
+  0.3498,
+  1.533,
+  0.1152
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_tops_b__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_tops_b__cls_paper.fbx",
+   "tris": 580,
+   "size": [
+    6.7323,
+    3.0659,
+    2.1304
+   ],
+   "center": [
+    0.3498,
+    1.533,
+    0.1152
+   ]
+  }
+ ],
+ "version": 2
+}

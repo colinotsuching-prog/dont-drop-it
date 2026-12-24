@@ -1,0 +1,60 @@
+{
+ "name": "cls_beams",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 2232,
+ "size": [
+  71.2276,
+  4.8602,
+  81.9225
+ ],
+ "center": [
+  0.0,
+  15.6192,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_beams__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/cls_beams__metal_brass.fbx",
+   "tris": 384,
+   "size": [
+    63.55,
+    0.4,
+    43.1
+   ],
+   "center": [
+    0.025,
+    17.0,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_beams__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_beams__wood_dark.fbx",
+   "tris": 1848,
+   "size": [
+    71.2276,
+    4.8602,
+    81.9225
+   ],
+   "center": [
+    0.0,
+    15.6192,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,76 @@
+{
+ "name": "mkt_windows_front",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 4015,
+ "size": [
+  70.7507,
+  14.7106,
+  1.2
+ ],
+ "center": [
+  7.2748,
+  10.2215,
+  41.88
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_windows_front__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/mkt_windows_front__glass_window.fbx",
+   "tris": 55,
+   "size": [
+    69.15,
+    14.2,
+    0.0
+   ],
+   "center": [
+    7.275,
+    10.4,
+    41.84
+   ]
+  },
+  {
+   "key": "mkt_windows_front__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_windows_front__wood_paint_green.fbx",
+   "tris": 3740,
+   "size": [
+    69.3447,
+    14.4574,
+    0.74
+   ],
+   "center": [
+    7.2719,
+    10.3481,
+    41.83
+   ]
+  },
+  {
+   "key": "mkt_windows_front__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_windows_front__wood_warm.fbx",
+   "tris": 220,
+   "size": [
+    70.7507,
+    0.5477,
+    1.2
+   ],
+   "center": [
+    7.2748,
+    3.14,
+    41.88
+   ]
+  }
+ ],
+ "version": 2
+}

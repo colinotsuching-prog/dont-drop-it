@@ -1,0 +1,108 @@
+{
+ "name": "mkt_isle_citrus",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 8202,
+ "size": [
+  12.1164,
+  5.383,
+  8.176
+ ],
+ "center": [
+  -0.0017,
+  2.7015,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_isle_citrus__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_isle_citrus__metal_yellow.fbx",
+   "tris": 88,
+   "size": [
+    1.9937,
+    1.9937,
+    8.16
+   ],
+   "center": [
+    0.0,
+    1.98,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_citrus__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_isle_citrus__mkt_fresh.fbx",
+   "tris": 5274,
+   "size": [
+    11.5262,
+    1.5066,
+    7.5579
+   ],
+   "center": [
+    0.004,
+    4.5203,
+    0.0129
+   ]
+  },
+  {
+   "key": "mkt_isle_citrus__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_isle_citrus__mkt_signs.fbx",
+   "tris": 16,
+   "size": [
+    8.7967,
+    4.1924,
+    8.176
+   ],
+   "center": [
+    0.0435,
+    3.2354,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_citrus__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_isle_citrus__wood_dark.fbx",
+   "tris": 756,
+   "size": [
+    12.04,
+    5.383,
+    8.04
+   ],
+   "center": [
+    0.0,
+    2.7015,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_citrus__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_isle_citrus__wood_warm.fbx",
+   "tris": 2068,
+   "size": [
+    12.1164,
+    3.9309,
+    8.1145
+   ],
+   "center": [
+    -0.0017,
+    2.0145,
+    0.0012
+   ]
+  }
+ ],
+ "version": 2
+}

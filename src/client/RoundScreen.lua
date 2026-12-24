@@ -3,54 +3,62 @@
 -- before the serve, even if the round packet arrived late.
 local Players=game:GetService("Players")
 local Theme=require(script.Parent.UITheme)
+local Kit=require(script.Parent.UIKit)
 local make=Theme.make
 local scale,px,hex=UDim2.fromScale,UDim2.fromOffset,Color3.fromHex
 local mid=Vector2.new(.5,.5)
-local white,ink=hex("FFFFFF"),hex("0A1024")
-local display=Font.fromName("Montserrat",Enum.FontWeight.Heavy,Enum.FontStyle.Italic)
-local bold=Font.fromName("Montserrat",Enum.FontWeight.ExtraBold)
+local C=Kit.Colors
+local center=Enum.TextXAlignment.Center
 local colors={
- A={Edge=hex("75D6FF"),Deep=hex("020923"),Center=hex("102FA7"),Accent=hex("276BFF"),Name="BLUE"},
- B={Edge=hex("FFAB94"),Deep=hex("2C020C"),Center=hex("B51224"),Accent=hex("FF3543"),Name="RED"},
+ A={Face=C.TeamBlue,Light=C.TeamBlue:Lerp(C.Paper,.35),Name="BLUE"},
+ B={Face=C.TeamRed,Light=C.TeamRed:Lerp(C.Paper,.35),Name="RED"},
 }
 local View={}
 View.__index=View
 
 local function box(parent,name,x,y,w,h,color)
  return make("Frame",{Name=name,AnchorPoint=mid,Position=scale(x,y),Size=scale(w,h),
-  BackgroundColor3=color or white,BackgroundTransparency=color and 0 or 1},parent)
+  BackgroundColor3=color or C.Paper,BackgroundTransparency=color and 0 or 1},parent)
 end
-local function gradient(node,c1,c2,angle)
- return make("UIGradient",{Color=ColorSequence.new(c1,c2),Rotation=angle or 0},node)
+local function label(parent,name,value,voice,size,x,y,w,h)
+ return Kit.text(parent,name,value,voice,{TextSize=size,AnchorPoint=mid,Position=scale(x,y),Size=scale(w,h),
+  TextXAlignment=center,TextTruncate=Enum.TextTruncate.AtEnd})
 end
-local function label(parent,name,value,x,y,w,h,color,font)
- return make("TextLabel",{Name=name,Text=value,Position=scale(x,y),Size=scale(w,h),
-  AnchorPoint=mid,BackgroundTransparency=1,TextScaled=true,TextColor3=color or white,
-  FontFace=font or display,TextWrapped=false},parent)
+-- Names come from players, so a pill may shrink its words, but never below 14.
+local function shrink(node,size)
+ node.TextScaled=true
+ local limit=node:FindFirstChildOfClass("UITextSizeConstraint") or make("UITextSizeConstraint",{MinTextSize=14},node)
+ limit.MaxTextSize=size
 end
 local function circle(node)
  make("UICorner",{CornerRadius=UDim.new(.5,0)},node)
+end
+local function plate(parent,name,color,x,y)
+ local node=box(parent,name,x,y,0,0,color)
+ Kit.corner(node)
+ Kit.outline(node)
+ return node
 end
 
 -- Players with missing or moderated photos, Studio guests and bots always
 -- have a readable face. A ready Roblox headshot covers the fallback.
 local function portrait(parent,entry,team)
- local rim=box(parent,"Portrait",.5,.5,1,1,white)
+ local rim=box(parent,"Portrait",.5,.5,1,1,C.Paper)
  circle(rim)
- local inside=box(rim,"Backdrop",.5,.5,.93,.93,white)
+ Kit.outline(rim)
+ local inside=box(rim,"Backdrop",.5,.5,.86,.86,team.Light)
  circle(inside)
- gradient(inside,team.Edge,team.Accent,72)
- local face=box(inside,"Face",.5,.5,.65,.71,entry.IsBot and hex("DEECFF") or hex("FFCD8C"))
+ local face=box(inside,"Face",.5,.5,.65,.71,entry.IsBot and C.Mist or hex("FFCD8C"))
  make("UICorner",{CornerRadius=UDim.new(.32,0)},face)
  for _,pos in {.31,.69} do
-  circle(box(face,"Eye",pos,.4,.1,.19,ink))
+  circle(box(face,"Eye",pos,.4,.1,.19,C.Ink))
  end
- circle(box(face,"Smile",.5,.69,.43,.14,ink))
+ circle(box(face,"Smile",.5,.69,.43,.14,C.Ink))
  circle(box(face,"Lip",.5,.635,.5,.13,face.BackgroundColor3))
  if entry.IsBot then
-  local visor=box(face,"Visor",.5,.42,.91,.35,ink)
+  local visor=box(face,"Visor",.5,.42,.91,.35,C.Ink)
   circle(visor)
-  for _,pos in {.31,.69} do circle(box(visor,"LED",pos,.5,.115,.54,team.Edge))end
+  for _,pos in {.31,.69} do circle(box(visor,"LED",pos,.5,.115,.54,C.Sun))end
  end
  if entry.Id>0 and not entry.IsBot then
   local img=make("ImageLabel",{Name="Headshot",BackgroundTransparency=1,Size=scale(1,1),Image="",
@@ -76,64 +84,71 @@ local function portrait(parent,entry,team)
  return rim
 end
 
-local function teamPanel(parent,key,tiles)
+local function teamPanel(parent,key,balloons)
  local team=colors[key]
  local left=key=="A"
- local panel=box(parent,team.Name,left and .25 or .75,.5,.5,1,white)
- gradient(panel,team.Deep,team.Center,left and 0 or 180)
- local sheen=box(panel,"Shade",.5,.5,1,1,ink)
- make("UIGradient",{Rotation=85,Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,.48), NumberSequenceKeypoint.new(.5,1),NumberSequenceKeypoint.new(1,.4)
- })},sheen)
- local edge=box(panel,"Light",left and .967 or .033,.5,.066,1,team.Accent)
- make("UIGradient",{Rotation=left and 0 or 180,Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,1),NumberSequenceKeypoint.new(.82,.73),NumberSequenceKeypoint.new(1,.06)
- })},edge)
+ local panel=box(parent,team.Name,left and .25 or .75,.5,.5,1,team.Face)
+ Kit.pattern(panel,{Balloons=false,ZIndex=1})
+ -- Faint balloons drift behind the score. They stay clear of the divider.
  local random=Random.new(left and 33 or 56)
- for i=1,22 do
-  local size=random:NextNumber(.006,.048)
-  -- Leave room for the square and its path on both sides of the divider.
-  local x,y=random:NextNumber(.045,.955),random:NextNumber(.05,.95)
-  local tile=box(panel,"Tile",x,y,size,size,team.Accent)
-  make("UIAspectRatioConstraint",{AspectRatio=1},tile)
-  make("UICorner",{CornerRadius=UDim.new(.12,0)},tile)
-  tile.BackgroundTransparency=random:NextNumber(.48,.94)
-  table.insert(tiles,{Node=tile,X=x,Y=y,Phase=2*math.pi*x,Speed=1.2-11*size})
+ for i=1,12 do
+  local size=random:NextNumber(.02,.075)
+  local x,y=random:NextNumber(.07,.93),random:NextNumber(.08,.92)
+  local tile=box(panel,"Tile",x,y,size,size,C.Paper)
+  tile.ZIndex=1
+  tile.BackgroundTransparency=random:NextNumber(.78,.9)
+  make("UIAspectRatioConstraint",{AspectRatio=.84},tile)
+  circle(tile)
+  local thread=box(tile,"String",.5,1.2,0,.4,C.Paper)
+  thread.Size=UDim2.new(0,2,.4,0)
+  thread.BackgroundTransparency=tile.BackgroundTransparency
+  table.insert(balloons,{Node=tile,X=x,Y=y,Phase=2*math.pi*x,Speed=1.2-7*size})
  end
- local score=label(panel,"Score","0",.5,.5,.34,.35)
- score.TextScaled=false;score.TextSize=96
+ local score=label(panel,"Score","0","Display",96,.5,.5,.34,.35)
+ score.TextTruncate=Enum.TextTruncate.None
  make("UIScale",{Name="DisplayScale"},score)
- local side=label(panel,"Team",team.Name,.5,.5,.34,.033,team.Edge,bold)
+ local tag,side=Kit.pill(panel,"TeamTag",team.Name,C.Paper,{AnchorPoint=mid})
+ side.Name="Team"
  local roster=box(panel,"Roster",.5,.5,.53,.47)
- return {Root=panel,Score=score,Side=side,Roster=roster,Faces={},Names={}}
+ return {Root=panel,Score=score,Side=side,Tag=tag,Roster=roster,Faces={},Names={}}
 end
 
 function View.new(gui)
  local layer=make("ScreenGui",{Name="DontDropRounds",ResetOnSpawn=false,ScreenInsets=Enum.ScreenInsets.None,
   DisplayOrder=gui.DisplayOrder+5,ZIndexBehavior=Enum.ZIndexBehavior.Sibling,Enabled=false},gui.Parent)
  local self=setmetatable({Layer=layer,History={},Tweens={},Tiles={}},View)
- local panel=box(layer,"Scoreboard",.5,.5,1,1,ink)
+ local panel=box(layer,"Scoreboard",.5,.5,1,1,C.Ink)
  panel.Active=true
  self.Panel=panel
  self.A=teamPanel(panel,"A",self.Tiles)
  self.B=teamPanel(panel,"B",self.Tiles)
- local divider=box(panel,"Divide",.5,.5,0,1,white)
- divider.Size=UDim2.new(0,3,1,0)
- self.Mode=label(panel,"Mode","BEST OF 3",.5,.066,.5,.031,white,bold)
- local modeBg=box(panel,"ModePlate",.5,.068,.32,.063,ink)
- circle(modeBg)
- self.Mode.Parent=modeBg
- self.Mode.Position=scale(.5,.5);self.Mode.Size=scale(.87,.55)
- local band=box(panel,"Band",.5,.205,1,.16,white)
+ local divider=box(panel,"Divide",.5,.5,0,1,C.Ink)
+ divider.Size=UDim2.new(0,6,1,0)
+ self.Versus=plate(panel,"Versus",C.Sun,.5,.6)
+ Theme.corner(self.Versus).CornerRadius=UDim.new(.5,0)
+ self.VersusText=label(self.Versus,"Text","VS","Button",20,.5,.5,1,1)
+ local modeBg=plate(panel,"ModePlate",C.Paper,.5,.07)
+ self.Mode=label(modeBg,"Mode","BEST OF 3","Number",16,.5,.5,.92,1)
+ local band=box(panel,"Band",.5,.2,1,.16,C.Sun)
  self.Band=band
- self.Title=label(band,"Title","",.5,.5,.89,.67,ink)
- local notice=box(panel,"Notice",.5,.344,.58,.08,ink)
- circle(notice)
+ Kit.pattern(band)
+ for _,y in {0,1} do
+  local line=box(band,"Line",.5,y,1,0,C.Ink)
+  line.Size=UDim2.new(1,0,0,Kit.Line.Panel)
+  line.ZIndex=5
+ end
+ self.Title=label(band,"Title","","Display",40,.5,.5,.89,1)
+ self.Title.ZIndex=6
+ local notice=plate(panel,"Notice",C.Paper,.5,.344)
  self.Notice=notice
- self.Message=label(notice,"Text","",.5,.5,.88,.55)
+ self.Message=label(notice,"Text","","Number",18,.5,.5,.92,.62)
  self.HistoryBar=box(panel,"Rounds",.5,.909,.55,.072)
  panel:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()
-  if layer.Enabled then self:layout()end
+  if not layer.Enabled then return end
+  -- Settle first, or an entrance would finish at the old size's position.
+  for _,tween in self.Tweens do tween:Cancel() end
+  table.clear(self.Tweens)
+  self:layout()
  end)
  return self
 end
@@ -147,55 +162,94 @@ local function setRoster(view,key,members)
  for i,entry in ipairs(members)do
   local rim=portrait(rows,entry,side)
   rim.Name="Player"..i
-  local name=label(rows,"Name"..i,entry.Name,.5,.5,1,.13,white,bold)
+  local name=label(rows,"Name"..i,entry.Name,"Button",18,.5,.5,1,.13)
   group.Faces[i]=rim;group.Names[i]=name
  end
 end
 
+-- Top to bottom: mode, title band, message, the two teams, round results.
+-- The heights are fixed so type keeps its size; the teams get what is left.
 function View:layout()
  local size=self.Panel.AbsoluteSize
  local w,h=size.X,size.Y
  if w<1 or h<1 then return end
+ local view=Kit.screen(size)
+ local s,small,gap=view.Scale,view.Compact,view.Gap*view.Scale
  local vertical=w<h*1.07
- local width=math.min(w*.82,math.max(256,h*.82))
- self.Notice.Size=px(width,math.clamp(math.floor(h*.084),30,76))
- self.Mode.Parent.Size=px(math.min(w*.58,math.max(175,h*.4)),math.clamp(h*.059,22,56))
- self.Band.Size=scale(1,vertical and .134 or .16)
- self.HistoryBar.Size=px(math.min(w*.92,math.max(330,h*.76)),math.clamp(h*.06,25,54))
+ local modeH,bandH,noticeH,chipH=(small and 28 or 36)*s,(small and 56 or 80)*s,(small and 36 or 48)*s,(small and 36 or 44)*s
+ local y=(small and 12 or 16)*s
+ local function row(node,width,height)
+  node.Size=px(width,height)
+  local at=UDim2.new(.5,0,0,math.floor(y+height*.5))
+  node.Position=at
+  y+=height+gap
+  return at
+ end
+ row(self.Mode.Parent,math.min(w-140,(small and 232 or 300)*s),modeH)
+ self.Mode.TextSize=(small and 14 or 16)*s
+ row(self.Band,0,bandH)
+ self.Band.Size=UDim2.new(1,0,0,bandH)
+ self.Title.Position=scale(.5,.5)
+ self.Title.TextSize=(small and 32 or 48)*s
+ self.NoticeAt=row(self.Notice,math.min(w-32,(small and 380 or 520)*s),noticeH)
+ shrink(self.Message,math.floor((small and 18 or 22)*s))
+ local top=y
+ local bottom=h-(small and 16 or 24)*s-chipH
+ self.HistoryBar.Size=px(math.min(w-32,(small and 400 or 560)*s),chipH)
+ self.HistoryAt=UDim2.new(.5,0,0,math.floor(bottom+chipH*.5))
+ self.HistoryBar.Position=self.HistoryAt
+ for _,chip in self.HistoryBar:GetChildren() do shrink(chip.Result,math.floor((small and 14 or 18)*s)) end
+ local room=math.max(1,bottom-gap-top)
+ local tagH=(small and 28 or 32)*s
+ local disc=(small and 44 or 64)*s
+ self.Versus.Size=px(disc,disc)
+ self.VersusText.TextSize=(small and 18 or 28)*s
  for _,key in {"A","B"} do
   local side=self[key]
   local left=key=="A"
+  side.Root.Position=scale(left and .25 or .75,.5)
   local count=#side.Faces
-  local one=count==1
-  local x=vertical and .5 or (left and .77 or .23)
-  side.Score.Position=scale(x,vertical and .475 or .605)
-  local height=vertical and .15 or .335
-  local zoom=math.min(height*h/98,w*(vertical and .57 or .35)/185)
+  -- Score beside the divider, players on the outer side. Portrait stacks them.
+  local x=vertical and .5 or (left and .76 or .24)
+  local high=(vertical and room*.42 or room)-tagH-gap*.5
+  high=math.max(24,math.min(high,240*s))
+  local wide=vertical and .7 or .34
+  local block=vertical and top or top+(room-high-tagH-gap*.5)*.5
+  local zoom=math.min(high/100,w*.5*wide/112)
   side.Zoom=zoom
   side.Score.DisplayScale.Scale=zoom
-  side.Score.Size=scale((vertical and .57 or .35)/zoom,height/zoom)
-  side.Side.Position=scale(x,vertical and .554 or .779)
-  side.Side.Size=scale(vertical and .82 or .35,vertical and .025 or .037)
+  side.Score.Size=px(w*.5*wide/zoom,high/zoom)
+  side.Score.Position=UDim2.new(x,0,0,math.floor(block+high*.5))
+  side.Tag.Size=px((small and 88 or 128)*s,tagH)
+  side.Tag.Position=UDim2.new(x,0,0,math.floor(block+high+gap*.5+tagH*.5))
+  side.Side.TextSize=(small and 16 or 20)*s
+  if left then self.Versus.Position=UDim2.new(.5,0,0,math.floor(block+high*.5)) end
   local roster=side.Roster
-  roster.Position=scale(vertical and .5 or (left and .336 or .664),vertical and .722 or .619)
-  local rw=math.floor(w*(vertical and .43 or .245))
-  local rh=math.floor(h*(vertical and .27 or .415))
+  local rw=math.floor(w*(vertical and .43 or .24))
+  local rh=math.floor(vertical and room*.54 or room)
   roster.Size=px(rw,rh)
-  if one then
-   local d=math.floor(math.min(rw*.83,rh*.76))
+  roster.Position=UDim2.new(vertical and .5 or (left and .33 or .67),0,0,math.floor(vertical and h-(h-bottom)-gap-rh*.5 or top+rh*.5))
+  local nameH=(small and 20 or 28)*s
+  local nameSize=(small and 16 or 20)*s
+  if count==1 then
+   local d=math.floor(math.min(rw*.83,rh-nameH-gap,200*s))
    local face,name=side.Faces[1],side.Names[1]
-   face.Position=scale(.5,.39);face.Size=px(d,d)
-   name.Position=scale(.5,.894);name.Size=scale(1,.162)
+   local from=(rh-d-gap*.5-nameH)*.5
+   face.Position=UDim2.new(.5,0,0,from+d*.5);face.Size=px(d,d)
+   name.Position=UDim2.new(.5,0,0,from+d+gap*.5+nameH*.5);name.Size=px(rw,nameH)
+   name.TextXAlignment=center
+   name.TextSize=nameSize
   elseif count>1 then
-   local step=math.min(rh/count,rh*.39)
-   local d=math.floor(math.min(step*.83,rw*.285))
+   local step=math.min(rh/count,72*s)
+   local d=math.floor(math.min(step-4,rw*.285))
    for i,face in ipairs(side.Faces)do
-    local y=math.floor(rh*.5+(i-(count+1)*.5)*step)
-    face.Position=px(left and d*.5 or rw-d*.5,y);face.Size=px(d,d)
+    local at=math.floor(rh*.5+(i-(count+1)*.5)*step)
+    face.Position=px(left and d*.5 or rw-d*.5,at);face.Size=px(d,d)
     local name=side.Names[i]
     name.TextXAlignment=left and Enum.TextXAlignment.Left or Enum.TextXAlignment.Right
-    name.Position=px(math.floor(rw*.5+(left and 1 or -1)*(d+6)*.5),y)
-    name.Size=px(rw-d-6,math.floor(math.min(step*.54,h*.049)))
+    name.Position=px(math.floor(rw*.5+(left and 1 or -1)*(d+8)*.5),at)
+    name.Size=px(rw-d-8,math.floor(math.min(step,nameH)))
+    name.TextSize=nameSize
    end
   end
  end
@@ -213,17 +267,15 @@ function View:history(last,solo)
  for i=1,3 do
   local result=self.History[i]
   local side=result and result.WinnerSide
-  local color=side and colors[side].Accent or ink
-  local chip=box(self.HistoryBar,"Round"..i,(i-.5)/3,.5,.314,1,color)
-  circle(chip)
-  local caption="R"..i.."   —"
+  local chip=plate(self.HistoryBar,"Round"..i,side and colors[side].Face or result and C.Sun or C.Mist,(i-.5)/3,.5)
+  chip.Size=scale(.314,1)
+  local caption="R"..i
   if result then
    caption="R"..i.."   "..(solo and ((result.Entries[1] and result.Entries[1].Hits or 0).." HITS")
     or side and colors[side].Name or result.WinnerName)
-  else
-   chip.BackgroundTransparency=.18
   end
-  label(chip,"Result",caption,.5,.5,.83,.51,result and white or hex("C1CBDA"),bold)
+  local text=label(chip,"Result",caption,result and "Button" or "Number",16,.5,.5,.88,.62)
+  if not result then text.TextColor3=C.Muted end
  end
 end
 
@@ -238,10 +290,10 @@ function View:headline(title,message)
  self.Message.Text=message
  local finish=scale(.5,.5)
  self:enter(self.Title,finish,scale(.5,.68),.27,Enum.EasingStyle.Back)
- self:enter(self.Notice,scale(.5,.344),scale(.5,.368),.32,Enum.EasingStyle.Cubic)
+ self:enter(self.Notice,self.NoticeAt,self.NoticeAt+px(0,16),.32,Enum.EasingStyle.Cubic)
 end
 
--- Smaller squares drift a little faster. Use the scoreboard clock so the
+-- Smaller balloons drift a little faster. Use the scoreboard clock so the
 -- motion continues through title changes without starting any extra loops.
 function View:drift(stamp)
  if Theme.Motion.Reduced() then return end
@@ -307,8 +359,9 @@ function View:update(state)
   local emblem=make("ImageLabel",{Name="Balloons",AnchorPoint=mid,Position=scale(.5,.39),Size=scale(.8,.72),
    BackgroundTransparency=1,ScaleType=Enum.ScaleType.Fit},pane)
   require(script.Parent.VisualAssetLoader).apply(emblem,"ImageContent","MapEmblem")
-  label(pane,"Practice","Solo practice",.5,.89,1,.16,white,bold)
+  label(pane,"Practice","Solo practice","Button",18,.5,.89,1,.16)
  end
+ self.Versus.Visible=not solo
  self.Mode.Text=teams and (state.PadMode.."V"..state.PadMode.."    /    BEST OF 3") or (solo and "SOLO PRACTICE" or "BOT PRACTICE")
  self:history(last,solo)
  self:drift(now)
@@ -350,7 +403,7 @@ function View:update(state)
   local pos=scale(team==self.A and .25 or .75,.5)
   self:enter(team.Root,pos,pos+scale(team==self.A and -.055 or .055,0),.26,Enum.EasingStyle.Cubic)
  end
- self:enter(self.HistoryBar,scale(.5,.909),scale(.5,.945),.34,Enum.EasingStyle.Back)
+ self:enter(self.HistoryBar,self.HistoryAt,self.HistoryAt+px(0,24),.34,Enum.EasingStyle.Back)
  if last and last.WinnerSide and not state.Forfeit and not Theme.Motion.Reduced() then
   self.Pulse={Side=self[last.WinnerSide],Start=now+.14}
  end

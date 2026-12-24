@@ -1,0 +1,60 @@
+{
+ "name": "mkt_hang_fern",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 632,
+ "size": [
+  4.847,
+  7.7946,
+  5.187
+ ],
+ "center": [
+  0.3329,
+  -3.8888,
+  0.1485
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_hang_fern__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/mkt_hang_fern__leaf_broad.fbx",
+   "tris": 440,
+   "size": [
+    4.847,
+    4.3444,
+    5.187
+   ],
+   "center": [
+    0.3329,
+    -5.6139,
+    0.1485
+   ]
+  },
+  {
+   "key": "mkt_hang_fern__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_hang_fern__mkt_fresh.fbx",
+   "tris": 192,
+   "size": [
+    2.68,
+    6.0085,
+    2.6128
+   ],
+   "center": [
+    0.0,
+    -2.9958,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

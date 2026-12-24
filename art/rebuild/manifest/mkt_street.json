@@ -1,0 +1,172 @@
+{
+ "name": "mkt_street",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 14944,
+ "size": [
+  280.2,
+  29.3099,
+  237.2
+ ],
+ "center": [
+  5.9,
+  12.6549,
+  13.6
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_street__bark",
+   "material": "bark",
+   "fbx": "art/rebuild/export/mkt_street__bark.fbx",
+   "tris": 336,
+   "size": [
+    89.0297,
+    7.0393,
+    87.902
+   ],
+   "center": [
+    -10.8664,
+    2.4966,
+    10.4621
+   ]
+  },
+  {
+   "key": "mkt_street__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/mkt_street__leaf_broad.fbx",
+   "tris": 1536,
+   "size": [
+    94.2444,
+    6.676,
+    93.0958
+   ],
+   "center": [
+    -10.6489,
+    8.302,
+    10.6392
+   ]
+  },
+  {
+   "key": "mkt_street__paver_stone",
+   "material": "paver_stone",
+   "fbx": "art/rebuild/export/mkt_street__paver_stone.fbx",
+   "tris": 4,
+   "size": [
+    280.2,
+    0.0,
+    237.2
+   ],
+   "center": [
+    5.9,
+    -0.75,
+    13.6
+   ]
+  },
+  {
+   "key": "mkt_street__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/mkt_street__stucco_cream.fbx",
+   "tris": 6284,
+   "size": [
+    220.3264,
+    29.3099,
+    213.2904
+   ],
+   "center": [
+    -8.5522,
+    12.6549,
+    10.1819
+   ]
+  },
+  {
+   "key": "mkt_street__stucco_teal",
+   "material": "stucco_teal",
+   "fbx": "art/rebuild/export/mkt_street__stucco_teal.fbx",
+   "tris": 1492,
+   "size": [
+    214.6292,
+    28.9243,
+    208.7837
+   ],
+   "center": [
+    -11.523,
+    12.4621,
+    12.4464
+   ]
+  },
+  {
+   "key": "mkt_street__stucco_violet",
+   "material": "stucco_violet",
+   "fbx": "art/rebuild/export/mkt_street__stucco_violet.fbx",
+   "tris": 232,
+   "size": [
+    219.3956,
+    27.8368,
+    212.3413
+   ],
+   "center": [
+    -8.5535,
+    11.9184,
+    10.1695
+   ]
+  },
+  {
+   "key": "mkt_street__stucco_yellow",
+   "material": "stucco_yellow",
+   "fbx": "art/rebuild/export/mkt_street__stucco_yellow.fbx",
+   "tris": 1080,
+   "size": [
+    217.5377,
+    28.7099,
+    208.3063
+   ],
+   "center": [
+    -9.3929,
+    12.3549,
+    12.2074
+   ]
+  },
+  {
+   "key": "mkt_street__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/mkt_street__window_warm.fbx",
+   "tris": 780,
+   "size": [
+    207.8496,
+    21.5,
+    200.7918
+   ],
+   "center": [
+    -4.0567,
+    11.0,
+    5.595
+   ]
+  },
+  {
+   "key": "mkt_street__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_street__wood_paint_green.fbx",
+   "tris": 3200,
+   "size": [
+    209.284,
+    24.05,
+    197.4635
+   ],
+   "center": [
+    -3.757,
+    10.025,
+    7.6787
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,76 @@
+{
+ "name": "gym_sconces",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 1898,
+ "size": [
+  110.8193,
+  3.4432,
+  2.5
+ ],
+ "center": [
+  0.0,
+  12.9284,
+  -48.1
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_sconces__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/gym_sconces__bulb_warm.fbx",
+   "tris": 400,
+   "size": [
+    75.24,
+    0.84,
+    0.84
+   ],
+   "center": [
+    0.0,
+    13.55,
+    -47.8
+   ]
+  },
+  {
+   "key": "gym_sconces__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_sconces__gym_art.fbx",
+   "tris": 438,
+   "size": [
+    110.8193,
+    2.4423,
+    0.11
+   ],
+   "center": [
+    0.0,
+    12.4279,
+    -49.255
+   ]
+  },
+  {
+   "key": "gym_sconces__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/gym_sconces__metal_brass.fbx",
+   "tris": 1060,
+   "size": [
+    76.3,
+    1.9,
+    2.5
+   ],
+   "center": [
+    0.0,
+    13.7,
+    -48.1
+   ]
+  }
+ ],
+ "version": 2
+}

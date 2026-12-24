@@ -1,0 +1,198 @@
+{
+ "name": "court_fence_gate",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 434,
+ "size": [
+  12.4,
+  11.3,
+  3.3682
+ ],
+ "center": [
+  0.0,
+  5.63,
+  -1.1841
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    -4.4,
+    5.5,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    3.0,
+    11,
+    0.5
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    4.4,
+    5.5,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    3.0,
+    11,
+    0.5
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "clear_width": 5.7,
+  "clear_height": 7.8,
+  "cutout_parts": [
+   "chainlink"
+  ]
+ },
+ "parts": [
+  {
+   "key": "court_fence_gate__chainlink",
+   "material": "chainlink",
+   "fbx": "art/rebuild/export/court_fence_gate__chainlink.fbx",
+   "tris": 16,
+   "size": [
+    11.4,
+    9.85,
+    2.7708
+   ],
+   "center": [
+    0.0,
+    5.475,
+    -1.3654
+   ]
+  },
+  {
+   "key": "court_fence_gate__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/court_fence_gate__concrete.fbx",
+   "tris": 20,
+   "size": [
+    12.4,
+    0.34,
+    1.0
+   ],
+   "center": [
+    0.0,
+    0.15,
+    0.0
+   ]
+  },
+  {
+   "key": "court_fence_gate__hazard",
+   "material": "hazard",
+   "fbx": "art/rebuild/export/court_fence_gate__hazard.fbx",
+   "tris": 10,
+   "size": [
+    4.7,
+    0.4,
+    0.28
+   ],
+   "center": [
+    0.0,
+    8.6,
+    -0.16
+   ]
+  },
+  {
+   "key": "court_fence_gate__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/court_fence_gate__metal_navy.fbx",
+   "tris": 20,
+   "size": [
+    5.2,
+    2.05,
+    0.2
+   ],
+   "center": [
+    0.0,
+    9.225,
+    -0.12
+   ]
+  },
+  {
+   "key": "court_fence_gate__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/court_fence_gate__metal_red.fbx",
+   "tris": 40,
+   "size": [
+    1.0724,
+    1.254,
+    0.34
+   ],
+   "center": [
+    0.0,
+    9.495,
+    -0.19
+   ]
+  },
+  {
+   "key": "court_fence_gate__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/court_fence_gate__metal_teal.fbx",
+   "tris": 96,
+   "size": [
+    11.8,
+    10.8,
+    0.4
+   ],
+   "center": [
+    0.0,
+    5.5,
+    0.0
+   ]
+  },
+  {
+   "key": "court_fence_gate__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/court_fence_gate__metal_yellow.fbx",
+   "tris": 232,
+   "size": [
+    11.98,
+    10.8441,
+    3.1582
+   ],
+   "center": [
+    0.0,
+    5.8579,
+    -1.2891
+   ]
+  }
+ ],
+ "version": 2
+}

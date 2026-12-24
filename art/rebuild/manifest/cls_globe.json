@@ -1,0 +1,60 @@
+{
+ "name": "cls_globe",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 798,
+ "size": [
+  2.7099,
+  3.3633,
+  2.4746
+ ],
+ "center": [
+  0.1054,
+  1.6817,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_globe__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_globe__cls_paper.fbx",
+   "tris": 400,
+   "size": [
+    2.4991,
+    2.4832,
+    2.4746
+   ],
+   "center": [
+    0.0,
+    1.9375,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_globe__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/cls_globe__metal_brass.fbx",
+   "tris": 398,
+   "size": [
+    2.2604,
+    3.3633,
+    1.5599
+   ],
+   "center": [
+    0.3302,
+    1.6817,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

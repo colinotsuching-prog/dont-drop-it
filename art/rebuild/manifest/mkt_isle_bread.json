@@ -1,0 +1,108 @@
+{
+ "name": "mkt_isle_bread",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 6324,
+ "size": [
+  12.2,
+  5.51,
+  8.2
+ ],
+ "center": [
+  0.0,
+  2.765,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_isle_bread__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_isle_bread__mkt_fresh.fbx",
+   "tris": 4016,
+   "size": [
+    12.2,
+    3.12,
+    8.2
+   ],
+   "center": [
+    0.0,
+    3.96,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_bread__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_isle_bread__mkt_signs.fbx",
+   "tris": 12,
+   "size": [
+    8.7022,
+    0.993,
+    0.2865
+   ],
+   "center": [
+    -0.0032,
+    4.834,
+    -0.0203
+   ]
+  },
+  {
+   "key": "mkt_isle_bread__mkt_wicker",
+   "material": "mkt_wicker",
+   "fbx": "art/rebuild/export/mkt_isle_bread__mkt_wicker.fbx",
+   "tris": 880,
+   "size": [
+    12.16,
+    2.61,
+    8.16
+   ],
+   "center": [
+    0.0,
+    1.985,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_bread__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_isle_bread__wood_dark.fbx",
+   "tris": 140,
+   "size": [
+    11.6,
+    5.3818,
+    7.6
+   ],
+   "center": [
+    0.0,
+    2.7009,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_bread__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_isle_bread__wood_warm.fbx",
+   "tris": 1276,
+   "size": [
+    12.04,
+    3.97,
+    8.04
+   ],
+   "center": [
+    0.0,
+    1.995,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

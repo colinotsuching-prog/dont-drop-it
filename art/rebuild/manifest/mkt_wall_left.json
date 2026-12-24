@@ -1,0 +1,108 @@
+{
+ "name": "mkt_wall_left",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 1990,
+ "size": [
+  1.38,
+  22.0262,
+  83.8
+ ],
+ "center": [
+  -43.96,
+  10.9869,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_wall_left__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_wall_left__metal_yellow.fbx",
+   "tris": 44,
+   "size": [
+    0.4,
+    0.5212,
+    12.3805
+   ],
+   "center": [
+    -43.65,
+    9.4149,
+    -34.8
+   ]
+  },
+  {
+   "key": "mkt_wall_left__mkt_plaster",
+   "material": "mkt_plaster",
+   "fbx": "art/rebuild/export/mkt_wall_left__mkt_plaster.fbx",
+   "tris": 260,
+   "size": [
+    0.95,
+    22.0,
+    83.8
+   ],
+   "center": [
+    -44.175,
+    11.0,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_wall_left__mkt_tile",
+   "material": "mkt_tile",
+   "fbx": "art/rebuild/export/mkt_wall_left__mkt_tile.fbx",
+   "tris": 14,
+   "size": [
+    0.0,
+    9.4,
+    83.8
+   ],
+   "center": [
+    -43.7,
+    4.7,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_wall_left__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_wall_left__wood_dark.fbx",
+   "tris": 660,
+   "size": [
+    0.58,
+    1.0145,
+    83.8
+   ],
+   "center": [
+    -43.6,
+    0.4927,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_wall_left__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_wall_left__wood_paint_green.fbx",
+   "tris": 1012,
+   "size": [
+    0.63,
+    22.0021,
+    83.8
+   ],
+   "center": [
+    -43.585,
+    10.9748,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

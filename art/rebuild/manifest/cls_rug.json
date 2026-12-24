@@ -1,0 +1,44 @@
+{
+ "name": "cls_rug",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 1080,
+ "size": [
+  13.8494,
+  0.15,
+  13.8494
+ ],
+ "center": [
+  -0.0,
+  0.07,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_rug__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_rug__cls_paper.fbx",
+   "tris": 1080,
+   "size": [
+    13.8494,
+    0.15,
+    13.8494
+   ],
+   "center": [
+    -0.0,
+    0.07,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

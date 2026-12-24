@@ -1,0 +1,127 @@
+{
+ "name": "ring_tyres",
+ "category": "prop",
+ "area": "ffa_ring",
+ "fbx": "",
+ "tris": 3840,
+ "size": [
+  4.2931,
+  2.8239,
+  3.0139
+ ],
+ "center": [
+  0.6665,
+  1.34,
+  0.007
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.28,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    2.7,
+    2.56,
+    2.7
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    2.1,
+    1.3,
+    -0.1
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.5,
+    2.6,
+    2.7
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "ffa_ring"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "ring_tyres__court_yellow",
+   "material": "court_yellow",
+   "fbx": "art/rebuild/export/ring_tyres__court_yellow.fbx",
+   "tris": 384,
+   "size": [
+    1.5862,
+    2.438,
+    2.296
+   ],
+   "center": [
+    2.02,
+    1.34,
+    -0.1
+   ]
+  },
+  {
+   "key": "ring_tyres__paint_line",
+   "material": "paint_line",
+   "fbx": "art/rebuild/export/ring_tyres__paint_line.fbx",
+   "tris": 384,
+   "size": [
+    2.3188,
+    0.94,
+    2.3188
+   ],
+   "center": [
+    0.14,
+    1.3,
+    0.1
+   ]
+  },
+  {
+   "key": "ring_tyres__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/ring_tyres__rubber_black.fbx",
+   "tris": 3072,
+   "size": [
+    4.2542,
+    2.8239,
+    3.0139
+   ],
+   "center": [
+    0.6471,
+    1.34,
+    0.007
+   ]
+  }
+ ],
+ "version": 2
+}

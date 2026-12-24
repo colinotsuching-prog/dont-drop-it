@@ -1,0 +1,108 @@
+{
+ "name": "gym_floor_main",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 732,
+ "size": [
+  111.4,
+  0.035,
+  99.4
+ ],
+ "center": [
+  0.0,
+  0.0075,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_floor_main__gym_court_mint",
+   "material": "gym_court_mint",
+   "fbx": "art/rebuild/export/gym_floor_main__gym_court_mint.fbx",
+   "tris": 34,
+   "size": [
+    92.0,
+    0.0,
+    14.8
+   ],
+   "center": [
+    0.0,
+    -0.01,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_floor_main__gym_court_navy",
+   "material": "gym_court_navy",
+   "fbx": "art/rebuild/export/gym_floor_main__gym_court_navy.fbx",
+   "tris": 8,
+   "size": [
+    111.4,
+    0.0,
+    99.4
+   ],
+   "center": [
+    0.0,
+    -0.01,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_floor_main__gym_emblem",
+   "material": "gym_emblem",
+   "fbx": "art/rebuild/export/gym_floor_main__gym_emblem.fbx",
+   "tris": 144,
+   "size": [
+    26.0,
+    0.0,
+    26.0
+   ],
+   "center": [
+    0.0,
+    -0.01,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_floor_main__gym_floor",
+   "material": "gym_floor",
+   "fbx": "art/rebuild/export/gym_floor_main__gym_floor.fbx",
+   "tris": 90,
+   "size": [
+    92.0,
+    0.0,
+    57.2
+   ],
+   "center": [
+    0.0,
+    -0.01,
+    0.0
+   ]
+  },
+  {
+   "key": "gym_floor_main__paint_line",
+   "material": "paint_line",
+   "fbx": "art/rebuild/export/gym_floor_main__paint_line.fbx",
+   "tris": 456,
+   "size": [
+    92.42,
+    0.0,
+    61.1
+   ],
+   "center": [
+    0.0,
+    0.025,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

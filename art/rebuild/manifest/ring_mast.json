@@ -1,0 +1,200 @@
+{
+ "name": "ring_mast",
+ "category": "prop",
+ "area": "ffa_ring",
+ "fbx": "",
+ "tris": 2456,
+ "size": [
+  10.7,
+  26.7536,
+  5.6937
+ ],
+ "center": [
+  0.0,
+  13.3768,
+  -0.7892
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    0.95,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    4.2,
+    1.9,
+    4.2
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    11.5,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    2.0,
+    19.2,
+    2.0
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    23.7,
+    -0.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.4,
+    5.6,
+    3.4
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "ffa_ring"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "ring_mast__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/ring_mast__bulb_warm.fbx",
+   "tris": 560,
+   "size": [
+    8.9,
+    3.7333,
+    2.0473
+   ],
+   "center": [
+    0.0,
+    23.4193,
+    -1.4496
+   ]
+  },
+  {
+   "key": "ring_mast__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/ring_mast__concrete.fbx",
+   "tris": 44,
+   "size": [
+    4.1154,
+    1.5,
+    4.1154
+   ],
+   "center": [
+    0.0,
+    0.75,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_mast__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/ring_mast__metal_navy.fbx",
+   "tris": 232,
+   "size": [
+    10.5,
+    24.9469,
+    4.986
+   ],
+   "center": [
+    0.0,
+    13.9235,
+    -1.143
+   ]
+  },
+  {
+   "key": "ring_mast__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/ring_mast__metal_red.fbx",
+   "tris": 156,
+   "size": [
+    1.84,
+    1.9689,
+    1.1997
+   ],
+   "center": [
+    0.0,
+    24.1308,
+    -0.1305
+   ]
+  },
+  {
+   "key": "ring_mast__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/ring_mast__metal_yellow.fbx",
+   "tris": 604,
+   "size": [
+    10.7,
+    24.9536,
+    3.9969
+   ],
+   "center": [
+    0.0,
+    14.2768,
+    -0.75
+   ]
+  },
+  {
+   "key": "ring_mast__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/ring_mast__plastic_white.fbx",
+   "tris": 860,
+   "size": [
+    9.38,
+    4.2346,
+    3.2635
+   ],
+   "center": [
+    0.0,
+    23.4011,
+    -0.9653
+   ]
+  }
+ ],
+ "version": 2
+}

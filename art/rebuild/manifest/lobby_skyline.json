@@ -1,0 +1,128 @@
+{
+ "name": "lobby_skyline",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 2118,
+ "size": [
+  318.4382,
+  146.2979,
+  116.6584
+ ],
+ "center": [
+  0.0,
+  68.7568,
+  7.2791
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "lobby",
+  "district"
+ ],
+ "extra": {
+  "cast_shadow": false,
+  "note": "arc centre is 165 studs in front of the origin (asset +Y); no collision"
+ },
+ "parts": [
+  {
+   "key": "lobby_skyline__haze_band",
+   "material": "haze_band",
+   "fbx": "art/rebuild/export/lobby_skyline__haze_band.fbx",
+   "tris": 412,
+   "size": [
+    293.4926,
+    135.2979,
+    105.7303
+   ],
+   "center": [
+    0.6749,
+    74.2568,
+    6.8163
+   ]
+  },
+  {
+   "key": "lobby_skyline__haze_blue",
+   "material": "haze_blue",
+   "fbx": "art/rebuild/export/lobby_skyline__haze_blue.fbx",
+   "tris": 144,
+   "size": [
+    229.998,
+    115.7617,
+    42.0762
+   ],
+   "center": [
+    0.6618,
+    74.9864,
+    44.5702
+   ]
+  },
+  {
+   "key": "lobby_skyline__haze_hill",
+   "material": "haze_hill",
+   "fbx": "art/rebuild/export/lobby_skyline__haze_hill.fbx",
+   "tris": 96,
+   "size": [
+    318.4382,
+    35.9989,
+    110.0501
+   ],
+   "center": [
+    0.0,
+    17.4995,
+    3.975
+   ]
+  },
+  {
+   "key": "lobby_skyline__haze_lilac",
+   "material": "haze_lilac",
+   "fbx": "art/rebuild/export/lobby_skyline__haze_lilac.fbx",
+   "tris": 476,
+   "size": [
+    313.3932,
+    137.6922,
+    110.6718
+   ],
+   "center": [
+    0.725,
+    64.5096,
+    7.7845
+   ]
+  },
+  {
+   "key": "lobby_skyline__haze_rose",
+   "material": "haze_rose",
+   "fbx": "art/rebuild/export/lobby_skyline__haze_rose.fbx",
+   "tris": 538,
+   "size": [
+    262.3059,
+    78.3975,
+    77.2166
+   ],
+   "center": [
+    12.8439,
+    34.8792,
+    -0.0689
+   ]
+  },
+  {
+   "key": "lobby_skyline__haze_sand",
+   "material": "haze_sand",
+   "fbx": "art/rebuild/export/lobby_skyline__haze_sand.fbx",
+   "tris": 452,
+   "size": [
+    273.541,
+    73.7201,
+    85.4328
+   ],
+   "center": [
+    -8.0508,
+    32.4679,
+    -3.052
+   ]
+  }
+ ],
+ "version": 2
+}

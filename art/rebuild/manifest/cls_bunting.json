@@ -1,0 +1,44 @@
+{
+ "name": "cls_bunting",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 498,
+ "size": [
+  69.2345,
+  4.0865,
+  0.5796
+ ],
+ "center": [
+  -0.0003,
+  -1.9948,
+  0.0098
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_bunting__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_bunting__cls_paper.fbx",
+   "tris": 498,
+   "size": [
+    69.2345,
+    4.0865,
+    0.5796
+   ],
+   "center": [
+    -0.0003,
+    -1.9948,
+    0.0098
+   ]
+  }
+ ],
+ "version": 2
+}

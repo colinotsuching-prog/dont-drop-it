@@ -1,0 +1,176 @@
+{
+ "name": "lobby_board_1",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 1182,
+ "size": [
+  20.2,
+  16.36,
+  6.25
+ ],
+ "center": [
+  0.0,
+  8.18,
+  -0.025
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    6.0,
+    1.4
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    20.1,
+    12,
+    2.8
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "lobby",
+  "district"
+ ],
+ "extra": {
+  "live": {
+   "w": 16.1,
+   "h": 8.7,
+   "y": 6.7
+  },
+  "emissive_parts": [
+   "bulb_warm"
+  ]
+ },
+ "parts": [
+  {
+   "key": "lobby_board_1__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lobby_board_1__bulb_warm.fbx",
+   "tris": 300,
+   "size": [
+    12.552,
+    4.68,
+    2.6135
+   ],
+   "center": [
+    0.0,
+    13.74,
+    -1.5733
+   ]
+  },
+  {
+   "key": "lobby_board_1__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/lobby_board_1__concrete.fbx",
+   "tris": 40,
+   "size": [
+    20.2,
+    0.4,
+    3.0
+   ],
+   "center": [
+    0.0,
+    0.2,
+    1.6
+   ]
+  },
+  {
+   "key": "lobby_board_1__hazard",
+   "material": "hazard",
+   "fbx": "art/rebuild/export/lobby_board_1__hazard.fbx",
+   "tris": 6,
+   "size": [
+    17.7,
+    0.42,
+    0.1
+   ],
+   "center": [
+    0.0,
+    1.2,
+    0.15
+   ]
+  },
+  {
+   "key": "lobby_board_1__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/lobby_board_1__metal_navy.fbx",
+   "tris": 216,
+   "size": [
+    17.5,
+    14.35,
+    1.02
+   ],
+   "center": [
+    0.0,
+    8.825,
+    0.01
+   ]
+  },
+  {
+   "key": "lobby_board_1__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/lobby_board_1__metal_steel.fbx",
+   "tris": 308,
+   "size": [
+    19.5802,
+    16.1,
+    5.1049
+   ],
+   "center": [
+    -0.0099,
+    8.15,
+    0.2425
+   ]
+  },
+  {
+   "key": "lobby_board_1__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/lobby_board_1__metal_yellow.fbx",
+   "tris": 304,
+   "size": [
+    19.88,
+    14.97,
+    4.09
+   ],
+   "center": [
+    0.0,
+    8.875,
+    -1.105
+   ]
+  },
+  {
+   "key": "lobby_board_1__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lobby_board_1__wood_dark.fbx",
+   "tris": 8,
+   "size": [
+    17.7,
+    1.35,
+    0.3
+   ],
+   "center": [
+    0.0,
+    0.75,
+    0.35
+   ]
+  }
+ ],
+ "version": 2
+}

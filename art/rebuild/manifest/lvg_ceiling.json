@@ -1,0 +1,60 @@
+{
+ "name": "lvg_ceiling",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 628,
+ "size": [
+  74.6,
+  0.5997,
+  74.0
+ ],
+ "center": [
+  -1.3,
+  32.3001,
+  1.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_ceiling__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lvg_ceiling__wood_dark.fbx",
+   "tris": 4,
+   "size": [
+    74.6,
+    0.3,
+    74.0
+   ],
+   "center": [
+    -1.3,
+    32.45,
+    1.0
+   ]
+  },
+  {
+   "key": "lvg_ceiling__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lvg_ceiling__wood_warm.fbx",
+   "tris": 624,
+   "size": [
+    69.92,
+    0.1592,
+    68.0
+   ],
+   "center": [
+    0.0,
+    32.0799,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

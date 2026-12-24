@@ -300,6 +300,19 @@ function Animation:update(dt,preferences)
   local desiredLean=Vector2.new(math.clamp(localVelocity.X/24,-1,1)*-6,math.clamp(-localVelocity.Z/24,-1,1)*-4)
   if airborne or traversal or root.Anchored then desiredLean=Vector2.zero end
   rig.Lean=(rig.Lean or Vector2.zero):Lerp(desiredLean,approach(9,dt))
+  -- Weight: the chest pushes into a start, rocks back on a stop and banks into
+  -- a turn. A jump in speed that no player can make is a teleport, not a step.
+  local speedNow=root.AssemblyLinearVelocity*Vector3.new(1,0,1)
+  local change=(speedNow-(rig.SpeedBefore or speedNow))/math.max(dt,1/240)
+  rig.SpeedBefore=speedNow
+  local push=Vector2.zero
+  if desiredLean~=Vector2.zero or speedNow.Magnitude<1 then
+   if change.Magnitude<1200 and not (airborne or traversal or root.Anchored or (preferences and preferences.ReducedMotion)) then
+    local side=root.CFrame:VectorToObjectSpace(change)
+    push=Vector2.new(math.clamp(side.X/55,-1,1)*-8,math.clamp(-side.Z/55,-1,1)*-9)
+   end
+  end
+  rig.Push=(rig.Push or Vector2.zero):Lerp(push,approach(8,dt))
   rig.LastPose=rig.LastPose or {}
   for bone, entry in pairs(rig.Motors) do
    local joint = entry.Joint
@@ -327,7 +340,9 @@ function Animation:update(dt,preferences)
    end
    if bone=="LowerTorso" or bone=="UpperTorso" then
     local amount=bone=="LowerTorso" and .35 or .65
-    local lean=rotation(rig.Lean.Y*amount,0,rig.Lean.X*amount)
+    -- Only the chest takes the push. Tilting the pelvis would lift the feet.
+    local extra=bone=="UpperTorso" and rig.Push or Vector2.zero
+    local lean=rotation(rig.Lean.Y*amount+extra.Y,0,rig.Lean.X*amount+extra.X)
     base=base*(entry.InverseBasis*lean*entry.Basis)
    end
    local desired = pose[bone]

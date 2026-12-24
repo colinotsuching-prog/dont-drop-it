@@ -1,0 +1,44 @@
+{
+ "name": "cls_desk_stuff_c",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 172,
+ "size": [
+  4.3947,
+  0.6893,
+  2.1143
+ ],
+ "center": [
+  -0.0273,
+  3.6502,
+  -0.0472
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_desk_stuff_c__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_desk_stuff_c__cls_paper.fbx",
+   "tris": 172,
+   "size": [
+    4.3947,
+    0.6893,
+    2.1143
+   ],
+   "center": [
+    -0.0273,
+    3.6502,
+    -0.0472
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,60 @@
+{
+ "name": "lvg_trusses",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 2904,
+ "size": [
+  69.8321,
+  6.4696,
+  67.82
+ ],
+ "center": [
+  0.0,
+  28.7652,
+  -0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_trusses__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_trusses__metal_brass.fbx",
+   "tris": 396,
+   "size": [
+    36.6,
+    0.5,
+    35.22
+   ],
+   "center": [
+    0.0,
+    27.2,
+    2.2
+   ]
+  },
+  {
+   "key": "lvg_trusses__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lvg_trusses__wood_dark.fbx",
+   "tris": 2508,
+   "size": [
+    69.8321,
+    6.4696,
+    67.82
+   ],
+   "center": [
+    0.0,
+    28.7652,
+    -0.0
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,382 @@
+{
+ "name": "ability_fountain",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 10297,
+ "size": [
+  13.0002,
+  5.424,
+  12.6875
+ ],
+ "center": [
+  -0.0773,
+  2.652,
+  0.1126
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Cylinder",
+   "pos": [
+    0.0,
+    0.22,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.44,
+    10.5,
+    10.5
+   ],
+   "surface": "concrete"
+  },
+  {
+   "shape": "Cylinder",
+   "pos": [
+    0.0,
+    1.5,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    2.2,
+    9.72,
+    9.72
+   ],
+   "surface": "concrete"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    0.115,
+    -5.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    4.6,
+    0.23,
+    1.2
+   ],
+   "surface": "concrete"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "station",
+  "ability_fountain"
+ ],
+ "extra": {
+  "placement": "Front is +Y (Roblox -Z of the placement frame).",
+  "part_style": {
+   "glow_gold": {
+    "material": "Neon",
+    "color": "#FFC94A",
+    "no_surface_appearance": true,
+    "cast_shadow": false
+   },
+   "glow_violet": {
+    "material": "Neon",
+    "color": "#B25CFF",
+    "no_surface_appearance": true,
+    "cast_shadow": false
+   }
+  },
+  "emissive_parts": [
+   "glow_gold",
+   "glow_violet"
+  ],
+  "transparent_parts": [],
+  "lights": [
+   {
+    "name": "water",
+    "pos": [
+     0.0,
+     3.5,
+     -1.2
+    ],
+    "color": "#7F6BFF",
+    "range": 15,
+    "brightness": 2.6
+   },
+   {
+    "name": "galaxy",
+    "pos": [
+     0.0,
+     8.7,
+     0.0
+    ],
+    "color": "#C77CFF",
+    "range": 17,
+    "brightness": 2.2
+   },
+   {
+    "name": "front",
+    "pos": [
+     0.0,
+     3.6,
+     -5.6
+    ],
+    "color": "#43E6D4",
+    "range": 9,
+    "brightness": 1.1
+   }
+  ],
+  "prompt": {
+   "pos": [
+    0.0,
+    3.0,
+    -4.95
+   ],
+   "distance": 10
+  },
+  "reveal": {
+   "pos": [
+    0.0,
+    14.6,
+    0.0
+   ],
+   "rise_from": [
+    0.0,
+    4.9,
+    0.0
+   ],
+   "size": 3.2,
+   "face": "billboard towards the player",
+   "note": "the new ability climbs out of the water in front of the balloon, grows, and hangs above it"
+  },
+  "reveal_front": {
+   "pos": [
+    0.0,
+    6.9,
+    -3.6
+   ],
+   "size": 2.6,
+   "note": "use this when the player stands at the rim (camera cannot see the top)"
+  },
+  "charms": {
+   "low": {
+    "count": 4,
+    "radius": 4.95,
+    "height": 5.65,
+    "deg_per_s": 11,
+    "face": "turn each medallion's -Z towards the player"
+   },
+   "high": {
+    "count": 3,
+    "radius": 4.15,
+    "height": 9.0,
+    "deg_per_s": -15,
+    "face": "turn each medallion's -Z towards the player"
+   }
+  },
+  "lanterns": [
+   {
+    "pos": [
+     -4.0537,
+     2.58,
+     -2.533
+    ],
+    "yaw": 58,
+    "scale": 1,
+    "tint": "#FF8FD2",
+    "sway_deg": 4
+   },
+   {
+    "pos": [
+     3.7667,
+     2.58,
+     -2.9429
+    ],
+    "yaw": -52,
+    "scale": 1,
+    "tint": "#FFC94A",
+    "sway_deg": 4
+   },
+   {
+    "pos": [
+     -0.6652,
+     2.58,
+     4.7335
+    ],
+    "yaw": 172,
+    "scale": 1,
+    "tint": "#5CF0DC",
+    "sway_deg": 4
+   }
+  ],
+  "pieces": [
+   "ability_fountain_water",
+   "ability_fountain_balloon",
+   "ability_fountain_galaxy",
+   "ability_fountain_shards",
+   "ability_charm",
+   "ability_lantern"
+  ],
+  "water_z": 2.22,
+  "rim_z": 2.6
+ },
+ "parts": [
+  {
+   "key": "ability_fountain__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/ability_fountain__concrete.fbx",
+   "tris": 3580,
+   "size": [
+    12.824,
+    2.6608,
+    11.9571
+   ],
+   "center": [
+    -0.1323,
+    1.2704,
+    -0.2527
+   ]
+  },
+  {
+   "key": "ability_fountain__court_teal",
+   "material": "court_teal",
+   "fbx": "art/rebuild/export/ability_fountain__court_teal.fbx",
+   "tris": 432,
+   "size": [
+    12.9276,
+    0.5971,
+    8.3229
+   ],
+   "center": [
+    -0.041,
+    0.2385,
+    0.9195
+   ]
+  },
+  {
+   "key": "ability_fountain__crystal",
+   "material": "crystal",
+   "fbx": "art/rebuild/export/ability_fountain__crystal.fbx",
+   "tris": 2194,
+   "size": [
+    12.9034,
+    5.424,
+    11.2477
+   ],
+   "center": [
+    -0.1256,
+    2.652,
+    0.8325
+   ]
+  },
+  {
+   "key": "ability_fountain__glow_gold",
+   "material": "glow_gold",
+   "fbx": "art/rebuild/export/ability_fountain__glow_gold.fbx",
+   "tris": 552,
+   "size": [
+    12.1395,
+    2.376,
+    9.9459
+   ],
+   "center": [
+    -0.093,
+    1.6418,
+    0.3874
+   ]
+  },
+  {
+   "key": "ability_fountain__glow_violet",
+   "material": "glow_violet",
+   "fbx": "art/rebuild/export/ability_fountain__glow_violet.fbx",
+   "tris": 192,
+   "size": [
+    12.9518,
+    0.02,
+    10.2795
+   ],
+   "center": [
+    -0.0951,
+    0.035,
+    1.2953
+   ]
+  },
+  {
+   "key": "ability_fountain__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/ability_fountain__leaf_broad.fbx",
+   "tris": 908,
+   "size": [
+    12.9178,
+    2.9321,
+    10.3745
+   ],
+   "center": [
+    -0.104,
+    1.4575,
+    0.4082
+   ]
+  },
+  {
+   "key": "ability_fountain__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/ability_fountain__metal_brass.fbx",
+   "tris": 2087,
+   "size": [
+    9.4556,
+    1.3019,
+    9.256
+   ],
+   "center": [
+    -0.0116,
+    2.004,
+    0.0019
+   ]
+  },
+  {
+   "key": "ability_fountain__mosaic",
+   "material": "mosaic",
+   "fbx": "art/rebuild/export/ability_fountain__mosaic.fbx",
+   "tris": 352,
+   "size": [
+    9.04,
+    0.8,
+    9.04
+   ],
+   "center": [
+    0.0,
+    1.76,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

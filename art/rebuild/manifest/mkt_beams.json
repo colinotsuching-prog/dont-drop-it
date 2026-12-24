@@ -1,0 +1,60 @@
+{
+ "name": "mkt_beams",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 1980,
+ "size": [
+  87.2289,
+  5.7663,
+  83.2205
+ ],
+ "center": [
+  0.0,
+  19.0667,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_beams__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_beams__wood_paint_green.fbx",
+   "tris": 1320,
+   "size": [
+    87.2289,
+    5.6657,
+    56.9
+   ],
+   "center": [
+    0.0,
+    19.0164,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_beams__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_beams__wood_warm.fbx",
+   "tris": 660,
+   "size": [
+    58.8,
+    0.7345,
+    83.2205
+   ],
+   "center": [
+    0.0,
+    21.5826,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

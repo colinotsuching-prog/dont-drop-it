@@ -1,0 +1,140 @@
+{
+ "name": "mkt_fridge",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 2654,
+ "size": [
+  5.5,
+  10.98,
+  5.44
+ ],
+ "center": [
+  0.0,
+  5.51,
+  -0.07
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_fridge__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/mkt_fridge__glass_window.fbx",
+   "tris": 2,
+   "size": [
+    4.6,
+    8.1,
+    0.0
+   ],
+   "center": [
+    0.0,
+    5.3,
+    -2.55
+   ]
+  },
+  {
+   "key": "mkt_fridge__glow_cool",
+   "material": "glow_cool",
+   "fbx": "art/rebuild/export/mkt_fridge__glow_cool.fbx",
+   "tris": 90,
+   "size": [
+    4.7,
+    8.3,
+    1.605
+   ],
+   "center": [
+    0.0,
+    5.4,
+    -1.3775
+   ]
+  },
+  {
+   "key": "mkt_fridge__metal_green",
+   "material": "metal_green",
+   "fbx": "art/rebuild/export/mkt_fridge__metal_green.fbx",
+   "tris": 264,
+   "size": [
+    5.5,
+    10.98,
+    5.3
+   ],
+   "center": [
+    0.0,
+    5.51,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_fridge__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_fridge__metal_yellow.fbx",
+   "tris": 352,
+   "size": [
+    4.64,
+    8.37,
+    0.26
+   ],
+   "center": [
+    0.0,
+    5.335,
+    -2.55
+   ]
+  },
+  {
+   "key": "mkt_fridge__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_fridge__mkt_fresh.fbx",
+   "tris": 484,
+   "size": [
+    4.6,
+    7.205,
+    2.19
+   ],
+   "center": [
+    0.0,
+    3.9175,
+    -1.695
+   ]
+  },
+  {
+   "key": "mkt_fridge__mkt_goods",
+   "material": "mkt_goods",
+   "fbx": "art/rebuild/export/mkt_fridge__mkt_goods.fbx",
+   "tris": 1460,
+   "size": [
+    4.24,
+    7.7272,
+    0.7549
+   ],
+   "center": [
+    -0.05,
+    5.2436,
+    -1.7211
+   ]
+  },
+  {
+   "key": "mkt_fridge__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_fridge__mkt_signs.fbx",
+   "tris": 2,
+   "size": [
+    1.2,
+    1.2,
+    0.0
+   ],
+   "center": [
+    0.0,
+    10.18,
+    -2.66
+   ]
+  }
+ ],
+ "version": 2
+}

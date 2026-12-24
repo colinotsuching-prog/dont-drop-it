@@ -1,0 +1,92 @@
+{
+ "name": "cls_yard",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 3426,
+ "size": [
+  30.0,
+  15.294,
+  150.45
+ ],
+ "center": [
+  52.0,
+  5.597,
+  -0.225
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_yard__bark",
+   "material": "bark",
+   "fbx": "art/rebuild/export/cls_yard__bark.fbx",
+   "tris": 384,
+   "size": [
+    3.4284,
+    9.7614,
+    119.5625
+   ],
+   "center": [
+    60.1566,
+    2.843,
+    0.9874
+   ]
+  },
+  {
+   "key": "cls_yard__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/cls_yard__leaf_broad.fbx",
+   "tris": 2162,
+   "size": [
+    30.0,
+    15.294,
+    150.0
+   ],
+   "center": [
+    52.0,
+    5.597,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_yard__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/cls_yard__stucco_cream.fbx",
+   "tris": 440,
+   "size": [
+    2.2,
+    0.7,
+    149.9
+   ],
+   "center": [
+    56.0,
+    4.9,
+    -0.5
+   ]
+  },
+  {
+   "key": "cls_yard__stucco_terra",
+   "material": "stucco_terra",
+   "fbx": "art/rebuild/export/cls_yard__stucco_terra.fbx",
+   "tris": 440,
+   "size": [
+    1.6,
+    3.4,
+    149.6
+   ],
+   "center": [
+    56.0,
+    3.0,
+    -0.5
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -7,7 +7,8 @@ function Vendor.canTalk(player,model,phase)
  return (phase=="Lobby"or phase=="Intermission") and root~=nil and hum~=nil and hum.Health>0
   and anchor~=nil and (root.Position-anchor.Position).Magnitude<=10 and anchor.CFrame:PointToObjectSpace(root.Position).Z < -2
 end
-function Vendor.create(parent,origin)
+-- at is optional: the vendor's ground frame, looking out over the counter.
+function Vendor.create(parent,origin,at)
  local Catalog=require(script.Parent.BalloonVendorCatalog)
  local storage=game:GetService("ServerStorage")
  local assets=storage:FindFirstChild("DontDropAssets")
@@ -22,6 +23,7 @@ function Vendor.create(parent,origin)
  -- Classic R6 body, facing the rotunda from behind the counter.
  local shop=CFrame.new(origin)*CFrame.Angles(0,math.rad(-126),0)
  local base=shop*CFrame.new(0,3.035,-32.4*parent:GetScale())*CFrame.Angles(0,math.pi,0)
+ if at then base=at*CFrame.new(0,3.035,0)end
  local root=model.HumanoidRootPart
  model.PrimaryPart=root;model:PivotTo(base)
  for _,part in ipairs(model:GetDescendants())do

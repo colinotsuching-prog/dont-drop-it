@@ -1,0 +1,108 @@
+{
+ "name": "mkt_isle_berry",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 8526,
+ "size": [
+  12.1096,
+  5.38,
+  8.176
+ ],
+ "center": [
+  -0.0027,
+  2.7,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_isle_berry__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_isle_berry__metal_yellow.fbx",
+   "tris": 88,
+   "size": [
+    1.9937,
+    1.9937,
+    8.16
+   ],
+   "center": [
+    0.0,
+    1.98,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_berry__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_isle_berry__mkt_fresh.fbx",
+   "tris": 5598,
+   "size": [
+    11.4525,
+    1.5048,
+    7.4642
+   ],
+   "center": [
+    0.0144,
+    4.5212,
+    0.0019
+   ]
+  },
+  {
+   "key": "mkt_isle_berry__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_isle_berry__mkt_signs.fbx",
+   "tris": 16,
+   "size": [
+    8.745,
+    4.1895,
+    8.176
+   ],
+   "center": [
+    0.0224,
+    3.234,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_berry__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_isle_berry__wood_dark.fbx",
+   "tris": 756,
+   "size": [
+    12.04,
+    5.38,
+    8.04
+   ],
+   "center": [
+    0.0,
+    2.7,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_isle_berry__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_isle_berry__wood_warm.fbx",
+   "tris": 2068,
+   "size": [
+    12.1096,
+    3.9343,
+    8.1009
+   ],
+   "center": [
+    -0.0027,
+    2.0128,
+    0.0074
+   ]
+  }
+ ],
+ "version": 2
+}

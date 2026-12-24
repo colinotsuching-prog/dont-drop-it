@@ -2,10 +2,12 @@
 -- across its rim doesn't trigger a vault or briefly unground a character.
 local Lettering = require(game.ReplicatedStorage.DontDrop.Lettering)
 local CloudArt = require(game.ReplicatedStorage.DontDrop.CloudArt)
+local Court = require(script.Parent.StreetCourt)
 local Pad = {}
 Pad.__index = Pad
 
 local duration, baseRadius = 20, 9.5
+local ringRadius = 10.925
 local V, scale, hex = Vector3.new, UDim2.fromScale, Color3.fromHex
 local navy, slate, ivory = hex("151D32"), hex("293852"), hex("FFF9F1")
 local gold, mint = hex("FFCA65"), hex("81E8D4")
@@ -137,6 +139,13 @@ function Pad.new(lobby, origin)
     local deck = part(model,"Deck",self.Center,V(2*radius,.05,2*radius))
     self.Rim = inlay(deck)
     sign(self,deck)
+    -- The built ring is sized for this exact sensor radius. If the lobby is
+    -- ever rescaled, keep the plain deck so the painted join line stays true.
+    if math.abs(radius-ringRadius) < .05 and Court.ready("FfaRing") then
+        base.Transparency = 1
+        deck.Inlay.Enabled = false
+        Court.build("FfaRing",CFrame.new(self.Center.X,origin.Y,self.Center.Z),model)
+    end
     local prompt = Instance.new("ProximityPrompt")
     prompt.Name, prompt.ObjectText, prompt.ActionText = "SpectateFFA", "Free for all", "Spectate"
     prompt.RequiresLineOfSight, prompt.MaxActivationDistance = false, radius + 1

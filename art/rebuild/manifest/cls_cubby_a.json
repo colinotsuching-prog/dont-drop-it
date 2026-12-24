@@ -1,0 +1,76 @@
+{
+ "name": "cls_cubby_a",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 1994,
+ "size": [
+  10.0,
+  5.3,
+  2.6
+ ],
+ "center": [
+  0.0,
+  2.65,
+  -0.04
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_cubby_a__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_cubby_a__cls_paper.fbx",
+   "tris": 1596,
+   "size": [
+    9.4088,
+    4.1651,
+    2.2
+   ],
+   "center": [
+    0.0104,
+    2.6705,
+    -0.1
+   ]
+  },
+  {
+   "key": "cls_cubby_a__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_cubby_a__wood_dark.fbx",
+   "tris": 46,
+   "size": [
+    9.94,
+    5.2,
+    2.34
+   ],
+   "center": [
+    0.0,
+    2.6,
+    0.03
+   ]
+  },
+  {
+   "key": "cls_cubby_a__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/cls_cubby_a__wood_warm.fbx",
+   "tris": 352,
+   "size": [
+    10.0,
+    5.3,
+    2.6
+   ],
+   "center": [
+    0.0,
+    2.65,
+    -0.04
+   ]
+  }
+ ],
+ "version": 2
+}

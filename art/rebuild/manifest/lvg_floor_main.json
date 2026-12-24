@@ -1,0 +1,44 @@
+{
+ "name": "lvg_floor_main",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 2,
+ "size": [
+  70.1,
+  0.0,
+  68.1
+ ],
+ "center": [
+  0.0,
+  0.0,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_floor_main__lvg_floor",
+   "material": "lvg_floor",
+   "fbx": "art/rebuild/export/lvg_floor_main__lvg_floor.fbx",
+   "tris": 2,
+   "size": [
+    70.1,
+    0.0,
+    68.1
+   ],
+   "center": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

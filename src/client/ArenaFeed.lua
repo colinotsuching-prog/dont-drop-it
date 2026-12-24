@@ -7,26 +7,27 @@ local Progress=require(shared.Progression)
 local Styles=require(shared.StyleConfig)
 local Catalog=require(shared.CosmeticCatalog)
 local Theme=require(script.Parent.UITheme)
-local Sky=require(script.Parent.SkyTheme)
-local make,px,rel,hex=Theme.make,UDim2.fromOffset,UDim2.fromScale,Color3.fromHex
+local Kit=require(script.Parent.UIKit)
+local make,px,rel=Theme.make,UDim2.fromOffset,UDim2.fromScale
+local C=Kit.Colors
 local me=Players.LocalPlayer
-local ice,gold,navy,mint,white=hex("8EEFFF"),hex("FFD472"),hex("0B1A35"),hex("66F5BE"),hex("F5FBFF")
+local ice,gold,mint=C.Sky,C.Sun,C.Go
+local checkpoints=5
 local center=Vector2.new(.5,.5)
 local Feed={}
 Feed.__index=Feed
-local function text(parent,key,value,pos,size,pt,color,alignment)
- local t=Theme.label(parent,key,value,pos,size,pt,color,true)
- t.TextXAlignment=alignment or Enum.TextXAlignment.Center
- t.TextScaled=true;make("UITextSizeConstraint",{MinTextSize=8,MaxTextSize=pt},t)
- return t
-end
-local function flake(parent,position,size,tint)
+-- A six-armed flake. With an ink edge it reads on any colour.
+local function flake(parent,position,size,tint,edge)
  local f=make("Frame",{Name="Crystal",AnchorPoint=center,Position=position,Size=px(size,size),BackgroundTransparency=1},parent)
- for i=1,6 do
-  local ray=make("Frame",{Size=rel(1,1),Position=rel(.5,.5),AnchorPoint=center,Rotation=i*60,BackgroundTransparency=1},f)
-  make("Frame",{Position=rel(.46,.046),Size=rel(.08,.46),BackgroundColor3=tint},ray)
-  for _,s in {-1,1} do
-   make("Frame",{Position=rel(.5+s*.078,.22),AnchorPoint=center,Size=rel(.066,.234),Rotation=s*47,BackgroundColor3=tint},ray)
+ for pass=edge and 1 or 2,2 do
+  local grow=pass==1 and edge*2 or 0
+  local color=pass==1 and C.Ink or tint
+  for i=1,6 do
+   local ray=make("Frame",{Name="Ray",Size=rel(1,1),Position=rel(.5,.5),AnchorPoint=center,Rotation=i*60,BackgroundTransparency=1,ZIndex=pass},f)
+   make("Frame",{Name="Arm",AnchorPoint=center,Position=rel(.5,.28),Size=UDim2.new(.09,grow,.46,grow),BackgroundColor3=color},ray)
+   for _,s in {-1,1} do
+    make("Frame",{Name="Tip",Position=rel(.5+s*.078,.22),AnchorPoint=center,Size=UDim2.new(.075,grow,.234,grow),Rotation=s*47,BackgroundColor3=color},ray)
+   end
   end
  end
  return f
@@ -51,10 +52,11 @@ function Feed:resize(size)
  self.EventScale.Scale=factor
  self.Title.Position=px(54,small and 1 or 6)
  self.Sub.Position=px(54,small and 24 or 31)
- local room=size.X-(small and 244 or 490)
- local w=math.min(464,math.max(192,room))
- self.Banner.Size=px(w,small and 36 or 44)
+ -- Stay between the lock on the left and the coins on the right.
+ local w=math.min(464,math.max(192,size.X-(small and 340 or 490)))
+ self.Banner.Size=px(w,small and 40 or 48)
  self.Banner.Position=UDim2.new(.5,0,0,small and 5 or 14)
+ self.Message.TextSize=w<440 and 14 or 16
 end
 
 function Feed:push(tag,message,color,live)
@@ -65,7 +67,7 @@ function Feed:push(tag,message,color,live)
 end
 function Feed:announce(data)
  local mode=data.Mode or "Match"
- self:push(data.Finish and "FINAL" or "LIVE",mode.."   /   "..(data.Finish or data.Map or "First serve"),data.Finish and gold or ice,true)
+ self:push(data.Finish and "FINAL" or "LIVE",mode.."  ·  "..(data.Finish or data.Map or "First serve"),data.Finish and gold or ice,true)
 end
 function Feed:profile(old,new)
  if not (old and old.ProfileLoaded and new.ProfileLoaded) then return end
@@ -118,7 +120,8 @@ function Feed:step(dt)
    self.Marker.StudsOffsetWorldSpace=Vector3.new(0,1+.29*math.sin(now*3),0)
   end
   if ui.Panel=="Winter Cup" and self.PanelStatus then
-   self.PanelStatus.Text=self.Title.Text.."   /   "..self.Sub.Text
+   self.PanelStatus.Text=self.Title.Text.."   ·   "..self.Sub.Text
+   self:paintSteps()
   end
  end
  if not idle then
@@ -130,46 +133,60 @@ function Feed:step(dt)
  while #self.Messages>0 do
   local item=table.remove(self.Messages,1)
   if item.Live and now-item.At>12 then continue end
-  self.Tag.Text=item.Tag;self.Tag.BackgroundColor3=item.Color;self.Message.Text=item.Text
+  self.Tag.Text=item.Tag;self.TagPill.BackgroundColor3=item.Color;self.Message.Text=item.Text
   self.Banner.Visible=true;self.Until=now+3.6
   self.Zoom.Scale=Theme.Motion.Reduced() and 1 or .88
   Theme.Motion.tween(self.Zoom,{Scale=1},.22,Enum.EasingStyle.Back)
   return
  end
 end
+-- Five flakes: green once collected, yellow for the next one.
+function Feed:paintSteps()
+ if self.Painted==(self.Target or 0) then return end
+ self.Painted=self.Target or 0
+ for i,step in self.Steps do
+  step.BackgroundColor3=self.Target and (i<self.Target and mint or i==self.Target and gold) or C.Paper
+ end
+end
 function Feed:render()
  local ui=self.UI
  local content=ui.Content
  local best=me:GetAttribute("DDWinterBest")
- local hero=make("Frame",{Name="Race",Position=px(5,4),Size=UDim2.new(1,-14,.43,-3),BackgroundColor3=white},content)
- Sky.gradient(hero,hex("16638A"),navy,25);Theme.corner(hero,10)
- local bg=make("Frame",{Size=rel(1,1),BackgroundTransparency=1,ClipsDescendants=true},hero)
- local rand=Random.new(641)
- for i=1,37 do
-  local size=rand:NextInteger(2,5)
-  local spark=make("Frame",{AnchorPoint=center,Position=rel(rand:NextNumber(.02,.98),rand:NextNumber(.04,.86)),Size=px(size,size),Rotation=45,BackgroundColor3=ice,BackgroundTransparency=rand:NextNumber(.18,.85)},bg)
+ local compact=ui.Compact
+ local go,copy,gap=compact and 56 or 72,44,compact and 8 or 12
+ local hero=Kit.card(content,"Race",{Position=px(4,4),Size=UDim2.new(1,-8,1,-8-go-copy-gap*2),BackgroundColor3=C.Sky})
+ local art=Kit.clear(hero,"Scene",{Position=px(3,3),Size=UDim2.new(1,-6,1,-6),ClipsDescendants=true})
+ Kit.cap(art,"All")
+ Kit.pattern(art,{Balloons=false})
+ local block=Kit.clear(hero,"Copy",{AnchorPoint=Vector2.new(0,.5),Position=rel(0,.5),Size=UDim2.new(1,0,0,106)})
+ local crystal=flake(block,UDim2.new(0,72,.5,0),88,C.Paper,2)
+ crystal.Rotation=15
+ Kit.text(block,"TitleLine","SNOWFLAKE SPRINT","Title",{Position=px(136,0),Size=UDim2.new(1,-148,0,34)})
+ self.PanelStatus=Kit.text(block,"Progress",best and "Best this visit   "..timer(best) or "5 checkpoints   ·   5 min limit","Strong",
+  {Position=px(136,36),Size=UDim2.new(1,-148,0,22),TextTruncate=Enum.TextTruncate.AtEnd})
+ local track=Kit.clear(block,"Steps",{Position=px(136,68),Size=px(264,36)})
+ local rail=Kit.box(track,"Rail",{AnchorPoint=center,Position=rel(.5,.5),Size=UDim2.new(1,-24,0,4),BackgroundColor3=C.Ink,ZIndex=1})
+ Theme.corner(rail,2)
+ self.Steps,self.Painted={},nil
+ for i=1,checkpoints do
+  local step=Kit.box(track,"Step"..i,{Position=px((i-1)*57,0),Size=px(36,36),ZIndex=2})
+  Theme.corner(step,18)
+  Kit.outline(step)
+  flake(step,rel(.5,.5),22,C.Ink)
+  self.Steps[i]=step
  end
- for k=0,2 do
-  for i=0,6 do
-   local y=rand:NextNumber(.88,.99)+k*.06
-   local f=make("Frame",{BackgroundColor3=({hex("257E98"),hex("75D7E6"),hex("CFF3FF")})[k+1],Position=rel(i/6,y),Size=rel(.34,.48),AnchorPoint=Vector2.new(.5,0)},bg)
-   Theme.corner(f).CornerRadius=UDim.new(.5,0)
-  end
- end
- local emblem=make("Frame",{AnchorPoint=center,BackgroundTransparency=1,Size=rel(.21,.74),Position=rel(.155,.457)},hero)
- make("UIAspectRatioConstraint",{AspectRatio=1},emblem)
- local crystal=flake(emblem,rel(.5,.5),68,ice)
- crystal.Size=rel(1,1);crystal.Rotation=15
- text(hero,"Series","WINTER CUP",rel(.31,.1),rel(.63,.18),18,gold,Enum.TextXAlignment.Left)
- text(hero,"TitleLine","Snowflake sprint",rel(.31,.29),rel(.66,.32),33,white,Enum.TextXAlignment.Left)
- self.PanelStatus=text(hero,"Progress",best and "Best this visit   "..timer(best) or "5 checkpoints   /   5 min limit",rel(.31,.63),rel(.64,.18),17,mint,Enum.TextXAlignment.Left)
- text(content,"Instructions","Run through all five snowflakes in order to earn a gold snowflake beside your name for this visit.",rel(.023,.46),rel(.943,.24),19,navy).TextWrapped=true
- local action=Theme.button(content,"RaceAction",self.Target and "End run" or best and "Race again" or "Start sprint",UDim2.new(0,8,.722,0),UDim2.new(1,-24,.278,-7),white,function()
+ self:paintSteps()
+ Kit.text(content,"Instructions","Run through all five snowflakes in order to earn a gold snowflake beside your name for this visit.","Body",
+  {AnchorPoint=Vector2.new(0,1),Position=UDim2.new(0,8,1,-4-go-gap),Size=UDim2.new(1,-16,0,copy),TextWrapped=true,
+  TextXAlignment=Enum.TextXAlignment.Center})
+ local action=Kit.button(content,"RaceAction",self.Target and "END RUN" or best and "RACE AGAIN" or "START SPRINT",
+  self.Target and "danger" or "primary",{TextSize=compact and 24 or 28},function()
   local action=self.Target and "Stop" or "Start"
   ui:close()
   self.Remote:FireServer(action)
  end)
- Sky.pill(action,self.Target and "plain" or "green")
+ action.AnchorPoint=center
+ action.Position,action.Size=UDim2.new(.5,0,1,-4-go*.5),UDim2.new(1,-8,0,go)
  content.CanvasSize=UDim2.new()
  if game:GetService("UserInputService").PreferredInput==Enum.PreferredInput.Gamepad then
   game:GetService("GuiService").SelectedObject=action
@@ -179,42 +196,42 @@ end
 function Feed.new(ui)
  local self=setmetatable({UI=ui,NextClock=0,Until=0,Messages={}},Feed)
  local career=ui.Career
- self.Reset=text(career.Daily,"Reset",resetClock(),px(14,187),px(216,21),15,ice,Enum.TextXAlignment.Left)
+ self.Reset=Kit.text(career.Daily,"Reset",resetClock(),"Small")
  local event=make("Frame",{Name="Seasonal",Size=px(244,62),BackgroundTransparency=1},career.Root)
  self.Event=event;self.EventScale=make("UIScale",{},event)
- local open=Theme.button(event,"WinterCup","",px(0,0),rel(1,1),white,function()ui:open("Winter Cup")end)
- Theme.corner(open,9);Theme.stroke(open,ice,1.5,.02);Sky.gradient(open,hex("106088"),hex("0D2141"),15)
- flake(open,rel(.113,.5),35,white)
- self.Title=text(open,"Race","Winter Cup",px(54,6),px(162,23),20,white,Enum.TextXAlignment.Left)
- self.Sub=text(open,"Subtitle","Snowflake sprint",px(54,31),px(162,20),15,ice,Enum.TextXAlignment.Left)
- text(open,"Open","›",rel(.884,0),rel(.1,.94),28,gold)
- local banner=make("Frame",{Name="ArenaNews",BackgroundColor3=navy,AnchorPoint=Vector2.new(.5,0),ZIndex=8,Visible=false},career.Root)
+ -- ArcadeNavigation places this card with the rest of the lobby column.
+ local open=Kit.card(event,"WinterCup",{Size=rel(1,1)},true)
+ open.Activated:Connect(function()ui:open("Winter Cup")end)
+ flake(open,rel(.113,.5),35,ice)
+ self.Title=Kit.text(open,"Race","Winter Cup","Heading")
+ self.Sub=Kit.text(open,"Subtitle","Snowflake sprint","Small")
+ local banner=Kit.card(career.Root,"ArenaNews",{AnchorPoint=Vector2.new(.5,0),ZIndex=8,Visible=false})
  self.Banner=banner;self.Zoom=make("UIScale",{},banner)
- Theme.corner(banner,8);Theme.stroke(banner,ice,1.3,.2)
- self.Tag=text(banner,"Category","",rel(.014,.135),rel(.243,.73),15,navy)
- self.Tag.BackgroundTransparency=0;Theme.corner(self.Tag,4)
- self.Message=text(banner,"Message","",rel(.27,.09),rel(.714,.82),18,white)
+ local tag,tagText=Kit.pill(banner,"Category","",gold,{AnchorPoint=Vector2.new(0,.5),Position=UDim2.new(0,8,.5,0),Size=px(96,26)})
+ Theme.corner(tag,13)
+ self.TagPill,self.Tag=tag,tagText
+ self.Message=Kit.text(banner,"Message","","Number",{TextSize=16,TextXAlignment=Enum.TextXAlignment.Center,
+  TextTruncate=Enum.TextTruncate.AtEnd,Position=px(112,0),Size=UDim2.new(1,-124,1,0)})
  local point=make("Part",{Name="WinterCheckpoint",Size=Vector3.one,Anchored=true,CanCollide=false,CanQuery=false,CanTouch=false,CastShadow=false,Transparency=1},workspace)
- local marker=make("BillboardGui",{Name="Beacon",Adornee=point,Size=px(96,83),Enabled=false,LightInfluence=0,AlwaysOnTop=false},point)
+ local marker=make("BillboardGui",{Name="Beacon",Adornee=point,Size=px(152,88),Enabled=false,LightInfluence=0,AlwaysOnTop=false},point)
  self.Marker=marker
- local arrow=make("Frame",{Name="Bearing",Size=px(38,38),AnchorPoint=center,BackgroundColor3=navy,Visible=false},career.Root)
- Theme.corner(arrow,19);Theme.stroke(arrow,ice,2,0)
- for _,s in {-1,1} do
-  local arm=make("Frame",{Name="Arrow",Position=px(20,19+s*5),Size=px(15,5),Rotation=-40*s,AnchorPoint=center,BackgroundColor3=ice},arrow)
-  Theme.corner(arm,2)
- end
+ local arrow=Kit.box(career.Root,"Bearing",{Size=px(48,48),AnchorPoint=center,BackgroundColor3=ice,Visible=false})
+ Theme.corner(arrow,24)
+ Kit.outline(arrow)
+ Kit.mark(arrow,"Chevron",26)
  self.Arrow=arrow
- local disc=make("Frame",{Name="Token",AnchorPoint=center,Position=rel(.5,.375),Size=px(54,54),BackgroundColor3=navy,BackgroundTransparency=.13},marker)
- Theme.corner(disc,28);Theme.stroke(disc,ice,2,.08)
- self.Ice=flake(disc,rel(.5,.5),43,ice)
- local hint=text(marker,"Destination","",rel(.01,.743),rel(.98,.25),15,white)
- Theme.Lettering.outline(hint,.125)
+ local disc=Kit.box(marker,"Token",{AnchorPoint=center,Position=rel(.5,.36),Size=px(56,56),BackgroundColor3=ice})
+ Theme.corner(disc,28)
+ Kit.outline(disc)
+ self.Ice=flake(disc,rel(.5,.5),40,C.Paper,1)
+ local hint=Kit.text(marker,"Destination","","Heading",{TextSize=16,TextXAlignment=Enum.TextXAlignment.Center,
+  Position=px(0,64),Size=UDim2.new(1,0,0,22)})
  -- Ground marker remains legible as the camera crosses above a token.
  local footprint=make("Part",{Name="Pickup",Size=Vector3.new(6.4,.04,6.4),Anchored=true,CanCollide=false,CanQuery=false,CanTouch=false,CastShadow=false,Transparency=1},point)
  local art=make("SurfaceGui",{Face=Enum.NormalId.Top,Enabled=false,LightInfluence=0,CanvasSize=Vector2.new(256,256),SizingMode=Enum.SurfaceGuiSizingMode.FixedSize},footprint)
- local ring=make("Frame",{BackgroundColor3=ice,BackgroundTransparency=.75,Position=rel(.04,.04),Size=rel(.92,.92)},art)
- Theme.corner(ring,125);Theme.stroke(ring,ice,8,0)
- flake(ring,rel(.5,.5),143,white)
+ local ring=make("Frame",{BackgroundColor3=ice,BackgroundTransparency=.5,Position=rel(.04,.04),Size=rel(.92,.92)},art)
+ Theme.corner(ring,118);Kit.outline(ring,8)
+ flake(ring,rel(.5,.5),143,C.Paper,4)
  local function standby()
   self.Target=nil;art.Enabled=false;marker.Enabled=false;arrow.Visible=false;self.Title.Text="Winter Cup"
   local best=me:GetAttribute("DDWinterBest")

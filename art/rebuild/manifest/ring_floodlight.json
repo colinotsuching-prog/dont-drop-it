@@ -1,0 +1,264 @@
+{
+ "name": "ring_floodlight",
+ "category": "prop",
+ "area": "ffa_ring",
+ "fbx": "",
+ "tris": 4218,
+ "size": [
+  5.26,
+  11.6238,
+  7.4373
+ ],
+ "center": [
+  0.0,
+  5.8098,
+  -0.7206
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    0.6,
+    0.1
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    4.3,
+    1.2,
+    2.7
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -1.42,
+    4.6,
+    -0.95
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.9,
+    7.0,
+    2.4
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    1.42,
+    4.6,
+    -0.95
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.9,
+    7.0,
+    2.4
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "ffa_ring"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "ring_floodlight__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/ring_floodlight__bulb_warm.fbx",
+   "tris": 810,
+   "size": [
+    3.46,
+    2.7547,
+    1.8354
+   ],
+   "center": [
+    0.0,
+    9.0381,
+    -2.7522
+   ]
+  },
+  {
+   "key": "ring_floodlight__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/ring_floodlight__concrete.fbx",
+   "tris": 44,
+   "size": [
+    4.2499,
+    0.95,
+    2.655
+   ],
+   "center": [
+    0.0,
+    0.475,
+    0.1
+   ]
+  },
+  {
+   "key": "ring_floodlight__hazard",
+   "material": "hazard",
+   "fbx": "art/rebuild/export/ring_floodlight__hazard.fbx",
+   "tris": 88,
+   "size": [
+    3.46,
+    3.0716,
+    1.4378
+   ],
+   "center": [
+    0.0,
+    2.6051,
+    -0.3937
+   ]
+  },
+  {
+   "key": "ring_floodlight__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/ring_floodlight__metal_blue.fbx",
+   "tris": 88,
+   "size": [
+    0.66,
+    4.4594,
+    3.2198
+   ],
+   "center": [
+    2.3,
+    9.392,
+    -2.1145
+   ]
+  },
+  {
+   "key": "ring_floodlight__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/ring_floodlight__metal_navy.fbx",
+   "tris": 372,
+   "size": [
+    4.9,
+    10.5642,
+    5.2892
+   ],
+   "center": [
+    0.0,
+    6.1821,
+    -1.7946
+   ]
+  },
+  {
+   "key": "ring_floodlight__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/ring_floodlight__metal_red.fbx",
+   "tris": 332,
+   "size": [
+    3.21,
+    10.5217,
+    5.0744
+   ],
+   "center": [
+    -1.025,
+    6.3608,
+    -1.1872
+   ]
+  },
+  {
+   "key": "ring_floodlight__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/ring_floodlight__metal_steel.fbx",
+   "tris": 1592,
+   "size": [
+    3.92,
+    10.0466,
+    5.5004
+   ],
+   "center": [
+    0.0,
+    5.9178,
+    -1.0319
+   ]
+  },
+  {
+   "key": "ring_floodlight__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/ring_floodlight__metal_yellow.fbx",
+   "tris": 528,
+   "size": [
+    5.14,
+    9.8498,
+    5.0825
+   ],
+   "center": [
+    0.0,
+    6.6249,
+    -1.1113
+   ]
+  },
+  {
+   "key": "ring_floodlight__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/ring_floodlight__plastic_white.fbx",
+   "tris": 256,
+   "size": [
+    2.04,
+    1.8521,
+    1.1424
+   ],
+   "center": [
+    0.0,
+    9.7605,
+    -1.5527
+   ]
+  },
+  {
+   "key": "ring_floodlight__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/ring_floodlight__rubber_black.fbx",
+   "tris": 108,
+   "size": [
+    1.505,
+    8.51,
+    3.874
+   ],
+   "center": [
+    1.1766,
+    4.2529,
+    1.0611
+   ]
+  }
+ ],
+ "version": 2
+}

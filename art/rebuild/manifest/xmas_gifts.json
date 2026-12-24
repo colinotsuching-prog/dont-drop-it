@@ -1,0 +1,203 @@
+{
+ "name": "xmas_gifts",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 2128,
+ "size": [
+  6.3767,
+  2.4379,
+  2.8196
+ ],
+ "center": [
+  -0.2337,
+  1.2189,
+  -2.0878
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    1.9,
+    0.68,
+    -2.1
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.8,
+    1.36,
+    1.6
+   ],
+   "surface": "cloth"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -0.35,
+    0.7,
+    -2.75
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.4,
+    1.45,
+    1.3
+   ],
+   "surface": "cloth"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -2.35,
+    0.95,
+    -1.75
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.8,
+    1.9,
+    1.8
+   ],
+   "surface": "cloth"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "seasonal"
+ ],
+ "extra": {
+  "origin": "same as xmas_tree",
+  "side": "+Y (front)"
+ },
+ "parts": [
+  {
+   "key": "xmas_gifts__fabric_red",
+   "material": "fabric_red",
+   "fbx": "art/rebuild/export/xmas_gifts__fabric_red.fbx",
+   "tris": 532,
+   "size": [
+    3.7601,
+    1.7835,
+    2.1366
+   ],
+   "center": [
+    1.0746,
+    0.8917,
+    -2.1864
+   ]
+  },
+  {
+   "key": "xmas_gifts__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/xmas_gifts__metal_brass.fbx",
+   "tris": 888,
+   "size": [
+    5.9039,
+    2.4379,
+    2.216
+   ],
+   "center": [
+    -0.1236,
+    1.2189,
+    -1.9214
+   ]
+  },
+  {
+   "key": "xmas_gifts__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/xmas_gifts__plastic_white.fbx",
+   "tris": 444,
+   "size": [
+    1.5171,
+    1.2843,
+    1.4913
+   ],
+   "center": [
+    -0.35,
+    0.6422,
+    -2.75
+   ]
+  },
+  {
+   "key": "xmas_gifts__stucco_teal",
+   "material": "stucco_teal",
+   "fbx": "art/rebuild/export/xmas_gifts__stucco_teal.fbx",
+   "tris": 88,
+   "size": [
+    1.6199,
+    0.85,
+    1.4952
+   ],
+   "center": [
+    -0.35,
+    0.425,
+    -2.75
+   ]
+  },
+  {
+   "key": "xmas_gifts__stucco_violet",
+   "material": "stucco_violet",
+   "fbx": "art/rebuild/export/xmas_gifts__stucco_violet.fbx",
+   "tris": 88,
+   "size": [
+    2.144,
+    1.9,
+    2.144
+   ],
+   "center": [
+    -2.35,
+    0.95,
+    -1.75
+   ]
+  },
+  {
+   "key": "xmas_gifts__stucco_yellow",
+   "material": "stucco_yellow",
+   "fbx": "art/rebuild/export/xmas_gifts__stucco_yellow.fbx",
+   "tris": 88,
+   "size": [
+    1.2593,
+    0.6,
+    1.2339
+   ],
+   "center": [
+    -0.3,
+    1.17,
+    -2.72
+   ]
+  }
+ ],
+ "version": 2
+}

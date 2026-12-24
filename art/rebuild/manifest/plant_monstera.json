@@ -1,0 +1,134 @@
+{
+ "name": "plant_monstera",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 3376,
+ "size": [
+  4.5755,
+  5.8527,
+  4.714
+ ],
+ "center": [
+  -0.0329,
+  2.9464,
+  0.0209
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Cylinder",
+   "pos": [
+    0.0,
+    1.0,
+    0.0
+   ],
+   "rot": [
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    2.0,
+    2.8,
+    2.8
+   ],
+   "surface": "pot"
+  }
+ ],
+ "rail_path": [],
+ "tags": [],
+ "extra": {
+  "height": 5.85
+ },
+ "parts": [
+  {
+   "key": "plant_monstera__bark",
+   "material": "bark",
+   "fbx": "art/rebuild/export/plant_monstera__bark.fbx",
+   "tris": 176,
+   "size": [
+    1.3471,
+    0.1616,
+    1.6966
+   ],
+   "center": [
+    -0.0462,
+    1.8,
+    -0.0665
+   ]
+  },
+  {
+   "key": "plant_monstera__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/plant_monstera__leaf_broad.fbx",
+   "tris": 2520,
+   "size": [
+    4.5755,
+    4.1611,
+    4.714
+   ],
+   "center": [
+    -0.0329,
+    3.7922,
+    0.0209
+   ]
+  },
+  {
+   "key": "plant_monstera__soil",
+   "material": "soil",
+   "fbx": "art/rebuild/export/plant_monstera__soil.fbx",
+   "tris": 60,
+   "size": [
+    2.24,
+    0.2091,
+    2.24
+   ],
+   "center": [
+    0.0,
+    1.7595,
+    0.0
+   ]
+  },
+  {
+   "key": "plant_monstera__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/plant_monstera__stucco_cream.fbx",
+   "tris": 40,
+   "size": [
+    2.0951,
+    0.69,
+    2.0951
+   ],
+   "center": [
+    0.0,
+    0.445,
+    0.0
+   ]
+  },
+  {
+   "key": "plant_monstera__terracotta",
+   "material": "terracotta",
+   "fbx": "art/rebuild/export/plant_monstera__terracotta.fbx",
+   "tris": 580,
+   "size": [
+    2.74,
+    1.98,
+    2.74
+   ],
+   "center": [
+    0.0,
+    1.01,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

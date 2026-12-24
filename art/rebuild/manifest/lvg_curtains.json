@@ -1,0 +1,76 @@
+{
+ "name": "lvg_curtains",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 1632,
+ "size": [
+  0.6714,
+  26.92,
+  44.34
+ ],
+ "center": [
+  -34.7157,
+  14.46,
+  10.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_curtains__lvg_knit",
+   "material": "lvg_knit",
+   "fbx": "art/rebuild/export/lvg_curtains__lvg_knit.fbx",
+   "tris": 576,
+   "size": [
+    0.5427,
+    0.26,
+    43.5132
+   ],
+   "center": [
+    -34.78,
+    10.1425,
+    10.0
+   ]
+  },
+  {
+   "key": "lvg_curtains__lvg_weave_teal",
+   "material": "lvg_weave_teal",
+   "fbx": "art/rebuild/export/lvg_curtains__lvg_weave_teal.fbx",
+   "tris": 672,
+   "size": [
+    0.2692,
+    26.5,
+    43.0
+   ],
+   "center": [
+    -34.7085,
+    14.25,
+    10.0
+   ]
+  },
+  {
+   "key": "lvg_curtains__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_curtains__metal_brass.fbx",
+   "tris": 384,
+   "size": [
+    0.64,
+    0.64,
+    44.34
+   ],
+   "center": [
+    -34.7,
+    27.6,
+    10.0
+   ]
+  }
+ ],
+ "version": 2
+}

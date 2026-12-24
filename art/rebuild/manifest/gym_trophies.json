@@ -1,0 +1,124 @@
+{
+ "name": "gym_trophies",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 3740,
+ "size": [
+  4.92,
+  9.7005,
+  16.4
+ ],
+ "center": [
+  -57.84,
+  4.7502,
+  -17.4
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_trophies__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/gym_trophies__bulb_warm.fbx",
+   "tris": 20,
+   "size": [
+    0.18,
+    0.1559,
+    13.2
+   ],
+   "center": [
+    -56.45,
+    7.1,
+    -17.4
+   ]
+  },
+  {
+   "key": "gym_trophies__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_trophies__gym_art.fbx",
+   "tris": 1286,
+   "size": [
+    1.3694,
+    4.884,
+    12.6664
+   ],
+   "center": [
+    -57.2988,
+    4.502,
+    -17.3618
+   ]
+  },
+  {
+   "key": "gym_trophies__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/gym_trophies__metal_brass.fbx",
+   "tris": 1792,
+   "size": [
+    1.7192,
+    6.5557,
+    12.5711
+   ],
+   "center": [
+    -57.0796,
+    4.0757,
+    -16.9594
+   ]
+  },
+  {
+   "key": "gym_trophies__wood_paint_mint",
+   "material": "wood_paint_mint",
+   "fbx": "art/rebuild/export/gym_trophies__wood_paint_mint.fbx",
+   "tris": 308,
+   "size": [
+    2.31,
+    7.9,
+    14.2
+   ],
+   "center": [
+    -57.595,
+    3.95,
+    -17.4
+   ]
+  },
+  {
+   "key": "gym_trophies__wood_paint_navy",
+   "material": "wood_paint_navy",
+   "fbx": "art/rebuild/export/gym_trophies__wood_paint_navy.fbx",
+   "tris": 50,
+   "size": [
+    4.05,
+    9.3,
+    15.8
+   ],
+   "center": [
+    -58.275,
+    4.55,
+    -17.4
+   ]
+  },
+  {
+   "key": "gym_trophies__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_trophies__wood_warm.fbx",
+   "tris": 284,
+   "size": [
+    4.92,
+    9.6105,
+    16.4
+   ],
+   "center": [
+    -57.84,
+    4.7952,
+    -17.4
+   ]
+  }
+ ],
+ "version": 2
+}

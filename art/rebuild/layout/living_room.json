@@ -1,0 +1,700 @@
+{
+ "_doc": "Living Room match map. Roblox axes, studs, AUTHORING scale relative to the arena origin on the floor: World.build scales it together with the collision (about 1.19). pos = asset origin, yaw = degrees about Y, scale = uniform scale of that placement. colliders is empty on purpose: src/shared/CollisionData.lua and Loft.lua stay the only collision. castShadow=false must reach every part of that placement, or the hillside blocks the evening sun. The loft pads are NOT here (Loft.lua adds them); the gallery rail is, with gaps at both pads. The kitchen and gallery are at -Z, the west windows at -X.",
+ "includes": [],
+ "spawn": {
+  "pos": [
+   0,
+   0,
+   24
+  ],
+  "yaw": 0
+ },
+ "bounds": {
+  "room": [
+   70,
+   68
+  ],
+  "ceiling": 32,
+  "deck": 16.1
+ },
+ "sun": {
+  "direction_to_sun": [
+   -0.891,
+   0.393,
+   0.227
+  ],
+  "color": "#FFDDA6",
+  "note": "late golden sun through the -X windows"
+ },
+ "arenaLighting": {
+  "_doc": "Suggested ['Living Room'] row for src/shared/ArenaLighting.lua. Colours are RGB 0-255. ClockTime and Latitude give the 'sun' below.",
+  "Fixture": [
+   255,
+   199,
+   130
+  ],
+  "Ambient": [
+   94,
+   95,
+   110
+  ],
+  "Outdoor": [
+   150,
+   142,
+   160
+  ],
+  "ClockTime": 16.2,
+  "Latitude": 53.5,
+  "Brightness": 3.4,
+  "Exposure": -0.05,
+  "Saturation": -0.04,
+  "Contrast": 0.08,
+  "Tint": [
+   255,
+   247,
+   234
+  ],
+  "SunTint": [
+   255,
+   200,
+   128
+  ],
+  "Softness": 0.1,
+  "Specular": 0.55,
+  "Diffuse": 0.24,
+  "Bloom": 0.18,
+  "BloomThreshold": 1.4,
+  "BloomSize": 24,
+  "Rays": 0.08,
+  "Air": {
+   "Density": 0.22,
+   "Offset": 0.1,
+   "Haze": 1.3,
+   "Glare": 0.35,
+   "Color": [
+    238,
+    206,
+    174
+   ],
+   "Decay": [
+    146,
+    112,
+    116
+   ]
+  }
+ },
+ "tris": {
+  "lvg_armchair": 2026,
+  "lvg_cat": 954,
+  "lvg_ceiling": 628,
+  "lvg_coats": 1088,
+  "lvg_coffee": 586,
+  "lvg_curtains": 1632,
+  "lvg_dining_set": 6626,
+  "lvg_festoon": 1852,
+  "lvg_fire": 2016,
+  "lvg_floor_main": 2,
+  "lvg_gallery_set": 3834,
+  "lvg_glass_north": 20,
+  "lvg_glass_south": 60,
+  "lvg_greens": 7064,
+  "lvg_greens_hung": 4386,
+  "lvg_hearth_set": 6301,
+  "lvg_kitchen_set": 12056,
+  "lvg_lamps": 7128,
+  "lvg_library": 8758,
+  "lvg_mezz": 1544,
+  "lvg_nook": 2066,
+  "lvg_rail": 3388,
+  "lvg_rail_blankets": 1040,
+  "lvg_rug_main": 1032,
+  "lvg_rug_small": 552,
+  "lvg_sofa_cream": 6332,
+  "lvg_sofa_teal": 6188,
+  "lvg_town": 6960,
+  "lvg_trusses": 2904,
+  "lvg_wall_east": 1074,
+  "lvg_wall_north": 7388,
+  "lvg_wall_south": 8425,
+  "lvg_wall_west": 2968,
+  "lvg_windows": 3303,
+  "placed_total": 124585,
+  "placements": 36,
+  "mesh_parts": 181,
+  "unique_mesh_parts": 177,
+  "largest_mesh": [
+   3840,
+   "lvg_town__plastic_white"
+  ]
+ },
+ "placements": [
+  {
+   "asset": "lvg_floor_main",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_rug_main",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_wall_west",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_windows",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_curtains",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_wall_south",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_glass_south",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_library",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_nook",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_wall_east",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_wall_north",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_glass_north",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_ceiling",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_trusses",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_mezz",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_rail",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_kitchen_set",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_hearth_set",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_fire",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_dining_set",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_gallery_set",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_lamps",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_greens",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_greens_hung",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_coats",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_rail_blankets",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_town",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "yaw": 0,
+   "castShadow": false
+  },
+  {
+   "asset": "lvg_sofa_teal",
+   "pos": [
+    3.1,
+    0.0,
+    -4.32
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_sofa_cream",
+   "pos": [
+    -1.8,
+    0.0,
+    19.6
+   ],
+   "yaw": 180
+  },
+  {
+   "asset": "lvg_coffee",
+   "pos": [
+    0.0,
+    0.0,
+    5.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_armchair",
+   "pos": [
+    -14.0,
+    0.0,
+    -7.0
+   ],
+   "yaw": 0
+  },
+  {
+   "asset": "lvg_cat",
+   "pos": [
+    -36.05,
+    2.46,
+    -1.2
+   ],
+   "yaw": 6,
+   "scale": 1.05
+  },
+  {
+   "asset": "lvg_rug_small",
+   "pos": [
+    -13.0,
+    16.1,
+    -25.0
+   ],
+   "yaw": 2
+  },
+  {
+   "asset": "lvg_rug_small",
+   "pos": [
+    0.0,
+    0.0,
+    29.4
+   ],
+   "yaw": -1
+  },
+  {
+   "asset": "lvg_festoon",
+   "pos": [
+    0.0,
+    26.4,
+    27.4
+   ],
+   "yaw": 0,
+   "castShadow": false
+  },
+  {
+   "asset": "lvg_festoon",
+   "pos": [
+    0.0,
+    26.6,
+    -11.0
+   ],
+   "yaw": 0,
+   "castShadow": false
+  }
+ ],
+ "colliders": [],
+ "lights": [
+  {
+   "type": "SpotLight",
+   "name": "Window gold",
+   "pos": [
+    -34.0,
+    14.0,
+    21.0
+   ],
+   "color": "#FFD79A",
+   "range": 50,
+   "brightness": 1.5,
+   "shadows": false,
+   "dir": [
+    0.891,
+    -0.393,
+    -0.227
+   ],
+   "angle": 88
+  },
+  {
+   "type": "SpotLight",
+   "name": "Window gold",
+   "pos": [
+    -34.0,
+    14.0,
+    -1.0
+   ],
+   "color": "#FFD79A",
+   "range": 50,
+   "brightness": 1.5,
+   "shadows": true,
+   "dir": [
+    0.891,
+    -0.393,
+    -0.227
+   ],
+   "angle": 88
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    -13.0,
+    23.6,
+    11.0
+   ],
+   "color": "#FFCB8C",
+   "range": 30,
+   "brightness": 1.7,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 108
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    14.0,
+    23.6,
+    11.0
+   ],
+   "color": "#FFCB8C",
+   "range": 30,
+   "brightness": 1.7,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 108
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    -9.0,
+    23.6,
+    -7.0
+   ],
+   "color": "#FFCB8C",
+   "range": 30,
+   "brightness": 1.7,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 108
+  },
+  {
+   "type": "SpotLight",
+   "name": "Pendant",
+   "pos": [
+    22.0,
+    23.6,
+    -7.0
+   ],
+   "color": "#FFCB8C",
+   "range": 30,
+   "brightness": 1.7,
+   "shadows": false,
+   "dir": [
+    0.0,
+    -1.0,
+    0.0
+   ],
+   "angle": 108
+  },
+  {
+   "type": "SpotLight",
+   "name": "Island lamps",
+   "pos": [
+    -4.6,
+    12.6,
+    -18.6
+   ],
+   "color": "#FFC788",
+   "range": 20,
+   "brightness": 2.0,
+   "shadows": true,
+   "dir": [
+    0.0,
+    -0.999,
+    0.05
+   ],
+   "angle": 125
+  },
+  {
+   "type": "PointLight",
+   "name": "Kitchen lights",
+   "pos": [
+    -4.0,
+    8.0,
+    -29.4
+   ],
+   "color": "#FFCF98",
+   "range": 15,
+   "brightness": 1.1,
+   "shadows": false
+  },
+  {
+   "type": "PointLight",
+   "name": "Pantry lamp",
+   "pos": [
+    -28.0,
+    12.0,
+    -25.5
+   ],
+   "color": "#FFC484",
+   "range": 17,
+   "brightness": 1.1,
+   "shadows": false
+  },
+  {
+   "type": "PointLight",
+   "name": "Fire",
+   "pos": [
+    20.0,
+    6.0,
+    -16.6
+   ],
+   "color": "#FFAE62",
+   "range": 20,
+   "brightness": 2.4,
+   "shadows": false
+  },
+  {
+   "type": "PointLight",
+   "name": "Nook lamp",
+   "pos": [
+    26.0,
+    7.6,
+    33.0
+   ],
+   "color": "#FFC27C",
+   "range": 15,
+   "brightness": 1.8,
+   "shadows": false
+  },
+  {
+   "type": "PointLight",
+   "name": "Library lamps",
+   "pos": [
+    0.0,
+    10.0,
+    30.5
+   ],
+   "color": "#FFCE94",
+   "range": 20,
+   "brightness": 1.0,
+   "shadows": false
+  },
+  {
+   "type": "PointLight",
+   "name": "Gallery lamps",
+   "pos": [
+    -2.0,
+    23.0,
+    -30.0
+   ],
+   "color": "#FFCB90",
+   "range": 26,
+   "brightness": 1.2,
+   "shadows": false
+  },
+  {
+   "type": "PointLight",
+   "name": "Dining lamps",
+   "pos": [
+    32.6,
+    17.0,
+    -6.0
+   ],
+   "color": "#FFCB90",
+   "range": 18,
+   "brightness": 1.0,
+   "shadows": false
+  },
+  {
+   "type": "PointLight",
+   "name": "Sun bounce",
+   "pos": [
+    -8.0,
+    3.5,
+    8.0
+   ],
+   "color": "#FFD6A2",
+   "range": 34,
+   "brightness": 0.7,
+   "shadows": false
+  }
+ ]
+}

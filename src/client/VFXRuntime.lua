@@ -17,9 +17,11 @@ local builtIn={
 }
 local function curve(a,b,c)return NumberSequence.new({NumberSequenceKeypoint.new(0,a),NumberSequenceKeypoint.new(.18,b),NumberSequenceKeypoint.new(1,c)})end
 function Runtime.new(folder,settings)
- local self=setmetatable({Folder=folder,Settings=settings,Pool={},MeshPool={},StreakPool={},Jobs={},Active=0,MeshActive=0,Ghosts=0,Lights=0,Emitted=0,Peak=0,Dropped=0},Runtime)
+ local self=setmetatable({Folder=folder,Settings=settings,Pool={},MeshPool={},StreakPool={},ShapePool={Ring={},Spikes={}},ScrapPool={},Shapes=0,Scraps=0,Random=Random.new(),Jobs={},Active=0,MeshActive=0,Ghosts=0,Lights=0,Emitted=0,Peak=0,Dropped=0},Runtime)
  -- Return pooled effects even if drawing is suspended in a background window.
- self.Connection=Run.Heartbeat:Connect(function(dt)if #self.Jobs>0 then self:update(dt)end end);return self
+ self.Connection=Run.Heartbeat:Connect(function(dt)if #self.Jobs>0 then self:update(dt)end end)
+ -- Counts drawn frames, so a reused shape can wait for one before it shows.
+ self.Frame=0;self.FrameConnection=Run.RenderStepped:Connect(function()self.Frame+=1 end);return self
 end
 function Runtime:quality()
  local s=self.Settings();return Config.Quality[s.LowEffects and "Low"or s.VFXQuality or "High"]or Config.Quality.High
@@ -49,11 +51,16 @@ function Runtime:update(dt)
   end
  end
 end
+local function anchorPart()
+ local p=Instance.new("Part");p.Name="VFX anchor";p.Size=Vector3.new(.1,.1,.1);p.Transparency=1
+ p.Anchored=true;p.CanCollide=false;p.CanTouch=false;p.CanQuery=false;p.CastShadow=false
+ return p
+end
 function Runtime:anchor(position)
  if self.Active>=self:quality().Anchors then self.Dropped+=1;return end
  local p=table.remove(self.Pool)
  if not p then
-  p=Instance.new("Part");p.Name="VFX anchor";p.Size=Vector3.new(.1,.1,.1);p.Transparency=1;p.Anchored=true;p.CanCollide=false;p.CanTouch=false;p.CanQuery=false;p.CastShadow=false
+  p=anchorPart()
   local attachment=Instance.new("Attachment");attachment.Name="Origin";attachment.Parent=p
  end
  p.Origin.CFrame=CFrame.identity;p.CFrame=CFrame.new(position);p.Parent=self.Folder;self.Active+=1;self.Peak=math.max(self.Peak,self.Active);return p
@@ -357,8 +364,256 @@ function Runtime:afterimages(character,direction,tint,origin)
   end,function()ghost:Destroy();self.Ghosts-=1 end)
  end)end
 end
+-- Toy shapes. Each rig is one invisible part with solid, untextured beams: a
+-- coloured fill over a wider dark rim. Normal blending keeps the colour in
+-- sunlight, and the shapes look the same when custom artwork is unavailable.
+-- They fade by getting thinner, so playback allocates nothing per frame.
+local ringNodes={}
+for i=1,4 do ringNodes[i]=CFrame.Angles(0,0,i*math.pi*.5) end
+local spikeCount=8
+local function strips(part,a,b,segments)
+ local pair={}
+ for i=1,2 do
+  local beam=Instance.new("Beam")
+  beam.Name=i==1 and "Rim" or "Fill"
+  beam.Attachment0=a;beam.Attachment1=b
+  beam.FaceCamera=true;beam.Segments=segments
+  beam.LightEmission=0;beam.LightInfluence=0
+  beam.Width0=0;beam.Width1=0
+  beam.ZOffset=i==1 and 0 or .04
+  beam.Parent=part;pair[i]=beam
+ end
+ return pair[1],pair[2]
+end
+local function node(part,cf)
+ local a=Instance.new("Attachment")
+ if cf then a.CFrame=cf end
+ a.Parent=part
+ return a
+end
+local build={}
+function build.Ring()
+ local rig={Kind="Ring",Part=anchorPart(),A={},Rims={},Fills={}}
+ for i,cf in ringNodes do rig.A[i]=node(rig.Part,cf) end
+ for i=1,4 do rig.Rims[i],rig.Fills[i]=strips(rig.Part,rig.A[i],rig.A[i%4+1],9) end
+ return rig
+end
+function build.Spikes()
+ local rig={Kind="Spikes",Part=anchorPart(),A={},B={},Rims={},Fills={},Base={},Dir={},Reach={}}
+ for i=1,spikeCount do
+  rig.A[i],rig.B[i]=node(rig.Part),node(rig.Part)
+  rig.Rims[i],rig.Fills[i]=strips(rig.Part,rig.A[i],rig.B[i],1)
+ end
+ return rig
+end
+-- Minor shapes give up first, so a crowd of dashes can never hide a hit.
+function Runtime:takeShape(kind,position,minor)
+ if self:factor(position)<=0 then return end
+ local q=self:quality()
+ if self.Shapes>=(minor and math.floor(q.Shapes*.6) or q.Shapes) or self.Active>=q.Anchors then self.Dropped+=1;return end
+ local rig=table.remove(self.ShapePool[kind]) or build[kind]()
+ rig.Since=self.Frame
+ self.Shapes+=1;self.Active+=1;self.Peak=math.max(self.Peak,self.Active)
+ local shade=self:transparency(0)
+ if rig.Shade~=shade then
+  rig.Shade=shade
+  local alpha=NumberSequence.new(shade)
+  for i,rim in rig.Rims do rim.Transparency=alpha;rig.Fills[i].Transparency=alpha end
+ end
+ return rig
+end
+function Runtime:giveShape(rig)
+ rig.Part.Parent=nil
+ self.Shapes-=1;self.Active-=1
+ local pool=self.ShapePool[rig.Kind]
+ if #pool<10 then table.insert(pool,rig) else rig.Part:Destroy() end
+end
+local function tint(rig,color,rim)
+ if rig.Color~=color then
+  rig.Color=color
+  local paint=ColorSequence.new(color)
+  for _,beam in rig.Fills do beam.Color=paint end
+ end
+ if rig.Rim~=rim then
+  rig.Rim=rim
+  local paint=ColorSequence.new(rim)
+  for _,beam in rig.Rims do beam.Color=paint end
+ end
+end
+local function rimWidth(width)return width+math.min(.22,width*.75) end
+-- A pooled rig can be drawn once with its last positions, which turns a small
+-- ring into a big square. Keep it hair thin until one frame has used the new ones.
+local hair=.001
+function Runtime:drawn(rig)return self.Frame>rig.Since end
+local function setRing(rig,radius,width,shown)
+ local curve=radius*.552285
+ local rim=shown and rimWidth(width) or hair
+ if not shown then width=hair end
+ for i,a in rig.A do
+  a.Position=ringNodes[i].UpVector*-radius
+  local edge,fill=rig.Rims[i],rig.Fills[i]
+  edge.CurveSize0=curve;edge.CurveSize1=curve;fill.CurveSize0=curve;fill.CurveSize1=curve
+  edge.Width0=rim;edge.Width1=rim;fill.Width0=width;fill.Width1=width
+ end
+end
+-- frame looks along the ring's axis. From is the starting share of the radius;
+-- values above 1 close in. Options: From, Track, Minor.
+function Runtime:ring(frame,color,rim,radius,duration,width,options)
+ options=options or {}
+ local rig=self:takeShape("Ring",frame.Position,options.Minor)
+ if not rig then return end
+ local from=self.Settings().ReducedMotion and 1 or options.From or .3
+ tint(rig,color,rim)
+ rig.Part.CFrame=frame
+ setRing(rig,radius*from,width,false)
+ rig.Part.Parent=self.Folder
+ self:job(duration,function(t)
+  if options.Track then
+   local point=options.Track()
+   if not point then return false end
+   rig.Part.CFrame=frame.Rotation+point
+  end
+  setRing(rig,radius*(from+(1-from)*(1-(1-t)^3)),width*(1-t^2.2),self:drawn(rig))
+ end,function()self:giveShape(rig)end)
+ return true
+end
+-- A ring held open by its owner, who draws it each frame and must release it.
+function Runtime:halo(position)
+ local rig=self:takeShape("Ring",position)
+ if not rig then return end
+ local halo={}
+ function halo.draw(frame,color,rim,radius,width)
+  if not rig then return end
+  tint(rig,color,rim)
+  rig.Part.CFrame=frame
+  setRing(rig,radius,width,self:drawn(rig))
+  if not rig.Part.Parent then rig.Part.Parent=self.Folder end
+ end
+ function halo.release()
+  if rig then self:giveShape(rig);rig=nil end
+ end
+ return halo
+end
+function Runtime.facing(position)
+ local camera=workspace.CurrentCamera
+ local eye=camera and camera.CFrame.Position or position+Vector3.zAxis
+ local d=eye-position
+ if d.Magnitude<.01 then return CFrame.new(position) end
+ return CFrame.lookAlong(position,d,math.abs(d.Unit.Y)>.99 and Vector3.zAxis or Vector3.yAxis)
+end
+-- Chunky tapered spikes around a hollow centre, so whatever is inside stays
+-- visible. The tips jump out, then the bases chase them until nothing is left.
+-- Options: Phase; Cone (lean along the frame's look); Along (parallel streaks);
+-- Hold (share of life at full size); Tip (tip width / base width); Even; Exact;
+-- Flash (skipped with Reduced flashes); Track; Minor.
+function Runtime:spikes(frame,color,rim,count,inner,outer,width,duration,options)
+ options=options or {}
+ local settings=self.Settings()
+ if options.Flash and settings.ReducedFlashes then return end
+ local rig=self:takeShape("Spikes",frame.Position,options.Minor)
+ if not rig then return end
+ if not options.Exact then count=math.max(3,math.round(count*(.55+.45*self:factor(frame.Position)))) end
+ count=math.min(count,spikeCount)
+ local still=settings.ReducedMotion
+ local along=options.Along and frame:VectorToObjectSpace(options.Along).Unit
+ for i=1,spikeCount do
+  local shown=i<=count
+  rig.Rims[i].Enabled=shown;rig.Fills[i].Enabled=shown
+  if shown then
+   local angle=(options.Phase or 0)+(i-1)/count*math.pi*2
+   local radial=Vector3.new(math.cos(angle),math.sin(angle),-(options.Cone or 0))
+   if not along then radial=radial.Unit end
+   local reach=(along and outer or outer-inner)*((options.Even or i%2==1) and 1 or .66)
+   rig.Base[i]=radial*inner;rig.Dir[i]=along or radial;rig.Reach[i]=reach
+  end
+ end
+ tint(rig,color,rim)
+ rig.Part.CFrame=frame
+ local hold=options.Hold or .25
+ local tip=options.Tip or 0
+ local function draw(t)
+  local head=still and 1 or 1-(1-math.min(1,t/.3))^3
+  local tail=still and 0 or t<=hold and 0 or ((t-hold)/(1-hold))^2
+  local w=width*(still and 1-t^2.5 or 1-.7*tail)
+  local edge=rimWidth(w)
+  if not self:drawn(rig) then w=hair;edge=hair end
+  for i=1,count do
+   local base,dir,reach=rig.Base[i],rig.Dir[i],rig.Reach[i]*head
+   rig.A[i].Position=base+dir*reach*tail
+   rig.B[i].Position=base+dir*reach
+   rig.Rims[i].Width0=edge;rig.Rims[i].Width1=edge*tip+(edge-w)*.6
+   rig.Fills[i].Width0=w;rig.Fills[i].Width1=w*tip
+  end
+ end
+ draw(0)
+ rig.Part.Parent=self.Folder
+ self:job(duration,function(t)
+  if options.Track then
+   local point=options.Track()
+   if not point then return false end
+   rig.Part.CFrame=frame.Rotation+point
+  end
+  draw(t)
+ end,function()self:giveShape(rig)end)
+ return true
+end
+-- Torn latex: thin glossy wedges with air drag. They tumble, settle on Floor
+-- and shrink away. Skipped with Reduced motion. Options: Floor, Lift, String.
+function Runtime:scraps(position,colors,count,speed,size,duration,options)
+ options=options or {}
+ local factor=self:factor(position)
+ if factor<=0 or self.Settings().ReducedMotion then return end
+ local room=self:quality().Scraps-self.Scraps
+ count=math.min(room,math.max(2,math.round(count*factor)))
+ if count<=0 then self.Dropped+=1;return end
+ local rng=self.Random
+ local shade=self:transparency(0)
+ local pieces=table.create(count)
+ for i=1,count do
+  local p=table.remove(self.ScrapPool)
+  if not p then
+   p=anchorPart();p.Name="Latex scrap";p.Shape=Enum.PartType.Wedge
+   p.Material=Enum.Material.SmoothPlastic;p.Reflectance=.12
+  end
+  local cord=options.String and i==count and count>3
+  local s=size*rng:NextNumber(.65,1.2)
+  local angle=(i+rng:NextNumber(-.3,.3))/count*math.pi*2
+  local out=Vector3.new(math.cos(angle),rng:NextNumber(.15,.95)*(options.Lift or 1),math.sin(angle))
+  local full=cord and Vector3.new(.09,size*2.1,.09) or Vector3.new(.12,s*rng:NextNumber(.55,.85),s)
+  p.Color=cord and Config.Palette.String or colors[(i-1)%#colors+1]
+  p.Transparency=shade;p.Size=full
+  pieces[i]={Part=p,Size=full,Start=position+out*size*.6,
+   Velocity=out*speed*rng:NextNumber(.7,1.15)*(cord and .35 or 1),
+   Turn=CFrame.Angles(rng:NextNumber(0,6),rng:NextNumber(0,6),0),
+   SpinX=rng:NextNumber(5,13),SpinY=rng:NextNumber(-9,9)}
+  p.CFrame=pieces[i].Turn+pieces[i].Start
+  p.Parent=self.Folder
+ end
+ self.Scraps+=count
+ local floor=(options.Floor or -math.huge)+.1
+ self:job(duration,function(t)
+  local age=t*duration
+  local travel=(1-math.exp(-3.4*age))/3.4
+  local fall=10*(age-travel)
+  local left=t>.7 and math.max(.03,1-(t-.7)/.3) or 1
+  for _,piece in pieces do
+   local at=piece.Start+piece.Velocity*travel-Vector3.yAxis*fall
+   if not piece.Rest and at.Y<=floor then piece.Rest=age end
+   if at.Y<floor then at=Vector3.new(at.X,floor,at.Z) end
+   local turn=piece.Rest or age
+   piece.Part.CFrame=CFrame.new(at)*piece.Turn*CFrame.Angles(turn*piece.SpinX,turn*piece.SpinY,0)
+   if left<1 then piece.Part.Size=piece.Size*left end
+  end
+ end,function()
+  self.Scraps-=count
+  for _,piece in pieces do
+   piece.Part.Parent=nil
+   if #self.ScrapPool<24 then table.insert(self.ScrapPool,piece.Part) else piece.Part:Destroy() end
+  end
+ end)
+end
 function Runtime:stats()
  local cached=#self.StreakPool
  for _,bucket in self.MeshPool do cached+=#bucket end
- return {Active=self.Active,Meshes=self.MeshActive,Ghosts=self.Ghosts,Lights=self.Lights,Jobs=#self.Jobs,Pooled=#self.Pool,PooledMeshes=cached,Emitted=self.Emitted,Peak=self.Peak,Dropped=self.Dropped}end
+ return {Active=self.Active,Meshes=self.MeshActive,Ghosts=self.Ghosts,Lights=self.Lights,Jobs=#self.Jobs,Shapes=self.Shapes,Scraps=self.Scraps,Pooled=#self.Pool,PooledMeshes=cached,Emitted=self.Emitted,Peak=self.Peak,Dropped=self.Dropped}end
 return Runtime

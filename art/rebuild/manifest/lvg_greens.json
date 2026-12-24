@@ -1,0 +1,108 @@
+{
+ "name": "lvg_greens",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 7064,
+ "size": [
+  61.6605,
+  26.2777,
+  61.3537
+ ],
+ "center": [
+  -7.3942,
+  15.5889,
+  -2.6932
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_greens__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_greens__cls_paper.fbx",
+   "tris": 1076,
+   "size": [
+    1.91,
+    17.1424,
+    54.2011
+   ],
+   "center": [
+    -36.3,
+    11.0212,
+    0.5695
+   ]
+  },
+  {
+   "key": "lvg_greens__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/lvg_greens__leaf_broad.fbx",
+   "tris": 3488,
+   "size": [
+    61.5022,
+    25.4836,
+    61.3537
+   ],
+   "center": [
+    -7.4734,
+    15.9859,
+    -2.6932
+   ]
+  },
+  {
+   "key": "lvg_greens__lvg_enamel",
+   "material": "lvg_enamel",
+   "fbx": "art/rebuild/export/lvg_greens__lvg_enamel.fbx",
+   "tris": 952,
+   "size": [
+    60.572,
+    23.65,
+    51.175
+   ],
+   "center": [
+    -6.85,
+    14.275,
+    -7.5275
+   ]
+  },
+  {
+   "key": "lvg_greens__soil",
+   "material": "soil",
+   "fbx": "art/rebuild/export/lvg_greens__soil.fbx",
+   "tris": 120,
+   "size": [
+    60.4488,
+    22.7735,
+    60.4521
+   ],
+   "center": [
+    -6.9556,
+    14.6632,
+    -2.71
+   ]
+  },
+  {
+   "key": "lvg_greens__terracotta",
+   "material": "terracotta",
+   "fbx": "art/rebuild/export/lvg_greens__terracotta.fbx",
+   "tris": 1428,
+   "size": [
+    54.7625,
+    23.7,
+    49.2734
+   ],
+   "center": [
+    -10.0187,
+    14.3,
+    -8.5017
+   ]
+  }
+ ],
+ "version": 2
+}

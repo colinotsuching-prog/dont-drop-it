@@ -1,0 +1,172 @@
+{
+ "name": "mkt_counter_bakery",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 2656,
+ "size": [
+  6.24,
+  5.15,
+  10.24
+ ],
+ "center": [
+  0.0,
+  2.575,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_counter_bakery__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/mkt_counter_bakery__glass_window.fbx",
+   "tris": 2,
+   "size": [
+    0.0,
+    1.7,
+    9.7
+   ],
+   "center": [
+    3.015,
+    1.8,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_counter_bakery__metal_green",
+   "material": "metal_green",
+   "fbx": "art/rebuild/export/mkt_counter_bakery__metal_green.fbx",
+   "tris": 88,
+   "size": [
+    1.5,
+    1.375,
+    1.75
+   ],
+   "center": [
+    -1.5,
+    3.9275,
+    3.4
+   ]
+  },
+  {
+   "key": "mkt_counter_bakery__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_counter_bakery__metal_yellow.fbx",
+   "tris": 290,
+   "size": [
+    6.24,
+    3.9376,
+    10.24
+   ],
+   "center": [
+    0.0,
+    2.6588,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_counter_bakery__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_counter_bakery__mkt_fresh.fbx",
+   "tris": 1338,
+   "size": [
+    4.3157,
+    3.84,
+    9.7
+   ],
+   "center": [
+    0.8073,
+    2.9,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_counter_bakery__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_counter_bakery__mkt_signs.fbx",
+   "tris": 4,
+   "size": [
+    0.14,
+    0.52,
+    0.52
+   ],
+   "center": [
+    -1.7,
+    4.84,
+    3.4
+   ]
+  },
+  {
+   "key": "mkt_counter_bakery__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/mkt_counter_bakery__window_warm.fbx",
+   "tris": 2,
+   "size": [
+    0.0,
+    1.8,
+    9.6
+   ],
+   "center": [
+    1.84,
+    1.8,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_counter_bakery__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_counter_bakery__wood_dark.fbx",
+   "tris": 228,
+   "size": [
+    6.24,
+    5.15,
+    10.24
+   ],
+   "center": [
+    0.0,
+    2.575,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_counter_bakery__wood_paint_cream",
+   "material": "wood_paint_cream",
+   "fbx": "art/rebuild/export/mkt_counter_bakery__wood_paint_cream.fbx",
+   "tris": 484,
+   "size": [
+    6.1836,
+    2.1,
+    10.206
+   ],
+   "center": [
+    -0.0168,
+    1.76,
+    0.0026
+   ]
+  },
+  {
+   "key": "mkt_counter_bakery__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_counter_bakery__wood_warm.fbx",
+   "tris": 220,
+   "size": [
+    6.22,
+    2.44,
+    10.2
+   ],
+   "center": [
+    0.01,
+    2.02,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

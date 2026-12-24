@@ -1,0 +1,60 @@
+{
+ "name": "mkt_boards",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 1958,
+ "size": [
+  87.36,
+  8.044,
+  83.36
+ ],
+ "center": [
+  0.0,
+  13.2341,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_boards__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_boards__mkt_signs.fbx",
+   "tris": 22,
+   "size": [
+    86.88,
+    7.5395,
+    82.88
+   ],
+   "center": [
+    0.0,
+    13.2343,
+    0.0
+   ]
+  },
+  {
+   "key": "mkt_boards__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_boards__wood_dark.fbx",
+   "tris": 1936,
+   "size": [
+    87.36,
+    8.044,
+    83.36
+   ],
+   "center": [
+    0.0,
+    13.2341,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,76 @@
+{
+ "name": "cls_wall_front",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 2336,
+ "size": [
+  72.0,
+  18.0,
+  0.5
+ ],
+ "center": [
+  0.0,
+  9.0,
+  -41.55
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_wall_front__stucco_dusk",
+   "material": "stucco_dusk",
+   "fbx": "art/rebuild/export/cls_wall_front__stucco_dusk.fbx",
+   "tris": 2,
+   "size": [
+    72.0,
+    18.0,
+    0.0
+   ],
+   "center": [
+    0.0,
+    9.0,
+    -41.65
+   ]
+  },
+  {
+   "key": "cls_wall_front__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_wall_front__wood_dark.fbx",
+   "tris": 308,
+   "size": [
+    71.4,
+    18.0,
+    0.5
+   ],
+   "center": [
+    0.0,
+    9.0,
+    -41.55
+   ]
+  },
+  {
+   "key": "cls_wall_front__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/cls_wall_front__wood_warm.fbx",
+   "tris": 2026,
+   "size": [
+    71.4,
+    4.5444,
+    0.34
+   ],
+   "center": [
+    0.0,
+    2.2722,
+    -41.52
+   ]
+  }
+ ],
+ "version": 2
+}

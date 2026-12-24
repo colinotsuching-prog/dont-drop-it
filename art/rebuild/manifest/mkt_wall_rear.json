@@ -1,0 +1,172 @@
+{
+ "name": "mkt_wall_rear",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 2949,
+ "size": [
+  87.8,
+  22.0243,
+  2.76
+ ],
+ "center": [
+  0.0,
+  10.9878,
+  -42.6
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_wall_rear__brick_painted",
+   "material": "brick_painted",
+   "fbx": "art/rebuild/export/mkt_wall_rear__brick_painted.fbx",
+   "tris": 1026,
+   "size": [
+    9.21,
+    22.0,
+    2.67
+   ],
+   "center": [
+    -33.2,
+    11.0,
+    -42.645
+   ]
+  },
+  {
+   "key": "mkt_wall_rear__glow_gold",
+   "material": "glow_gold",
+   "fbx": "art/rebuild/export/mkt_wall_rear__glow_gold.fbx",
+   "tris": 27,
+   "size": [
+    5.6,
+    2.85,
+    0.075
+   ],
+   "center": [
+    -33.2,
+    5.175,
+    -43.7275
+   ]
+  },
+  {
+   "key": "mkt_wall_rear__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_wall_rear__metal_yellow.fbx",
+   "tris": 396,
+   "size": [
+    87.1807,
+    0.5532,
+    0.4
+   ],
+   "center": [
+    0.0001,
+    9.395,
+    -41.65
+   ]
+  },
+  {
+   "key": "mkt_wall_rear__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_wall_rear__mkt_fresh.fbx",
+   "tris": 260,
+   "size": [
+    6.4,
+    5.2,
+    2.0568
+   ],
+   "center": [
+    -33.2,
+    5.8,
+    -42.8366
+   ]
+  },
+  {
+   "key": "mkt_wall_rear__mkt_plaster",
+   "material": "mkt_plaster",
+   "fbx": "art/rebuild/export/mkt_wall_rear__mkt_plaster.fbx",
+   "tris": 4,
+   "size": [
+    87.8,
+    12.6,
+    0.0
+   ],
+   "center": [
+    0.0,
+    15.7,
+    -41.7
+   ]
+  },
+  {
+   "key": "mkt_wall_rear__mkt_tile",
+   "material": "mkt_tile",
+   "fbx": "art/rebuild/export/mkt_wall_rear__mkt_tile.fbx",
+   "tris": 4,
+   "size": [
+    87.8,
+    9.4,
+    0.0
+   ],
+   "center": [
+    0.0,
+    4.7,
+    -41.7
+   ]
+  },
+  {
+   "key": "mkt_wall_rear__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/mkt_wall_rear__stucco_cream.fbx",
+   "tris": 44,
+   "size": [
+    8.0,
+    0.5,
+    0.6
+   ],
+   "center": [
+    -33.2,
+    3.55,
+    -41.52
+   ]
+  },
+  {
+   "key": "mkt_wall_rear__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/mkt_wall_rear__wood_dark.fbx",
+   "tris": 572,
+   "size": [
+    87.4903,
+    1.0125,
+    0.58
+   ],
+   "center": [
+    -0.1548,
+    0.4937,
+    -41.6
+   ]
+  },
+  {
+   "key": "mkt_wall_rear__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_wall_rear__wood_paint_green.fbx",
+   "tris": 616,
+   "size": [
+    87.4907,
+    22.0,
+    0.63
+   ],
+   "center": [
+    -0.1546,
+    10.9757,
+    -41.585
+   ]
+  }
+ ],
+ "version": 2
+}

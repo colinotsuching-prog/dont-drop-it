@@ -1,0 +1,76 @@
+{
+ "name": "cls_bookcase_front",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 3520,
+ "size": [
+  11.16,
+  11.62,
+  2.52
+ ],
+ "center": [
+  0.0,
+  5.81,
+  -0.05
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_bookcase_front__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_bookcase_front__cls_paper.fbx",
+   "tris": 2990,
+   "size": [
+    10.3218,
+    10.7565,
+    2.1599
+   ],
+   "center": [
+    0.0669,
+    6.2417,
+    -0.0701
+   ]
+  },
+  {
+   "key": "cls_bookcase_front__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_bookcase_front__wood_dark.fbx",
+   "tris": 90,
+   "size": [
+    10.94,
+    9.9,
+    2.24
+   ],
+   "center": [
+    0.0,
+    4.95,
+    0.03
+   ]
+  },
+  {
+   "key": "cls_bookcase_front__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/cls_bookcase_front__wood_warm.fbx",
+   "tris": 440,
+   "size": [
+    11.16,
+    10.0,
+    2.52
+   ],
+   "center": [
+    0.0,
+    5.0,
+    -0.05
+   ]
+  }
+ ],
+ "version": 2
+}

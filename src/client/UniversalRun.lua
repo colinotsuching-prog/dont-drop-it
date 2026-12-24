@@ -14,6 +14,27 @@ local function gait(phase,pace)
  if pace>18 then return Court.blend(Court.sample("Run",t),Court.sample("Sprint",t),blend((pace-18)/6)) end
  return Court.sample("Run",t)
 end
+-- The recorded walk is restrained and reads as stiff on a blocky body. Widen
+-- the arms and chest only: legs and pelvis keep the plants made in Blender.
+local arms={"RightUpperArm","LeftUpperArm"}
+local function widen(pose,bone,amount)
+ local value=pose[bone]
+ if not value then return end
+ local axis,angle=value:ToAxisAngle()
+ pose[bone]=CFrame.new(value.Position)*CFrame.fromAxisAngle(axis,angle*amount)
+end
+local function character(pose,pace)
+ local slow=1-blend((pace-8)/10)
+ for _,bone in arms do widen(pose,bone,1.12+.38*slow) end
+ widen(pose,"UpperTorso",1.15+.55*slow)
+ -- Turn the head back by the chest's yaw, so the eyes stay on the balloon.
+ local chest=pose.UpperTorso
+ if chest then
+  local _,yaw=chest:ToOrientation()
+  pose.Head=CFrame.Angles(0,-yaw*.6,0)*(pose.Head or CFrame.identity)
+ end
+ return pose
+end
 function Run.sample(rig,humanoid,root,dt,vault,now)
  local traversal=rig.Character:GetAttribute("DDTraversing")
  -- MoveDirection is local input and can be zero even at speed. Use the
@@ -55,7 +76,7 @@ function Run.sample(rig,humanoid,root,dt,vault,now)
    rig.AppliedOffset=offset
   end
  end
- local pose=gait(rig.Stride/(2*math.pi),rig.Pace or 0)
+ local pose=character(gait(rig.Stride/(2*math.pi),rig.Pace or 0),rig.Pace or 0)
  local lateral=rig.Strafe or 0
  if math.abs(lateral)>.01 then
   for _,leg in ipairs({"RightUpperLeg","LeftUpperLeg"}) do

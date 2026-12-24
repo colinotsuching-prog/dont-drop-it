@@ -1,0 +1,76 @@
+{
+ "name": "lvg_greens_hung",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 4386,
+ "size": [
+  65.3885,
+  8.4602,
+  21.1023
+ ],
+ "center": [
+  -0.0957,
+  21.584,
+  10.042
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_greens_hung__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_greens_hung__cls_paper.fbx",
+   "tris": 786,
+   "size": [
+    64.3034,
+    4.0391,
+    20.1182
+   ],
+   "center": [
+    -0.1235,
+    23.7946,
+    9.9892
+   ]
+  },
+  {
+   "key": "lvg_greens_hung__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/lvg_greens_hung__leaf_broad.fbx",
+   "tris": 3570,
+   "size": [
+    65.3885,
+    6.8339,
+    21.1023
+   ],
+   "center": [
+    -0.0957,
+    20.7709,
+    10.042
+   ]
+  },
+  {
+   "key": "lvg_greens_hung__soil",
+   "material": "soil",
+   "fbx": "art/rebuild/export/lvg_greens_hung__soil.fbx",
+   "tris": 30,
+   "size": [
+    63.8586,
+    0.1882,
+    19.6477
+   ],
+   "center": [
+    -0.1309,
+    23.0197,
+    9.997
+   ]
+  }
+ ],
+ "version": 2
+}

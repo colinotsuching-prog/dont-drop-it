@@ -1,0 +1,347 @@
+{
+ "name": "canopy_small",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 1302,
+ "size": [
+  16.2,
+  12.55,
+  11.2828
+ ],
+ "center": [
+  0.0,
+  6.275,
+  3.7914
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    -7.0,
+    5.3,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.7,
+    10.6,
+    0.7
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -7.0,
+    5.3,
+    8.4
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.7,
+    10.6,
+    0.7
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    7.0,
+    5.3,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.7,
+    10.6,
+    0.7
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    7.0,
+    5.3,
+    8.4
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    0.7,
+    10.6,
+    0.7
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    11.6,
+    4.2
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    15.4,
+    0.6,
+    9.8
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "emissive_parts": [
+   "bulb_warm"
+  ],
+  "lights": [
+   {
+    "pos": [
+     0.0,
+     9.2,
+     2.5
+    ],
+    "color": "#FFB964",
+    "range": 16,
+    "brightness": 1.8
+   }
+  ]
+ },
+ "parts": [
+  {
+   "key": "canopy_small__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/canopy_small__bulb_warm.fbx",
+   "tris": 348,
+   "size": [
+    11.7133,
+    2.6955,
+    2.0132
+   ],
+   "center": [
+    0.0134,
+    10.2022,
+    -0.8434
+   ]
+  },
+  {
+   "key": "canopy_small__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/canopy_small__concrete.fbx",
+   "tris": 40,
+   "size": [
+    15.2,
+    0.5,
+    9.6
+   ],
+   "center": [
+    0.0,
+    0.25,
+    4.2
+   ]
+  },
+  {
+   "key": "canopy_small__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/canopy_small__metal_navy.fbx",
+   "tris": 20,
+   "size": [
+    5.2,
+    2.35,
+    0.24
+   ],
+   "center": [
+    0.0,
+    11.375,
+    -1.37
+   ]
+  },
+  {
+   "key": "canopy_small__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/canopy_small__metal_red.fbx",
+   "tris": 98,
+   "size": [
+    0.9041,
+    1.2254,
+    0.24
+   ],
+   "center": [
+    0.0,
+    11.3337,
+    -1.57
+   ]
+  },
+  {
+   "key": "canopy_small__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/canopy_small__metal_teal.fbx",
+   "tris": 192,
+   "size": [
+    14.46,
+    11.8,
+    8.86
+   ],
+   "center": [
+    0.0,
+    5.9,
+    4.2
+   ]
+  },
+  {
+   "key": "canopy_small__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/canopy_small__metal_yellow.fbx",
+   "tris": 106,
+   "size": [
+    14.3,
+    3.9195,
+    9.7813
+   ],
+   "center": [
+    0.0,
+    10.3933,
+    3.3407
+   ]
+  },
+  {
+   "key": "canopy_small__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/canopy_small__plastic_white.fbx",
+   "tris": 150,
+   "size": [
+    12.4364,
+    3.0,
+    0.72
+   ],
+   "center": [
+    0.0,
+    10.7,
+    -1.36
+   ]
+  },
+  {
+   "key": "canopy_small__roof_corrugated",
+   "material": "roof_corrugated",
+   "fbx": "art/rebuild/export/canopy_small__roof_corrugated.fbx",
+   "tris": 192,
+   "size": [
+    16.2,
+    1.8682,
+    10.543
+   ],
+   "center": [
+    0.0,
+    11.5446,
+    4.1613
+   ]
+  },
+  {
+   "key": "canopy_small__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/canopy_small__rubber_black.fbx",
+   "tris": 48,
+   "size": [
+    14.0054,
+    0.5747,
+    0.0866
+   ],
+   "center": [
+    0.0,
+    9.9624,
+    -0.1
+   ]
+  },
+  {
+   "key": "canopy_small__stucco_teal",
+   "material": "stucco_teal",
+   "fbx": "art/rebuild/export/canopy_small__stucco_teal.fbx",
+   "tris": 84,
+   "size": [
+    15.2,
+    1.5,
+    0.16
+   ],
+   "center": [
+    0.0,
+    9.95,
+    -1.08
+   ]
+  },
+  {
+   "key": "canopy_small__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/canopy_small__wood_dark.fbx",
+   "tris": 24,
+   "size": [
+    14.6,
+    1.75,
+    8.8
+   ],
+   "center": [
+    0.0,
+    11.0,
+    4.2
+   ]
+  }
+ ],
+ "version": 2
+}

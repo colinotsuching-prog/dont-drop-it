@@ -31,6 +31,8 @@ local function build(name,state)
   if cached:GetAttribute("ArcadeArt") and (cached:GetAttribute("NativeRoom") or (first and first.MeshContent.SourceType~=Enum.ContentSourceType.None)) then return cached end
   cached:Destroy()
  end
+ local kit=require(script.Parent.RoomKit).build(key)
+ if kit then kit.Parent=parent;return kit end
  local imported=require(script.Parent.PublishedArt).room(key)
  if key=="LivingRoom" then
   local room=imported or Instance.new("Model")

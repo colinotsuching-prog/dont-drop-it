@@ -4,17 +4,37 @@ local Keybinds = require(game.ReplicatedStorage.DontDrop.Keybinds)
 local Controls = require(script.Parent.KeybindController)
 local Theme = require(script.Parent.UITheme)
 local Sky = require(script.Parent.SkyTheme)
-local colors = Theme.Colors
+-- tests/keybinds.py runs this file with a small Theme and no design kit. The
+-- three helpers below are the only place that knows about the difference.
+local Kit = script.Parent.UIKit and require(script.Parent.UIKit)
+local colors = Kit and Kit.Colors or Theme.Colors
 local offset = UDim2.fromOffset
 local View = {}
 local instructions = "Select a key, then press a replacement."
 local modifiers = {RightShift = "LeftShift", RightControl = "LeftControl"}
 
+local function makeButton(parent, name, text, position, size, callback)
+ if not Kit then return Theme.button(parent, name, text, position, size, nil, callback) end
+ local button = Kit.button(parent, name, "", "secondary", {TextSize = 17}, callback)
+ Kit.say(button, text)
+ button.AnchorPoint = Vector2.new(.5, .5)
+ button.Position = position + UDim2.fromOffset(size.X.Offset * .5, size.Y.Offset * .5)
+ button.Size = size
+ return button
+end
+local function say(button, text)
+ if Kit then Kit.say(button, text) else button.Text = text end
+end
+local function paint(button, active)
+ if Kit then Kit.setStyle(button, active and "sky" or "secondary")
+ else Sky.pill(button, active and "purple" or "plain") end
+end
+
 -- Keep the section tabs within reach while settings scroll on short screens.
 function View.tabs(ui, content)
  for i, name in ipairs({"General", "Keybinds"}) do
   local active = (ui.SettingsTab or "General") == name
-  local tab = Theme.button(content, name .. "Tab", name, offset(5 + (i-1)*162, 4), offset(150, 42), colors.Paper, function()
+  local tab = makeButton(content, name .. "Tab", name, offset((i-1)*144, 0), offset(136, 44), function()
    if active then return end
    if ui.KeybindView then ui.KeybindView:close() end
    ui.SettingsTab = name
@@ -22,7 +42,7 @@ function View.tabs(ui, content)
    ui:renderPanel("Settings")
    if UIS:GetLastInputType().Name:match("^Gamepad") then GuiService.SelectedObject = content[name .. "Tab"] end
   end)
-  Sky.pill(tab, active and "purple" or "plain")
+  paint(tab, active)
  end
 end
 
@@ -30,19 +50,20 @@ function View.show(ui, list)
  local buttons, listeners = {}, {}
  local capture, pending
  local view = {}
- local hint = Theme.label(list, "KeyHint", instructions, offset(6, 4), UDim2.new(1, -195, 0, 48), 17, colors.Muted)
+ local hint = Theme.label(list, "KeyHint", instructions, offset(8, 4), UDim2.new(1, -176, 0, 48), 17, colors.Muted)
+ if Kit then Kit.voice(hint, "Strong", 17, colors.Muted) end
  hint.TextWrapped = true
  local function status(text, warning)
   hint.Text = text
-  hint.TextColor3 = warning and Color3.fromHex("A53765") or colors.Muted
+  hint.TextColor3 = warning and Color3.fromHex("C4122F") or colors.Muted
  end
  local function cancel()
   if not capture then return end
   for _, connection in ipairs(listeners) do connection:Disconnect() end
   table.clear(listeners)
   local button = buttons[capture]
-  button.Text = Controls.label(capture)
-  Sky.pill(button, "plain")
+  say(button, Controls.label(capture))
+  paint(button)
   capture = nil
   status(instructions)
  end
@@ -52,7 +73,7 @@ function View.show(ui, list)
  end
  function view:refresh()
   for id, button in pairs(buttons) do
-   if capture ~= id then button.Text = Controls.label(id) end
+   if capture ~= id then say(button, Controls.label(id)) end
   end
   if pending then
    -- Profile changes unrelated to the keyboard can arrive before the reply.
@@ -94,8 +115,8 @@ function View.show(ui, list)
    return
   end
   capture = action.Id
-  buttons[capture].Text = "Cancel"
-  Sky.pill(buttons[capture], "purple")
+  say(buttons[capture], "Cancel")
+  paint(buttons[capture], true)
   status("Press a key for " .. action.Name .. " or Backspace to cancel.")
   table.insert(listeners, UIS.WindowFocusReleased:Connect(cancel))
   table.insert(listeners, UIS.TextBoxFocused:Connect(cancel))
@@ -109,23 +130,23 @@ function View.show(ui, list)
    submit({Action = capture, Key = modifiers[key] or key})
   end))
  end
- local reset = Theme.button(list, "ResetKeybinds", "Reset keys", UDim2.new(1, -174, 0, 7), offset(154, 40), colors.Paper, function()
+ makeButton(list, "ResetKeybinds", "Reset keys", UDim2.new(1, -156, 0, 6), offset(136, 44), function()
   if ready() then submit("Reset") end
  end)
- Sky.pill(reset, "plain")
  for i, action in ipairs(Keybinds.Actions) do
-  local x, y = ((i-1) % 2) * .5, 65 + math.floor((i-1) / 2) * 71
-  local row = Theme.frame(list, action.Id .. "Row", UDim2.new(x, 5, 0, y), UDim2.new(.5, -22, 0, 60), colors.Paper)
-  Theme.stroke(row, colors.Purple, 1.25, .5)
-  Theme.label(row, "Action", action.Name, offset(16, 0), UDim2.new(1, -123, 1, 0), 18, colors.Ink, true)
-  local key = Theme.button(row, "Bind" .. action.Id, Controls.label(action.Id), UDim2.new(1, -103, 0, 9), offset(92, 40), colors.Soft, function()
+  local x, y = ((i-1) % 2) * .5, 60 + math.floor((i-1) / 2) * 72
+  local position, size = UDim2.new(x, 4, 0, y), UDim2.new(.5, -20, 0, 64)
+  local row = Kit and Kit.card(list, action.Id .. "Row", {Position = position, Size = size})
+   or Theme.frame(list, action.Id .. "Row", position, size, colors.Paper)
+  local name = Theme.label(row, "Action", action.Name, offset(16, 0), UDim2.new(1, -132, 1, 0), 18, colors.Ink, true)
+  if Kit then name.TextTruncate = Enum.TextTruncate.AtEnd end
+  buttons[action.Id] = makeButton(row, "Bind" .. action.Id, Controls.label(action.Id), UDim2.new(1, -108, 0, 10), offset(96, 44), function()
    listen(action)
   end)
-  Sky.pill(key, "plain")
-  buttons[action.Id] = key
  end
- Theme.label(list, "Shortcuts", "Left click to hit. Hold to charge, then release. Space also vaults.",
-  offset(6, 427), UDim2.new(1, -20, 0, 32), 15, colors.Muted)
+ local tips = Theme.label(list, "Shortcuts", "Left click to hit. Hold to charge, then release. Space also vaults.",
+  offset(8, 424), UDim2.new(1, -20, 0, 36), 17, colors.Muted)
+ if Kit then Kit.voice(tips, "Strong", 17, colors.Muted) end
  ui.KeybindView = view
 end
 

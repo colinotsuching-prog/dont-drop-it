@@ -1,0 +1,164 @@
+{
+ "name": "festoon_lights",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 1032,
+ "size": [
+  24.0506,
+  3.4996,
+  0.8837
+ ],
+ "center": [
+  0.0,
+  12.3208,
+  -0.0012
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "emissive_parts": [
+   "bulb_warm"
+  ],
+  "span": 24,
+  "ends": [
+   [
+    -12.0,
+    14.0,
+    0.0
+   ],
+   [
+    12.0,
+    14.0,
+    -0.0495
+   ]
+  ],
+  "lights": [
+   {
+    "pos": [
+     -6.0,
+     11.275,
+     -0.0934
+    ],
+    "color": "#FFB964",
+    "range": 12,
+    "brightness": 1
+   },
+   {
+    "pos": [
+     6.0,
+     11.275,
+     -0.054
+    ],
+    "color": "#FFB964",
+    "range": 12,
+    "brightness": 1
+   }
+  ]
+ },
+ "parts": [
+  {
+   "key": "festoon_lights__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/festoon_lights__bulb_warm.fbx",
+   "tris": 704,
+   "size": [
+    20.6467,
+    2.2772,
+    0.8837
+   ],
+   "center": [
+    0.0,
+    11.8386,
+    -0.0012
+   ]
+  },
+  {
+   "key": "festoon_lights__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/festoon_lights__metal_blue.fbx",
+   "tris": 6,
+   "size": [
+    17.12,
+    3.1357,
+    0.2958
+   ],
+   "center": [
+    3.0,
+    12.2666,
+    -0.0563
+   ]
+  },
+  {
+   "key": "festoon_lights__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/festoon_lights__metal_red.fbx",
+   "tris": 6,
+   "size": [
+    17.12,
+    3.1357,
+    0.2134
+   ],
+   "center": [
+    -3.0,
+    12.2666,
+    0.0404
+   ]
+  },
+  {
+   "key": "festoon_lights__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/festoon_lights__metal_teal.fbx",
+   "tris": 6,
+   "size": [
+    17.12,
+    2.5888,
+    0.3553
+   ],
+   "center": [
+    1.0,
+    11.8654,
+    0.0582
+   ]
+  },
+  {
+   "key": "festoon_lights__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/festoon_lights__metal_yellow.fbx",
+   "tris": 6,
+   "size": [
+    17.12,
+    2.5888,
+    0.3374
+   ],
+   "center": [
+    -1.0,
+    11.8654,
+    -0.0572
+   ]
+  },
+  {
+   "key": "festoon_lights__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/festoon_lights__rubber_black.fbx",
+   "tris": 304,
+   "size": [
+    24.0506,
+    2.7506,
+    0.4622
+   ],
+   "center": [
+    0.0,
+    12.6953,
+    -0.0012
+   ]
+  }
+ ],
+ "version": 2
+}

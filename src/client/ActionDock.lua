@@ -1,60 +1,109 @@
+-- The three match actions. HIT is the largest. A bright tile can be used now, a
+-- dark one refills from the bottom around a large countdown, a grey one waits.
+-- Mouse and controller players get a row at the bottom edge. Touch screens and
+-- small windows get a thumb cluster in the bottom right corner.
 local UIS=game:GetService("UserInputService")
 local Theme=require(script.Parent.UITheme)
-local Sky=require(script.Parent.SkyTheme)
+local Kit=require(script.Parent.UIKit)
 local Icons=require(script.Parent.UIIcons)
 local Controls=require(script.Parent.KeybindController)
 local Loader=require(script.Parent.VisualAssetLoader)
 local Config=require(game.ReplicatedStorage.DontDrop.Config)
 local Dock={}
 Dock.__index=Dock
-local px,hex=UDim2.fromOffset,Color3.fromHex
+local px,rel=UDim2.fromOffset,UDim2.fromScale
+local C=Kit.Colors
+local middle=Vector2.new(.5,.5)
+local waiting={WAIT=true,FROZEN=true}
+local live={CHARGING=true,ACTIVE=true}
 
-local function caption(parent,name,text,pos,size,limit)
- local label=Theme.label(parent,name,text,pos,size,limit,Sky.White,true)
- label.TextScaled=true
- label.TextXAlignment=Enum.TextXAlignment.Center
- Theme.make("UITextSizeConstraint",{MinTextSize=9,MaxTextSize=limit},label)
- Theme.Lettering.outline(label,.101)
- return label
+local function look(tile,mood)
+ if tile.Mood==mood then return end
+ local before=tile.Mood
+ tile.Mood=mood
+ local cooling=mood=="Cooling"
+ local color=mood=="Live" and C.Go or mood=="Waiting" and C.Track or cooling and tile.Color:Lerp(C.Ink,.15) or tile.Color
+ tile.Fill.BackgroundColor3=color
+ tile.Button.BackgroundColor3=(cooling and tile.Dark or color):Lerp(C.Ink,.26)
+ tile.Icon.ImageTransparency=(cooling or mood=="Waiting") and .5 or 0
+ tile.Timer.TextSize=cooling and tile.Big or 14
+ tile.Timer.Position=cooling and rel(0,0) or UDim2.new(0,0,1,-20)
+ tile.Timer.Size=cooling and rel(1,1) or UDim2.new(1,0,0,18)
+ -- One small bounce says the wait is over.
+ if before=="Cooling" and mood=="Ready" and not Theme.Motion.Reduced() then
+  tile.Pop.Scale=1.25
+  Theme.Motion.tween(tile.Pop,{Scale=1},.25,Enum.EasingStyle.Back,"ready")
+ end
 end
 
-local function tile(parent,x,id,title,icon,top,bottom)
- local button=Theme.make("TextButton",{Name=id,Text="",AutoButtonColor=false,Position=px(x,26),Size=px(100,94),BackgroundTransparency=1},parent)
- local face=Theme.make("Frame",{Name="Plate",Rotation=3,Position=px(2,0),Size=px(95,91),BackgroundColor3=Sky.White},button)
- Theme.corner(face,15)
- Theme.stroke(face,hex("D3F4FF"),2,0)
- Sky.gradient(face,hex(top),hex(bottom),67)
- local shadow=Theme.shadow(face,6)
- shadow.Rotation=face.Rotation;shadow.BackgroundColor3=hex("0C195F");shadow.BackgroundTransparency=.1
- local titleLabel=caption(button,"ActionName",title,px(-10,-27),px(120,25),21)
- local image=Icons.add(button,icon,px(11,4),px(72,68))
- Theme.Motion.art(button,image,nil,-6)
- local key=caption(button,"Key","",px(64,3),px(37,29),18)
- key.ZIndex=image.ZIndex+2;key.BackgroundTransparency=.05;key.BackgroundColor3=hex("161846")
- Theme.corner(key,7);Theme.stroke(key,hex("99D0FF"),1.5,.1)
- local timer=caption(button,"Cooldown","READY",px(2,65),px(96,22),16)
- timer.ZIndex=image.ZIndex+1
- local track=Theme.make("Frame",{Name="Track",Size=px(74,5),Position=px(13,88),BackgroundColor3=Sky.Ink},button)
- Theme.corner(track,3)
- local fill=Theme.make("Frame",{Name="Fill",Size=UDim2.fromScale(1,1),BackgroundColor3=hex("7AFFDB")},track)
- Theme.corner(fill,3)
- return {Button=button,Title=titleLabel,Key=key,Timer=timer,Fill=fill,Icon=image}
+local function action(parent,id,title,icon,color)
+ local button=Theme.make("TextButton",{Name=id,Text="",AutoButtonColor=false},parent)
+ Kit.corner(button)
+ Kit.outline(button)
+ local dark=color:Lerp(C.Ink,.6)
+ local edge=Kit.Line.Card
+ local plate=Kit.box(button,"Plate",{Position=px(edge,edge),Size=UDim2.new(1,-edge*2,1,-edge*2-Kit.Lip),BackgroundColor3=dark})
+ Theme.corner(plate,Kit.Radius.Card-edge)
+ local fill=Kit.box(plate,"Fill",{AnchorPoint=Vector2.new(0,1),Position=rel(0,1),Size=rel(1,1),ZIndex=1})
+ Theme.corner(fill,Kit.Radius.Card-edge)
+ local image=Icons.add(plate,icon,UDim2.new(),px(48,48))
+ local pop=Theme.make("UIScale",{Name="ReadyScale"},image)
+ local timer=Kit.text(plate,"Cooldown","READY","Button",{TextSize=14,TextXAlignment=Enum.TextXAlignment.Center,ZIndex=image.ZIndex+2})
+ -- Key and name share one line above the tile, so nothing covers the picture.
+ local header=Kit.clear(button,"Header")
+ local row=Theme.make("UIListLayout",{FillDirection=Enum.FillDirection.Horizontal,VerticalAlignment=Enum.VerticalAlignment.Center,
+  HorizontalAlignment=Enum.HorizontalAlignment.Center,Padding=UDim.new(0,Kit.Space.XS),SortOrder=Enum.SortOrder.LayoutOrder},header)
+ local cap,key=Kit.pill(header,"KeyCap","",C.Paper,{LayoutOrder=1,Visible=false})
+ local name=Kit.text(header,"ActionName",title,"Button",{TextSize=16,LayoutOrder=2,AutomaticSize=Enum.AutomaticSize.X,Size=UDim2.new(0,0,1,0)})
+ key.Name="Key"
+ key.TextSize=14
+ Theme.corner(cap,8)
+ Kit.press(button,plate)
+ Kit.focus(button)
+ local item={Button=button,Title=name,Header=header,Row=row,Cap=cap,Key=key,Timer=timer,Fill=fill,Icon=image,Pop=pop,Color=color,Dark=dark,Big=28}
+ look(item,"Ready")
+ return item
+end
+
+-- UI.lua owns the power meter and keeps writing its text, mask and glow. Its
+-- place depends on this dock, so its outline and colours are set here too.
+local function dressMeter(ui)
+ local meter=ui.PowerMeter
+ local shadow=meter.Parent:FindFirstChild(meter.Name.."Shadow")
+ if shadow then shadow.BackgroundTransparency=1 end
+ meter.BackgroundTransparency=1
+ Kit.corner(meter)
+ -- The pulsing glow is the meter's own stroke. The ink line needs a plate.
+ local plate=Kit.box(meter,"Plate",{Size=rel(1,1),ZIndex=1})
+ Kit.corner(plate)
+ Kit.outline(plate)
+ ui.PowerGlow.Color=C.Sun
+ Kit.voice(ui.PowerHint,"Number",16)
+ Kit.voice(ui.PowerText,"Number",16)
+ local rail=meter.Gradient
+ Theme.corner(rail,9)
+ Kit.outline(rail,Kit.Line.Fine)
+ ui.PowerMask.BackgroundColor3=C.Track
+ ui.PowerMask.BackgroundTransparency=.08
+ Theme.corner(ui.PowerMask,9)
+ ui.PowerIndicator.BackgroundColor3=C.Paper
+ Kit.outline(ui.PowerIndicator,1)
 end
 
 function Dock.new(ui)
  local self=setmetatable({UI=ui},Dock)
- self.Root=Theme.make("Frame",{Name="Actions",AnchorPoint=Vector2.new(.5,1),Position=UDim2.new(.5,0,1,-20),Size=px(352,128),BackgroundTransparency=1,Visible=false},ui.Hud)
- self.Scale=Theme.make("UIScale",{},self.Root)
- self.Hit=tile(self.Root,0,"TouchCharge","HIT","MapEmblem","75D9FF","1C65E5")
- self.Hit.Title.Position=px(-18,-27)
- self.Hit.Title.Size=px(136,25)
- self.Dash=tile(self.Root,126,"Dash","DASH","Ability_QuickDash","7CCBFF","314EEE")
- self.Ability=tile(self.Root,252,"Ability","ABILITY","Ability_DoubleJump","B899FF","5539E1")
+ self.Root=Kit.clear(ui.Hud,"Actions",{Visible=false})
+ self.Scale=Kit.scale(self.Root,1)
+ self.Hit=action(self.Root,"TouchCharge","HIT","MapEmblem",C.Sun)
+ self.Dash=action(self.Root,"Dash","DASH","Ability_QuickDash",C.Sky)
+ self.Ability=action(self.Root,"Ability","ABILITY","Ability_DoubleJump",C.Grape)
+ self.Hit.Big=32
  ui.AbilityButton=self.Ability.Button
  ui.TouchCharge=self.Hit.Button
  ui.DashButton=self.Dash.Button
  ui.AbilityCooldown=self.Ability.Timer
  ui.DashCooldown=self.Dash.Timer
+ dressMeter(ui)
  return self
 end
 
@@ -65,28 +114,68 @@ function Dock:setAbility(definition)
  Loader.apply(self.Ability.Icon,"ImageContent",Icons.AbilityNames[definition.Id])
 end
 
+local function place(tile,x,y,size,line)
+ Kit.place(tile.Button,x,y,size,size)
+ local art=size>=96 and 64 or size>=80 and 48 or 40
+ -- Sit the picture in the space above the status line.
+ Icons.place(tile.Icon,px((size-6-art)*.5,(size-10-18-art)*.5+1),px(art,art))
+ tile.Header.Position=px(0,-line)
+ tile.Header.Size=px(size,line-4)
+end
+
 function Dock:resize(size)
- local small=size.Y<510 or size.X<550
- local usable=math.max(175,size.X-(UIS.TouchEnabled and 210 or 36))
- local scale=math.clamp(math.min(usable/352,size.Y/615),.52,1.18)
- self.Scale.Scale=scale
- local margin=small and 8 or 18
- if UIS.TouchEnabled and size.X<470 then margin=107;self.Scale.Scale=math.clamp((size.X-50)/352,.58,.78)end
- self.Root.Position=UDim2.new(.5,0,1,-margin)
+ local view=Kit.screen(size)
+ local corner=UIS.TouchEnabled or view.Compact
+ local s=corner and math.min(view.Scale,1.4) or view.Scale
+ local margin=16
+ local small,big=corner and 72 or 80,corner and 96 or 104
+ local line=corner and 20 or 28
+ local w,h
+ if corner then
+  w,h=small+8+big,line+small+4+line+big
+  place(self.Dash,0,h-small,small,line)
+  place(self.Hit,small+8,h-big,big,line)
+  place(self.Ability,small+8+(big-small)*.5,line,small,line)
+  self.Ability.Header.Size=px(small+(big-small)*.5,line-4)
+ else
+  w,h=small*2+big+48,line+big
+  place(self.Dash,0,h-small,small,line)
+  place(self.Hit,small+24,h-big,big,line)
+  place(self.Ability,small+big+48,h-small,small,line)
+ end
+ -- Long ability names grow into free space: towards the court in the corner,
+ -- away from HIT in the row.
+ self.Ability.Row.HorizontalAlignment=corner and Enum.HorizontalAlignment.Right or Enum.HorizontalAlignment.Left
+ for _,tile in {self.Hit,self.Dash,self.Ability} do tile.Title.TextSize=corner and 14 or 16 end
+ self.Scale.Scale=s
+ self.Root.Size=px(w,h)
+ self.Root.AnchorPoint=Vector2.new(corner and 1 or .5,1)
+ self.Root.Position=corner and UDim2.new(1,-margin,1,-margin) or UDim2.new(.5,0,1,-margin)
+
+ -- The meter shares the bottom edge with the thumb cluster when there is room
+ -- between the stick and the buttons. Otherwise it sits just above the dock.
  local meter=self.UI.PowerMeter
- local meterScale=meter:FindFirstChildOfClass("UIScale") or Theme.make("UIScale",{},meter)
- meterScale.Scale=math.min(size.X/325,small and .65 or 1)
- meter.Position=UDim2.new(.5,0,1,-margin-math.ceil(128*self.Scale.Scale)-6)
+ local wide=300
+ local room=(size.X*.5-margin-w*s-8)*2
+ local beside=corner and room>=wide*.88
+ local scale=beside and math.min(room/wide,s) or math.min((size.X-margin*2)/wide,s)
+ Kit.scale(meter,scale)
+ meter.Position=UDim2.new(.5,0,1,beside and -12 or -margin-math.ceil(h*s)-8)
 end
 
 local function paint(tile,key,seconds,duration,status)
- tile.Key.Visible=key~=nil
- if key then tile.Key.Text=key end
+ if tile.KeyText~=key then
+  tile.KeyText=key
+  tile.Cap.Visible=key~=nil
+  if key then
+   tile.Key.Text=key
+   tile.Cap.Size=px(math.max(24,#key*9+12),24)
+  end
+ end
  local cooling=seconds>0
- tile.Timer.Text=cooling and string.format("%.1fs",math.ceil(seconds*10)/10) or status
- tile.Icon.ImageTransparency=(cooling or status=="WAIT") and .47 or 0
- tile.Fill.Size=UDim2.fromScale(math.clamp(1-seconds/math.max(duration or 1,.1),0,1),1)
- tile.Fill.BackgroundColor3=cooling and Theme.Colors.Gold or hex("7AFFDB")
+ look(tile,cooling and "Cooling" or waiting[status] and "Waiting" or (live[status] or status:find("ON$")) and "Live" or "Ready")
+ tile.Timer.Text=cooling and string.format("%.1f",math.ceil(seconds*10)/10) or status
+ tile.Fill.Size=rel(1,math.clamp(1-seconds/math.max(duration or 1,.1),0,1))
 end
 function Dock:update(active,canHit,stamp,dashUntil,abilityUntil,state)
  self.Root.Visible=active
@@ -101,22 +190,22 @@ function Dock:update(active,canHit,stamp,dashUntil,abilityUntil,state)
  end
  local def=self.Definition
  local armed=state and state.Until>stamp
- self.Hit.Title.Text=(touch or pad) and "HIT" or "LEFT CLICK TO HIT"
+ local hitKey=not touch and (pad and "RT" or "CLICK") or nil
  local stop=ui.TimeStopped
  if stop then
   local mine=stop.Caster==game.Players.LocalPlayer.UserId
-  paint(self.Hit,pad and "RT" or nil,0,1,"FROZEN")
+  paint(self.Hit,hitKey,0,1,"FROZEN")
   paint(self.Dash,key("Dash","X"),0,1,"FROZEN")
   paint(self.Ability,key("Ability","Y"),0,1,mine and "ACTIVE" or "FROZEN")
   return
  end
  local ready=touch and "HOLD" or pad and "HOLD RT" or "READY"
- paint(self.Hit,pad and "RT" or nil,(ui.HitUntil or 0)-stamp,Config.HitCooldown,ui.Charging and "CHARGING" or canHit and ready or "WAIT")
+ paint(self.Hit,hitKey,(ui.HitUntil or 0)-stamp,Config.HitCooldown,ui.Charging and "CHARGING" or canHit and ready or "WAIT")
  paint(self.Dash,key("Dash","X"),dashUntil-stamp,ui.DashDuration or Config.DashCooldown,ui.Profile.Style=="Volt" and "HOLD" or "READY")
  if def and def.Passive then
   paint(self.Ability,nil,0,1,"PASSIVE")
  elseif armed then
-  paint(self.Ability,key("Ability","Y"),0,1,string.format("%.1fs  ON",state.Until-stamp))
+  paint(self.Ability,key("Ability","Y"),0,1,string.format("%.1fs ON",state.Until-stamp))
  else
   paint(self.Ability,key("Ability","Y"),abilityUntil-stamp,def and def.Cooldown,"READY")
  end

@@ -1,0 +1,76 @@
+{
+ "name": "gym_stand_rail",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 340,
+ "size": [
+  0.27,
+  10.4785,
+  15.2429
+ ],
+ "center": [
+  0.0,
+  5.9705,
+  -41.6377
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_stand_rail__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/gym_stand_rail__metal_brass.fbx",
+   "tris": 28,
+   "size": [
+    0.27,
+    8.2684,
+    13.9718
+   ],
+   "center": [
+    0.0,
+    7.0755,
+    -41.0022
+   ]
+  },
+  {
+   "key": "gym_stand_rail__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/gym_stand_rail__metal_navy.fbx",
+   "tris": 84,
+   "size": [
+    0.2,
+    10.3462,
+    15.0877
+   ],
+   "center": [
+    0.0,
+    5.9043,
+    -41.7153
+   ]
+  },
+  {
+   "key": "gym_stand_rail__wood_paint_mint",
+   "material": "wood_paint_mint",
+   "fbx": "art/rebuild/export/gym_stand_rail__wood_paint_mint.fbx",
+   "tris": 228,
+   "size": [
+    0.12,
+    8.7788,
+    11.2755
+   ],
+   "center": [
+    0.0,
+    5.9231,
+    -41.8851
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,60 @@
+{
+ "name": "cls_desk",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 632,
+ "size": [
+  5.06,
+  3.328,
+  2.96
+ ],
+ "center": [
+  0.0,
+  1.664,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_desk__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/cls_desk__metal_navy.fbx",
+   "tris": 588,
+   "size": [
+    4.92,
+    3.05,
+    2.82
+   ],
+   "center": [
+    0.0,
+    1.525,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_desk__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/cls_desk__wood_warm.fbx",
+   "tris": 44,
+   "size": [
+    5.06,
+    0.3,
+    2.96
+   ],
+   "center": [
+    0.0,
+    3.178,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

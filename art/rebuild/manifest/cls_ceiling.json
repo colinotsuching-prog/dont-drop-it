@@ -1,0 +1,60 @@
+{
+ "name": "cls_ceiling",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 770,
+ "size": [
+  72.0,
+  0.1446,
+  84.0
+ ],
+ "center": [
+  0.0,
+  18.0477,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_ceiling__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_ceiling__wood_dark.fbx",
+   "tris": 2,
+   "size": [
+    72.0,
+    0.0,
+    84.0
+   ],
+   "center": [
+    0.0,
+    18.12,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_ceiling__wood_paint_cream",
+   "material": "wood_paint_cream",
+   "fbx": "art/rebuild/export/cls_ceiling__wood_paint_cream.fbx",
+   "tris": 768,
+   "size": [
+    71.53,
+    0.1444,
+    83.6
+   ],
+   "center": [
+    0.0,
+    18.0476,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

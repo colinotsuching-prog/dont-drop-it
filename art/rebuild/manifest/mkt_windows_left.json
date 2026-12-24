@@ -1,0 +1,108 @@
+{
+ "name": "mkt_windows_left",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 4593,
+ "size": [
+  1.27,
+  17.6768,
+  68.1006
+ ],
+ "center": [
+  -43.845,
+  8.7384,
+  6.9497
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_windows_left__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/mkt_windows_left__glass_window.fbx",
+   "tris": 55,
+   "size": [
+    0.0,
+    17.4,
+    66.5
+   ],
+   "center": [
+    -43.84,
+    8.8,
+    6.95
+   ]
+  },
+  {
+   "key": "mkt_windows_left__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/mkt_windows_left__metal_brass.fbx",
+   "tris": 312,
+   "size": [
+    0.4,
+    6.4,
+    6.9
+   ],
+   "center": [
+    -43.41,
+    3.6,
+    6.95
+   ]
+  },
+  {
+   "key": "mkt_windows_left__mkt_signs",
+   "material": "mkt_signs",
+   "fbx": "art/rebuild/export/mkt_windows_left__mkt_signs.fbx",
+   "tris": 2,
+   "size": [
+    0.0,
+    1.8144,
+    1.8144
+   ],
+   "center": [
+    -43.53,
+    7.4,
+    4.75
+   ]
+  },
+  {
+   "key": "mkt_windows_left__wood_paint_green",
+   "material": "wood_paint_green",
+   "fbx": "art/rebuild/export/mkt_windows_left__wood_paint_green.fbx",
+   "tris": 3608,
+   "size": [
+    0.8,
+    17.6768,
+    66.6396
+   ],
+   "center": [
+    -43.83,
+    8.7384,
+    6.9585
+   ]
+  },
+  {
+   "key": "mkt_windows_left__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/mkt_windows_left__wood_warm.fbx",
+   "tris": 616,
+   "size": [
+    1.2,
+    10.225,
+    68.1006
+   ],
+   "center": [
+    -43.88,
+    5.1625,
+    6.9497
+   ]
+  }
+ ],
+ "version": 2
+}

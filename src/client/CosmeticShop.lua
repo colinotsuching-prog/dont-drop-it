@@ -1,190 +1,74 @@
+-- Balloon shop, balloon inventory, score effects and reward codes. The left
+-- card shows the picked item large with its one action; the right side browses.
 local Theme=require(script.Parent.UITheme)
-local Icons=require(script.Parent.UIIcons)
+local Kit=require(script.Parent.UIKit)
 local Visual=require(script.Parent.BalloonVisual)
 local Catalog=require(game.ReplicatedStorage.DontDrop.CosmeticCatalog)
 local Preview=require(script.Parent.ScorePreview)
+local Rarity=require(script.Parent.SkyTheme).Rarities
 local filters={"All",table.unpack(Catalog.Rarities)}
 local scoreTab="Score Effects"
 local codeTab="Codes"
 local tabNames={"Balloons",scoreTab,codeTab}
 local Shop={};Shop.__index=Shop
-local C=Theme.Colors;local make=Theme.make
-
-
-local Sky=require(script.Parent.SkyTheme)
+local make,C=Theme.make,Kit.Colors
 local px,rel,hex=UDim2.fromOffset,UDim2.fromScale,Color3.fromHex
-local function badge(parent,x,y,d,color)
- local mark=Icons.add(parent,"Equip",px(x,y),px(d,d))
- mark.BackgroundColor3=color
- Theme.stroke(mark,color,1,0)
- for _,bar in mark:GetChildren() do
-  if bar:IsA("Frame") then bar.BackgroundColor3=C.White end
- end
- return mark
-end
+local center=Vector2.new(.5,.5)
+local edge=Kit.Line.Card
+local lineup=Enum.TextXAlignment.Center
 
-local function makeTabArt(button,name)
- local art=make("Frame",{Name="Mark",BackgroundTransparency=1},button)
- local function dot(x,y,w,h,rotation)
-  local f=make("Frame",{Name="Detail",Position=rel(x,y),Size=rel(w,h),Rotation=rotation or 0,BackgroundColor3=C.White},art)
-  Theme.corner(f,999)
- end
- if name==codeTab then
-  for _,offset in {.24,.60} do
-   dot(offset,.05,.15,.9,12)
-   dot(.05,offset,.9,.15)
-  end
- elseif name=="Balloons" then
-  dot(.15,.04,.70,.78);dot(.42,.83,.16,.11)
- else
-  dot(.42,.01,.16,.98,0)
-  dot(.01,.42,.98,.16,0)
-  dot(.43,.15,.14,.7,45)
-  dot(.43,.15,.14,.7,-45)
- end
+-- A painted court circle behind every balloon, so cards read as one set.
+local function scene(parent,name)
+ local art=Kit.box(parent,name,{Position=px(edge,edge),BackgroundColor3=C.Paper,ClipsDescendants=true})
+ make("UIGradient",{Rotation=90,Color=ColorSequence.new(C.Sky,C.Sky:Lerp(C.Paper,.55))},art)
+ local ring=Kit.clear(art,"Circle",{AnchorPoint=center,Position=rel(.5,1),Size=rel(.9,.9)})
+ make("UIAspectRatioConstraint",{AspectRatio=1,DominantAxis=Enum.DominantAxis.Width},ring)
+ make("UICorner",{CornerRadius=UDim.new(.5,0)},ring)
+ make("UIStroke",{Color=C.Paper,Thickness=4,Transparency=.5},ring)
  return art
 end
-local function setupSky(self)
- local panel=self.Panel
- Sky.backdrop(self.Root)
- Sky.panel(panel)
- self.Ribbon=Theme.frame(panel,"Ribbon",UDim2.new(),UDim2.new(),C.White,true)
- self.Ribbon.ZIndex=panel.ZIndex+1
- panel.RibbonShadow.ZIndex=panel.ZIndex
- Theme.corner(self.Ribbon,999);Theme.stroke(self.Ribbon,C.White,3,0)
- local g=Sky.gradient(self.Ribbon,C.Purple,C.Ocean)
- g.Color=ColorSequence.new({
-  ColorSequenceKeypoint.new(0,hex("F3DAFF")),ColorSequenceKeypoint.new(.42,hex("A381FF")),
-  ColorSequenceKeypoint.new(.53,hex("7951F2")),ColorSequenceKeypoint.new(1,hex("4437C8")),
- })
- self.Title.LetterOutline.Color=hex("2A1E80")
- self.Title.TextScaled=true
- self.TitleLimit=make("UITextSizeConstraint",{MinTextSize=10,MaxTextSize=58},self.Title)
- self.BalancePlate=Theme.frame(panel,"Purse",UDim2.new(),UDim2.new(),C.White,true)
- self.BalancePlate.ZIndex=panel.ZIndex+1
- panel.PurseShadow.ZIndex=panel.ZIndex
- Theme.corner(self.BalancePlate,999);Theme.stroke(self.BalancePlate,C.White,3,0)
- Sky.gradient(self.BalancePlate,C.White,hex("DBDFFF"))
- self.Coin=self.Balance:FindFirstChildOfClass("ImageLabel")
- self.Close.ZIndex=panel.ZIndex+5
- Sky.pill(self.Close,"close")
- self.Hero.BackgroundTransparency=1
- self.Hero.ZIndex=panel.ZIndex+4
- self.HeroBack=Theme.frame(panel,"BlueSky",UDim2.new(),UDim2.new(),C.White,true)
- Theme.stroke(self.HeroBack,C.White,3,0)
- Sky.preview(self.HeroBack,false)
- self.Details=Theme.frame(panel,"Details",UDim2.new(),UDim2.new(),C.White,true)
- self.Details.ZIndex=panel.ZIndex+1
- panel.DetailsShadow.ZIndex=panel.ZIndex
- Theme.stroke(self.Details,C.White,2,0)
- Sky.gradient(self.Details,hex("E6EBFF"),C.White,34)
- self.Rarity.BackgroundTransparency=0
- self.Rarity.TextXAlignment=Enum.TextXAlignment.Center
- Theme.corner(self.Rarity,999)
- self.Description.TextScaled=true
- self.Description.TextColor3=Sky.Ink
- self.DescLimit=make("UITextSizeConstraint",{MinTextSize=9,MaxTextSize=20},self.Description)
- self.Bag=Icons.add(panel,"Nav_Inventory",UDim2.new(),UDim2.new())
- self.Price.TextScaled=true
- self.PriceLimit=make("UITextSizeConstraint",{MinTextSize=9,MaxTextSize=23},self.Price)
- self.ActionIcon=badge(self.Action,8,5,34,hex("168542"))
- Theme.Motion.art(self.Action,self.ActionIcon)
- Sky.star(self.Action,.88,.46,.38);Sky.star(self.Action,.927,.6,.17)
- self.Status.TextXAlignment=Enum.TextXAlignment.Center
- self.Status.RichText=true
- self.Status.TextColor3=Sky.Muted
- self.Marks={}
- for name,b in self.Tabs do
-  self.Marks[name]=makeTabArt(b,name)
- end
- for _,b in {self.Prev,self.Next,self.RarityName} do Sky.pill(b,"plain") end
- self.Grid.ScrollBarImageColor3=Sky.Edge
- make("UIPadding",{PaddingTop=UDim.new(0,6),PaddingLeft=UDim.new(0,6)},self.Grid)
-end
-local function styleTabs(self)
- for _,button in self.Filters:GetChildren() do
-  if not button:IsA("TextButton") then continue end
-  local chosen=button.Name==self.Filter
-  Sky.pill(button,chosen and "purple" or "plain")
-  if not chosen then
-   local color=hex(Sky.Rarities[button.Name] or "8956ED")
-   Theme.stroke(button,color,1.65,.05)
-   button.BackgroundColor3=C.White:Lerp(color,.09)
-   Sky.gradient(button.Gloss,C.White,color:Lerp(C.White,.66))
-  end
- end
- self.RarityName.Text=self.Filter=="All" and "All rarities" or self.Filter
- for name,b in self.Tabs do
-  local active=name==self.Category
-  Sky.pill(b,active and "purple" or "plain")
-  for _,piece in self.Marks[name]:GetChildren() do piece.BackgroundColor3=active and C.White or Sky.Muted end
- end
+local function stageColor(frame,item)
+ frame.BackgroundColor3=C.Paper
+ local g=frame:FindFirstChildOfClass("UIGradient") or make("UIGradient",{Rotation=70},frame)
+ g.Color=ColorSequence.new(hex("121738"),hex("1A2040"):Lerp(item.Color,.34))
 end
 
-local function codeText(parent,name,caption,y,height,color,limit)
- local label=Theme.label(parent,name,caption,rel(.04,y),rel(.92,height),limit,color,true)
- label.TextScaled=true
- label.TextXAlignment=Enum.TextXAlignment.Center
- make("UITextSizeConstraint",{MinTextSize=9,MaxTextSize=limit},label)
- return label
-end
-
-local function ticket(parent,name,top,bottom)
- local frame=Theme.frame(parent,name,UDim2.new(),UDim2.new(),C.White,true)
- Theme.stroke(frame,C.White,2,0)
- Sky.gradient(frame,hex(top),hex(bottom),58)
- codeText(frame,"Label","Lucky "..name.." Spins",.1,.24,C.White,26)
- for i=1,12 do
-  local dash=make("Frame",{Name="Perforation",BackgroundColor3=C.White,BackgroundTransparency=.55,
-   Position=rel(.08+(i-1)*.071,.41),Size=UDim2.new(.04,0,0,2)},frame)
-  Theme.corner(dash,2)
- end
- local amount=codeText(frame,"Amount","0",.46,.47,C.White,56)
- return {Card=frame,Amount=amount}
+local function ticket(parent,name,color)
+ local frame=Kit.card(parent,name,{BackgroundColor3=color})
+ local label=Kit.text(frame,"Label","Lucky "..name.." Spins","Button",{TextXAlignment=lineup,TextSize=16,TextWrapped=true})
+ local amount=Kit.text(frame,"Amount","0","Display",{TextXAlignment=lineup})
+ return {Card=frame,Amount=amount,Label=label}
 end
 
 local function codePage(self)
- local sky=Theme.frame(self.Panel,"CodeBalances",UDim2.new(),UDim2.new(),C.White,true)
- Sky.preview(sky,false)
- Theme.stroke(sky,C.White,3,0)
- self.CodeSky=sky
- self.StyleTicket=ticket(sky,"Style","AA65FF","5129BF")
- self.AbilityTicket=ticket(sky,"Ability","288CF2","243EAD")
- local pane=Theme.frame(self.Panel,"CodeRedemption",UDim2.new(),UDim2.new(),C.White,true)
- Sky.gradient(pane,C.White,hex("DCE3FF"),65)
- Theme.stroke(pane,C.White,3,0)
+ local wall=Kit.clear(self.Panel,"CodeBalances",{Visible=false})
+ self.CodeSky=wall
+ self.StyleTicket=ticket(wall,"Style",C.Grape)
+ self.AbilityTicket=ticket(wall,"Ability",C.TeamBlue)
+ local pane=Kit.card(self.Panel,"CodeRedemption",{Visible=false})
  self.CodePane=pane
- sky.Visible=false
- pane.Visible=false
- codeText(pane,"Heading","Redeem a code",.055,.167,Sky.Ink,46)
- codeText(pane,"Hint","Each code works once per account.",.235,.094,Sky.Muted,23)
+ self.CodeHeading=Kit.text(pane,"Heading","REDEEM A CODE","Title",{TextXAlignment=lineup})
+ self.CodeHint=Kit.text(pane,"Hint","Each code works once per account.","Body",{TextXAlignment=lineup,TextColor3=C.Muted})
  local input=make("TextBox",{Name="Code",Text="",PlaceholderText="Enter code",ClearTextOnFocus=false,
-  MultiLine=false,FontFace=Theme.Fonts.Body,TextColor3=Sky.Ink,PlaceholderColor3=Sky.Muted,
-  BackgroundColor3=C.White,Position=rel(.074,.37),Size=rel(.852,.19)},pane)
+  MultiLine=false,FontFace=Kit.Fonts.Display,TextSize=20,TextColor3=C.Ink,PlaceholderColor3=C.Muted,BackgroundColor3=C.Mist},pane)
  self.CodeInput=input
- local edge=Theme.stroke(input,Sky.Edge,2,0)
- Theme.corner(input,12)
- self.CodeStatus=codeText(pane,"Status","",.84,.12,Sky.Muted,22)
- self.CodeStatus.TextWrapped=true
+ Kit.corner(input)
+ local line=Kit.outline(input)
+ self.CodeStatus=Kit.text(pane,"Status","","Strong",{TextXAlignment=lineup,TextWrapped=true})
  local function submit()
   if self.Root.Visible and self.Category==codeTab then
    require(script.Parent.LuckyRewards).submitCode(self.UI,input)
   end
  end
  input.Focused:Connect(function()
-  edge.Color=Sky.Purple
+  line.Color=C.TeamBlue
   self.CodeStatus.Text=""
  end)
  input.FocusLost:Connect(function(enter)
-  edge.Color=Sky.Edge
+  line.Color=C.Ink
   if enter then submit() end
  end)
- local redeem=Theme.button(pane,"Redeem","REDEEM",rel(.185,.62),rel(.63,.18),C.Green,submit)
- Sky.pill(redeem,"green")
- redeem.TextScaled=true
- make("UITextSizeConstraint",{MinTextSize=10,MaxTextSize=32},redeem)
- Sky.star(redeem,.115,.5,.47)
- Sky.star(redeem,.885,.5,.47)
+ self.Redeem=Kit.button(pane,"Redeem","REDEEM","primary",{TextSize=24},submit)
 end
 
 function Shop:codeResult(result)
@@ -197,37 +81,44 @@ end
 
 function Shop.new(ui)
  local self=setmetatable({UI=ui,Selected="Classic",Filter="All",Mode="Shop",Category="Balloons",Cards={},Clock=0},Shop)
- self.Root=make("Frame",{Name="CosmeticShop",Size=UDim2.fromScale(1,1),BackgroundColor3=C.Ink,BackgroundTransparency=.46,Visible=false,Active=true,ZIndex=20},ui.Gui.Root)
- self.Panel=Theme.frame(self.Root,"Panel",UDim2.fromScale(.5,.5),UDim2.fromOffset(960,650),C.Panel,true);self.Panel.AnchorPoint=Vector2.new(.5,.5)
- Theme.stroke(self.Panel,C.Ink,1.5,.5)
- self.HeaderIcon=Icons.add(self.Panel,"MapEmblem",UDim2.fromOffset(18,9),UDim2.fromOffset(61,61))
- self.Title=Theme.label(self.Panel,"Title","BALLOON SHOP",UDim2.fromOffset(88,18),UDim2.fromOffset(400,44),32,C.Ink,true)
- self.Balance=Theme.label(self.Panel,"Balance","",UDim2.new(1,-235,0,20),UDim2.fromOffset(150,40),23,C.Ink,true);Icons.add(self.Balance,"Coin",UDim2.fromOffset(-35,3),UDim2.fromOffset(34,34))
- ui.Currency:bind(self.Balance)
- self.Close=Theme.button(self.Panel,"Close","×",UDim2.new(1,-64,0,16),UDim2.fromOffset(44,44),C.Soft,function()ui:close()end)
- self.Hero=make("ViewportFrame",{Name="BalloonPreview",BackgroundColor3=C.Soft,Ambient=Color3.fromRGB(217,216,232),LightColor=Color3.fromRGB(255,250,233),LightDirection=Vector3.new(-.5,-1,-.6)},self.Panel);Theme.corner(self.Hero,24);Theme.stroke(self.Hero,C.White,3,0)
- local camera=make("Camera",{FieldOfView=40,CFrame=CFrame.lookAt(Vector3.new(0,.3,9.3),Vector3.new(0,-.6,0))},self.Hero);self.Hero.CurrentCamera=camera
+ self.Root=make("Frame",{Name="CosmeticShop",Size=rel(1,1),BackgroundTransparency=1,Visible=false,Active=true,ZIndex=20},ui.Gui.Root)
+ Kit.backdrop(self.Root)
+ local sheet=Kit.panel(self.Root,"Panel",{Title="BALLOON SHOP",Color=C.Red,OnClose=function()ui:close()end,
+  Art=function(header)
+   local holder=Kit.clear(header,"HeaderIcon",{Size=px(48,48)})
+   self.ShopIcon=Kit.icon(holder,"Shop",48,{Size=rel(1,1)})
+   self.BagIcon=Kit.icon(holder,"Inventory",48,{Size=rel(1,1),Visible=false})
+   return holder
+  end})
+ self.Sheet,self.Panel,self.Title,self.Close=sheet,sheet.Root,sheet.Title,sheet.Close
+ self.BalancePlate,self.Balance,self.Coin=Kit.coins(self.Panel,"Purse",ui.Currency)
+
+ local details=Kit.card(self.Panel,"Details")
+ self.Details=details
+ self.HeroBack=scene(details,"Scene")
+ self.Hero=make("ViewportFrame",{Name="BalloonPreview",BackgroundTransparency=1,Ambient=Color3.fromRGB(217,216,232),
+  LightColor=Color3.fromRGB(255,250,233),LightDirection=Vector3.new(-.5,-1,-.6)},details)
+ self.Hero.ZIndex=self.HeroBack.ZIndex+4
+ local camera=make("Camera",{FieldOfView=40,CFrame=CFrame.lookAt(Vector3.new(0,.3,9.3),Vector3.new(0,-.6,0))},self.Hero)
+ self.Hero.CurrentCamera=camera
  self.World=make("WorldModel",{},self.Hero)
- self.ScoreBack=Theme.frame(self.Panel,"ScoreStage",UDim2.new(),UDim2.new(),C.Ink)
- self.ScoreBack.Visible=false
- self.ScoreBack.ZIndex=self.Panel.ZIndex+4
- self.Name=Theme.label(self.Panel,"SelectedName","Classic Balloon",UDim2.new(),UDim2.new(),25,C.Ink,true)
- self.Name.TextScaled=true
- self.NameLimit=make("UITextSizeConstraint",{MinTextSize=10,MaxTextSize=25},self.Name)
- self.Rarity=Theme.label(self.Panel,"Rarity","COMMON",UDim2.new(),UDim2.new(),14,C.Muted,true)
- self.Description=Theme.label(self.Panel,"Description","",UDim2.new(),UDim2.new(),15,C.Muted,false);self.Description.TextWrapped=true;self.Description.TextYAlignment=Enum.TextYAlignment.Top
- self.Price=Theme.label(self.Panel,"Price","",UDim2.new(),UDim2.new(),17,C.Ink,true)
- self.Action=Theme.button(self.Panel,"Purchase","EQUIPPED",UDim2.new(),UDim2.new(),C.Green,function()self:act()end)
- self.Status=Theme.label(self.Panel,"Status","Cosmetics keep the same gameplay.",UDim2.new(),UDim2.new(),12,C.Muted,false);self.Status.TextWrapped=true
+ self.ScoreBack=Kit.box(details,"ScoreStage",{Position=px(edge,edge),Visible=false,ClipsDescendants=true})
+ self.Rule=Kit.box(details,"Rule",{BackgroundColor3=C.Ink})
+ self.Rarity=Kit.pill(details,"Rarity","COMMON",C.Muted,{Size=px(120,28),ZIndex=self.Hero.ZIndex+4})
+ Theme.corner(self.Rarity,14)
+ Kit.voice(self.Rarity.Label,"Button",14)
+ self.Name=Kit.text(details,"SelectedName","Classic Balloon","Heading",{TextWrapped=true})
+ self.Description=Kit.text(details,"Description","","Body",{TextWrapped=true,TextYAlignment=Enum.TextYAlignment.Top})
+ self.PriceTag,self.Price,self.SetPrice=Kit.state(details,"Price")
+ self.Action=Kit.button(details,"Purchase","EQUIPPED","primary",{TextSize=24},function()self:act()end)
+
  self.Tabs={}
- for i,tab in tabNames do
-  self.Tabs[tab]=Theme.button(self.Panel,tab,tab,UDim2.new(),px(105,40),i==1 and C.Blue or C.Soft,function()
-   self:category(tab)
-  end)
+ for _,tab in tabNames do
+  self.Tabs[tab]=Kit.button(self.Panel,tab,tab,"secondary",nil,function()self:category(tab)end)
  end
- self.Filters=make("ScrollingFrame",{Name="RarityFilters",BackgroundTransparency=1,CanvasSize=UDim2.fromOffset(556,0),ScrollBarThickness=2,ScrollingDirection=Enum.ScrollingDirection.X},self.Panel)
- for i,name in filters do
-  local button=Theme.button(self.Filters,name,name,UDim2.fromOffset((i-1)*79,2),UDim2.fromOffset(73,34),name=="All"and C.Blue or C.Paper,function()self.Filter=name;self:rebuild()end);button.TextSize=12
+ self.Filters=Kit.clear(self.Panel,"RarityFilters")
+ for _,name in filters do
+  Kit.button(self.Filters,name,name,"secondary",{TextSize=14},function()self.Filter=name;self:rebuild()end)
  end
  -- A stepper avoids a clipped strip of rarity buttons on narrow screens.
  local function filter(delta)
@@ -235,22 +126,17 @@ function Shop.new(ui)
   self.Filter=filters[(index-1+delta)%#filters+1]
   self:rebuild()
  end
- self.Step=make("Frame",{Name="FilterStepper",BackgroundTransparency=1},self.Panel)
- self.Prev=Theme.button(self.Step,"Previous","‹",UDim2.new(),UDim2.fromOffset(40,38),C.Soft,function()filter(-1)end)
- self.Next=Theme.button(self.Step,"Next","›",UDim2.new(1,-40,0,0),UDim2.fromOffset(40,38),C.Soft,function()filter(1)end)
- self.RarityName=Theme.button(self.Step,"Filter","All rarities",UDim2.fromOffset(46,0),UDim2.new(1,-92,0,38),C.Paper,function()filter(1)end)
- self.RarityName.TextSize=14
- self.Grid=make("ScrollingFrame",{Name="Catalog",BackgroundTransparency=1,CanvasSize=UDim2.new(),ScrollBarThickness=4,ScrollBarImageColor3=C.Purple},self.Panel)
- self.Layout=make("UIGridLayout",{CellPadding=UDim2.fromOffset(10,10),CellSize=UDim2.fromOffset(170,180),SortOrder=Enum.SortOrder.LayoutOrder},self.Grid)
- self.Layout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()
-  self.Grid.CanvasSize=UDim2.fromOffset(0,self.Layout.AbsoluteContentSize.Y+16)
-  self.RefreshCards=true
- end)
+ self.Step=Kit.clear(self.Panel,"FilterStepper")
+ self.Prev=Kit.button(self.Step,"Previous","","secondary",{Mark="Back",IconSize=16},function()filter(-1)end)
+ self.Next=Kit.button(self.Step,"Next","","secondary",{Mark="Chevron",IconSize=16},function()filter(1)end)
+ self.RarityName=Kit.button(self.Step,"Filter","All","secondary",{TextSize=14},function()filter(1)end)
+ self.Grid=make("ScrollingFrame",{Name="Catalog",BackgroundTransparency=1,CanvasSize=UDim2.new(),ScrollBarThickness=8,
+  ScrollBarImageColor3=C.Ink,ElasticBehavior=Enum.ElasticBehavior.WhenScrollable},self.Panel)
+ make("UIPadding",{PaddingTop=UDim.new(0,4),PaddingLeft=UDim.new(0,4),PaddingBottom=UDim.new(0,4)},self.Grid)
+ self.Layout=make("UIGridLayout",{SortOrder=Enum.SortOrder.LayoutOrder},self.Grid)
+ self.Layout:GetPropertyChangedSignal("AbsoluteContentSize"):Connect(function()self:fitCanvas()end)
  self.Grid:GetPropertyChangedSignal("CanvasPosition"):Connect(function()self.RefreshCards=true end)
- self.Empty=Theme.label(self.Panel,"Empty","No balloons in this filter yet.",UDim2.new(),UDim2.new(),15,C.Muted,false)
- self.Empty.TextWrapped=true
- self.Empty.TextXAlignment=Enum.TextXAlignment.Center
- self.Empty.Visible=false
+ self.Empty=Kit.text(self.Panel,"Empty","No balloons in this filter yet.","Strong",{TextWrapped=true,TextXAlignment=lineup,Visible=false})
  self.Root:GetPropertyChangedSignal("Visible"):Connect(function()
   if not self.Root.Visible then
    self:clearScores();self:streamCards()
@@ -258,7 +144,6 @@ function Shop.new(ui)
   end
  end)
  self.Root:GetPropertyChangedSignal("AbsoluteSize"):Connect(function()self:resize()end)
- setupSky(self)
  codePage(self)
  self:resize()
  task.spawn(function()
@@ -266,6 +151,11 @@ function Shop.new(ui)
   if self.Category=="Balloons" then Visual.setSkin(self.Model,self.Selected) end
  end)
  return self
+end
+-- AbsoluteContentSize is in screen pixels, the canvas is in design units.
+function Shop:fitCanvas()
+ self.Grid.CanvasSize=px(0,self.Layout.AbsoluteContentSize.Y/(self.Zoom or 1)+8)
+ self.RefreshCards=true
 end
 function Shop:clearScores()
  if self.ScoreView then self.ScoreView:destroy();self.ScoreView=nil end
@@ -294,24 +184,59 @@ function Shop:owned(id)
  return id=="Classic" or (profile.Cosmetics or {})[id]==true
 end
 
-local function stageColor(frame,item)
- frame.BackgroundColor3=C.White
- Sky.gradient(frame,hex("121738"),hex("1A2040"):Lerp(item.Color,.34),70)
+
+-- One item: picture, name, then the state pill. Always in that order.
+local function itemCard(self,item)
+ local card=Kit.card(self.Grid,item.Id,{LayoutOrder=item.Order},true)
+ card.Activated:Connect(function()self:select(item.Id)end)
+ local world,effectView,art
+ if self.Category==scoreTab then
+  art=Kit.box(card,"Artwork",{Position=px(edge,edge),ClipsDescendants=true})
+  stageColor(art,item)
+  effectView=Preview.new(art,item.Order,false)
+ else
+  art=scene(card,"Scene")
+  local preview=make("ViewportFrame",{Name="Preview",BackgroundTransparency=1,AnchorPoint=center,Position=rel(.5,.5),Size=rel(1,1),
+   Ambient=Color3.fromRGB(217,216,232),LightColor=Color3.fromRGB(255,249,230),LightDirection=Vector3.new(-.4,-1,-.6)},art)
+  Theme.Motion.art(card,preview,nil,5)
+  local camera=make("Camera",{FieldOfView=30,CFrame=CFrame.lookAt(Vector3.new(0,.4,9.5),Vector3.new(0,-.55,0))},preview)
+  preview.CurrentCamera=camera
+  world=make("WorldModel",{},preview)
+ end
+ Kit.cap(art,"Top")
+ local rule=Kit.box(card,"Rule",{BackgroundColor3=C.Ink})
+ -- Every balloon is a balloon. The short name leaves room for larger type.
+ local name=Kit.text(card,"Name",(item.Name:gsub(" Balloon$","")),"Number",{TextXAlignment=lineup,TextTruncate=Enum.TextTruncate.AtEnd})
+ local dot=Kit.box(card,"RarityDot",{BackgroundColor3=hex(Rarity[item.Rarity] or "121738"),Visible=item.Rarity~="Score Effect",
+  Position=px(edge+8,edge+8),Size=px(16,16),ZIndex=art.ZIndex+8})
+ Theme.corner(dot,8)
+ Kit.outline(dot,2)
+ local tag,info,set=Kit.state(card,"Ownership",{AnchorPoint=Vector2.new(.5,1)})
+ return {Button=card,Item=item,Info=info,Tag=tag,Set=set,World=world,Name=name,Preview=effectView,Art=art,Rule=rule}
+end
+
+function Shop:styleTabs()
+ for _,name in filters do Kit.setStyle(self.Filters[name],name==self.Filter and "sky" or "secondary") end
+ Kit.setText(self.RarityName,self.Filter)
+ for name,b in self.Tabs do Kit.setStyle(b,name==self.Category and "sky" or "secondary") end
 end
 
 function Shop:rebuild()
  self:clearScores()
  for _,card in self.Cards do card.Button:Destroy()end
  self.Cards={}
- styleTabs(self)
+ self:styleTabs()
  self.Serial=(self.Serial or 0)+1
  self.Grid.CanvasPosition=Vector2.zero
  local codes=self.Category==codeTab
  self.CodeSky.Visible=codes
  self.CodePane.Visible=codes
- for _,node in {self.Name,self.Rarity,self.Price,self.Grid} do node.Visible=not codes end
+ self.Details.Visible=not codes
+ self.Grid.Visible=not codes
  if codes then
-  for _,node in {self.Hero,self.HeroBack,self.ScoreBack,self.Action,self.Empty} do node.Visible=false end
+  self.Action.Visible=false
+  self.Hero.Visible=false
+  self.Empty.Visible=false
   self.CodeStatus.Text=""
   self:refresh()
   self:resize()
@@ -321,32 +246,7 @@ function Shop:rebuild()
   if self.Category=="Balloons"and self.Filter~="All"and self.Filter~=item.Rarity then continue end
   if self.Category=="Balloons" and self.Mode=="Inventory" and not self:owned(item.Id) then continue end
   if item.Legacy and not self:owned(item.Id)then continue end
-  local card=Theme.button(self.Grid,item.Id,"",UDim2.new(),UDim2.new(),C.Paper,function()self:select(item.Id)end);card.LayoutOrder=item.Order
-  local world
-  Theme.corner(card,19)
-  Sky.gradient(card,C.White,hex("E5E7FF"))
-  local inner=make("Frame",{Name="Inset",Position=px(2,2),Size=UDim2.new(1,-4,1,-4),BackgroundTransparency=1,ZIndex=1},card)
-  Theme.corner(inner,18);Theme.stroke(inner,C.White,3,.07)
-  local effectView
-  if self.Category==scoreTab then
-   local plate=Theme.frame(card,"Artwork",px(7,7),UDim2.new(1,-14,.635,-7),C.Ink)
-   Theme.corner(plate,14)
-   stageColor(plate,item)
-   effectView=Preview.new(plate,item.Order,false)
-  else
-  local sky=Theme.frame(card,"Scene",px(7,7),UDim2.new(1,-14,.635,-7),C.White)
-  Theme.corner(sky,14);Theme.stroke(sky,C.White,1,0);Sky.preview(sky,true)
-  local preview=make("ViewportFrame",{Name="Preview",BackgroundTransparency=1,AnchorPoint=Vector2.new(.5,.5),Position=UDim2.new(.5,0,.31,4),Size=UDim2.new(1,-12,.62,0),Ambient=Color3.fromRGB(217,216,232),LightColor=Color3.fromRGB(255,249,230),LightDirection=Vector3.new(-.4,-1,-.6)},card)
-  preview.ZIndex=sky.ZIndex+1
-  Theme.Motion.art(card,preview,nil,5)
-  local camera=make("Camera",{FieldOfView=36,CFrame=CFrame.lookAt(Vector3.new(0,.4,9.5),Vector3.new(0,-.55,0))},preview);preview.CurrentCamera=camera;world=make("WorldModel",{},preview)
-  end
-  local name=Theme.label(card,"Name",item.Name,UDim2.new(0,7,.65,0),UDim2.new(1,-14,.145,0),16,Sky.Ink,true)
-  local info=Theme.label(card,"Ownership","",rel(.09,.805),rel(.82,.147),13,Sky.Muted,true)
-  Theme.corner(info,999)
-  name.TextXAlignment=Enum.TextXAlignment.Center;info.TextXAlignment=Enum.TextXAlignment.Center
-  local indicator=badge(card,0,0,30,hex("5132CD"));indicator.Visible=false;indicator.ZIndex=card.ZIndex+6
-  self.Cards[#self.Cards+1]={Button=card,Item=item,Info=info,Indicator=indicator,World=world,Name=name,Preview=effectView}
+  self.Cards[#self.Cards+1]=itemCard(self,item)
  end
  self.Empty.Visible=#self.Cards==0
  local selected=false
@@ -363,7 +263,10 @@ function Shop:select(id)
  local item=score and Catalog.ScoreById[id] or not score and Catalog.resolve(id)
  if not item then return end
  self.Selected=item.Id
- self.Name.Text=item.Name;self.Rarity.Text=item.Rarity:upper();self.Rarity.BackgroundColor3=hex(Sky.Rarities[item.Rarity] or "6350BA");self.Rarity.TextColor3=C.White;self.Description.Text=item.Description
+ self.Name.Text=item.Name
+ self.Rarity.Label.Text=item.Rarity:upper()
+ self.Rarity.BackgroundColor3=hex(Rarity[item.Rarity] or "6350BA")
+ self.Description.Text=item.Description..(score and " Plays when your opponent drops your shot." or "")
  self.Hero.Visible=not score
  self.HeroBack.Visible=not score
  self.ScoreBack.Visible=score
@@ -371,11 +274,7 @@ function Shop:select(id)
  if score then
   stageColor(self.ScoreBack,item)
   self.ScoreView=Preview.new(self.ScoreBack,item.Order,true)
-  self.Status.Text="Plays when your opponent drops your shot."
- else
-  if self.Model then Visual.setSkin(self.Model,item.Id) end
-  self.Status.Text=self.Mode=="Inventory" and "<i>Your balloons, your style.</i>" or "Pip: Pick a balloon. Make it yours!"
- end
+ elseif self.Model then Visual.setSkin(self.Model,item.Id) end
  self.Reveal=0;self:refresh()
 end
 function Shop:refresh()
@@ -389,26 +288,23 @@ function Shop:refresh()
  local equipped=isScore and Catalog.score(profile.ScoreEffect).Id or profile.Skin or "Classic"
  local owned=self:owned(self.Selected)
  local item=isScore and Catalog.ScoreById[self.Selected] or Catalog.resolve(self.Selected)
- self.Action.Text=equipped==self.Selected and "EQUIPPED" or owned and "EQUIP" or isScore and "BUY EFFECT" or "BUY BALLOON"
- self.ActionIcon.Visible=equipped==self.Selected
- self.Bag.Visible=owned and self.Details.Visible
- Sky.pill(self.Action,owned and "green" or isScore and "purple" or "gold")
- self.Action.Active=equipped~=self.Selected and not self.Empty.Visible
+ local function mark(set,id,price)
+  local has=self:owned(id)
+  set(equipped==id and "Equipped" or has and "Owned" or "Price",
+   equipped==id and "Equipped" or has and "Owned" or tostring(price).." coins")
+ end
+ Kit.say(self.Action,equipped==self.Selected and "EQUIPPED" or owned and "EQUIP" or isScore and "BUY EFFECT" or "BUY BALLOON")
+ Kit.setEnabled(self.Action,equipped~=self.Selected and not self.Empty.Visible)
+ -- Keep a controller on the button after an item is equipped.
+ self.Action.Selectable=true
+ self.Action.Interactable=true
  self.Action.Visible=not self.Empty.Visible
- self.Price.TextScaled=true
- if not self.Price:FindFirstChildOfClass("UITextSizeConstraint") then make("UITextSizeConstraint",{MinTextSize=9,MaxTextSize=16},self.Price) end
- self.Price.Text=owned and "In your collection" or tostring(item and item.Price or 0).." coins"
+ mark(self.SetPrice,self.Selected,item and item.Price or 0)
  for _,c in self.Cards do
-  local has=self:owned(c.Item.Id);c.Info.Text=equipped==c.Item.Id and "Equipped"or has and "Owned"or tostring(c.Item.Price).." coins"
-  c.Indicator.Visible=equipped==c.Item.Id
+  mark(c.Set,c.Item.Id,c.Item.Price)
   local selected=self.Selected==c.Item.Id
-  c.Button.BackgroundColor3=selected and hex("F7F6FF") or C.White
-  Theme.stroke(c.Button,selected and Sky.Purple or Sky.Edge,selected and 4 or 1.5,selected and 0 or .22)
-  c.Info.BackgroundTransparency=has and 0 or 1
-  c.Info.BackgroundColor3=equipped==c.Item.Id and hex("D0CCFF") or hex("DCF4EF")
-  c.Info.TextColor3=equipped==c.Item.Id and hex("542FC6") or has and hex("1A6747") or Sky.Muted
-  c.Info.Position=has and rel(.19,.805) or rel(.04,.805)
-  c.Info.Size=has and rel(.62,.143) or rel(.92,.143)
+  c.Button.BackgroundColor3=selected and C.Sun:Lerp(C.Paper,.35) or C.Paper
+  c.Button.UIStroke.Thickness=selected and 5 or edge
  end
 end
 function Shop:act()
@@ -432,7 +328,6 @@ function Shop:profile(profile)
   if extra.Status=="Purchased" then
    require(script.Parent.AudioController):play("Purchase",nil,.4)
    if self.Selected==extra.Id then
-    self.Status.Text="Added to your collection!"
     self.Reveal=-.8
     Theme.Motion.pop(self.Name,self.Name.Position)
    end
@@ -447,8 +342,10 @@ function Shop:show(mode)
  self.Filter="All"
  self.Category="Balloons"
  self.Selected=self.UI.Profile.Skin or "Classic"
- self.Title.Text=self.Mode=="Inventory"and"YOUR COLLECTION"or"PIP’S SHOP";self.Root.Visible=true;self:rebuild();self:select(self.Selected);Theme.Motion.pop(self.Panel,rel(.5,.5))
- self.Status.Text=self.Mode=="Inventory"and"<i>Your balloons, your style.</i>"or"Pip: Pick a balloon. Make it yours!"
+ local bag=self.Mode=="Inventory"
+ self.Title.Text=bag and "YOUR COLLECTION" or "PIP’S SHOP"
+ self.ShopIcon.Visible,self.BagIcon.Visible=not bag,bag
+ self.Root.Visible=true;self:rebuild();self:select(self.Selected);Theme.Motion.pop(self.Panel,rel(.5,.5))
 end
 -- Stream the visible rows, including one row of overscan. Hidden cards never
 -- keep a duplicate 3D model alive and stale jobs cannot fill a new category.
@@ -499,184 +396,176 @@ function Shop:update(dt)
  Visual.animate(self.Model,cf,Vector3.one*reveal,self.Clock)
 end
 
+
 local function box(obj,x,y,w,h)
  obj.Position=px(math.round(x),math.round(y))
  obj.Size=px(math.round(w),math.round(h))
 end
-local function bound(label,size)
- local limit=label:FindFirstChildOfClass("UITextSizeConstraint") or make("UITextSizeConstraint",{MinTextSize=9},label)
- label.TextScaled=true
- limit.MaxTextSize=math.round(size)
+-- The picked item takes the left card; portrait lays that card on its side
+-- above the grid. Name, state and button keep the same order everywhere.
+function Shop:resizeDetails(x,y,w,h,view,portrait)
+ local compact=view.Compact
+ local pad=compact and 12 or 16
+ local bar=compact and 48 or 60
+ Kit.place(self.Details,x,y,w,h)
+ local pw,ph,left,inner,top
+ local roomy=not portrait and h>=360
+ self.Name.TextSize=compact and 18 or 24
+ if portrait then
+  pw,ph=math.floor(w*.4),h-edge*2
+  left=edge*2+pw+pad;inner=w-left-pad
+  top=pad
+  self.Rule.Position,self.Rule.Size=px(edge+pw,edge),px(edge,ph)
+ else
+  local copy=pad+28+8+28+(roomy and 8+44 or 0)+(compact and 8 or 12)+bar+pad
+  pw,ph=w-edge*2,h-edge*2-copy
+  left,inner=pad,w-pad*2
+  top=edge*2+ph+pad
+  self.Rule.Position,self.Rule.Size=px(edge,edge+ph),px(pw,edge)
+ end
+ for _,obj in {self.HeroBack,self.ScoreBack,self.Hero} do
+  box(obj,edge,edge,pw,ph)
+  Kit.cap(obj,portrait and "Left" or "Top")
+ end
+ self.Rarity.Position=px(edge+8,edge+8)
+ -- A low picture has no room under the tag, so the balloon moves beside it.
+ local low=ph<110
+ self.Rarity.Size=low and px(96,24) or px(120,28)
+ local seen=low and pw-104 or pw
+ if low then box(self.Hero,edge+104,edge,seen,ph) end
+ self.Hero.CurrentCamera.FieldOfView=math.clamp(34*math.max(1,ph/seen*.97),34,74)
+ -- Long names wrap to a second line where there is a free one.
+ local names=portrait and 44 or 28
+ self.Name.TextWrapped=portrait
+ box(self.Name,left,top,inner,names)
+ self.Name.TextTruncate=Enum.TextTruncate.AtEnd
+ self.PriceTag.Position=px(left,top+names+(portrait and 4 or 8))
+ self.Description.Visible=roomy
+ box(self.Description,left,top+names+44,inner,44)
+ Kit.place(self.Action,left,h-pad-bar,inner,bar)
+ Kit.Parts[self.Action].TextSize=inner<190 and 18 or compact and 20 or 24
+ Kit.setText(self.Action,self.Action.Text,inner<190 and 18 or compact and 20 or 24)
+end
+function Shop:resizeCodes(x,y,w,h,compact,portrait)
+ local gap=compact and 8 or 16
+ local side=portrait and w or math.min(280,math.floor(w*.34))
+ local tall=portrait and 104 or h
+ box(self.CodeSky,x,y,side,tall)
+ for i,t in {self.StyleTicket,self.AbilityTicket} do
+  local tw=portrait and math.floor((side-gap)/2) or side
+  local th=portrait and tall or math.floor((tall-gap)/2)
+  box(t.Card,portrait and (i-1)*(tw+gap) or 0,portrait and 0 or (i-1)*(th+gap),tw,th)
+  local block=portrait and 84 or 80
+  box(t.Label,8,(th-block)*.5,tw-16,portrait and 40 or 24)
+  box(t.Amount,8,(th-block)*.5+(portrait and 40 or 28),tw-16,44)
+ end
+ local cx,cy=portrait and x or x+side+gap,portrait and y+tall+gap or y
+ local cw,ch=portrait and w or w-side-gap,portrait and h-tall-gap or h
+ box(self.CodePane,cx,cy,cw,ch)
+ local inner=math.min(cw-24,440)
+ local left=(cw-inner)*.5
+ local slim=ch<250
+ local bar=slim and 44 or 60
+ local s=slim and 4 or 12
+ local block=32+4+20+s+bar+s+bar+4+20
+ local top=math.max(8,(ch-block)*.5)
+ self.CodeHeading.TextSize=cw<300 and 20 or 28
+ box(self.CodeHeading,left,top,inner,32)
+ box(self.CodeHint,left,top+36,inner,20)
+ box(self.CodeInput,left,top+56+s,inner,bar)
+ Kit.place(self.Redeem,left,top+56+s*2+bar,inner,bar)
+ box(self.CodeStatus,left,top+60+s*2+bar*2,inner,20)
 end
 function Shop:resize()
  self.RefreshCards=true
- local vp=self.Root.AbsoluteSize
+ local vp=Kit.size(self.Root)
  if vp.X<1 or vp.Y<1 then vp=workspace.CurrentCamera.ViewportSize end
- local portrait=vp.X<560 or vp.X<vp.Y*.82
- local compact=vp.Y<550 or vp.X<800
- local w=math.floor(math.min(vp.X*(portrait and .946 or .956),compact and 1180 or 1710))
- local h=math.floor(math.min(vp.Y*(portrait and .924 or compact and .915 or .89),940))
- self.Panel.Size=px(w,h)
- local k=math.clamp(math.min(w/1596,h/827),.56,1.13)
- local head=portrait and 46 or math.max(compact and 44 or 59,99*k)
- if compact and not portrait then head=43 end
- local edge=portrait and 10 or math.round(math.max(12,w*.024))
- local top=portrait and 49 or compact and 42 or math.floor(head*.83)
- local hy=portrait and -9 or -math.min((vp.Y-h)*.39,head*.44)
- local pocket=portrait and math.clamp(w*.337,104,166) or math.max(145,head*2.94)
- local ribbon=math.min(w-pocket-edge-8,math.max(280,head*7.5))
- local icon=math.round(head*1.17)
- local emblem=not portrait or w>385
- local textPad=emblem and icon+head*.30 or 12
- box(self.Ribbon,edge*.7,hy,ribbon,head)
- Icons.place(self.HeaderIcon,px(edge*.7+head*.12,hy-head*.09),px(icon,icon))
- self.HeaderIcon.Visible=emblem
- box(self.Title,edge*.7+textPad,hy+head*.04,ribbon-textPad-head*.3,head*.89)
- self.Title.TextSize=math.round(head*.68)
- self.TitleLimit.MaxTextSize=self.Title.TextSize
- local purseH=math.max(39,head*.82)
- local purseY=hy+(head-purseH)*.86
- local purseX=w-pocket+3
- box(self.BalancePlate,purseX,purseY,pocket,purseH)
- local coin=math.round(purseH*.74)
- box(self.Balance,purseX+coin+10,purseY,pocket-purseH-coin-14,purseH)
- self.Balance:FindFirstChildOfClass("UITextSizeConstraint").MaxTextSize=math.round(purseH*.62)
- Icons.place(self.Coin,px(-coin-4,(purseH-coin)*.5),px(coin,coin))
- local close=math.max(34,purseH-10)
- box(self.Close,w-close-3,purseY+(purseH-close)*.5,close,close)
- self.Close.TextSize=math.round(close*.86)
- local left=math.floor(w*.306)
- local gx=left+edge*2;local gw=w-edge-gx
- self.Status.Visible=self.Category~=codeTab and not compact and not portrait
- self.Details.Visible=self.Status.Visible
- self.Description.Visible=self.Status.Visible
- self.Bag.Visible=self.Status.Visible and self:owned(self.Selected)
- local actionH=math.max(44,73*k)
- local actionY=h-actionH-60*k
- local heroH
- if portrait then
-  local summary=math.clamp(h*.218,126,180)
-  left=math.floor(w*.36);heroH=summary
-  local dx=left+edge+12
-  local dw=w-dx-edge
-  box(self.Name,dx,top,dw,29)
-  box(self.Rarity,dx,top+30,math.min(dw,94),19)
-  box(self.Price,dx,top+51,dw,summary-98)
-  self.Price.TextWrapped=true
-  actionH=42
-  box(self.Action,dx,top+summary-actionH,dw,actionH)
-  top+=summary+9
-  gx=edge;gw=w-edge*2
- elseif compact then
-  actionH=40
-  heroH=math.max(44,h-top-109)
-  box(self.Name,edge,top+heroH+4,left,25)
-  box(self.Rarity,edge,top+heroH+31,left*.44,18)
-  box(self.Price,edge+left*.46,top+heroH+30,left*.54,20)
-  box(self.Action,edge,h-50,left,actionH)
- else
-  local detailH=math.max(102,h*.184)
-  local priceH=math.max(32,h*.06)
-  local priceY=actionY-priceH-8*k
-  local detailY=priceY-detailH-32*k
-  heroH=detailY-top+5*k
-  local inset=left*.068
-  box(self.Details,edge,detailY,left,detailH)
-  Theme.corner(self.Details,math.round(32*k))
-  box(self.Name,edge+inset,detailY+detailH*.087,left-2*inset,detailH*.32)
-  box(self.Rarity,edge+inset,detailY+detailH*.45,left*.32,detailH*.215)
-  box(self.Description,edge+inset,detailY+detailH*.72,left-inset*1.5,detailH*.26)
-  Icons.place(self.Bag,px(edge+7*k,priceY),px(priceH,priceH))
-  box(self.Price,edge+priceH+16*k,priceY,left-priceH-16*k,priceH)
-  box(self.Action,edge,actionY,left+edge*.65,actionH)
-  box(self.Status,edge,actionY+actionH+5*k,left,40*k)
- end
- local start=portrait and 49 or top
- for _,obj in {self.Hero,self.HeroBack,self.ScoreBack} do
-  box(obj,edge,start,left,heroH)
-  Theme.corner(obj,math.round(math.min(heroH*.16,36*k)))
-  Theme.stroke(obj,C.White,math.max(2,5*k),0)
- end
- self.Hero.CurrentCamera.FieldOfView=math.clamp(36*math.max(1,heroH/left*.97),36,74)
- self.NameLimit.MaxTextSize=portrait and 20 or compact and 17 or math.max(21,math.round(39*k))
- self.Rarity.TextSize=portrait and 12 or compact and 10 or math.round(21*k)
- self.DescLimit.MaxTextSize=math.round(22*k)
- self.PriceLimit.MaxTextSize=portrait and 14 or compact and 12 or math.round(27*k)
- self.Action.TextSize=portrait and 14 or compact and 15 or math.round(32*k)
- local stamp=math.floor(actionH*.66)
- Icons.place(self.ActionIcon,px(actionH*.24,(actionH-stamp)*.5),px(stamp,stamp))
- self.Status.TextSize=math.round(21*k)
- local th=portrait and 40 or compact and 36 or math.max(42,math.round(65*k))
- local tabsWidth=math.min(gw,th*11.8)
- local withIcons=tabsWidth>=th*10.1
- local tabX=gx
- local ty=portrait and top or compact and top or top*.88
- for i,name in tabNames do
-  local b=self.Tabs[name]
-  local width=(tabsWidth-12)*({.33,.41,.26})[i]
-  box(b,tabX,ty,width,th)
-  b.Text=withIcons and "    "..name or name
-  b.TextWrapped=false
-  bound(b,th*.42)
-  self.Marks[name].Visible=withIcons
-  box(self.Marks[name],width*.075,th*.25,th*.49,th*.50)
-  tabX+=width+6
+ local view=Kit.screen(vp)
+ local portrait,compact,gap=view.Portrait,view.Compact,view.Gap
+ self.Zoom=view.Scale*(self.Root:GetAttribute("UIKitZoom") or 1)
+ local margin=compact and 8 or 24
+ local w=math.floor(math.min(view.W-margin*2,portrait and 720 or 1120))
+ local h=math.floor(math.min(view.H-margin*2,portrait and 1040 or compact and 480 or 632))
+ Kit.scale(self.Panel,view.Scale)
+ local x,y,bw,bh=self.Sheet:layout(w,h,compact)
+ local band,close=self.Sheet.Band,self.Sheet.CloseSize
+ local purse=compact and 112 or 152
+ local wide=w>=340
+ self.BalancePlate.Visible=wide
+ Kit.place(self.BalancePlate,w-4-view.Pad-close-gap-purse,4+(band-close)*.5,purse,close)
+ -- The title never runs under the balance on a narrow phone.
+ local room=w-8-view.Pad*3-close-gap-(wide and purse+gap or 0)-(compact and 40 or 60)
+ self.Title.TextSize=room<130 and 16 or room<190 and 18 or compact and 24 or 32
+ self.Title.TextWrapped=room<190
+ self.Title.Size=UDim2.new(0,room,1,0)
+
+ local codes=self.Category==codeTab
+ local bar=compact and 44 or 48
+ local left=portrait and bw or compact and 196 or 296
+ local hero=portrait and math.clamp(math.floor(bh*.26),152,240) or bh
+ local gx,gw,gy=x,bw,y
+ if not codes then
+  self:resizeDetails(x,y,left,hero,view,portrait)
+  if portrait then gy=y+hero+gap else gx=x+left+view.Pad;gw=bw-left-view.Pad end
  end
  local ball=self.Category=="Balloons"
- local gridTop=ty+th+math.max(8,18*k)
- self.Filters.Visible=ball and gw>=538
- self.Step.Visible=ball and not self.Filters.Visible
- if self.Filters.Visible then
-  local fh=math.max(34,math.round(53*k))
-  box(self.Filters,gx-3,gridTop-3,gw+6,fh+10)
-  self.Filters.CanvasSize=UDim2.new()
-  local x=3
-  for i,name in filters do
-   local button=self.Filters:FindFirstChild(name)
-   local width=(gw-6*math.max(7,12*k))*({.126,.151,.176,.13,.128,.155,.134})[i]
-   box(button,x,4,width,fh)
-   button.TextSize=math.round(math.min(fh*.4,width*.2))
-   x+=width+math.max(7,12*k)
-  end
-  gridTop+=fh+16*k
- elseif self.Step.Visible then
-  local aside=gw-tabsWidth>204
-  local offset=aside and tabsWidth+12 or 0
-  box(self.Step,gx+offset,aside and ty or gridTop,gw-offset,40)
-  if not aside then gridTop+=44 end
+ local full=ball and gw>=640
+ local aside=ball and not full and gw>=400
+ local stepWidth=not aside and gw or gw<500 and 180 or 204
+ local tabsWidth=aside and gw-stepWidth-gap or gw
+ local tx=gx
+ for i,name in tabNames do
+  local b=self.Tabs[name]
+  local tw=math.floor((tabsWidth-gap*2)*({.36,.37,.27})[i])
+  Kit.place(b,tx,gy,tw,bar)
+  Kit.setText(b,name==scoreTab and tw<124 and "Effects" or name,tw<100 and 14 or tw<150 and 16 or 18)
+  tx+=tw+gap
  end
- local gridHeight=h-gridTop-math.max(9,18*k)
- if self.Category==codeTab then
-  local skyW=portrait and gw or left
-  local skyH=portrait and heroH or h-start-math.max(9,18*k)
-  box(self.CodeSky,edge,start,skyW,skyH)
-  for i,t in {self.StyleTicket,self.AbilityTicket} do
-   if portrait then
-    box(t.Card,skyW*(i==1 and .045 or .52),skyH*.16,skyW*.435,skyH*.68)
-   else
-    box(t.Card,skyW*.09,skyH*(i==1 and .16 or .53),skyW*.82,skyH*.31)
-   end
+ gy+=bar+gap
+ self.Filters.Visible=full
+ self.Step.Visible=ball and not full
+ if full then
+  box(self.Filters,gx,gy,gw,44)
+  local fx,share=0,{.09,.15,.17,.12,.12,.18,.17}
+  for i,name in filters do
+   local fw=math.floor((gw-8*(#filters-1))*share[i])
+   Kit.place(self.Filters[name],fx,0,fw,44)
+   fx+=fw+8
   end
-  local paneW=math.min(gw,850)
-  local paneH=math.min(gridHeight,475)
-  box(self.CodePane,gx+(gw-paneW)*.5,gridTop+(gridHeight-paneH)*.5,paneW,paneH)
-  self.CodeInput.TextSize=math.clamp(math.floor(math.min(paneW*.052,paneH*.1)),14,29)
+  gy+=44+gap
+ elseif ball then
+  local sw=stepWidth
+  if aside then box(self.Step,gx+gw-sw,gy-bar-gap,sw,bar) else box(self.Step,gx,gy,sw,44) end
+  local sh=aside and bar or 44
+  Kit.place(self.Prev,0,0,44,sh)
+  Kit.place(self.Next,sw-44,0,44,sh)
+  Kit.place(self.RarityName,48,0,sw-96,sh)
+  if not aside then gy+=44+gap end
+ end
+ local gh=y+bh-gy
+ if codes then
+  self:resizeCodes(gx,gy,gw,gh,compact,portrait)
   return
  end
- box(self.Grid,gx-5,gridTop,gw+10,gridHeight)
- box(self.Empty,gx,gridTop,gw,math.min(55,gridHeight))
- local columns=gw<230 and 1 or gw<(ball and 465 or 400) and 2 or 3
- local gap=math.max(12,math.round(18*k))
- local cw=math.floor((gw-11-(columns-1)*gap)/columns)
- local ch=math.round(math.clamp(math.min(cw*1.07,gridHeight-15),136,300))
- if not ball and columns==3 then ch=math.min(ch,math.max(128,math.floor((gridHeight-gap-19)/2))) end
+ -- The grid's own padding lines the cards up with the tabs above.
+ box(self.Grid,gx-4,gy-4,gw+8,gh+8)
+ box(self.Empty,gx,gy,gw,math.min(56,gh))
+ local columns=math.max(2,math.floor((gw-12+gap)/((compact and 120 or 168)+gap)))
+ if not ball then columns=math.min(columns,3) end
+ local cw=math.floor((gw-12-(columns-1)*gap)/columns)
+ local text=compact and 14 or 16
+ local copy=8+20+4+28+8
+ local ch=math.floor(math.clamp(cw*.72,60,150))+copy+edge*3
  self.Layout.CellPadding=px(gap,gap)
  self.Layout.CellSize=px(cw,ch)
  for _,card in self.Cards do
-  bound(card.Name,math.clamp(ch*.09,14,24))
-  bound(card.Info,math.clamp(ch*.078,12,22))
-  local d=math.clamp(math.round(ch*.17),23,42)
-  Icons.place(card.Indicator,UDim2.new(1,-d-8,0,8),px(d,d))
+  local ph=ch-copy-edge*3
+  card.Art.Size=px(cw-edge*2,ph)
+  card.Rule.Position,card.Rule.Size=px(edge,edge+ph),px(cw-edge*2,edge)
+  card.Name.TextSize=text
+  box(card.Name,8,edge*2+ph+8,cw-16,20)
+  card.Tag.Position=UDim2.new(.5,0,1,-8-edge)
  end
+ self:fitCanvas()
 end
 return Shop

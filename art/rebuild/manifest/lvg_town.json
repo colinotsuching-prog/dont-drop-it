@@ -1,0 +1,204 @@
+{
+ "name": "lvg_town",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 6960,
+ "size": [
+  54.4416,
+  59.8662,
+  143.6213
+ ],
+ "center": [
+  -81.3444,
+  -0.0669,
+  -1.7654
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_town__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/lvg_town__concrete.fbx",
+   "tris": 1176,
+   "size": [
+    54.3176,
+    33.4728,
+    143.1403
+   ],
+   "center": [
+    -81.4064,
+    7.3004,
+    -2.0059
+   ]
+  },
+  {
+   "key": "lvg_town__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/lvg_town__metal_blue.fbx",
+   "tris": 960,
+   "size": [
+    42.7014,
+    28.4407,
+    117.702
+   ],
+   "center": [
+    -79.066,
+    12.3165,
+    -11.0441
+   ]
+  },
+  {
+   "key": "lvg_town__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/lvg_town__plastic_white.fbx",
+   "tris": 3840,
+   "size": [
+    40.7094,
+    37.3836,
+    138.3983
+   ],
+   "center": [
+    -74.8414,
+    3.6169,
+    -1.9093
+   ]
+  },
+  {
+   "key": "lvg_town__roof_tile",
+   "material": "roof_tile",
+   "fbx": "art/rebuild/export/lvg_town__roof_tile.fbx",
+   "tris": 72,
+   "size": [
+    53.4692,
+    32.2255,
+    117.3172
+   ],
+   "center": [
+    -80.8582,
+    13.7535,
+    11.3867
+   ]
+  },
+  {
+   "key": "lvg_town__stucco_coral",
+   "material": "stucco_coral",
+   "fbx": "art/rebuild/export/lvg_town__stucco_coral.fbx",
+   "tris": 40,
+   "size": [
+    52.3633,
+    52.8511,
+    112.8631
+   ],
+   "center": [
+    -82.0719,
+    -3.5744,
+    -4.3804
+   ]
+  },
+  {
+   "key": "lvg_town__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/lvg_town__stucco_cream.fbx",
+   "tris": 32,
+   "size": [
+    52.5325,
+    54.3145,
+    94.2036
+   ],
+   "center": [
+    -80.8964,
+    -2.8427,
+    -26.112
+   ]
+  },
+  {
+   "key": "lvg_town__stucco_teal",
+   "material": "stucco_teal",
+   "fbx": "art/rebuild/export/lvg_town__stucco_teal.fbx",
+   "tris": 32,
+   "size": [
+    50.5891,
+    53.1368,
+    94.2615
+   ],
+   "center": [
+    -81.9961,
+    -3.4316,
+    -10.2556
+   ]
+  },
+  {
+   "key": "lvg_town__stucco_violet",
+   "material": "stucco_violet",
+   "fbx": "art/rebuild/export/lvg_town__stucco_violet.fbx",
+   "tris": 48,
+   "size": [
+    51.9489,
+    55.6232,
+    119.561
+   ],
+   "center": [
+    -81.2743,
+    -2.1884,
+    9.522
+   ]
+  },
+  {
+   "key": "lvg_town__stucco_yellow",
+   "material": "stucco_yellow",
+   "fbx": "art/rebuild/export/lvg_town__stucco_yellow.fbx",
+   "tris": 40,
+   "size": [
+    52.4828,
+    55.1394,
+    90.9578
+   ],
+   "center": [
+    -81.2706,
+    -2.4303,
+    9.7583
+   ]
+  },
+  {
+   "key": "lvg_town__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/lvg_town__window_warm.fbx",
+   "tris": 192,
+   "size": [
+    40.3439,
+    36.4836,
+    137.483
+   ],
+   "center": [
+    -74.889,
+    3.6669,
+    -1.9098
+   ]
+  },
+  {
+   "key": "lvg_town__wood_paint_teal",
+   "material": "wood_paint_teal",
+   "fbx": "art/rebuild/export/lvg_town__wood_paint_teal.fbx",
+   "tris": 528,
+   "size": [
+    21.0831,
+    24.7642,
+    113.425
+   ],
+   "center": [
+    -64.945,
+    -2.1729,
+    -1.9997
+   ]
+  }
+ ],
+ "version": 2
+}

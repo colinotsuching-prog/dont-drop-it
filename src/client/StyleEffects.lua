@@ -11,6 +11,7 @@ local FX=require(script.Parent.Effects)
 local Art=require(script.Parent.VFXCompositions)
 local Placement=require(script.Parent.VFXPlacement)
 local localPlayer=Players.LocalPlayer
+local Kit=require(script.Parent.UIKit)
 local Aura=require(script.Parent.StyleAura)
 local Lightning=require(script.Parent.StyleLightning)
 local Effects={}
@@ -20,22 +21,19 @@ local white,lime,cyan,gold=hex("FFFFFF"),hex("7FFF57"),hex("45EFFF"),hex("FFE058
 local electric=hex("2686FF")
 local up=Vector3.yAxis
 local function meter(ui)
- local box=make("Frame",{Name="StyleMeter",BackgroundColor3=hex("0D0A22"),BackgroundTransparency=.1,
-  Size=px(252,56),Visible=false,AnchorPoint=Vector2.new(1,0)},ui.Hud)
- Theme.corner(box,11)
- local rim=Theme.stroke(box,white,2,.09)
+ local C=Kit.Colors
+ local box=Kit.card(ui.Hud,"StyleMeter",{Size=px(252,56),Visible=false,AnchorPoint=Vector2.new(1,0)})
  local scale=make("UIScale",{},box)
  local function label(name,x,width,align)
-  return make("TextLabel",{Name=name,BackgroundTransparency=1,Position=px(x,4),Size=px(width,23),
-   Text="",TextColor3=white,TextXAlignment=align,TextSize=16,FontFace=Theme.Fonts.Heading},box)
+  return Kit.text(box,name,"","Number",{Position=px(x,6),Size=px(width,22),TextXAlignment=align,TextSize=16})
  end
  local title=label("Technique",12,156,Enum.TextXAlignment.Left)
  local status=label("Progress",158,82,Enum.TextXAlignment.Right)
- local track=make("Frame",{Name="Track",Position=px(12,31),Size=px(228,14),BackgroundColor3=hex("293446")},box)
+ local track=make("Frame",{Name="Track",Position=px(12,31),Size=px(228,14),BackgroundColor3=C.Track},box)
  Theme.corner(track,4)
  local fill=make("Frame",{Name="DashCharge",BackgroundColor3=white,Size=UDim2.fromScale(0,1)},track)
  Theme.corner(fill,4)
- local gradient=make("UIGradient",{Color=ColorSequence.new(hex("D2EDFF"),white)},fill)
+ local gradient=make("UIGradient",{Color=ColorSequence.new(C.Sun,C.Sun:Lerp(C.Paper,.45))},fill)
  local arrows=label("Chevrons",175,55,Enum.TextXAlignment.Center)
  arrows.Text="❯❯❯";arrows.TextSize=14
  local activate=make("TextButton",{Name="Awaken",BackgroundTransparency=1,Text="",Visible=false,
@@ -43,15 +41,17 @@ local function meter(ui)
  ui.AwakenButton=activate
  local segments={}
  for i=1,Styles.PhantomHits do
-  local seg=make("Frame",{Name="Segment"..i,BackgroundColor3=lime},track)
+  local seg=make("Frame",{Name="Segment"..i,BackgroundColor3=C.Go},track)
   Theme.corner(seg,3);segments[i]=seg
  end
  local function size()
   local screen=ui.Hud.AbsoluteSize
-  local compact=screen.Y<510 or screen.X<720
-  scale.Scale=math.clamp(math.min(screen.X*.32/252,screen.Y/610),.64,1.12)
-  -- The compact header leaves its center free for turn and range hints.
-  box.Position=UDim2.new(1,-12,0,screen.X<565 and 108 or compact and 62 or 78)
+  local compact=screen.Y<560 or screen.X<900
+  scale.Scale=math.clamp(math.min(screen.X*.32/252,screen.Y/610),.88,1.12)
+  -- Small screens stack the action buttons down the right edge, so the meter
+  -- goes under the lock button. Short notices may cover it for a moment.
+  box.AnchorPoint=Vector2.new(compact and 0 or 1,0)
+  box.Position=compact and px(12,60) or UDim2.new(1,-12,0,78)
  end
  size()
  ui.Hud:GetPropertyChangedSignal("AbsoluteSize"):Connect(size)
@@ -61,8 +61,6 @@ local function meter(ui)
   box.Visible=ui.Dock.Root.Visible and not ui.Panel and (volt or style=="Phantom")
   if not box.Visible then return end
   local reduced=ui.Profile.Settings.ReducedMotion
-  local color=volt and white or lime
-  rim.Color=color;status.TextColor3=color
   fill.Visible=volt and charge>0;arrows.Visible=volt
   track.BackgroundTransparency=volt and 0 or 1
   local left=localPlayer:GetAttribute("DDPhantomLeft") or 0
@@ -73,53 +71,35 @@ local function meter(ui)
    seg.Visible=not volt and i<=count
    if seg.Visible then
     seg.Size=px(width-4,14);seg.Position=px((i-1)*width,0)
-    seg.BackgroundColor3=i<=progress and lime:Lerp(white,.2*i/count) or hex("1D443F")
+    seg.BackgroundColor3=i<=progress and C.Go or C.Track
    end
   end
   activate.Visible=not volt and left==0 and progress>=count
   if volt then
-   title.Text="THUNDER DASH"
-   status.Text=charge>0 and ("%d%%"):format(math.round(100*charge)) or "HOLD"
+   box.BackgroundColor3=C.Paper
+   title.Text="Thunder dash"
+   status.Text=charge>0 and ("%d%%"):format(math.round(100*charge)) or "Hold"
    fill.Size=UDim2.fromScale(charge,1)
    gradient.Offset=Vector2.new(reduced and 0 or stamp*1.25%2-1,0)
    arrows.Position=px(reduced and 175 or 171+stamp*12%8,26)
   elseif activate.Visible then
    local input=UIS.PreferredInput
-   title.Text="AWAKEN NOW"
-   status.Text=input==Enum.PreferredInput.Touch and "TAP" or input==Enum.PreferredInput.Gamepad and "RB" or Controls.label("Awaken")
+   -- A full meter turns yellow, the colour every ready action uses.
+   box.BackgroundColor3=C.Sun
+   title.Text="Awaken now"
+   status.Text=input==Enum.PreferredInput.Touch and "Tap" or input==Enum.PreferredInput.Gamepad and "RB" or Controls.label("Awaken")
   else
-   title.Text=left>0 and "PHANTOM STATE" or "AWAKENING"
-   status.Text=("%d/%d HITS"):format(progress,count)
+   box.BackgroundColor3=C.Paper
+   title.Text=left>0 and "Phantom state" or "Awakening"
+   status.Text=("%d/%d hits"):format(progress,count)
   end
  end
 end
 
--- Four quarter-circle Beziers trace an actual impact plane from any angle.
+-- The shared two-tone ring. Its rim is a deep shade of the style's own colour.
+local ink=hex("17233F")
 local function ring(R,frame,color,radius,duration,thickness)
- local p=R:anchor(frame.Position)
- if not p then return end
- p.CFrame=frame
- local nodes,arcs={},{}
- for i=1,4 do
-  local node=Instance.new("Attachment")
-  node.CFrame=CFrame.Angles(0,0,i*math.pi*.5)
-  node.Parent=p;nodes[i]=node
- end
- for i,node in nodes do
-  arcs[i]=make("Beam",{Attachment0=node,Attachment1=nodes[i%4+1],Color=ColorSequence.new(color),
-   LightEmission=.8,Width0=0,Width1=0,Segments=8,FaceCamera=true},p)
- end
- R:job(duration,function(t)
-  local r=radius*(1-.89*(1-t)^3)
-  local alpha=NumberSequence.new(R:transparency(.12+.88*t^1.7))
-  local width=thickness*(1-t)^.62
-  for i,arc in arcs do
-   local node=nodes[i]
-   node.Position=-node.CFrame.UpVector*r
-   arc.CurveSize0=r*.552285;arc.CurveSize1=r*.552285
-   arc.Width0=width;arc.Width1=width;arc.Transparency=alpha
-  end
- end,function()R:release(p)end)
+ R:ring(frame,color,color:Lerp(ink,.68),radius,duration,thickness*1.35,{From=.11})
 end
 
 local function speedLines(R,p,d,color)

@@ -1,0 +1,172 @@
+{
+ "name": "roof_ramp",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 490,
+ "size": [
+  8.3,
+  6.644,
+  12.8385
+ ],
+ "center": [
+  0.0,
+  2.7451,
+  5.8692
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    2.8211,
+    6.0894
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.894427,
+    0.447214,
+    0.0,
+    -0.447214,
+    0.894427
+   ],
+   "size": [
+    8,
+    0.4,
+    13.4164
+   ],
+   "surface": "solid",
+   "pitch": 26.56505117707799
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "rise": 6,
+  "run": 12,
+  "slope_deg": 26.6
+ },
+ "parts": [
+  {
+   "key": "roof_ramp__hazard",
+   "material": "hazard",
+   "fbx": "art/rebuild/export/roof_ramp__hazard.fbx",
+   "tris": 12,
+   "size": [
+    7.8,
+    0.8,
+    0.2
+   ],
+   "center": [
+    0.0,
+    5.0,
+    11.75
+   ]
+  },
+  {
+   "key": "roof_ramp__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/roof_ramp__metal_navy.fbx",
+   "tris": 24,
+   "size": [
+    7.8,
+    6.4025,
+    12.2012
+   ],
+   "center": [
+    0.0,
+    2.6243,
+    6.1878
+   ]
+  },
+  {
+   "key": "roof_ramp__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/roof_ramp__metal_steel.fbx",
+   "tris": 202,
+   "size": [
+    8.0,
+    5.25,
+    12.2157
+   ],
+   "center": [
+    0.0,
+    2.625,
+    5.5579
+   ]
+  },
+  {
+   "key": "roof_ramp__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/roof_ramp__metal_yellow.fbx",
+   "tris": 44,
+   "size": [
+    8.1,
+    0.4383,
+    0.3935
+   ],
+   "center": [
+    0.0,
+    5.8479,
+    11.9642
+   ]
+  },
+  {
+   "key": "roof_ramp__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/roof_ramp__rubber_black.fbx",
+   "tris": 40,
+   "size": [
+    8.3,
+    0.16,
+    6.9
+   ],
+   "center": [
+    0.0,
+    0.08,
+    8.45
+   ]
+  },
+  {
+   "key": "roof_ramp__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/roof_ramp__wood_dark.fbx",
+   "tris": 96,
+   "size": [
+    7.4,
+    4.9082,
+    9.6285
+   ],
+   "center": [
+    0.0,
+    3.0537,
+    5.9732
+   ]
+  },
+  {
+   "key": "roof_ramp__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/roof_ramp__wood_warm.fbx",
+   "tris": 72,
+   "size": [
+    7.9362,
+    6.2347,
+    12.1205
+   ],
+   "center": [
+    0.0258,
+    2.8837,
+    6.0581
+   ]
+  }
+ ],
+ "version": 2
+}

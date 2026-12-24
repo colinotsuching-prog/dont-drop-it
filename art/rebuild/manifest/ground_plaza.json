@@ -1,0 +1,201 @@
+{
+ "name": "ground_plaza",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 2310,
+ "size": [
+  90.3288,
+  2.4263,
+  90.2876
+ ],
+ "center": [
+  -0.0854,
+  0.7131,
+  0.1438
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    -0.95,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    90,
+    2,
+    90
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "ground"
+ ],
+ "extra": {
+  "walk_height": 0.05
+ },
+ "parts": [
+  {
+   "key": "ground_plaza__court_blue",
+   "material": "court_blue",
+   "fbx": "art/rebuild/export/ground_plaza__court_blue.fbx",
+   "tris": 86,
+   "size": [
+    58.605,
+    0.12,
+    33.05
+   ],
+   "center": [
+    6.1025,
+    0.1,
+    13.425
+   ]
+  },
+  {
+   "key": "ground_plaza__court_red",
+   "material": "court_red",
+   "fbx": "art/rebuild/export/ground_plaza__court_red.fbx",
+   "tris": 90,
+   "size": [
+    38.605,
+    0.12,
+    38.05
+   ],
+   "center": [
+    -16.1025,
+    0.1,
+    15.925
+   ]
+  },
+  {
+   "key": "ground_plaza__court_teal",
+   "material": "court_teal",
+   "fbx": "art/rebuild/export/ground_plaza__court_teal.fbx",
+   "tris": 22,
+   "size": [
+    74.0,
+    0.08,
+    67.0
+   ],
+   "center": [
+    0.0,
+    0.01,
+    7.5
+   ]
+  },
+  {
+   "key": "ground_plaza__court_yellow",
+   "material": "court_yellow",
+   "fbx": "art/rebuild/export/ground_plaza__court_yellow.fbx",
+   "tris": 292,
+   "size": [
+    70.0,
+    0.12,
+    61.1
+   ],
+   "center": [
+    0.0,
+    0.1,
+    7.35
+   ]
+  },
+  {
+   "key": "ground_plaza__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/ground_plaza__leaf_broad.fbx",
+   "tris": 828,
+   "size": [
+    90.3288,
+    1.9263,
+    90.073
+   ],
+   "center": [
+    -0.0854,
+    0.9631,
+    0.2511
+   ]
+  },
+  {
+   "key": "ground_plaza__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/ground_plaza__metal_navy.fbx",
+   "tris": 76,
+   "size": [
+    84.6,
+    0.14,
+    54.6
+   ],
+   "center": [
+    0.0,
+    0.05,
+    -6.5
+   ]
+  },
+  {
+   "key": "ground_plaza__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/ground_plaza__metal_steel.fbx",
+   "tris": 226,
+   "size": [
+    84.26,
+    0.09,
+    54.4
+   ],
+   "center": [
+    0.0,
+    0.125,
+    -6.5
+   ]
+  },
+  {
+   "key": "ground_plaza__paint_line",
+   "material": "paint_line",
+   "fbx": "art/rebuild/export/ground_plaza__paint_line.fbx",
+   "tris": 650,
+   "size": [
+    72.11,
+    0.05,
+    65.355
+   ],
+   "center": [
+    0.0,
+    0.105,
+    7.5
+   ]
+  },
+  {
+   "key": "ground_plaza__paver_stone",
+   "material": "paver_stone",
+   "fbx": "art/rebuild/export/ground_plaza__paver_stone.fbx",
+   "tris": 40,
+   "size": [
+    90.0,
+    0.5,
+    90.0
+   ],
+   "center": [
+    0.0,
+    -0.25,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,134 @@
+{
+ "name": "planter_box",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 1490,
+ "size": [
+  5.89,
+  3.8699,
+  2.4762
+ ],
+ "center": [
+  0.247,
+  1.9349,
+  -0.0523
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    0.9,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    5.2,
+    1.82,
+    2.0
+   ],
+   "surface": "wood"
+  }
+ ],
+ "rail_path": [],
+ "tags": [],
+ "extra": {
+  "double_sided": false
+ },
+ "parts": [
+  {
+   "key": "planter_box__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/planter_box__leaf_broad.fbx",
+   "tris": 738,
+   "size": [
+    5.89,
+    2.2401,
+    2.4762
+   ],
+   "center": [
+    0.247,
+    2.7499,
+    -0.0523
+   ]
+  },
+  {
+   "key": "planter_box__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/planter_box__metal_navy.fbx",
+   "tris": 176,
+   "size": [
+    5.26,
+    1.81,
+    2.06
+   ],
+   "center": [
+    0.0,
+    0.905,
+    0.0
+   ]
+  },
+  {
+   "key": "planter_box__soil",
+   "material": "soil",
+   "fbx": "art/rebuild/export/planter_box__soil.fbx",
+   "tris": 48,
+   "size": [
+    4.8,
+    0.2039,
+    1.64
+   ],
+   "center": [
+    0.0,
+    1.692,
+    0.0
+   ]
+  },
+  {
+   "key": "planter_box__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/planter_box__wood_dark.fbx",
+   "tris": 176,
+   "size": [
+    5.3,
+    0.14,
+    2.1
+   ],
+   "center": [
+    0.0,
+    1.75,
+    0.0
+   ]
+  },
+  {
+   "key": "planter_box__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/planter_box__wood_warm.fbx",
+   "tris": 352,
+   "size": [
+    5.14,
+    1.4232,
+    1.9543
+   ],
+   "center": [
+    0.0,
+    0.981,
+    0.0003
+   ]
+  }
+ ],
+ "version": 2
+}

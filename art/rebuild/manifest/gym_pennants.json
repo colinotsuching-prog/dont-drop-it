@@ -1,0 +1,60 @@
+{
+ "name": "gym_pennants",
+ "category": "room",
+ "area": "gym",
+ "fbx": "",
+ "tris": 686,
+ "size": [
+  0.5522,
+  9.4487,
+  69.3808
+ ],
+ "center": [
+  -0.0118,
+  25.6627,
+  -0.0001
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "gym"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "gym_pennants__gym_art",
+   "material": "gym_art",
+   "fbx": "art/rebuild/export/gym_pennants__gym_art.fbx",
+   "tris": 42,
+   "size": [
+    0.1722,
+    9.2264,
+    68.1998
+   ],
+   "center": [
+    -0.0118,
+    25.5516,
+    -0.0001
+   ]
+  },
+  {
+   "key": "gym_pennants__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/gym_pennants__wood_warm.fbx",
+   "tris": 644,
+   "size": [
+    0.5522,
+    2.1029,
+    69.3808
+   ],
+   "center": [
+    -0.0118,
+    29.3356,
+    -0.0001
+   ]
+  }
+ ],
+ "version": 2
+}

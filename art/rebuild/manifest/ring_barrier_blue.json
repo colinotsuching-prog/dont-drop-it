@@ -1,0 +1,207 @@
+{
+ "name": "ring_barrier_blue",
+ "category": "prop",
+ "area": "ffa_ring",
+ "fbx": "",
+ "tris": 2188,
+ "size": [
+  5.38,
+  7.95,
+  2.0
+ ],
+ "center": [
+  0.0,
+  3.975,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.78,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    5.5,
+    3.56,
+    1.5
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    5.7,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    5.5,
+    4.3,
+    0.4
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "ffa_ring"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "ring_barrier_blue__chainlink",
+   "material": "chainlink",
+   "fbx": "art/rebuild/export/ring_barrier_blue__chainlink.fbx",
+   "tris": 24,
+   "size": [
+    4.58,
+    3.8,
+    0.04
+   ],
+   "center": [
+    0.0,
+    5.9,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_barrier_blue__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/ring_barrier_blue__concrete.fbx",
+   "tris": 176,
+   "size": [
+    5.38,
+    1.02,
+    2.0
+   ],
+   "center": [
+    0.0,
+    0.51,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_barrier_blue__hazard",
+   "material": "hazard",
+   "fbx": "art/rebuild/export/ring_barrier_blue__hazard.fbx",
+   "tris": 88,
+   "size": [
+    3.62,
+    1.0006,
+    1.2722
+   ],
+   "center": [
+    0.0,
+    2.22,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_barrier_blue__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/ring_barrier_blue__metal_blue.fbx",
+   "tris": 540,
+   "size": [
+    5.26,
+    2.56,
+    1.4661
+   ],
+   "center": [
+    0.0,
+    2.26,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_barrier_blue__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/ring_barrier_blue__metal_navy.fbx",
+   "tris": 176,
+   "size": [
+    5.04,
+    2.3095,
+    1.1939
+   ],
+   "center": [
+    0.0,
+    2.7552,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_barrier_blue__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/ring_barrier_blue__metal_steel.fbx",
+   "tris": 728,
+   "size": [
+    4.8103,
+    6.1645,
+    1.4216
+   ],
+   "center": [
+    0.0,
+    4.8677,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_barrier_blue__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/ring_barrier_blue__metal_yellow.fbx",
+   "tris": 88,
+   "size": [
+    4.92,
+    0.22,
+    0.34
+   ],
+   "center": [
+    0.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_barrier_blue__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/ring_barrier_blue__plastic_white.fbx",
+   "tris": 368,
+   "size": [
+    1.2,
+    1.1985,
+    1.4479
+   ],
+   "center": [
+    0.0,
+    2.262,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

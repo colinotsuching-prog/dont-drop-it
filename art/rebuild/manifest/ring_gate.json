@@ -1,0 +1,271 @@
+{
+ "name": "ring_gate",
+ "category": "prop",
+ "area": "ffa_ring",
+ "fbx": "",
+ "tris": 2720,
+ "size": [
+  10.6443,
+  8.8528,
+  2.1
+ ],
+ "center": [
+  0.0,
+  4.4264,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    -4.5,
+    3.3,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    4.5,
+    3.3,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.6,
+    6.6,
+    1.8
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "ffa_ring"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "ring_gate__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/ring_gate__bulb_warm.fbx",
+   "tris": 480,
+   "size": [
+    9.38,
+    1.3,
+    1.58
+   ],
+   "center": [
+    0.0,
+    4.38,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/ring_gate__concrete.fbx",
+   "tris": 88,
+   "size": [
+    10.6443,
+    1.1,
+    1.8821
+   ],
+   "center": [
+    0.0,
+    0.55,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__court_blue",
+   "material": "court_blue",
+   "fbx": "art/rebuild/export/ring_gate__court_blue.fbx",
+   "tris": 10,
+   "size": [
+    0.9,
+    0.042,
+    1.0
+   ],
+   "center": [
+    1.35,
+    0.111,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__court_red",
+   "material": "court_red",
+   "fbx": "art/rebuild/export/ring_gate__court_red.fbx",
+   "tris": 10,
+   "size": [
+    0.9,
+    0.042,
+    1.0
+   ],
+   "center": [
+    -1.35,
+    0.111,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__hazard",
+   "material": "hazard",
+   "fbx": "art/rebuild/export/ring_gate__hazard.fbx",
+   "tris": 108,
+   "size": [
+    10.1684,
+    3.11,
+    1.6
+   ],
+   "center": [
+    0.0,
+    1.645,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/ring_gate__metal_blue.fbx",
+   "tris": 648,
+   "size": [
+    1.64,
+    7.5428,
+    1.64
+   ],
+   "center": [
+    -4.5,
+    5.0814,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/ring_gate__metal_brass.fbx",
+   "tris": 144,
+   "size": [
+    9.72,
+    0.42,
+    0.72
+   ],
+   "center": [
+    0.0,
+    6.71,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/ring_gate__metal_navy.fbx",
+   "tris": 134,
+   "size": [
+    10.0571,
+    6.3,
+    2.1
+   ],
+   "center": [
+    0.0,
+    3.15,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/ring_gate__metal_red.fbx",
+   "tris": 648,
+   "size": [
+    1.64,
+    7.5428,
+    1.64
+   ],
+   "center": [
+    4.5,
+    5.0814,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/ring_gate__metal_steel.fbx",
+   "tris": 352,
+   "size": [
+    10.54,
+    2.01,
+    1.24
+   ],
+   "center": [
+    0.0,
+    4.185,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/ring_gate__metal_yellow.fbx",
+   "tris": 88,
+   "size": [
+    10.22,
+    0.26,
+    1.3
+   ],
+   "center": [
+    0.0,
+    6.38,
+    0.0
+   ]
+  },
+  {
+   "key": "ring_gate__paint_line",
+   "material": "paint_line",
+   "fbx": "art/rebuild/export/ring_gate__paint_line.fbx",
+   "tris": 10,
+   "size": [
+    1.296,
+    0.042,
+    1.44
+   ],
+   "center": [
+    0.0,
+    0.111,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

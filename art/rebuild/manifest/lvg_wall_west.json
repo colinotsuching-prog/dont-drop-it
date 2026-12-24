@@ -1,0 +1,76 @@
+{
+ "name": "lvg_wall_west",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 2968,
+ "size": [
+  3.765,
+  34.0,
+  75.0
+ ],
+ "center": [
+  -36.5425,
+  16.0,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_wall_west__lvg_brick",
+   "material": "lvg_brick",
+   "fbx": "art/rebuild/export/lvg_wall_west__lvg_brick.fbx",
+   "tris": 2484,
+   "size": [
+    3.5796,
+    34.0,
+    75.0
+   ],
+   "center": [
+    -36.6102,
+    16.0,
+    0.0
+   ]
+  },
+  {
+   "key": "lvg_wall_west__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lvg_wall_west__wood_dark.fbx",
+   "tris": 308,
+   "size": [
+    0.52,
+    32.0495,
+    67.96
+   ],
+   "center": [
+    -34.92,
+    15.9971,
+    0.0
+   ]
+  },
+  {
+   "key": "lvg_wall_west__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lvg_wall_west__wood_warm.fbx",
+   "tris": 176,
+   "size": [
+    3.75,
+    16.6506,
+    62.0005
+   ],
+   "center": [
+    -36.55,
+    10.3446,
+    -0.8001
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,76 @@
+{
+ "name": "ring_plant",
+ "category": "prop",
+ "area": "ffa_ring",
+ "fbx": "",
+ "tris": 925,
+ "size": [
+  4.709,
+  1.4849,
+  5.1283
+ ],
+ "center": [
+  0.2107,
+  0.7125,
+  -0.0354
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "ffa_ring"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "ring_plant__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/ring_plant__concrete.fbx",
+   "tris": 105,
+   "size": [
+    1.8158,
+    0.3789,
+    1.6676
+   ],
+   "center": [
+    0.1052,
+    0.1594,
+    0.1265
+   ]
+  },
+  {
+   "key": "ring_plant__leaf_broad",
+   "material": "leaf_broad",
+   "fbx": "art/rebuild/export/ring_plant__leaf_broad.fbx",
+   "tris": 784,
+   "size": [
+    4.709,
+    1.4534,
+    5.1283
+   ],
+   "center": [
+    0.2107,
+    0.7282,
+    -0.0354
+   ]
+  },
+  {
+   "key": "ring_plant__soil",
+   "material": "soil",
+   "fbx": "art/rebuild/export/ring_plant__soil.fbx",
+   "tris": 36,
+   "size": [
+    1.7,
+    0.18,
+    1.7
+   ],
+   "center": [
+    0.0,
+    0.09,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

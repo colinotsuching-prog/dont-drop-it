@@ -1,0 +1,92 @@
+{
+ "name": "cls_wall_windows",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 1244,
+ "size": [
+  3.1,
+  18.0535,
+  84.0
+ ],
+ "center": [
+  35.92,
+  9.0013,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_wall_windows__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/cls_wall_windows__stucco_cream.fbx",
+   "tris": 272,
+   "size": [
+    1.7,
+    18.0,
+    84.0
+   ],
+   "center": [
+    36.55,
+    9.0,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_wall_windows__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_wall_windows__wood_dark.fbx",
+   "tris": 308,
+   "size": [
+    0.6,
+    18.0535,
+    83.9
+   ],
+   "center": [
+    35.58,
+    9.0013,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_wall_windows__wood_paint_blue",
+   "material": "wood_paint_blue",
+   "fbx": "art/rebuild/export/cls_wall_windows__wood_paint_blue.fbx",
+   "tris": 268,
+   "size": [
+    0.1512,
+    5.2,
+    83.4
+   ],
+   "center": [
+    35.6565,
+    2.6,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_wall_windows__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/cls_wall_windows__wood_warm.fbx",
+   "tris": 396,
+   "size": [
+    3.1,
+    0.759,
+    83.4
+   ],
+   "center": [
+    35.92,
+    5.3673,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

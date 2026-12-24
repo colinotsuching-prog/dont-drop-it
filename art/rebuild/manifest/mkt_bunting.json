@@ -1,0 +1,44 @@
+{
+ "name": "mkt_bunting",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 960,
+ "size": [
+  66.0109,
+  3.5255,
+  0.5089
+ ],
+ "center": [
+  0.0,
+  -1.7131,
+  -0.0176
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_bunting__mkt_fresh",
+   "material": "mkt_fresh",
+   "fbx": "art/rebuild/export/mkt_bunting__mkt_fresh.fbx",
+   "tris": 960,
+   "size": [
+    66.0109,
+    3.5255,
+    0.5089
+   ],
+   "center": [
+    0.0,
+    -1.7131,
+    -0.0176
+   ]
+  }
+ ],
+ "version": 2
+}

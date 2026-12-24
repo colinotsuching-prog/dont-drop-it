@@ -1,0 +1,479 @@
+{
+ "name": "ability_bench",
+ "category": "building",
+ "area": "props",
+ "fbx": "",
+ "tris": 15998,
+ "size": [
+  11.279,
+  8.3,
+  5.6869
+ ],
+ "center": [
+  -0.4505,
+  4.15,
+  -0.3687
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.65,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    9.0,
+    3.3,
+    5.0
+   ],
+   "surface": "wood"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    5.4,
+    2.18
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    9.2,
+    4.4,
+    0.5
+   ],
+   "surface": "wood"
+  },
+  {
+   "shape": "Cylinder",
+   "pos": [
+    0.0,
+    5.3,
+    0.35
+   ],
+   "rot": [
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    4.0,
+    3.6,
+    3.6
+   ],
+   "surface": "metal"
+  },
+  {
+   "shape": "Cylinder",
+   "pos": [
+    -5.36,
+    2.45,
+    -1.0
+   ],
+   "rot": [
+    0.0,
+    -1.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    4.9,
+    1.5,
+    1.5
+   ],
+   "surface": "metal"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "station"
+ ],
+ "extra": {
+  "placement": "Front is +Y. Base has the room on +Z, so place at Base * Angles(0, pi, 0). 'station' values are already in Base space.",
+  "worktop": 3.3,
+  "lights": [
+   {
+    "name": "capsule",
+    "pos": [
+     0.0,
+     5.35,
+     0.35
+    ],
+    "station": [
+     -0.0,
+     5.35,
+     -0.35
+    ],
+    "color": "#FFD089",
+    "range": 9,
+    "brightness": 1.8
+   },
+   {
+    "name": "lamp",
+    "type": "SpotLight",
+    "pos": [
+     3.979,
+     6.7361,
+     -0.8777
+    ],
+    "station": [
+     -3.979,
+     6.736,
+     0.878
+    ],
+    "dir": [
+     -0.16,
+     -1.0,
+     -0.22
+    ],
+    "angle": 95,
+    "color": "#FFC27A",
+    "range": 10,
+    "brightness": 2.4
+   },
+   {
+    "name": "marquee",
+    "pos": [
+     0.0,
+     7.8,
+     1.32
+    ],
+    "station": [
+     0,
+     7.8,
+     -1.32
+    ],
+    "color": "#FFB964",
+    "range": 7,
+    "brightness": 0.8
+   }
+  ],
+  "emissive_parts": [
+   "bulb_warm"
+  ],
+  "transparent_parts": {
+   "glass_window": {
+    "material": "SmoothPlastic",
+    "transparency": 0.78,
+    "reflectance": 0.12,
+    "no_surface_appearance": true,
+    "cast_shadow": false,
+    "why": "Enum.Material.Glass hides SurfaceGuis and particles behind it"
+   }
+  },
+  "display": {
+   "pos": [
+    0.0,
+    5.35,
+    0.35
+   ],
+   "station": [
+    -0.0,
+    5.35,
+    -0.35
+   ],
+   "clear_size": 2.5,
+   "clear_radius": 1.5,
+   "old_station": [
+    0,
+    5.63,
+    0.4
+   ]
+  },
+  "side_holograms": "None. The old plates at (+-3.22, 4.6, .74) would sit inside the tools; show one ability in the capsule.",
+  "lever": {
+   "asset": "ability_bench_lever",
+   "pivot": [
+    4.98,
+    2.25,
+    -0.15
+   ],
+   "station": [
+    -4.98,
+    2.25,
+    0.15
+   ],
+   "axis": "X",
+   "rest_deg": -22,
+   "pulled_deg": 48,
+   "note": "degrees tip the handle towards the player (Blender +Y)"
+  }
+ },
+ "parts": [
+  {
+   "key": "ability_bench__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/ability_bench__bulb_warm.fbx",
+   "tris": 504,
+   "size": [
+    5.874,
+    3.99,
+    3.4
+   ],
+   "center": [
+    1.237,
+    5.795,
+    0.35
+   ]
+  },
+  {
+   "key": "ability_bench__glass_window",
+   "material": "glass_window",
+   "fbx": "art/rebuild/export/ability_bench__glass_window.fbx",
+   "tris": 456,
+   "size": [
+    5.9,
+    3.8281,
+    3.22
+   ],
+   "center": [
+    1.4,
+    5.234,
+    0.41
+   ]
+  },
+  {
+   "key": "ability_bench__hazard",
+   "material": "hazard",
+   "fbx": "art/rebuild/export/ability_bench__hazard.fbx",
+   "tris": 48,
+   "size": [
+    3.57,
+    0.24,
+    3.57
+   ],
+   "center": [
+    0.0,
+    3.58,
+    0.35
+   ]
+  },
+  {
+   "key": "ability_bench__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/ability_bench__metal_blue.fbx",
+   "tris": 1053,
+   "size": [
+    8.285,
+    6.13,
+    4.847
+   ],
+   "center": [
+    -0.0675,
+    4.025,
+    -0.3485
+   ]
+  },
+  {
+   "key": "ability_bench__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/ability_bench__metal_brass.fbx",
+   "tris": 2329,
+   "size": [
+    10.31,
+    7.4693,
+    5.2795
+   ],
+   "center": [
+    -0.375,
+    4.4853,
+    -0.2497
+   ]
+  },
+  {
+   "key": "ability_bench__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/ability_bench__metal_navy.fbx",
+   "tris": 1210,
+   "size": [
+    10.762,
+    8.175,
+    4.48
+   ],
+   "center": [
+    -0.691,
+    4.2125,
+    0.0
+   ]
+  },
+  {
+   "key": "ability_bench__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/ability_bench__metal_red.fbx",
+   "tris": 1810,
+   "size": [
+    9.9876,
+    7.8376,
+    4.758
+   ],
+   "center": [
+    -0.6538,
+    4.2888,
+    -0.289
+   ]
+  },
+  {
+   "key": "ability_bench__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/ability_bench__metal_steel.fbx",
+   "tris": 4388,
+   "size": [
+    11.279,
+    8.1246,
+    5.5622
+   ],
+   "center": [
+    -0.4505,
+    4.0623,
+    -0.4311
+   ]
+  },
+  {
+   "key": "ability_bench__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/ability_bench__metal_teal.fbx",
+   "tris": 363,
+   "size": [
+    8.7,
+    6.175,
+    4.7839
+   ],
+   "center": [
+    0.0,
+    4.2075,
+    -0.132
+   ]
+  },
+  {
+   "key": "ability_bench__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/ability_bench__metal_yellow.fbx",
+   "tris": 831,
+   "size": [
+    11.1612,
+    7.854,
+    4.5402
+   ],
+   "center": [
+    -0.4594,
+    4.127,
+    -0.1901
+   ]
+  },
+  {
+   "key": "ability_bench__paint_line",
+   "material": "paint_line",
+   "fbx": "art/rebuild/export/ability_bench__paint_line.fbx",
+   "tris": 200,
+   "size": [
+    7.7362,
+    3.84,
+    4.7
+   ],
+   "center": [
+    -0.3181,
+    2.735,
+    -0.35
+   ]
+  },
+  {
+   "key": "ability_bench__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/ability_bench__plastic_white.fbx",
+   "tris": 843,
+   "size": [
+    10.553,
+    5.0338,
+    4.5536
+   ],
+   "center": [
+    -0.7835,
+    4.5169,
+    -0.1768
+   ]
+  },
+  {
+   "key": "ability_bench__rubber_black",
+   "material": "rubber_black",
+   "fbx": "art/rebuild/export/ability_bench__rubber_black.fbx",
+   "tris": 1123,
+   "size": [
+    10.1005,
+    7.0676,
+    4.502
+   ],
+   "center": [
+    -1.0098,
+    3.5338,
+    -0.116
+   ]
+  },
+  {
+   "key": "ability_bench__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/ability_bench__wood_dark.fbx",
+   "tris": 264,
+   "size": [
+    9.18,
+    6.965,
+    4.92
+   ],
+   "center": [
+    0.0,
+    4.2425,
+    -0.11
+   ]
+  },
+  {
+   "key": "ability_bench__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/ability_bench__wood_warm.fbx",
+   "tris": 576,
+   "size": [
+    9.0892,
+    4.3076,
+    4.9412
+   ],
+   "center": [
+    -0.0115,
+    5.0101,
+    0.0042
+   ]
+  }
+ ],
+ "version": 2
+}

@@ -1,0 +1,339 @@
+{
+ "name": "market_stall",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 1982,
+ "size": [
+  14.379,
+  11.6907,
+  8.5429
+ ],
+ "center": [
+  -0.9595,
+  5.8426,
+  1.9285
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    1.65,
+    1.05
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    10.4,
+    3.3,
+    2.2
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    3.3,
+    5.4
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    9.6,
+    6.6,
+    1.4
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    5.55,
+    2.0,
+    2.6
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.3,
+    4,
+    1.3
+   ],
+   "surface": "solid"
+  },
+  {
+   "shape": "Block",
+   "pos": [
+    -6.3,
+    0.85,
+    1.8
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    2.2,
+    1.7,
+    2.0
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "emissive_parts": [
+   "bulb_warm"
+  ],
+  "counter": 3.3,
+  "lights": [
+   {
+    "pos": [
+     0.0,
+     7.4,
+     2.4
+    ],
+    "color": "#FFB964",
+    "range": 14,
+    "brightness": 1.4
+   }
+  ]
+ },
+ "parts": [
+  {
+   "key": "market_stall__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/market_stall__bulb_warm.fbx",
+   "tris": 180,
+   "size": [
+    8.48,
+    0.83,
+    0.4157
+   ],
+   "center": [
+    0.0,
+    7.825,
+    0.2
+   ]
+  },
+  {
+   "key": "market_stall__fabric_red",
+   "material": "fabric_red",
+   "fbx": "art/rebuild/export/market_stall__fabric_red.fbx",
+   "tris": 70,
+   "size": [
+    10.44,
+    2.6525,
+    7.2103
+   ],
+   "center": [
+    -0.58,
+    9.1737,
+    2.5948
+   ]
+  },
+  {
+   "key": "market_stall__metal_blue",
+   "material": "metal_blue",
+   "fbx": "art/rebuild/export/market_stall__metal_blue.fbx",
+   "tris": 224,
+   "size": [
+    10.519,
+    7.908,
+    7.0055
+   ],
+   "center": [
+    -2.8895,
+    7.734,
+    1.713
+   ]
+  },
+  {
+   "key": "market_stall__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/market_stall__metal_navy.fbx",
+   "tris": 20,
+   "size": [
+    1.36,
+    0.6,
+    1.2934
+   ],
+   "center": [
+    5.55,
+    1.9,
+    2.6
+   ]
+  },
+  {
+   "key": "market_stall__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/market_stall__metal_red.fbx",
+   "tris": 446,
+   "size": [
+    12.3378,
+    10.162,
+    6.7928
+   ],
+   "center": [
+    -0.2589,
+    6.115,
+    1.8193
+   ]
+  },
+  {
+   "key": "market_stall__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/market_stall__metal_teal.fbx",
+   "tris": 154,
+   "size": [
+    11.8543,
+    8.886,
+    4.0567
+   ],
+   "center": [
+    -0.9772,
+    4.593,
+    -0.3146
+   ]
+  },
+  {
+   "key": "market_stall__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/market_stall__metal_yellow.fbx",
+   "tris": 354,
+   "size": [
+    13.959,
+    9.688,
+    6.2055
+   ],
+   "center": [
+    -0.7695,
+    4.844,
+    2.113
+   ]
+  },
+  {
+   "key": "market_stall__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/market_stall__plastic_white.fbx",
+   "tris": 278,
+   "size": [
+    13.1316,
+    9.7,
+    7.7394
+   ],
+   "center": [
+    -0.7658,
+    5.65,
+    2.3303
+   ]
+  },
+  {
+   "key": "market_stall__stucco_teal",
+   "material": "stucco_teal",
+   "fbx": "art/rebuild/export/market_stall__stucco_teal.fbx",
+   "tris": 8,
+   "size": [
+    9.4,
+    6.4,
+    0.3
+   ],
+   "center": [
+    0.0,
+    3.2,
+    5.55
+   ]
+  },
+  {
+   "key": "market_stall__wood_crate",
+   "material": "wood_crate",
+   "fbx": "art/rebuild/export/market_stall__wood_crate.fbx",
+   "tris": 52,
+   "size": [
+    11.3435,
+    4.1,
+    2.6591
+   ],
+   "center": [
+    -1.7994,
+    2.05,
+    1.5687
+   ]
+  },
+  {
+   "key": "market_stall__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/market_stall__wood_dark.fbx",
+   "tris": 108,
+   "size": [
+    10.6,
+    9.8527,
+    5.875
+   ],
+   "center": [
+    0.0,
+    4.9236,
+    2.8875
+   ]
+  },
+  {
+   "key": "market_stall__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/market_stall__wood_warm.fbx",
+   "tris": 88,
+   "size": [
+    10.1,
+    5.7,
+    5.3273
+   ],
+   "center": [
+    0.0,
+    2.87,
+    2.8364
+   ]
+  }
+ ],
+ "version": 2
+}

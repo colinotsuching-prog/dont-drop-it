@@ -1,0 +1,76 @@
+{
+ "name": "cls_bench",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 308,
+ "size": [
+  8.0,
+  2.2,
+  3.0
+ ],
+ "center": [
+  0.0,
+  1.1,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_bench__fabric_navy",
+   "material": "fabric_navy",
+   "fbx": "art/rebuild/export/cls_bench__fabric_navy.fbx",
+   "tris": 88,
+   "size": [
+    7.98,
+    0.3,
+    2.98
+   ],
+   "center": [
+    0.0,
+    2.05,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_bench__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/cls_bench__wood_dark.fbx",
+   "tris": 176,
+   "size": [
+    6.6,
+    1.62,
+    2.54
+   ],
+   "center": [
+    0.0,
+    0.81,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_bench__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/cls_bench__wood_warm.fbx",
+   "tris": 44,
+   "size": [
+    8.0,
+    0.34,
+    3.0
+   ],
+   "center": [
+    0.0,
+    1.79,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

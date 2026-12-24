@@ -1,0 +1,87 @@
+{
+ "name": "cls_pendant",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 1024,
+ "size": [
+  3.6,
+  3.41,
+  3.6
+ ],
+ "center": [
+  0.0,
+  -1.705,
+  0.0
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {
+  "lights": [
+   {
+    "pos": [
+     0,
+     -3.6,
+     0
+    ],
+    "color": "#FFBE78"
+   }
+  ]
+ },
+ "parts": [
+  {
+   "key": "cls_pendant__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/cls_pendant__bulb_warm.fbx",
+   "tris": 196,
+   "size": [
+    0.92,
+    0.92,
+    0.8969
+   ],
+   "center": [
+    0.0,
+    -2.95,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_pendant__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/cls_pendant__metal_brass.fbx",
+   "tris": 588,
+   "size": [
+    3.6,
+    3.36,
+    3.6
+   ],
+   "center": [
+    0.0,
+    -1.68,
+    0.0
+   ]
+  },
+  {
+   "key": "cls_pendant__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/cls_pendant__metal_navy.fbx",
+   "tris": 240,
+   "size": [
+    3.44,
+    1.22,
+    3.44
+   ],
+   "center": [
+    0.0,
+    -2.71,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}

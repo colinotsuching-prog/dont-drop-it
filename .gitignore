@@ -26,3 +26,11 @@ __pycache__/
 # Raw 60 fps render sequences are in the matching GitHub release.
 /art/black-hole/frames/
 /art/score-v2/*/frames/
+
+# Rebuild art: outputs come from art/rebuild/materials/gen.py and the Blender scripts
+/art/rebuild/materials/**/*.png
+/art/rebuild/materials/**/*.jpg
+/art/rebuild/pack/
+/art/rebuild/export/
+__pycache__/
+/tools/rebuild/pack_todo.json

@@ -1,0 +1,60 @@
+{
+ "name": "mkt_board_lamps",
+ "category": "room",
+ "area": "supermarket",
+ "fbx": "",
+ "tris": 424,
+ "size": [
+  9.2931,
+  2.4006,
+  77.4931
+ ],
+ "center": [
+  39.0965,
+  16.9789,
+  -2.9965
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "supermarket"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "mkt_board_lamps__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/mkt_board_lamps__metal_brass.fbx",
+   "tris": 224,
+   "size": [
+    8.8097,
+    1.8246,
+    77.0097
+   ],
+   "center": [
+    39.3383,
+    17.2669,
+    -3.2383
+   ]
+  },
+  {
+   "key": "mkt_board_lamps__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/mkt_board_lamps__metal_yellow.fbx",
+   "tris": 200,
+   "size": [
+    8.503,
+    1.9706,
+    76.703
+   ],
+   "center": [
+    38.7015,
+    16.764,
+    -2.6015
+   ]
+  }
+ ],
+ "version": 2
+}

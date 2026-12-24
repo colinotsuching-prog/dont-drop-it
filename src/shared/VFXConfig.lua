@@ -1,5 +1,13 @@
+local hex=Color3.fromHex
 return {
- Quality={Low={Particles=.3,Anchors=28,Meshes=5,Afterimages=0,Lights=0,Distance=75},Medium={Particles=.6,Anchors=52,Meshes=10,Afterimages=2,Lights=1,Distance=115},High={Particles=1,Anchors=80,Meshes=18,Afterimages=3,Lights=2,Distance=160}},
+ -- Brand colours for everyday effects. Ink rims keep a shape readable in full sun.
+ Palette={Red=hex("FF3B4E"),Sun=hex("FFC531"),Teal=hex("12B5A6"),Sky=hex("5DB4FF"),Go=hex("4FE08A"),
+  Grape=hex("8A5CFF"),Ink=hex("17233F"),Paper=hex("FFFFFF"),Dust=hex("D3BE9B"),String=hex("FFF8EC")},
+ -- Charge and hit share these steps, so the ring shows which hit is coming.
+ Power={Medium=.3,Strong=.85},
+ CourtTrail={Width=1.15,Life=.24,MaxLength=9,Color=hex("FF3B4E")},
+ -- Shapes are pooled two-tone rings and spikes. Scraps are pooled latex pieces.
+ Quality={Low={Shapes=7,Scraps=4,Particles=.3,Anchors=28,Meshes=5,Afterimages=0,Lights=0,Distance=75},Medium={Shapes=12,Scraps=12,Particles=.6,Anchors=52,Meshes=10,Afterimages=2,Lights=1,Distance=115},High={Shapes=18,Scraps=24,Particles=1,Anchors=80,Meshes=18,Afterimages=3,Lights=2,Distance=160}},
  Hit={Normal={Duration=.3,Count=5,Scale=.8},Medium={Duration=.4,Count=9,Scale=1.1},Maximum={Duration=.55,Count=14,Scale=1.35}},
  Trails={
   Air={Name="Celestial Orbit",Texture="Wind",Particle="TrailAir",Fallback="Star",Color=Color3.fromHex("B6E3FF"),Width=.25,Life=.25,Rate=.21,Size=.68,Note="Crescents turn through a wake of stardust."},

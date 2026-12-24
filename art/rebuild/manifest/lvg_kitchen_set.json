@@ -1,0 +1,252 @@
+{
+ "name": "lvg_kitchen_set",
+ "category": "room",
+ "area": "living_room",
+ "fbx": "",
+ "tris": 12056,
+ "size": [
+  26.54,
+  13.5261,
+  21.4654
+ ],
+ "center": [
+  -6.76,
+  6.7469,
+  -23.2673
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "living_room"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "lvg_kitchen_set__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__bulb_warm.fbx",
+   "tris": 88,
+   "size": [
+    20.0,
+    0.2,
+    0.5
+   ],
+   "center": [
+    -4.0,
+    8.42,
+    -31.2
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__cls_paper.fbx",
+   "tris": 936,
+   "size": [
+    23.0,
+    6.6,
+    15.5829
+   ],
+   "center": [
+    -8.35,
+    3.3,
+    -25.9685
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__lvg_art",
+   "material": "lvg_art",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__lvg_art.fbx",
+   "tris": 4,
+   "size": [
+    2.4871,
+    1.7658,
+    0.005
+   ],
+   "center": [
+    -17.5177,
+    5.1829,
+    -27.8125
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__lvg_enamel",
+   "material": "lvg_enamel",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__lvg_enamel.fbx",
+   "tris": 812,
+   "size": [
+    17.88,
+    9.66,
+    6.06
+   ],
+   "center": [
+    -11.09,
+    5.19,
+    -30.91
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__lvg_knit",
+   "material": "lvg_knit",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__lvg_knit.fbx",
+   "tris": 112,
+   "size": [
+    1.8323,
+    1.7352,
+    0.3967
+   ],
+   "center": [
+    -1.0556,
+    2.2659,
+    -16.0158
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__lvg_terrazzo",
+   "material": "lvg_terrazzo",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__lvg_terrazzo.fbx",
+   "tris": 264,
+   "size": [
+    20.4,
+    0.56,
+    18.15
+   ],
+   "center": [
+    -4.0,
+    4.0,
+    -24.925
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__lvg_weave_mustard",
+   "material": "lvg_weave_mustard",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__lvg_weave_mustard.fbx",
+   "tris": 1152,
+   "size": [
+    14.2678,
+    0.58,
+    2.8907
+   ],
+   "center": [
+    -5.0049,
+    2.55,
+    -13.98
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__metal_brass.fbx",
+   "tris": 3408,
+   "size": [
+    25.55,
+    10.28,
+    21.0405
+   ],
+   "center": [
+    -6.325,
+    5.81,
+    -23.4645
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__metal_steel",
+   "material": "metal_steel",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__metal_steel.fbx",
+   "tris": 300,
+   "size": [
+    16.4596,
+    6.72,
+    4.85
+   ],
+   "center": [
+    -1.7798,
+    7.79,
+    -29.675
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__stucco_cream",
+   "material": "stucco_cream",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__stucco_cream.fbx",
+   "tris": 44,
+   "size": [
+    3.96,
+    4.95,
+    3.45
+   ],
+   "center": [
+    -4.0,
+    10.97,
+    -32.25
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__window_warm",
+   "material": "window_warm",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__window_warm.fbx",
+   "tris": 44,
+   "size": [
+    2.6,
+    1.25,
+    0.06
+   ],
+   "center": [
+    -4.0,
+    1.75,
+    -29.19
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__wood_dark",
+   "material": "wood_dark",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__wood_dark.fbx",
+   "tris": 1122,
+   "size": [
+    20.445,
+    13.1661,
+    21.2307
+   ],
+   "center": [
+    -3.7675,
+    6.5669,
+    -23.2947
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__wood_paint_teal",
+   "material": "wood_paint_teal",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__wood_paint_teal.fbx",
+   "tris": 2410,
+   "size": [
+    20.5,
+    13.02,
+    17.81
+   ],
+   "center": [
+    -3.74,
+    6.91,
+    -25.075
+   ]
+  },
+  {
+   "key": "lvg_kitchen_set__wood_warm",
+   "material": "wood_warm",
+   "fbx": "art/rebuild/export/lvg_kitchen_set__wood_warm.fbx",
+   "tris": 1360,
+   "size": [
+    20.0,
+    13.435,
+    21.2601
+   ],
+   "center": [
+    -4.0,
+    6.7925,
+    -23.2199
+   ]
+  }
+ ],
+ "version": 2
+}

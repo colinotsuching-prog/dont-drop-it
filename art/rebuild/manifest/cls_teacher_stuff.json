@@ -1,0 +1,60 @@
+{
+ "name": "cls_teacher_stuff",
+ "category": "room",
+ "area": "classroom",
+ "fbx": "",
+ "tris": 1264,
+ "size": [
+  5.9012,
+  1.5882,
+  2.6496
+ ],
+ "center": [
+  0.5106,
+  4.1226,
+  0.0748
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [],
+ "rail_path": [],
+ "tags": [
+  "classroom"
+ ],
+ "extra": {},
+ "parts": [
+  {
+   "key": "cls_teacher_stuff__cls_paper",
+   "material": "cls_paper",
+   "fbx": "art/rebuild/export/cls_teacher_stuff__cls_paper.fbx",
+   "tris": 1054,
+   "size": [
+    5.174,
+    1.5882,
+    2.6496
+   ],
+   "center": [
+    0.8742,
+    4.1226,
+    0.0748
+   ]
+  },
+  {
+   "key": "cls_teacher_stuff__metal_brass",
+   "material": "metal_brass",
+   "fbx": "art/rebuild/export/cls_teacher_stuff__metal_brass.fbx",
+   "tris": 210,
+   "size": [
+    0.88,
+    0.58,
+    0.8579
+   ],
+   "center": [
+    -2.0,
+    3.6185,
+    0.8
+   ]
+  }
+ ],
+ "version": 2
+}

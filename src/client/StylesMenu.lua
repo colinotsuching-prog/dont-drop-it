@@ -1,207 +1,46 @@
 -- Slot selection and spins use the server's saved profile.
+-- Slots on the left, your avatar in the middle, odds and stats on the right.
 local Players=game:GetService("Players")
 local Run=game:GetService("RunService")
 local Tween=game:GetService("TweenService")
 local Market=game:GetService("MarketplaceService")
+local Gui=game:GetService("GuiService")
+local Input=game:GetService("UserInputService")
 local Lightning=require(script.Parent.StyleLightning)
 local Progression=require(game.ReplicatedStorage.DontDrop.Progression)
 local Config=require(game.ReplicatedStorage.DontDrop.StyleConfig)
 local Theme=require(script.Parent.UITheme)
-local make,rel,hex=Theme.make,UDim2.fromScale,Color3.fromHex
+local Kit=require(script.Parent.UIKit)
+local make,rel,px,hex=Theme.make,UDim2.fromScale,UDim2.fromOffset,Color3.fromHex
+local C=Kit.Colors
 local player=Players.LocalPlayer
 local center=Vector2.new(.5,.5)
-local black,white,cyan,gold,violet=hex("080B19"),hex("FFFFFF"),hex("25F7FF"),hex("FFCF4A"),hex("C550FF")
-local display=Font.fromName("Montserrat",Enum.FontWeight.Heavy,Enum.FontStyle.Italic)
-local bold=Font.fromName("Montserrat",Enum.FontWeight.ExtraBold)
-local rarity={Common=hex("DDE7F4"),Rare=hex("56BFFF"),Epic=hex("BB86FF"),Legendary=gold,Mythic=violet}
-local Lucky=require(script.Parent.LuckyRewards)
+local edge=Kit.Line.Card
+local lineup=Enum.TextXAlignment.Center
+local white,cyan,gold=C.Paper,C.Sky,C.Sun
+local rarity={Common=hex("8188C2"),Rare=hex("4088F0"),Epic=hex("9454EE"),Legendary=hex("ECA025"),Mythic=hex("E0489C")}
 local luckyList={}
 for _,d in Config.List do if d.Rarity~="Common" then table.insert(luckyList,d) end end
 local Menu={}
 Menu.__index=Menu
-local function place(node,x,y,w,h)
- node.AnchorPoint=center
- node.Position=rel(x,y)
- node.Size=rel(w,h)
- return node
-end
-local function box(parent,name,x,y,w,h,color)
- return place(make("Frame",{Name=name,BackgroundColor3=color or white,BackgroundTransparency=color and 0 or 1},parent),x,y,w,h)
-end
-local function text(parent,name,value,x,y,w,h,color,font)
- return place(make("TextLabel",{Name=name,BackgroundTransparency=1,FontFace=font or display,
-  TextColor3=color or white,Text=value,TextScaled=true,TextWrapped=false},parent),x,y,w,h)
-end
-local function round(node,size)
- make("UICorner",{CornerRadius=UDim.new(size,0)},node)
-end
-local function gradient(node,a,b,angle)
- return make("UIGradient",{Rotation=angle or 90,Color=ColorSequence.new(a,b)},node)
-end
-local function panel(parent,name,x,y,w,h,color,callback)
- local p=callback and make("TextButton",{Name=name,Text="",AutoButtonColor=false},parent)
-  or make("Frame",{Name=name},parent)
- place(p,x,y,w,h)
- p.BackgroundColor3=white
- round(p,.16)
- local g=gradient(p,black:Lerp(color,.18),black,72)
- local border=Theme.stroke(p,color,2,.04)
- if callback then
-  p.Activated:Connect(callback)
-  p.MouseEnter:Connect(function()border.Thickness=3 end)
-  p.MouseLeave:Connect(function()border.Thickness=2 end)
- end
- return p,border,g
-end
-local function gleam(node,color)
- local rim=box(node,"Radiance",.5,.5,1,1)
- round(rim,.16)
- return Theme.stroke(rim,color,6,.74)
+local function box(object,x,y,w,h)
+ object.Position=px(math.round(x),math.round(y))
+ object.Size=px(math.round(w),math.round(h))
 end
 
-local function penumbra(parent,x,y,width,height)
- local shade=box(parent,"SoftShadow",x,y,width,height,hex("02061A"))
- shade.ZIndex=parent.ZIndex
- local feather=gradient(shade,white,white)
- if pcall(function() feather.Type=Enum.GradientType.Elliptical end) then
-  feather.Transparency=NumberSequence.new({
-   NumberSequenceKeypoint.new(0,.18),NumberSequenceKeypoint.new(.48,.4),
-   NumberSequenceKeypoint.new(.8,.81),NumberSequenceKeypoint.new(1,1),
-  })
- else
-  -- Older renderers still get a soft, rounded contact patch.
-  round(shade,.5)
-  feather.Rotation=0
-  feather.Transparency=NumberSequence.new({
-   NumberSequenceKeypoint.new(0,1),NumberSequenceKeypoint.new(.5,.61),NumberSequenceKeypoint.new(1,1),
-  })
- end
-end
-
-local function elevate(node,depth)
- -- A single backing follows the source during a resize, selection or title pulse.
- local backing=Theme.shadow(node,0)
- backing.BackgroundTransparency=1
- penumbra(backing,.51,.5+depth*1.55,1.34,1.67)
- for i,layer in {{1.9,1.032,.72},{1,1.008,.19}} do
-  local lip=box(backing,"Shadow"..i,.508,.5+depth*layer[1],layer[2],1,hex("030719"))
-  lip.ZIndex=backing.ZIndex
-  lip.BackgroundTransparency=layer[3]
-  round(lip,.16)
- end
-end
-
-local function ramp(startColor,middle,endColor)
- return ColorSequence.new({
-  ColorSequenceKeypoint.new(0,startColor),
-  ColorSequenceKeypoint.new(.49,middle),
-  ColorSequenceKeypoint.new(1,endColor),
- })
-end
-
--- Leave the lobby and character visible through the center of the menu.
-local function shadeEdges(menu)
- local root=menu.Root
- local screen=root:FindFirstAncestorOfClass("ScreenGui")
- -- Only this non-interactive wash extends behind the top bar and phone safe areas.
- local layer=make("ScreenGui",{Name="StyleLighting",ResetOnSpawn=false,ScreenInsets=Enum.ScreenInsets.None,
-  ClipToDeviceSafeArea=false,DisplayOrder=screen.DisplayOrder-1},screen.Parent)
- local parent=root.Parent
- local function refresh()
-  layer.Enabled=screen.Enabled and (parent==screen or parent.Visible) and root.Visible
- end
- local function watch(node,property)
-  table.insert(menu.Links,node:GetPropertyChangedSignal(property):Connect(refresh))
- end
- watch(screen,"Enabled")
- watch(root,"Visible")
- if parent~=screen then watch(parent,"Visible") end
- refresh()
- menu.Lighting=layer
- local shade=box(layer,"EdgeShade",.5,.5,1,1,hex("02091F"))
- local fade=gradient(shade,white,white,0)
- fade.Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,.19),NumberSequenceKeypoint.new(.26,.75),
-  NumberSequenceKeypoint.new(.48,.97),NumberSequenceKeypoint.new(.65,.83),
-  NumberSequenceKeypoint.new(1,.23),
- })
- local top=box(layer,"CrownShade",.5,.24,1,.48,hex("040D2B"))
- gradient(top,white,white).Transparency=NumberSequence.new(.39,1)
-end
-
-local function highlight(parent,level,width)
- local line=box(parent,"Highlight",.5,level,width,.026,white)
- line.Size=UDim2.new(width,0,0,2)
- gradient(line,white,white,0).Transparency=NumberSequence.new({
-  NumberSequenceKeypoint.new(0,1),NumberSequenceKeypoint.new(.48,.32),NumberSequenceKeypoint.new(1,1),
- })
- return line
-end
-
--- The header carries the emblem. Slot buttons contain text only.
-local marks={
- Kairo={1,5,5,1,9,5,5,9,1,5,5,4,6,5,5,6},
- Flint={1,8,2,5,5,1,5,5,8,3,9,7,7,9,3,9,1,8},
- Zen={1,8,2,4,6,2,9,1,8,6,5,9,1,8,6,5},
- Aero={1,4,7,1,5,4,9,3,3,9,5,5,1,4},
- Echo={1,5,3,3,5,7,7,1,8,6,9,5},
- Mako={1,7,4,4,7,2,9,3,6,4,5,6,7,8,9,7,6,9,1,7},
- Dash={1,3,4,5,1,8,6,5,3,2,6,2,9,5,6,8},
- Rook={1,2,3,4,5,1,7,4,9,2,8,8,2,8,1,2},
- Atlas={1,8,5,1,9,8,1,8,5,5,9,8},
- Nova={5,0,6,4,10,5,6,6,5,10,4,6,0,5,4,4,5,0},
- Volt={7,0,2,5,5,5,3,10,8,4,5,4,7,0},
- Phantom={1,9,2,4,5,1,8,4,9,9,6,7,5,9,4,7,1,9},
-}
-local function emblem(parent,d,x,y,height)
- local shape=box(parent,"Emblem",x,y,1,height)
- make("UIAspectRatioConstraint",{AspectRatio=1,DominantAxis=Enum.DominantAxis.Height},shape)
- local points=marks[d.Id] or marks.Kairo
- local color=d.Id=="Volt" and gold or d.Color
- for i=3,#points,2 do
-  local ax,ay,bx,by=points[i-2],points[i-1],points[i],points[i+1]
-  local length=math.sqrt((bx-ax)^2+(by-ay)^2)/10
-  local blade=box(shape,"Facet",(ax+bx)/20,(ay+by)/20,length+.06,.093,color:Lerp(white,i%4==3 and .36 or 0))
-  blade.Rotation=math.deg(math.atan2(by-ay,bx-ax))
-  round(blade,.45)
- end
- return shape
-end
-
-local function stat(parent,key,n,special,x,y,w)
- local color=key=="Dash" and white or special and violet or n<=3 and hex("FF822C") or n<=5 and hex("FFDE26") or hex("72F62D")
- local card,_,surface=panel(parent,key,x,y,w,.263,special and violet or hex("788EBC"))
- elevate(card,.095)
- surface.Rotation=72
- surface.Color=special and ramp(hex("512681"),hex("241244"),hex("140A29"))
-  or ramp(hex("314573"),hex("18274D"),hex("080F26"))
- local label=text(card,"Label",key:upper(),.31,.295,.5,.46)
- label.TextXAlignment=Enum.TextXAlignment.Left
+local function stat(parent,key,n,special)
+ local card=Kit.clear(parent,key)
+ local label=Kit.text(card,"Label",key,"Strong",{Size=UDim2.new(1,0,0,16),TextSize=14})
  local boost=special and Config.Awakened[key]
- local value=text(card,"Value",boost and (n.." → "..boost) or tostring(n).."/10",.75,.295,.38,.46)
- value.TextXAlignment=Enum.TextXAlignment.Right
- local track=box(card,"Track",special and .42 or .5,.725,special and .73 or .88,.26,black)
- round(track,.13)
- Theme.stroke(track,color,1,.35)
- local fill=box(track,"Fill",n/20,.5,n/10,1,white)
- round(fill,.13)
- local energy=gradient(fill,color:Lerp(white,.38),color,90)
- energy.Color=ramp(color:Lerp(white,.56),color,color:Lerp(black,.24))
- for j=1,9 do
-  local mark=box(track,"Notch",j/10,.5,.007,1,black)
-  mark.Rotation=16
-  mark.BackgroundTransparency=.32
- end
- if special then
-  energy.Color=ColorSequence.new({
-   ColorSequenceKeypoint.new(0,hex("8625FF")),ColorSequenceKeypoint.new(.35,hex("CF12FF")),
-   ColorSequenceKeypoint.new(.5,hex("F3CDFF")),ColorSequenceKeypoint.new(.65,hex("CE30FF")),
-   ColorSequenceKeypoint.new(1,hex("8625FF"))})
-  local arrows=text(card,"Expertise",">>>",.88,.71,.18,.41,white)
-  local glow=gleam(card,violet)
-  return {energy,arrows,glow}
- end
- return nil
+ local value=Kit.text(card,"Value",boost and (n.." → "..boost) or tostring(n),"Number",{Size=UDim2.new(1,0,0,16),TextSize=14,
+  TextXAlignment=Enum.TextXAlignment.Right})
+ local track=Kit.box(card,"Track",{AnchorPoint=Vector2.new(0,1),Position=UDim2.new(0,2,1,-2),Size=UDim2.new(1,-4,0,8)})
+ local fill=Kit.box(track,"Fill",{Size=rel(n/10,1)})
+ Kit.dressMeter(track,fill,special and C.Grape or n<=3 and C.Red or n<=5 and C.Sun or C.Go)
+ if not special then return end
+ fill.BackgroundColor3=white
+ return make("UIGradient",{Color=ColorSequence.new({ColorSequenceKeypoint.new(0,C.Grape),
+  ColorSequenceKeypoint.new(.5,C.Grape:Lerp(white,.7)),ColorSequenceKeypoint.new(1,C.Grape)})},fill)
 end
 
 function Menu:avatar()
@@ -257,11 +96,7 @@ function Menu:animate(t)
  local d=self.Selected
  local reduced=(self.Profile.Settings or {}).ReducedMotion
  if reduced then t=.5 end
- for _,bar in self.Special do
-  bar[1].Offset=Vector2.new(t%1.4/1.4*1.5-.75,0)
-  bar[2].Position=rel(.88+math.sin(t*6)*.012,.71)
-  bar[3].Transparency=.73+math.sin(6*t)*.13
- end
+ for _,shine in self.Special do shine.Offset=Vector2.new(t%1.4/1.4*1.5-.75,0) end
  if not self.Rig then return end
  local size=self.View.AbsoluteSize
  local distance=self.Height*2.05*math.max(1,size.Y/math.max(1,size.X)*.96)
@@ -284,38 +119,27 @@ function Menu:animate(t)
 end
 
 function Menu:stats()
- self.Bars:ClearAllChildren()
+ for _,child in self.Bars:GetChildren() do if child:IsA("GuiObject") and child~=self.StatsTitle then child:Destroy() end end
  self.Special={}
  local d=self.Selected
- for i,key in {"Reach","Speed","Power","Charge"} do
-  local special=d.Id=="Phantom" and (key=="Speed" or key=="Power")
-  local n=d[key]
-  local bar=stat(self.Bars,key,n,special,i%2==1 and .245 or .755,i>2 and .48 or .145,.476)
-  if bar then table.insert(self.Special,bar) end
+ for _,key in {"Reach","Speed","Power","Charge"} do
+  local shine=stat(self.Bars,key,d[key],d.Id=="Phantom" and (key=="Speed" or key=="Power"))
+  if shine then table.insert(self.Special,shine) end
  end
- if d.Dash then stat(self.Bars,"Dash",d.Dash,false,.5,.815,.72) end
+ if d.Dash then stat(self.Bars,"Dash",d.Dash,false) end
  self:layout()
 end
 
+local function paint(self,name,tier,color)
+ self.Title.Text=name:upper()
+ self.Rarity.Text=tier:upper()
+ self.Nameplate.Tier.BackgroundColor3=rarity[tier]
+ self.Sky.Color=ColorSequence.new(color:Lerp(C.Ink,.35),color:Lerp(white,.35))
+end
 function Menu:select(d)
  if self.Busy or self.Dead then return end
  self.Selected=d
- self.Title.Text=d.Name:upper()
- self.Rarity.Text=d.Rarity:upper()
- self.RarityEdge.Color=rarity[d.Rarity]
- self.Rarity.TextColor3=rarity[d.Rarity]:Lerp(white,.62)
- self.TierGradient.Color=ramp(black,black:Lerp(rarity[d.Rarity],.43),black)
- self.TitleEdge.Color=d.Color
- self.Halo.Color=d.Color
- self.Halo.Thickness=d.Special and 10 or 5
- self.Halo.Transparency=d.Special and .63 or .79
- self.InnerGlow.Color=d.Color
- self.InnerGlow.Transparency=d.Special and .4 or .84
- self.TitleGradient.Color=ramp(hex("172449"):Lerp(d.Color,.38),hex("0B1731"),hex("101533"):Lerp(d.Color,.29))
- self.Ink.Color=ramp(white,white,d.Color:Lerp(white,.48))
- self.Nameplate.Left:ClearAllChildren()
- self.Nameplate.Right:ClearAllChildren()
- for _,slot in {self.Nameplate.Left,self.Nameplate.Right} do emblem(slot,d,.5,.5,.83) end
+ paint(self,d.Name,d.Rarity,d.Color)
  self:stats()
  self:avatar()
  self:update(self.Profile)
@@ -387,162 +211,218 @@ function Menu:spin(lucky)
  if current and current.Rarity~="Common" and (self.ConfirmAction~=action or not self.Confirm or self.Confirm<os.clock()) then
   self.ConfirmAction=action
   self.Confirm=os.clock()+4
-  self:notice("SPIN AGAIN TO REPLACE "..current.Name:upper(),gold)
+  self:notice("REPLACE "..current.Name:upper().."? SPIN AGAIN",gold)
   return
  end
  self.Confirm=nil
  self:request(action,slot)
 end
 
-local function chances(root)
- local container=box(root,"RarityChances",.82,.3,.28,.4)
- local tabs=box(root,"OddsTabs",.8,.06,.24,.05)
+-- Both chance tables stay on screen. The tabs only switch which one is shown.
+local function chances(self)
+ local card=Kit.card(self.Side,"RarityChances")
+ Kit.text(card,"Heading","SPIN ODDS","Number",{Position=px(12,8),Size=UDim2.new(1,-24,0,20),TextSize=16})
+ local tabs=Kit.clear(card,"OddsTabs")
  local rates,labels={},{}
  for _,tier in Progression.LuckyTiers do rates[tier.Name]=tier.Weight end
- local colors={Common=hex("82F26A"),Rare=hex("38C6FF"),Epic=hex("BC80FF"),Legendary=hex("FFD24A"),Mythic=hex("FF5BCD")}
+ self.Tiers={}
  for i,tier in ipairs(Config.Tiers) do
-  local color=colors[tier.Name]
-  local row,border,g=panel(container,tier.Name,.5,(i-.5)/#Config.Tiers,.97,.158,color)
-  g.Color=ColorSequence.new(black:Lerp(color,.11),black)
-  border.Thickness=1.6
-  local glow=gleam(row,color);glow.Thickness=4;glow.Transparency=.81
-  local accent=box(row,"Accent",.026,.5,.011,.59,color)
-  round(accent,.48)
-  local title=text(row,"Tier",tier.Name:upper(),.311,.5,.514,.56,white,bold)
-  title.TextXAlignment=Enum.TextXAlignment.Left
-  local chance=text(row,"Chance",tostring(tier.Weight/1000).."%",.76,.5,.396,.62,color,display)
-  chance.TextXAlignment=Enum.TextXAlignment.Right
-  labels[tier.Name]=chance
+  local row=Kit.clear(card,tier.Name)
+  local dot=Kit.box(row,"Accent",{AnchorPoint=Vector2.new(0,.5),Position=rel(0,.5),Size=px(12,12),BackgroundColor3=rarity[tier.Name]})
+  Theme.corner(dot,6)
+  Kit.outline(dot,2)
+  Kit.text(row,"Tier",tier.Name,"Strong",{Position=px(20,0),Size=UDim2.new(1,-20,1,0),TextSize=14})
+  labels[tier.Name]=Kit.text(row,"Chance",tostring(tier.Weight/1000).."%","Number",{TextSize=14,TextXAlignment=Enum.TextXAlignment.Right})
+  self.Tiers[i]=row
  end
+ local buttons={}
  local function show(lucky)
   for _,tier in Config.Tiers do
    labels[tier.Name].Text=tostring(lucky and (rates[tier.Name] or 0) or tier.Weight/1000).."%"
   end
-  tabs.Normal.UIStroke.Transparency=lucky and .72 or 0
-  tabs.Lucky.UIStroke.Transparency=lucky and 0 or .72
-  tabs.Normal.Caption.TextColor3=lucky and hex("B3B2C7") or gold
-  tabs.Lucky.Caption.TextColor3=lucky and hex("EEAAFF") or hex("B3B2C7")
+  Kit.setStyle(buttons.Normal,lucky and "secondary" or "sky")
+  Kit.setStyle(buttons.Lucky,lucky and "sky" or "secondary")
  end
  for i,id in {"Normal","Lucky"} do
-  local tab=panel(tabs,id,(i-.5)/2,.5,.477,.91,i==1 and gold or violet,function()show(i==2)end)
-  text(tab,"Caption",id:upper().." ODDS",.5,.5,.94,.68,white,bold)
+  buttons[id]=Kit.button(tabs,id,id,"secondary",{TextSize=14},function()show(i==2)end)
  end
+ self.OddsButtons={buttons.Normal,buttons.Lucky}
  show(false)
- return container,tabs
+ return card,tabs
 end
 
--- Arrange the slots in a shallow arc around the avatar. Only the selected
--- card advances. All four labels stay level, even on narrow screens.
-local function arrangeSlots(self,portrait)
- local previous=self.LastSlot
- local animate=previous and previous~=self.Slot and not (self.Profile.Settings or {}).ReducedMotion
- local count=Config.SlotCount
- for i,row in self.Rows do
-  local selected=self.Slot==i
-  local t=2*(i-1)/math.max(1,count-1)-1
-  local x=.47+(portrait and .124 or .33)*t*t+.018*t
-  if selected then x+=portrait and .039 or .074 end
-  local position=rel(x,(i-.5)/count)
-  local size=rel(selected and 1 or .93,(selected and .875 or .835)/count)
-  if row.Slide then row.Slide:Cancel();row.Slide=nil end
-  if animate and (selected or i==previous) then
-   row.Slide=Tween:Create(row.Button,TweenInfo.new(.18,Enum.EasingStyle.Quart,Enum.EasingDirection.Out),
-    {Position=position,Size=size})
-   row.Slide:Play()
-  else
-   row.Button.Position=position
-   row.Button.Size=size
-  end
+-- One card per saved slot: number, style, then its state in the same place.
+local function slotCard(self,i)
+ local b=Kit.card(self.Slots,"Slot"..i,{LayoutOrder=i},true)
+ b.Activated:Connect(function()self:choose(i)end)
+ local number=Kit.text(b,"Number","SLOT "..i,"Small")
+ local name=Kit.text(b,"NameLabel","","Number",{TextSize=18,TextTruncate=Enum.TextTruncate.AtEnd})
+ local tag,status=Kit.pill(b,"Tag","",C.Mist)
+ local light=Kit.box(b,"Light",{Position=px(edge,edge),Size=UDim2.new(0,8,1,-edge*2)})
+ Kit.cap(light,"Left")
+ return {Button=b,Number=number,Name=name,Tag=tag,Status=status,Light=light}
+end
+
+function Menu:layoutSide(x,y,w,h,compact,portrait)
+ local dash=self.Selected and self.Selected.Dash
+ local gap=compact and 8 or 12
+ box(self.Side,x,y,w,h)
+ local cw=portrait and math.floor((w-gap)/2) or w
+ local inner=cw-24
+ local line=compact and 18 or 24
+ local tabs=44
+ local oddsH=32+#self.Tiers*line+8+tabs+12
+ box(self.Chances,0,0,cw,portrait and math.max(oddsH,h) or oddsH)
+ for i,row in self.Tiers do box(row,12,32+(i-1)*line,inner,line) end
+ box(self.OddsTabs,12,32+#self.Tiers*line+8,inner,tabs)
+ for i,b in self.OddsButtons do Kit.place(b,(i-1)*(inner+8)/2,0,(inner-8)/2,tabs) end
+ -- Stats fill whatever is left, two across when the column is short.
+ local keys={"Reach","Speed","Power","Charge"}
+ if dash then table.insert(keys,"Dash") end
+ local free=portrait and h or h-oddsH-gap
+ local columns=(not portrait and free<36+#keys*32) and 2 or 1
+ local rows=math.ceil(#keys/columns)
+ local top=columns==1 and 36 or 8
+ self.StatsTitle.Visible=columns==1
+ local rowH=math.clamp(math.floor((free-top-8)/rows),32,44)
+ local statsH=math.max(free,top+rows*rowH+8)
+ box(self.Bars,portrait and cw+gap or 0,portrait and 0 or oddsH+gap,cw,statsH)
+ for i,key in keys do
+  local bar=self.Bars:FindFirstChild(key)
+  local wide=columns==1 and inner or (inner-16)/2
+  if bar then box(bar,12+((i-1)%columns)*(wide+16),top+math.floor((i-1)/columns)*rowH+math.max(0,(rowH-32)*.5),wide,30) end
  end
- self.LastSlot=self.Slot
+ self.Side.CanvasSize=px(0,portrait and math.max(oddsH,statsH) or oddsH+gap+statsH)
+end
+
+function Menu:layoutSlots(x,y,w,h,columns,gap)
+ box(self.Slots,x,y,w,h)
+ local rows=Config.SlotCount/columns
+ local cw=math.floor((w-gap*(columns-1))/columns)
+ local ch=math.max(56,math.floor((h-gap*(rows-1))/rows))
+ self.Slots.CanvasSize=px(0,ch*rows+gap*(rows-1))
+ for i,row in self.Rows do
+  local column=(i-1)%columns
+  Kit.place(row.Button,column*(cw+gap),math.floor((i-1)/columns)*(ch+gap),cw,ch)
+  local tall=ch>=96
+  local left=edge+16
+  local inner=cw-left-8
+  row.Number.Visible=tall or cw>=150
+  local head=tall and math.floor((ch-76)*.5) or math.floor((ch-(row.Number.Visible and 40 or 48))*.5)
+  if tall then
+   box(row.Number,left,head,inner,16)
+   box(row.Name,left,head+18,inner,24)
+   box(row.Tag,left,head+48,math.min(inner,120),28)
+  elseif row.Number.Visible then
+   -- A low, wide card has room for the state on the right.
+   local tag=math.min(104,math.floor(inner*.5))
+   row.Tag.Size=px(tag,22)
+   box(row.Number,left,head,inner,16)
+   box(row.Name,left,head+20,inner,22)
+   row.Tag.Position=px(cw-tag-9,6)
+  else
+   box(row.Name,left,head,inner,20)
+   box(row.Tag,left,head+24,inner,24)
+  end
+  row.Name.TextSize=cw<150 and 16 or 18
+  row.Button.NextSelectionLeft=column>0 and self.Rows[i-1].Button or nil
+  row.Button.NextSelectionUp=self.Rows[i-columns] and self.Rows[i-columns].Button or self.Exit
+  row.Button.NextSelectionDown=self.Rows[i+columns] and self.Rows[i+columns].Button or nil
+ end
 end
 
 function Menu:layout()
- local size=self.Root.AbsoluteSize
- local aspect=size.Y/math.max(1,size.X)
- local portrait=aspect>1/1.17
- local special=self.Selected and self.Selected.Dash
+ local size=Kit.size(self.Root)
+ if size.X<1 or size.Y<1 or not self.Side then return end
+ local view=Kit.screen(size)
+ local compact,portrait,gap=view.Compact,view.Portrait,view.Gap
+ local margin=compact and 8 or 24
+ local w=math.floor(math.min(view.W-margin*2,portrait and 720 or 1120))
+ local h=math.floor(math.min(view.H-margin*2,portrait and 1040 or compact and 480 or 632))
+ Kit.scale(self.Panel,view.Scale)
+ local x,y,bw,bh=self.Sheet:layout(w,h,compact)
+ local band,close=self.Sheet.Band,self.Sheet.CloseSize
+ local purse=compact and 112 or 152
+ self.Balance.Visible=w>=340
+ Kit.place(self.Balance,w-4-view.Pad-close-gap-purse,4+(band-close)*.5,purse,close)
+
+ local cx,cy,cw,ch=x,y,bw,bh
  if portrait then
-  place(self.Nameplate,.32,.056,.42,.054)
-  place(self.Bars,.31,.187,.54,.134)
-  place(self.OddsTabs,.729,.047,.246,.048)
-  place(self.Chances,.791,.183,.332,.198)
-  place(self.View,.605,.453,.694,.326)
-  place(self.Slots,.138,.505,.205,.385)
-  place(self.Lucky,.605,.659,.615,.055)
-  place(self.Spin,.605,.735,.615,.061)
-  place(self.Details,.5,.853,.84,.112)
-  place(self.Balance,.5,.948,.814,.043)
-  place(self.Exit,.923,.047,.107,.054)
-  place(self.Notice,.606,.582,.66,.053)
+  local slotH=56*2+gap
+  self:layoutSlots(x,y,bw,slotH,2,gap)
+  local sideH=32+5*(compact and 18 or 24)+8+44+12
+  self:layoutSide(x,y+bh-sideH,bw,sideH,compact,true)
+  cy=y+slotH+gap;ch=bh-slotH-sideH-gap*2
  else
-  local compact=size.Y<=510
-  if compact then
-   -- Use spare top inset in the center only, clear of the core menu and chat.
-   local inset=game:GetService("GuiService"):GetGuiInset()
-   local lift=math.clamp(inset.Y/math.max(1,size.Y)-.035,0,.11)
-   place(self.Nameplate,.48,.06-lift,.23,.076+lift*.19)
-   place(self.Bars,.48,.234-lift*.29,.375,.174+lift*.75)
-  else
-   place(self.Nameplate,.48,.06,.20,.071)
-   place(self.Bars,.48,.232,.314,.174)
-  end
-  place(self.View,.48,special and .543 or .521,math.clamp(aspect*.66,.29,.414),special and .4 or .437)
-  if compact then
-   place(self.Slots,.103,.482,.162,.829)
-   place(self.Details,.846,.568,.268,.248)
-   place(self.Balance,.846,.76,.268,.079)
-  else
-   place(self.Slots,.112,.509,math.clamp(.32*aspect,.121,.156),.731)
-   place(self.Details,.85,.55,.245,.197)
-   place(self.Balance,.85,.706,.245,.061)
-  end
-  place(self.Lucky,.48,.802,.27,.068)
-  place(self.Spin,.48,.895,.27,.08)
-  place(self.OddsTabs,.824,.065,.208,.055)
-  place(self.Chances,.85,.27,.255,.30)
-  place(self.Exit,.96,.061,.046,.066)
-  place(self.Notice,.48,.708,.3,.059)
+  local slots=compact and 128 or 184
+  local side=compact and 176 or 256
+  self:layoutSlots(x,y,slots,bh,1,gap)
+  self:layoutSide(x+bw-side,y,side,bh,compact,false)
+  cx=x+slots+gap;cw=bw-slots-side-gap*2
  end
- self.AuraLayer.Position=self.View.Position
- self.AuraLayer.Size=self.View.Size
- self.Footing.Position=self.View.Position
- self.Footing.Size=self.View.Size
- arrangeSlots(self,portrait)
+ -- Middle: avatar, one line of help, then equip, lucky and the big spin.
+ local small=compact and 44 or 48
+ local big=compact and 48 or 64
+ local help=compact and 20 or 24
+ local controls=help+8+small+8+big
+ local ph=ch-controls-8
+ Kit.place(self.Stage,cx+0,cy,cw,ph)
+ box(self.Art,edge,edge,cw-edge*2,ph-edge*2)
+ local tag=compact and 24 or 28
+ box(self.Nameplate,edge+8,edge+8,cw-edge*2-16,compact and 28 or 36)
+ self.Title.TextSize=compact and 24 or 32
+ self.Title.Size=UDim2.new(1,-112,1,0)
+ self.Nameplate.Tier.Size=px(104,tag)
+ -- Short screens let the avatar stand between the name and the rarity tag.
+ local viewTop=compact and edge or edge+52
+ for _,obj in {self.View,self.AuraLayer} do box(obj,edge,viewTop,cw-edge*2,math.max(16,ph-edge-viewTop)) end
+ box(self.Notice,8,ph-edge-8-36,cw-16,36)
+ local base=cy+ph+8
+ box(self.Details,cx,base,cw,help+8+small)
+ box(self.Info,0,0,cw,help)
+ self.Info.TextSize=compact and 14 or 16
+ local plus=44
+ local half=math.floor((cw-plus-16)/2)
+ self.ActionBox={help+8,half,cw,small}
+ box(self.Lucky,cx+half+8,base+help+8,half+8+plus,small)
+ Kit.place(self.LuckySpin,0,0,half,small)
+ Kit.place(self.LuckyPlus,half+8,0,plus,small)
+ Kit.place(self.Spin,cx,base+help+8+small+8,cw,big)
+ local text=half<130 and 14 or half<170 and 16 or 18
+ self.TextSize=text
+ Kit.setText(self.StyleAction,self.StyleAction.Text,text)
+ self:placeAction()
+ Kit.setText(self.LuckySpin,self.LuckySpin.Text,text)
+ Kit.Parts[self.LuckySpin].Icon.Visible=half>=130
+ self.SpinText.TextSize=compact and 20 or 28
+ self.Cost.TextSize=compact and 14 or 16
+end
+-- A locked slot has no lucky spin, so its action takes the whole row.
+function Menu:placeAction()
+ local at=self.ActionBox
+ if at then Kit.place(self.StyleAction,0,at[1],self.Lucky.Visible and at[2] or at[3],at[4]) end
 end
 function Menu:update(profile)
  if self.Dead then return end
  self.Profile=profile
  if self.AwaitingSpin then return end
  local active=profile.StyleSlot or 1
- local d=self.Selected
  for slot,row in self.Rows do
   local current=active==slot
   local saved=stored(profile,slot)
   local open=available(profile,slot)
   local focused=slot==self.Slot
-  local accent=open and (saved and saved.Color or hex("96ACDC")) or hex("7D88B0")
-  local hue=accent:Lerp(hex("508AF7"),.18)
-  row.Number.Text=string.format("SLOT %02d",slot)
-  row.Number.TextColor3=accent:Lerp(white,.6)
   row.Name.Text=open and (saved and saved.Name:upper() or "EMPTY SLOT") or "LOCKED"
-  row.Surface.Color=ramp(hex("26335A"):Lerp(hue,focused and .52 or .26),
-   hex("0C1B37"):Lerp(hue,focused and .23 or .065),hex("070E20"))
-  row.Edge.Color=focused and accent or current and cyan or hue:Lerp(black,.25)
-  row.Edge.Thickness=focused and 3 or 1.5
-  row.Glow.Color=accent
-  row.Glow.Transparency=focused and .62 or 1
-  row.Light.BackgroundColor3=accent
-  row.Light.BackgroundTransparency=focused and 0 or .38
-  row.Ink.Color=ramp(white,white,accent:Lerp(white,.26))
-  row.Ribbon.Color=current and ramp(hex("A7FFFF"),cyan,hex("2EB4FF"))
-   or open and saved and ramp(hue:Lerp(black,.51),hue:Lerp(black,.81),hue:Lerp(black,.57))
-   or ramp(hex("1B264A"),hex("354169"),hex("1B264A"))
+  row.Name.TextColor3=open and C.Ink or C.Muted
+  row.Light.Visible=open and saved~=nil and not focused
+  row.Light.BackgroundColor3=saved and saved.Color or C.Track
+  row.Button.BackgroundColor3=focused and C.Sun:Lerp(white,.35) or open and white or C.Mist
+  row.Button.UIStroke.Thickness=focused and 5 or edge
   local offer=self:offer(slot)
-  local price=offer and offer.." R$" or offer==nil and "CHECKING…" or "OFF SALE"
-  row.Status.Text=current and "EQUIPPED" or open and (saved and "UNEQUIPPED" or "SPIN TO FILL")
-   or slot==2 and ("LVL "..Config.FreeSlotLevel.."  /  "..price) or price
-  row.Status.TextColor3=current and black or open and white or gold
+  local price=offer and offer.." R$" or offer==nil and "Checking" or "Off sale"
+  row.Status.Text=current and "Equipped" or open and (saved and "Saved" or "Spin to fill")
+   or slot==2 and (#price<7 and "Lvl "..Config.FreeSlotLevel.." / "..price or "Level "..Config.FreeSlotLevel) or price
+  row.Tag.BackgroundColor3=current and C.Go or open and C.Mist or C.Track
  end
  local slot=self.Slot
  local saved=stored(profile,slot)
@@ -550,31 +430,31 @@ function Menu:update(profile)
  self.SpinText.Text=open and "SPIN STYLE" or "GET SLOT "..slot
  local free=profile.NormalStyleSpins or 0
  self.Lucky.Visible=open
- self.LuckyText.Text="Lucky Spins  ·  "..(profile.LuckyStyleSpins or 0)
+ self:placeAction()
+ local coins=tostring(math.floor(profile.Coins or 0)):reverse():gsub("(%d%d%d)","%1,"):reverse():gsub("^,","")
+ self.Wallet.Text=profile.UnlimitedGold and "∞" or coins
+ Kit.say(self.LuckySpin,"Lucky  "..(profile.LuckyStyleSpins or 0))
  if open then
   self.Cost.Text=free>0 and free.." SPINS LEFT" or Config.SpinCost.." COINS"
   self.Info.Text=saved and "Spinning replaces "..saved.Name.." in slot "..slot or "Spin to fill slot "..slot
-  self.ActionText.Text=not saved and (free>0 and "USE NORMAL SPIN" or "SPIN  •  "..Config.SpinCost.." COINS")
-   or active==slot and ("EQUIPPED  •  "..saved.Name:upper()) or ("EQUIP "..saved.Name:upper())
+  Kit.say(self.StyleAction,not saved and (free>0 and "Use spin" or Config.SpinCost.." coins") or active==slot and "Equipped" or "Equip")
  else
   local offer=self:offer(slot)
-  self.Info.Text=slot==2 and ("Free at level "..Config.FreeSlotLevel.."  •  No spin included") or "Permanent slot  •  No spin included"
+  self.Info.Text=slot==2 and ("Free at level "..Config.FreeSlotLevel..". No spin included.") or "Permanent slot. No spin included."
   self.Cost.Text=offer and offer.." ROBUX" or offer==nil and "CHECKING…" or "OFF SALE"
-  self.ActionText.Text=offer and "BUY SLOT  •  "..offer.." ROBUX" or offer==nil and "CHECKING…" or "CHECK AGAIN"
+  Kit.say(self.StyleAction,offer and "Buy slot" or offer==nil and "Checking" or "Check again")
   if not offer then self.SpinText.Text="SLOT "..slot end
  end
- local accent=open and (saved and saved.Color or cyan) or gold
- self.ActionEdge.Color=accent
- self.ActionGradient.Color=ramp(black:Lerp(accent,.47),hex("0F2045"),black:Lerp(accent,.29))
- self.DetailGradient.Color=ramp(hex("192745"):Lerp(accent,.21),hex("162143"),hex("080F24"))
- self.Odds.Text=("SLOT %d   •   %s"):format(slot,open and (saved and saved.Name:upper() or "EMPTY") or "LOCKED")
- self.Wallet.Text=(profile.UnlimitedGold and "∞" or tostring(profile.Coins or 0)).." COINS"
+ self.CostCoin.Visible=open and free==0
+ local on=open and saved and active==slot
+ Kit.setStyle(self.StyleAction,on and "secondary" or "sky")
 end
 
 function Menu:notice(message,color)
  self.Notice.Visible=true
  self.NoticeText.Text=message
- self.NoticeText.TextColor3=color
+ -- Bright tones colour the pill, the words stay ink.
+ self.Notice.BackgroundColor3=(color==cyan or color==gold or color==white) and color or color:Lerp(white,.35)
  self.HideAt=os.clock()+3
 end
 function Menu:request(action,id)
@@ -617,9 +497,7 @@ function Menu:result(packet)
   for i=1,10 do
    -- Backfill the lead-in from the server result so the last name stays put.
    local nextStyle=i==10 and d or reel[((stop or 1)-1+i-10)%#reel+1]
-   self.Title.Text=nextStyle.Name:upper()
-   self.Rarity.Text=nextStyle.Rarity:upper()
-   self.TitleEdge.Color=nextStyle.Color
+   paint(self,nextStyle.Name,nextStyle.Rarity,nextStyle.Color)
    task.wait(.055+.002*i*i)
    if self.Dead then return end
   end
@@ -645,9 +523,10 @@ function Menu:result(packet)
   game:GetService("Debris"):AddItem(pulse,.52)
   for i=1,24 do
    local a=math.pi*i/12
-   local p=box(self.View.Parent,"Unlock",.5,.5,.007,.021,i%2==0 and d.Color or gold)
-   p.Position=self.View.Position
-   local goal=self.View.Position+rel(math.sin(a)*.275,math.cos(a)*.365)
+   local p=Kit.box(self.Stage,"Unlock",{AnchorPoint=center,Position=rel(.5,.55),Size=px(8,16),ZIndex=self.View.ZIndex+1,
+    BackgroundColor3=i%2==0 and d.Color or gold})
+   Theme.corner(p,4)
+   local goal=rel(.5+math.sin(a)*.42,.55+math.cos(a)*.42)
    Tween:Create(p,TweenInfo.new(.76,Enum.EasingStyle.Quad,Enum.EasingDirection.Out),
     {Position=goal,Rotation=360+i*17,BackgroundTransparency=1}):Play()
    game:GetService("Debris"):AddItem(p,.8)
@@ -663,101 +542,70 @@ function Menu:destroy()
   if v.Parent and v.LocalTransparencyModifier==1 then v.LocalTransparencyModifier=original end
  end
  for _,link in self.Links do link:Disconnect() end
- self.Lighting:Destroy()
+ if Gui.SelectedObject and Gui.SelectedObject:IsDescendantOf(self.Root) then Gui.SelectedObject=nil end
  self.Root:Destroy()
 end
 function Menu.open(parent,profile,send,close,showLucky)
- local self=setmetatable({Profile=profile,Send=send,Links={},Rows={},Hidden={},Prices={}},Menu)
- local root=box(parent,"Styles",.5,.5,1,1)
- root.ZIndex=24;root.Active=true
+ local self=setmetatable({Profile=profile,Send=send,Links={},Rows={},Hidden={},Prices={},Special={}},Menu)
+ local root=make("Frame",{Name="Styles",Size=rel(1,1),BackgroundTransparency=1,ZIndex=24,Active=true},parent)
  self.Root=root
  self.Slot=profile.StyleSlot or 1
- shadeEdges(self)
- self.Footing=box(root,"AvatarShadow",.5,.5,1,1)
- self.Footing.ZIndex=root.ZIndex+1
- penumbra(self.Footing,.505,.943,.67,.155)
- self.AuraLayer=box(root,"PhantomAura",.5,.5,1,1)
- self.View=make("ViewportFrame",{Name="Avatar",BackgroundTransparency=1,LightDirection=Vector3.new(-.6,-1,.65)},root)
+ Kit.backdrop(root)
+ local sheet=Kit.panel(root,"Panel",{Title="STYLES",Icon="Styles",Color=C.Teal,OnClose=close})
+ self.Sheet,self.Panel,self.Exit=sheet,sheet.Root,sheet.Close
+ self.Balance,self.Wallet=Kit.coins(self.Panel,"Balance")
+ self.Slots=make("ScrollingFrame",{Name="Slots",BackgroundTransparency=1,ScrollBarThickness=0,ScrollingDirection=Enum.ScrollingDirection.Y,
+  CanvasSize=UDim2.new()},self.Panel)
+ for i=1,Config.SlotCount do self.Rows[i]=slotCard(self,i) end
+ self.Side=make("ScrollingFrame",{Name="Side",BackgroundTransparency=1,ScrollBarThickness=4,ScrollBarImageColor3=C.Ink,
+  ScrollingDirection=Enum.ScrollingDirection.Y,CanvasSize=UDim2.new()},self.Panel)
+ self.Chances,self.OddsTabs=chances(self)
+ self.Bars=Kit.card(self.Side,"Stats")
+ self.StatsTitle=Kit.text(self.Bars,"Heading","STATS","Number",{Position=px(12,8),Size=UDim2.new(1,-24,0,20),TextSize=16})
+
+ local stage=Kit.card(self.Panel,"Stage")
+ self.Stage=stage
+ self.Art=Kit.box(stage,"Paint",{ClipsDescendants=true})
+ Kit.cap(self.Art,"All")
+ self.Sky=make("UIGradient",{Rotation=90},self.Art)
+ for i,d in {300,150} do
+  local ring=Kit.clear(self.Art,"Circle"..i,{AnchorPoint=center,Position=rel(.5,1),Size=px(d,d)})
+  make("UICorner",{CornerRadius=UDim.new(.5,0)},ring)
+  make("UIStroke",{Color=white,Thickness=4,Transparency=.55},ring)
+ end
+ self.AuraLayer=Kit.clear(stage,"PhantomAura",{ZIndex=stage.ZIndex+4})
+ self.View=make("ViewportFrame",{Name="Avatar",BackgroundTransparency=1,LightDirection=Vector3.new(-.6,-1,.65),ZIndex=stage.ZIndex+5},stage)
  self.Camera=make("Camera",{FieldOfView=30},self.View)
  self.View.CurrentCamera=self.Camera
  self.World=make("WorldModel",{},self.View)
- local plate,edge,g=panel(root,"Nameplate",.5,.1,.25,.1,cyan)
- elevate(plate,.11)
- self.Nameplate=plate;self.TitleEdge=edge;self.TitleGradient=g
- self.Halo=gleam(plate,cyan)
- self.InnerGlow=gleam(plate,cyan);self.InnerGlow.Thickness=4
- g.Rotation=7
- highlight(plate,.047,.94)
- self.Title=text(plate,"NameLabel","",.5,.449,.75,.76)
- self.Title.TextStrokeTransparency=.22
- self.Title.TextStrokeColor3=black
- self.Ink=gradient(self.Title,white,cyan)
- box(plate,"Left",.072,.5,.27,1)
- box(plate,"Right",.928,.5,.27,1)
- local tier,tierEdge,tierGradient=panel(plate,"Tier",.5,1.105,.534,.39,violet)
- elevate(tier,.12)
- self.RarityEdge=tierEdge
- self.TierGradient=tierGradient
- tierGradient.Rotation=0
- self.Rarity=text(tier,"Rarity","",.5,.5,.91,.845)
- self.Slots=box(root,"Slots",.105,.512,.16,.835)
- for i=1,Config.SlotCount do
-  local button,border,surface=panel(self.Slots,"Slot"..i,.5,(i-.5)/Config.SlotCount,.93,.224,cyan,function()self:choose(i)end)
-  elevate(button,.067)
-  surface.Rotation=49
-  local glow=gleam(button,cyan)
-  glow.Thickness=8
-  local light=highlight(button,.03,.82)
-  local number=text(button,"Number","",.5,.174,.8,.162,white,bold)
-  local label=text(button,"NameLabel","",.5,.436,.88,.321)
-  label.TextStrokeTransparency=.21
-  label.TextStrokeColor3=black
-  local ink=gradient(label,white,cyan)
-  local strip=box(button,"Tag",.5,.778,.875,.235,white)
-  round(strip,.28)
-  local ribbon=gradient(strip,white,cyan,6)
-  local status=text(strip,"Status","",.5,.5,.91,.735,black)
-  self.Rows[i]={Button=button,Name=label,Glow=glow,Edge=border,Strip=strip,Status=status,
-   Surface=surface,Number=number,Ink=ink,Light=light,Ribbon=ribbon}
- end
- self.Chances,self.OddsTabs=chances(root)
- self.Bars=box(root,"Stats",.8,.3,.35,.3)
- self.Details=panel(root,"Actions",.8,.8,.3,.2,hex("96ACDD"))
- elevate(self.Details,.054)
- self.DetailGradient=self.Details.UIGradient
- self.DetailGradient.Rotation=48
- highlight(self.Details,.016,.87)
- self.Odds=text(self.Details,"Slot", "",.5,.171,.92,.226)
- self.Info=text(self.Details,"Info","",.5,.417,.90,.16,hex("DADEF7"),bold)
- local action,border=panel(self.Details,"StyleAction",.5,.742,.9,.37,cyan,function()self:act()end)
- self.ActionEdge=border
- self.ActionGradient=action.UIGradient
- self.ActionGradient.Rotation=17
- highlight(action,.053,.94)
- self.ActionText=text(action,"Label","",.5,.5,.9,.72)
+ self.Nameplate=Kit.clear(stage,"Nameplate",{ZIndex=stage.ZIndex+8})
+ self.Title=Kit.text(self.Nameplate,"NameLabel","","Title")
+ local tier,label=Kit.pill(self.Nameplate,"Tier","",C.Muted,{AnchorPoint=Vector2.new(1,.5),Position=rel(1,.5)})
+ Theme.corner(tier,14)
+ self.Rarity=label
+ Kit.voice(label,"Button",14)
+ self.Notice=Kit.box(stage,"Result",{Visible=false,ZIndex=stage.ZIndex+12})
+ Theme.corner(self.Notice,18)
+ Kit.outline(self.Notice)
+ self.NoticeText=Kit.text(self.Notice,"Message","","Number",{TextSize=16,TextXAlignment=lineup,TextTruncate=Enum.TextTruncate.AtEnd})
+
+ self.Details=Kit.clear(self.Panel,"Actions")
+ self.Info=Kit.text(self.Details,"Info","","Strong",{TextXAlignment=lineup,TextColor3=C.Muted,TextTruncate=Enum.TextTruncate.AtEnd})
+ self.StyleAction=Kit.button(self.Details,"StyleAction","","sky",nil,function()self:act()end)
  self.ShowLucky=showLucky or function()end
- self.Lucky,self.LuckyText=Lucky.button(root,"Style",function()self:spin(true)end,self.ShowLucky)
- self.Spin=panel(root,"SpinStyle",.5,.9,.34,.12,cyan,function()self:spin()end)
- self.Spin.UIGradient.Color=ColorSequence.new(hex("80D914"),hex("079849"))
- self.Spin.UIStroke.Color=hex("C2FF69")
- gleam(self.Spin,hex("A5FF59"))
- self.SpinText=text(self.Spin,"Label","SPIN STYLE",.5,.43,.92,.7)
- self.SpinText.TextStrokeTransparency=.22;self.SpinText.TextStrokeColor3=black
- local price=panel(self.Spin,"Price",.5,.986,.68,.43,cyan)
- self.Cost=text(price,"Cost","",.5,.5,.91,.85,gold)
- self.Balance=panel(root,"Balance",.8,.94,.33,.066,gold)
- self.Balance.UIGradient.Color=ramp(hex("FFFBD7"),hex("FFE795"),hex("FFBB2F"))
- self.Balance.UIGradient.Rotation=25
- highlight(self.Balance,.064,.92)
- require(script.Parent.UIIcons).add(self.Balance,"Coin",rel(.03,.05),rel(.134,.9))
- self.Wallet=text(self.Balance,"Amount","",.538,.5,.73,.67,Color3.new(),bold)
- self.Exit=panel(root,"Close",.96,.06,.05,.076,hex("D6DDFF"),close)
- self.Exit.UIGradient.Color=ramp(hex("556FAC"),hex("293C72"),hex("0C1530"))
- highlight(self.Exit,.05,.87)
- text(self.Exit,"Cross","×",.5,.48,.93,.98,white,bold)
- self.Notice=panel(root,"Result",.49,.77,.32,.08,white)
- self.Notice.Visible=false
- self.NoticeText=text(self.Notice,"Message","",.5,.5,.94,.68)
+ self.Lucky=Kit.clear(self.Panel,"LuckyStyle")
+ self.LuckySpin=Kit.button(self.Lucky,"LuckySpin","","sun",{Mark="Star",IconSize=24},function()self:spin(true)end)
+ self.LuckyPlus=Kit.button(self.Lucky,"GetLuckySpins","+","secondary",{TextSize=24},function()self.ShowLucky()end)
+ self.Spin=Kit.button(self.Panel,"SpinStyle","SPIN STYLE","primary",{TextSize=28},function()self:spin()end)
+ self.SpinText=Kit.Parts[self.Spin].Label
+ local cost=Kit.box(Kit.Parts[self.Spin].Content,"Price",{LayoutOrder=3,Size=px(0,28),AutomaticSize=Enum.AutomaticSize.X})
+ Theme.corner(cost,14)
+ Kit.outline(cost,2)
+ make("UIPadding",{PaddingLeft=UDim.new(0,8),PaddingRight=UDim.new(0,12)},cost)
+ make("UIListLayout",{FillDirection=Enum.FillDirection.Horizontal,VerticalAlignment=Enum.VerticalAlignment.Center,
+  Padding=UDim.new(0,4),SortOrder=Enum.SortOrder.LayoutOrder},cost)
+ self.CostCoin=Kit.icon(cost,"Coin",24,{LayoutOrder=1})
+ self.Cost=Kit.text(cost,"Cost","","Number",{LayoutOrder=2,AutomaticSize=Enum.AutomaticSize.X,Size=UDim2.new(0,0,1,0),TextSize=16})
  local function listen(event,callback)table.insert(self.Links,event:Connect(callback))end
  for i=2,Config.SlotCount do
   if not available(profile,i) then
@@ -785,6 +633,7 @@ function Menu.open(parent,profile,send,close,showLucky)
  end)
  self:layout()
  self:select(Config.ById[profile.Style] or Config.ById[Config.Default])
+ if Input:GetLastInputType().Name:match("^Gamepad") then Gui.SelectedObject=self.Rows[self.Slot].Button end
  local start=os.clock()
  listen(Run.RenderStepped,function()
   if not root.Parent then self:destroy();return end

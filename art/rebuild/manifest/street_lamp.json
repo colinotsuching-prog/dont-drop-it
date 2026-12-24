@@ -1,0 +1,230 @@
+{
+ "name": "street_lamp",
+ "category": "building",
+ "area": "district",
+ "fbx": "",
+ "tris": 988,
+ "size": [
+  2.1,
+  15.0603,
+  6.485
+ ],
+ "center": [
+  0.0,
+  7.5301,
+  -1.0075
+ ],
+ "surface": "pbr",
+ "collision": "None",
+ "colliders": [
+  {
+   "shape": "Block",
+   "pos": [
+    0.0,
+    7.0,
+    0.0
+   ],
+   "rot": [
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "size": [
+    1.2,
+    14,
+    1.2
+   ],
+   "surface": "solid"
+  }
+ ],
+ "rail_path": [],
+ "tags": [
+  "district",
+  "street"
+ ],
+ "extra": {
+  "emissive_parts": [
+   "bulb_warm"
+  ],
+  "lights": [
+   {
+    "pos": [
+     0.0,
+     12.7,
+     -3.2
+    ],
+    "color": "#FFB964",
+    "range": 26,
+    "brightness": 2.2
+   },
+   {
+    "pos": [
+     0.0,
+     8.2,
+     1.5
+    ],
+    "color": "#FFB964",
+    "range": 14,
+    "brightness": 1.2
+   }
+  ],
+  "festoon_hook": [
+   0.0,
+   14.0,
+   0.0
+  ]
+ },
+ "parts": [
+  {
+   "key": "street_lamp__bulb_warm",
+   "material": "bulb_warm",
+   "fbx": "art/rebuild/export/street_lamp__bulb_warm.fbx",
+   "tris": 100,
+   "size": [
+    1.16,
+    5.32,
+    5.6377
+   ],
+   "center": [
+    0.0,
+    10.99,
+    -0.9327
+   ]
+  },
+  {
+   "key": "street_lamp__concrete",
+   "material": "concrete",
+   "fbx": "art/rebuild/export/street_lamp__concrete.fbx",
+   "tris": 38,
+   "size": [
+    2.1,
+    0.72,
+    2.1
+   ],
+   "center": [
+    0.0,
+    0.36,
+    0.0
+   ]
+  },
+  {
+   "key": "street_lamp__fabric_red",
+   "material": "fabric_red",
+   "fbx": "art/rebuild/export/street_lamp__fabric_red.fbx",
+   "tris": 20,
+   "size": [
+    0.67,
+    0.6,
+    0.6372
+   ],
+   "center": [
+    0.0,
+    5.6,
+    0.0
+   ]
+  },
+  {
+   "key": "street_lamp__metal_navy",
+   "material": "metal_navy",
+   "fbx": "art/rebuild/export/street_lamp__metal_navy.fbx",
+   "tris": 260,
+   "size": [
+    2.1,
+    10.85,
+    6.485
+   ],
+   "center": [
+    0.0,
+    9.125,
+    -1.0075
+   ]
+  },
+  {
+   "key": "street_lamp__metal_red",
+   "material": "metal_red",
+   "fbx": "art/rebuild/export/street_lamp__metal_red.fbx",
+   "tris": 98,
+   "size": [
+    0.234,
+    0.3172,
+    0.24
+   ],
+   "center": [
+    0.0,
+    4.2458,
+    -0.74
+   ]
+  },
+  {
+   "key": "street_lamp__metal_teal",
+   "material": "metal_teal",
+   "fbx": "art/rebuild/export/street_lamp__metal_teal.fbx",
+   "tris": 204,
+   "size": [
+    1.1,
+    14.3603,
+    4.8782
+   ],
+   "center": [
+    0.0,
+    7.8801,
+    -0.867
+   ]
+  },
+  {
+   "key": "street_lamp__metal_yellow",
+   "material": "metal_yellow",
+   "fbx": "art/rebuild/export/street_lamp__metal_yellow.fbx",
+   "tris": 168,
+   "size": [
+    0.86,
+    10.72,
+    0.8179
+   ],
+   "center": [
+    0.0,
+    7.2,
+    0.0
+   ]
+  },
+  {
+   "key": "street_lamp__plastic_white",
+   "material": "plastic_white",
+   "fbx": "art/rebuild/export/street_lamp__plastic_white.fbx",
+   "tris": 80,
+   "size": [
+    0.44,
+    0.44,
+    0.27
+   ],
+   "center": [
+    0.0,
+    4.25,
+    -0.755
+   ]
+  },
+  {
+   "key": "street_lamp__stucco_yellow",
+   "material": "stucco_yellow",
+   "fbx": "art/rebuild/export/street_lamp__stucco_yellow.fbx",
+   "tris": 20,
+   "size": [
+    0.65,
+    1.3,
+    0.6182
+   ],
+   "center": [
+    0.0,
+    5.65,
+    0.0
+   ]
+  }
+ ],
+ "version": 2
+}
